@@ -17,7 +17,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - run: pip install -q yfinance pandas numpy
-      - run: python3 tools/ratchet/backtest.py && python3 tools/ratchet/drip.py && cat reports/ratchet/backtest.md reports/ratchet/drip.md >> "$GITHUB_STEP_SUMMARY"
+      - run: python3 tools/ratchet/backtest.py && python3 tools/ratchet/drip.py && python3 tools/ratchet/aggressive.py && cat reports/ratchet/backtest.md reports/ratchet/drip.md reports/ratchet/aggressive.md >> "$GITHUB_STEP_SUMMARY"
       - name: Commit report
         run: |
           git config user.name "Ratchet backtest" && git config user.email "pipeline@imnetwork.com.au"
