@@ -30,7 +30,7 @@ export default defineBrand({
 
   seo: {
     titleSuffix: ' | Backyard Wild',
-    defaultDescription: 'A Melbourne bird bath on camera: which birds drop in, when, and what they get up to, with the real sound of the garden.',
+    defaultDescription: 'A Melbourne bird bath on camera: which birds drop in, when, and what they get up to, live around the clock with calm, original music.',
   },
 
   data: { source: 'snapshot' },
