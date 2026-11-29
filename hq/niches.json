@@ -250,8 +250,8 @@
    ],
    "revenueUsd": [
     46,
-    362,
-    1567
+    360,
+    1560
    ],
    "bestPerSaleUsd": 9,
    "programs": [
@@ -816,7 +816,7 @@
    ],
    "revenueUsd": [
     11,
-    78,
+    77,
     299
    ],
    "bestPerSaleUsd": 1,
@@ -2398,7 +2398,7 @@
    "revenueUsd": [
     11,
     95,
-    428
+    426
    ],
    "bestPerSaleUsd": 11.5,
    "programs": [
@@ -2932,9 +2932,9 @@
     117896
    ],
    "revenueUsd": [
-    313,
-    2465,
-    10682
+    312,
+    2455,
+    10633
    ],
    "bestPerSaleUsd": 9,
    "programs": [
@@ -3374,9 +3374,9 @@
     12717
    ],
    "revenueUsd": [
-    35,
-    313,
-    1490
+    34,
+    311,
+    1480
    ],
    "bestPerSaleUsd": 18.33,
    "programs": [
@@ -4517,7 +4517,7 @@
    "revenueUsd": [
     5,
     40,
-    166
+    165
    ],
    "bestPerSaleUsd": 0.87,
    "programs": [
@@ -5475,8 +5475,8 @@
    ],
    "revenueUsd": [
     109,
-    759,
-    2972
+    758,
+    2968
    ],
    "bestPerSaleUsd": 1.7,
    "programs": [
@@ -5833,8 +5833,8 @@
    ],
    "revenueUsd": [
     21,
-    168,
-    725
+    167,
+    722
    ],
    "bestPerSaleUsd": 1.43,
    "programs": [
@@ -6343,7 +6343,7 @@
    "revenueUsd": [
     10,
     76,
-    328
+    326
    ],
    "bestPerSaleUsd": 1.4,
    "programs": [
@@ -6883,8 +6883,8 @@
    ],
    "revenueUsd": [
     58,
-    445,
-    1892
+    443,
+    1884
    ],
    "bestPerSaleUsd": 1.17,
    "programs": [
@@ -7331,8 +7331,8 @@
    ],
    "revenueUsd": [
     194,
-    1418,
-    5790
+    1415,
+    5773
    ],
    "bestPerSaleUsd": 1.7,
    "programs": [
@@ -7801,9 +7801,9 @@
     178312
    ],
    "revenueUsd": [
-    295,
-    2537,
-    11689
+    293,
+    2522,
+    11615
    ],
    "bestPerSaleUsd": 9,
    "programs": [
@@ -8188,9 +8188,9 @@
     549040
    ],
    "revenueUsd": [
-    1398,
-    12905,
-    62042
+    1389,
+    12814,
+    61575
    ],
    "bestPerSaleUsd": 18.33,
    "programs": [
@@ -8721,7 +8721,7 @@
    "revenueUsd": [
     10,
     81,
-    351
+    349
    ],
    "bestPerSaleUsd": 1.43,
    "programs": [
@@ -9199,8 +9199,8 @@
    ],
    "revenueUsd": [
     5,
-    49,
-    237
+    48,
+    235
    ],
    "bestPerSaleUsd": 11.33,
    "programs": [
@@ -9741,8 +9741,8 @@
    ],
    "revenueUsd": [
     15,
-    135,
-    625
+    134,
+    621
    ],
    "bestPerSaleUsd": 11.33,
    "programs": [
@@ -10306,7 +10306,7 @@
    "revenueUsd": [
     2,
     17,
-    83
+    82
    ],
    "bestPerSaleUsd": 9,
    "programs": [
@@ -10912,7 +10912,7 @@
    "revenueUsd": [
     2,
     15,
-    65
+    64
    ],
    "bestPerSaleUsd": 3.5,
    "programs": [
@@ -15163,8 +15163,8 @@
    ],
    "revenueUsd": [
     10,
-    81,
-    353
+    80,
+    352
    ],
    "bestPerSaleUsd": 10.33,
    "programs": [
@@ -15643,7 +15643,152 @@
    "name": "United States"
   },
   "addedAt": "2026-11-28T18:00:09.800Z",
-  "status": "new"
+  "status": "scored",
+  "score": {
+   "overall": 17,
+   "demand": 0,
+   "money": 0,
+   "ease": 50,
+   "fit": 20,
+   "totalVolume": 0,
+   "keywords": 0,
+   "medianCpc": null,
+   "avgDifficulty": null,
+   "easyWins": [],
+   "topKeywords": [],
+   "judgement": {
+    "fit": 20,
+    "verdict": "The keyword demand is real, but there is no free or cheap source of per-venue, per-metro pricing, and scraping The Knot or WeddingWire breaks their terms and copyright. Without actual price data, the AI-written 'average cost in [city]' pages would be fabricated or generic, which is exactly the thin content Google penalises. Only a narrow, data-backed version is worth testing.",
+    "angle": "A single-purpose metro directory (e.g. venuemetro.com) listing venues by capacity, type and rating for the largest 50 US metros, built from Google Places data plus the venues' own published pricing where they provide it. Do not publish estimated prices. Start with 10 metros and check whether the pages get indexed and earn impressions before scaling.",
+    "dataSources": [
+     "US Census Bureau ACS (population, median household income, age structure per metro/county)",
+     "Google Places API (venue name, category, rating, review count, coordinates, opening status; check caching limits in its terms)",
+     "Venue and caterer websites' published price lists (manual or permitted collection only)",
+     "The Knot Real Weddings Study annual national average cost (attributed citation, national level only)"
+    ],
+    "monetisation": [
+     "Zola affiliate programme (verify current commission terms)",
+     "Joy affiliate programme or similar registry/planning-tool affiliates (verify availability)",
+     "Display ads, realistic only at meaningful traffic; wedding audiences often have decent RPM",
+     "Lead sales to wedding enquiry buyers only once the site has its own enquiry-quality traffic; buyers typically set minimums and quality rules"
+    ],
+    "pageTypes": [
+     "/[metro]/wedding-venues/ (venue list with capacity, type, rating, count)",
+     "/[metro]/wedding-caterers/ (caterer list, only where a verified source exists)",
+     "/[metro]/[venue-type]/ (barn, hotel, garden, etc., only where at least 10 real listings exist)",
+     "Noindex or skip any metro page with fewer than about 15 verified venues"
+    ],
+    "risks": [
+     "No free structured pricing source at metro level; the core promise of 'real price data' is hard to meet",
+     "Scraping The Knot, WeddingWire, or venue sites likely breaches their terms and may infringe copyright on descriptions and photos",
+     "Google Places data has display and caching restrictions that limit how it can be stored and republished",
+     "Estimated or AI-generated price figures would be inaccurate and could mislead couples on large spending decisions (FTC affiliate disclosure and misleading-claims exposure)",
+     "Search volume figures are grouped by Google Ads close variants, so the 5.1M/mo total overstates the real addressable pool",
+     "Lead buyers pay for enquiry quality and volume; a new site will not meet that bar for a long time",
+     "Wedding is seasonal and high-consideration, so traffic and conversions will be lumpy",
+     "Competition from The Knot, Zola, WeddingWire and Google's own local results is strong, with high authority on the head terms"
+    ]
+   },
+   "costUsd": 0.09
+  },
+  "scoredAt": "2026-11-29T18:00:10.744Z",
+  "location": "United States",
+  "error": null,
+  "categories": [
+   "travel-stays",
+   "travel-tours"
+  ],
+  "money": {
+   "categories": [
+    "travel-stays",
+    "travel-tours"
+   ],
+   "visits": [
+    0,
+    0,
+    0
+   ],
+   "revenueUsd": [
+    0,
+    0,
+    0
+   ],
+   "bestPerSaleUsd": 9,
+   "programs": [
+    {
+     "id": "booking",
+     "name": "Booking.com Affiliate Partner",
+     "commission": "Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay)",
+     "approval": "moderate",
+     "requirements": "Content site about travel; tax form + payment details (W-8BEN-E for AU companies)",
+     "status": "applying",
+     "verified": true
+    },
+    {
+     "id": "hotelgroups",
+     "name": "Hotel groups (Marriott, Hilton, IHG)",
+     "commission": "~3–7%",
+     "approval": "moderate",
+     "requirements": "check",
+     "status": "not applied",
+     "verified": true
+    },
+    {
+     "id": "expedia",
+     "name": "Expedia Group Affiliate",
+     "commission": "~2–6% by product",
+     "approval": "moderate",
+     "requirements": "Travel content site",
+     "status": "approved",
+     "verified": true
+    },
+    {
+     "id": "viator",
+     "name": "Viator Partner Program",
+     "commission": "~8% of booking value",
+     "approval": "easy",
+     "requirements": "Website with travel content",
+     "status": "approved",
+     "verified": true
+    },
+    {
+     "id": "getyourguide",
+     "name": "GetYourGuide Partner Program",
+     "commission": "~8% baseline, tiered up for volume",
+     "approval": "easy",
+     "requirements": "Website with travel content",
+     "status": "approved",
+     "verified": true
+    },
+    {
+     "id": "klook",
+     "name": "Klook Affiliate",
+     "commission": "2–5% per booking",
+     "approval": "easy",
+     "requirements": "Application via CJ with site + audience details; $50 payout threshold",
+     "status": "approved",
+     "verified": true
+    },
+    {
+     "id": "impact",
+     "name": "Impact (affiliate network)",
+     "commission": "varies by brand",
+     "approval": "moderate",
+     "requirements": "Publisher account; verify site by meta tag; then apply to each brand",
+     "status": "applying",
+     "verified": true
+    },
+    {
+     "id": "agoda",
+     "name": "Agoda Partners",
+     "commission": "~4–7% on completed stays",
+     "approval": "moderate",
+     "requirements": "Travel content site",
+     "status": "approved",
+     "verified": true
+    }
+   ]
+  }
  },
  {
   "idea": "Cruise line port guide: ship itineraries by port with shore excursion booking",
@@ -15658,7 +15803,264 @@
    "name": "United States"
   },
   "addedAt": "2026-11-28T18:00:09.800Z",
-  "status": "new"
+  "status": "scored",
+  "score": {
+   "overall": 47,
+   "demand": 0,
+   "money": 64,
+   "ease": 98,
+   "fit": 30,
+   "totalVolume": 6770,
+   "keywords": 17,
+   "medianCpc": 1.24,
+   "avgDifficulty": 2,
+   "easyWins": [
+    {
+     "keyword": "things to do in cozumel cruise port",
+     "volume": 1000,
+     "kd": 0,
+     "cpc": 1.24
+    },
+    {
+     "keyword": "things to do in cozumel mexico cruise port",
+     "volume": 1000,
+     "kd": 0,
+     "cpc": 1.24
+    },
+    {
+     "keyword": "things to do in cozumel from cruise port",
+     "volume": 1000,
+     "kd": 0,
+     "cpc": 1.24
+    }
+   ],
+   "topKeywords": [
+    {
+     "keyword": "things to do in cozumel cruise port",
+     "volume": 1000,
+     "kd": 0,
+     "cpc": 1.24
+    },
+    {
+     "keyword": "things to do in cozumel mexico cruise port",
+     "volume": 1000,
+     "kd": 0,
+     "cpc": 1.24
+    },
+    {
+     "keyword": "things to do in cozumel from cruise port",
+     "volume": 1000,
+     "kd": 0,
+     "cpc": 1.24
+    },
+    {
+     "keyword": "cozumel cruise port things to do",
+     "volume": 480,
+     "kd": 0,
+     "cpc": 1.99
+    },
+    {
+     "keyword": "cozumel mexico cruise port things to do",
+     "volume": 480,
+     "kd": 0,
+     "cpc": 1.99
+    },
+    {
+     "keyword": "cozumel port things to do",
+     "volume": 390,
+     "kd": 0,
+     "cpc": 1.7
+    },
+    {
+     "keyword": "cozumel mexico port things to do",
+     "volume": 390,
+     "kd": 0,
+     "cpc": 1.7
+    },
+    {
+     "keyword": "things to do in cozumel from cruise ship",
+     "volume": 320,
+     "kd": 0,
+     "cpc": 1.4
+    },
+    {
+     "keyword": "free things to do in cozumel cruise port",
+     "volume": 170,
+     "kd": 0,
+     "cpc": 3.56
+    },
+    {
+     "keyword": "things to do cozumel port",
+     "volume": 140,
+     "kd": 0,
+     "cpc": 0.52
+    },
+    {
+     "keyword": "cozumel mexico things to do near cruise port",
+     "volume": 140,
+     "kd": 0,
+     "cpc": 1.35
+    },
+    {
+     "keyword": "cozumel things to do near cruise port",
+     "volume": 140,
+     "kd": 0,
+     "cpc": 1.35
+    },
+    {
+     "keyword": "things to do in cozumel mexico port",
+     "volume": 140,
+     "kd": 0,
+     "cpc": 0.52
+    },
+    {
+     "keyword": "things to do in port cozumel mexico",
+     "volume": 140,
+     "kd": 0,
+     "cpc": 0.52
+    },
+    {
+     "keyword": "things to do in cozumel near cruise port",
+     "volume": 110,
+     "kd": 0,
+     "cpc": 0.68
+    }
+   ],
+   "judgement": {
+    "fit": 30,
+    "verdict": "The Cozumel keyword set is real but small and fragmented: the top head term is about 1,000/mo, most variants sit under 150/mo, and the 4.1M/mo figure does not map to these rows. The cruise-itinerary data is mostly not open (NCL and Carnival publish no stable open itinerary API), and Viator, GetYourGuide and Cruise Critic already rank for these queries, so a generated site would be thin copy with a weak data moat.",
+    "angle": "A single-port pilot on cozumelcruisedayguide-style scope, using the unregistered domain cruisebayguide.com or portsideday.com: one hub for Cozumel plus a 'what to do on a cruise day' page per tour category and a 'free things to do' page. Test whether the port-day intent converts before building any other port or cruise-line itinerary pages.",
+    "dataSources": [
+     "Viator Partner API (requires partner approval) for tour inventory, prices and ratings",
+     "GetYourGuide Partner API for tour inventory and affiliate links",
+     "Port authority or cruise terminal public pages for berth and tender details, where terms allow",
+     "Cruise line public port-call pages, checked manually or via a licensed feed. Do not scrape without confirming the terms of service",
+     "Google Ads Keyword Planner export for the Cozumel and port-day query set"
+    ],
+    "monetisation": [
+     "Viator affiliate commission (about 8%, verify current rate)",
+     "GetYourGuide affiliate commission (about 8%, verify current rate)",
+     "Shore Excursions Group affiliate programme, if the founder's application is approved (unverified)",
+     "Display ads are weak at these CPCs (about $0.5 to $3.5) and not worth building around"
+    ],
+    "pageTypes": [
+     "/cozumel-cruise-port/ hub page with tour categories and port facts",
+     "/[tour-category]-from-cozumel-port/ pages, e.g. snorkelling, Mayan ruins, beach clubs, built from live partner tour data",
+     "/free-things-to-do-cozumel-port/ page with walkable options and map",
+     "Only add /[port]/[cruise-line]-itinerary/ pages after the pilot shows traffic and conversions, and only where a legal data source exists"
+    ],
+    "risks": [
+     "Google helpful-content and scaled-content penalties if pages are mostly AI copy wrapped around affiliate listings with no unique data",
+     "Viator and GetYourGuide rank strongly for these queries and can outrank a small site with the same inventory",
+     "Cannibalisation with the existing port guide list the founder already runs",
+     "Cruise line itinerary data may breach terms of service or be unavailable as an open source, so the 'open data' premise is weak",
+     "Trademark use of Carnival, NCL and other cruise brands in domains or headings",
+     "Low CPC and small per-query volume mean the earnings ceiling is modest per port",
+     "Affiliate approval for Shore Excursions Group and Viator API access is not guaranteed and may take months"
+    ]
+   },
+   "costUsd": 0.107
+  },
+  "scoredAt": "2026-11-29T18:00:10.744Z",
+  "location": "United States",
+  "error": null,
+  "categories": [
+   "travel-tours",
+   "travel-insurance",
+   "travel-stays"
+  ],
+  "money": {
+   "categories": [
+    "travel-tours",
+    "travel-insurance",
+    "travel-stays"
+   ],
+   "visits": [
+    14,
+    34,
+    68
+   ],
+   "revenueUsd": [
+    0,
+    1,
+    4
+   ],
+   "bestPerSaleUsd": 9,
+   "programs": [
+    {
+     "id": "booking",
+     "name": "Booking.com Affiliate Partner",
+     "commission": "Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay)",
+     "approval": "moderate",
+     "requirements": "Content site about travel; tax form + payment details (W-8BEN-E for AU companies)",
+     "status": "applying",
+     "verified": true
+    },
+    {
+     "id": "hotelgroups",
+     "name": "Hotel groups (Marriott, Hilton, IHG)",
+     "commission": "~3–7%",
+     "approval": "moderate",
+     "requirements": "check",
+     "status": "not applied",
+     "verified": true
+    },
+    {
+     "id": "expedia",
+     "name": "Expedia Group Affiliate",
+     "commission": "~2–6% by product",
+     "approval": "moderate",
+     "requirements": "Travel content site",
+     "status": "approved",
+     "verified": true
+    },
+    {
+     "id": "viator",
+     "name": "Viator Partner Program",
+     "commission": "~8% of booking value",
+     "approval": "easy",
+     "requirements": "Website with travel content",
+     "status": "approved",
+     "verified": true
+    },
+    {
+     "id": "insurance",
+     "name": "Travel insurance (World Nomads, SafetyWing, Allianz)",
+     "commission": "~10–40%",
+     "approval": "moderate",
+     "requirements": "check",
+     "status": "not applied",
+     "verified": true
+    },
+    {
+     "id": "getyourguide",
+     "name": "GetYourGuide Partner Program",
+     "commission": "~8% baseline, tiered up for volume",
+     "approval": "easy",
+     "requirements": "Website with travel content",
+     "status": "approved",
+     "verified": true
+    },
+    {
+     "id": "klook",
+     "name": "Klook Affiliate",
+     "commission": "2–5% per booking",
+     "approval": "easy",
+     "requirements": "Application via CJ with site + audience details; $50 payout threshold",
+     "status": "approved",
+     "verified": true
+    },
+    {
+     "id": "impact",
+     "name": "Impact (affiliate network)",
+     "commission": "varies by brand",
+     "approval": "moderate",
+     "requirements": "Publisher account; verify site by meta tag; then apply to each brand",
+     "status": "applying",
+     "verified": true
+    }
+   ]
+  }
  },
  {
   "idea": "Hunting and fishing licence prices by US state",
@@ -15673,6 +16075,146 @@
    "name": "United States"
   },
   "addedAt": "2026-11-28T18:00:09.800Z",
-  "status": "new"
+  "status": "scored",
+  "score": {
+   "overall": 21,
+   "demand": 0,
+   "money": 0,
+   "ease": 50,
+   "fit": 42,
+   "totalVolume": 0,
+   "keywords": 0,
+   "medianCpc": null,
+   "avgDifficulty": null,
+   "easyWins": [],
+   "topKeywords": [],
+   "judgement": {
+    "fit": 42,
+    "verdict": "Official state fee schedules are public and structured enough to build 50 state templates, but the top results are the state agencies themselves, and the affiliate money is thin per visitor. It only works if each page adds something the agency page lacks, such as a total-cost calculator or a comparison of vendor fees.",
+    "angle": "A state-by-state 'true cost to hunt and fish' site. Each state page shows official resident and non-resident licence, tag, stamp and habitat fees from the agency schedule, computes the total for a typical season, flags the vendor convenience fee, and links to the agency's own sales page alongside affiliate vendors. Add a yearly price-change log so pages stay current and differ from the static official PDFs.",
+    "dataSources": [
+     "State wildlife/fish and game agency fee schedules and regulation digests (HTML and PDF, one parser per state)",
+     "State agency licence sales pages (for vendor and convenience-fee detection)",
+     "US Fish & Wildlife Service Federal Duck Stamp and Migratory Bird fee pages",
+     "State open-data portals where licence fee tables are published",
+     "Manual verification of each state's annual fee table as a fallback"
+    ],
+    "monetisation": [
+     "Huntin' Fool affiliate links (licence vendor, where a program exists)",
+     "OnX referral programme (verify current terms and commission before building)",
+     "Bass Pro Shops / Cabela's affiliate programme via an affiliate network (verify rate, reportedly around 4%)",
+     "Amazon Associates for gear and licence-adjacent products",
+     "Display ads once traffic clears ad-network thresholds"
+    ],
+    "pageTypes": [
+     "/[state]/hunting-license-cost (resident and non-resident fee table with season total)",
+     "/[state]/fishing-license-cost (daily, annual and multi-year fishing licence prices)",
+     "/[state]/[license-type] e.g. /texas/nonresident-small-game-license",
+     "/[state]/[species]-tag-cost e.g. /colorado/elk-tag-cost (where the agency publishes tag fees)",
+     "/[state]/where-to-buy-licence (official agency sales page plus vendor comparison with fee notes)",
+     "/compare/[state-a]-vs-[state-b]-hunting-cost (combinatorial pages only where the numbers differ meaningfully)"
+    ],
+    "risks": [
+     "State agencies and official sales portals likely outrank the site on most high-intent queries",
+     "Fees change annually; stale tables become misleading and damage trust quickly",
+     "Many states publish fees only in PDFs or behind forms, so scraping is brittle and needs per-state maintenance",
+     "Search volume figures may be inflated by brand and official-site queries that the site cannot win",
+     "Vendor affiliate commissions and terms can change or be restricted; some programmes may exclude licence sales",
+     "Pages can look near-duplicate across states without real differentiation (bag limits, draw systems, season dates), inviting thin-content penalties",
+     "Ad RPM in hunting and fishing is modest, so the site needs significant traffic to earn meaningful money",
+     "Misquoted licence prices or unclear vendor fees could draw complaints from users buying real licences"
+    ]
+   },
+   "costUsd": 0.09
+  },
+  "scoredAt": "2026-11-29T18:00:10.744Z",
+  "location": "United States",
+  "error": null,
+  "categories": [
+   "outdoors",
+   "travel-tours"
+  ],
+  "money": {
+   "categories": [
+    "outdoors",
+    "travel-tours"
+   ],
+   "visits": [
+    0,
+    0,
+    0
+   ],
+   "revenueUsd": [
+    0,
+    0,
+    0
+   ],
+   "bestPerSaleUsd": 7,
+   "programs": [
+    {
+     "id": "viator",
+     "name": "Viator Partner Program",
+     "commission": "~8% of booking value",
+     "approval": "easy",
+     "requirements": "Website with travel content",
+     "status": "approved",
+     "verified": true
+    },
+    {
+     "id": "getyourguide",
+     "name": "GetYourGuide Partner Program",
+     "commission": "~8% baseline, tiered up for volume",
+     "approval": "easy",
+     "requirements": "Website with travel content",
+     "status": "approved",
+     "verified": true
+    },
+    {
+     "id": "ruffwear",
+     "name": "Ruffwear (dog gear)",
+     "commission": "~8%",
+     "approval": "easy",
+     "requirements": "check",
+     "status": "not applied",
+     "verified": true
+    },
+    {
+     "id": "rei",
+     "name": "REI",
+     "commission": "5% per sale",
+     "approval": "moderate",
+     "requirements": "Apply via AvantLink with site + audience details; $50 payout threshold",
+     "status": "not applied",
+     "verified": true
+    },
+    {
+     "id": "klook",
+     "name": "Klook Affiliate",
+     "commission": "2–5% per booking",
+     "approval": "easy",
+     "requirements": "Application via CJ with site + audience details; $50 payout threshold",
+     "status": "approved",
+     "verified": true
+    },
+    {
+     "id": "amazon-us-outdoors",
+     "name": "Amazon Associates US: sports and outdoors",
+     "commission": "3%",
+     "approval": "easy",
+     "requirements": "Same Associates account",
+     "status": "approved",
+     "verified": true
+    },
+    {
+     "id": "impact",
+     "name": "Impact (affiliate network)",
+     "commission": "varies by brand",
+     "approval": "moderate",
+     "requirements": "Publisher account; verify site by meta tag; then apply to each brand",
+     "status": "applying",
+     "verified": true
+    }
+   ]
+  }
  }
 ]

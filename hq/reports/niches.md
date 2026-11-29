@@ -1,6 +1,6 @@
 # Niche finder
 
-Updated 2026-11-22. Google searches in the United States unless an idea says otherwise (Market column). Score = 30% demand + 25% money (CPC) + 25% ease (SEO difficulty) + 20% fit (Claude: data source, automation, monetisation, risk).
+Updated 2026-11-29. Google searches in the United States unless an idea says otherwise (Market column). Score = 30% demand + 25% money (CPC) + 25% ease (SEO difficulty) + 20% fit (Claude: data source, automation, monetisation, risk).
 
 Add ideas by chat: "score these niches: …". Rules: launch at most one new site a month, only while the last one is on track.
 
@@ -35,15 +35,18 @@ Add ideas by chat: "score these niches: …". Rules: launch at most one new site
 | 25 | Victoria: where to eat by town | Australia | **51** | 40 | 41 | 96 | 22 | 155,710 | $0.50 | 4 |
 | 26 | Australian clothing brands directory (beason.com.au) | Australia | **50** | 43 | 61 | 60 | 34 | 189,760 | $1.09 | 40 |
 | 27 | Australian winter wear: beanies, jackets and knitwear | Australia | **50** | 13 | 57 | 96 | 38 | 24,330 | $0.92 | 4 |
-| 28 | US public library branches by city | United States | **46** | 22 | 54 | 77 | 34 | 45,100 | $0.84 | 23 |
-| 29 | Retro game finder: where to play classic games today (AU) | Australia | **42** | 31 | 19 | 82 | 38 | 84,660 | $0.21 | 18 |
-| 30 | Australian loungewear and comfortwear brands | Australia | **42** | 0 | 55 | 90 | 28 | 7,150 | $0.86 | 10 |
-| 31 | Hurricane history by coastal state | United States | **33** | 0 | 0 | 97 | 42 | 30 | — | 3 |
-| 32 | US airport runway and elevation facts | United States | **33** | 0 | 0 | 100 | 42 | 730 | — | 0 |
-| 33 | US school district enrollment by county | United States | **31** | 0 | 0 | 95 | 38 | 20 | — | 5 |
-| 34 | Freshwater fish species by state | United States | **28** | 0 | 0 | 94 | 22 | 650 | $0.03 | 6 |
-| 35 | Rail travel times between NSW stations | Australia | **21** | 0 | 0 | 50 | 44 | 0 | — | — |
-| 36 | Dog walking and boarding rates by city | United States | **21** | 0 | 0 | 50 | 42 | 0 | — | — |
+| 28 | Cruise line port guide: ship itineraries by port with shore excursion booking | United States | **47** | 0 | 64 | 98 | 30 | 6,770 | $1.24 | 2 |
+| 29 | US public library branches by city | United States | **46** | 22 | 54 | 77 | 34 | 45,100 | $0.84 | 23 |
+| 30 | Retro game finder: where to play classic games today (AU) | Australia | **42** | 31 | 19 | 82 | 38 | 84,660 | $0.21 | 18 |
+| 31 | Australian loungewear and comfortwear brands | Australia | **42** | 0 | 55 | 90 | 28 | 7,150 | $0.86 | 10 |
+| 32 | Hurricane history by coastal state | United States | **33** | 0 | 0 | 97 | 42 | 30 | — | 3 |
+| 33 | US airport runway and elevation facts | United States | **33** | 0 | 0 | 100 | 42 | 730 | — | 0 |
+| 34 | US school district enrollment by county | United States | **31** | 0 | 0 | 95 | 38 | 20 | — | 5 |
+| 35 | Freshwater fish species by state | United States | **28** | 0 | 0 | 94 | 22 | 650 | $0.03 | 6 |
+| 36 | Rail travel times between NSW stations | Australia | **21** | 0 | 0 | 50 | 44 | 0 | — | — |
+| 37 | Dog walking and boarding rates by city | United States | **21** | 0 | 0 | 50 | 42 | 0 | — | — |
+| 38 | Hunting and fishing licence prices by US state | United States | **21** | 0 | 0 | 50 | 42 | 0 | — | — |
+| 39 | Wedding venue and caterer prices by US metro | United States | **17** | 0 | 0 | 50 | 20 | 0 | — | — |
 
 ## US take-home pay by salary and state: 77/100
 
@@ -1392,6 +1395,50 @@ _Seeds: australian clothing brands, australian made clothing, australian fashion
 
 _Seeds: beanies australia, winter jackets australia, merino wool clothing australia, australian knitwear brands, best winter jacket australia. Data cost: US$0.114._
 
+## Cruise line port guide: ship itineraries by port with shore excursion booking: 47/100
+
+**Verdict:** The Cozumel keyword set is real but small and fragmented: the top head term is about 1,000/mo, most variants sit under 150/mo, and the 4.1M/mo figure does not map to these rows. The cruise-itinerary data is mostly not open (NCL and Carnival publish no stable open itinerary API), and Viator, GetYourGuide and Cruise Critic already rank for these queries, so a generated site would be thin copy with a weak data moat.
+
+**Site angle:** A single-port pilot on cozumelcruisedayguide-style scope, using the unregistered domain cruisebayguide.com or portsideday.com: one hub for Cozumel plus a 'what to do on a cruise day' page per tour category and a 'free things to do' page. Test whether the port-day intent converts before building any other port or cruise-line itinerary pages.
+
+**Data sources:** Viator Partner API (requires partner approval) for tour inventory, prices and ratings; GetYourGuide Partner API for tour inventory and affiliate links; Port authority or cruise terminal public pages for berth and tender details, where terms allow; Cruise line public port-call pages, checked manually or via a licensed feed. Do not scrape without confirming the terms of service; Google Ads Keyword Planner export for the Cozumel and port-day query set
+
+**Money:** Viator affiliate commission (about 8%, verify current rate); GetYourGuide affiliate commission (about 8%, verify current rate); Shore Excursions Group affiliate programme, if the founder's application is approved (unverified); Display ads are weak at these CPCs (about $0.5 to $3.5) and not worth building around
+
+**Page types:** /cozumel-cruise-port/ hub page with tour categories and port facts; /[tour-category]-from-cozumel-port/ pages, e.g. snorkelling, Mayan ruins, beach clubs, built from live partner tour data; /free-things-to-do-cozumel-port/ page with walkable options and map; Only add /[port]/[cruise-line]-itinerary/ pages after the pilot shows traffic and conversions, and only where a legal data source exists
+
+**Risks:** Google helpful-content and scaled-content penalties if pages are mostly AI copy wrapped around affiliate listings with no unique data; Viator and GetYourGuide rank strongly for these queries and can outrank a small site with the same inventory; Cannibalisation with the existing port guide list the founder already runs; Cruise line itinerary data may breach terms of service or be unavailable as an open source, so the 'open data' premise is weak; Trademark use of Carnival, NCL and other cruise brands in domains or headings; Low CPC and small per-query volume mean the earnings ceiling is modest per port; Affiliate approval for Shore Excursions Group and Viator API access is not guaranteed and may take months
+
+**Easy wins** (500+ searches, difficulty ≤ 30):
+
+| Search | /mo | Difficulty | CPC |
+|---|---:|---:|---:|
+| things to do in cozumel cruise port | 1,000 | 0 | $1.24 |
+| things to do in cozumel mexico cruise port | 1,000 | 0 | $1.24 |
+| things to do in cozumel from cruise port | 1,000 | 0 | $1.24 |
+
+**Biggest searches:**
+
+| Search | /mo | Difficulty | CPC |
+|---|---:|---:|---:|
+| things to do in cozumel cruise port | 1,000 | 0 | $1.24 |
+| things to do in cozumel mexico cruise port | 1,000 | 0 | $1.24 |
+| things to do in cozumel from cruise port | 1,000 | 0 | $1.24 |
+| cozumel cruise port things to do | 480 | 0 | $1.99 |
+| cozumel mexico cruise port things to do | 480 | 0 | $1.99 |
+| cozumel port things to do | 390 | 0 | $1.70 |
+| cozumel mexico port things to do | 390 | 0 | $1.70 |
+| things to do in cozumel from cruise ship | 320 | 0 | $1.40 |
+| free things to do in cozumel cruise port | 170 | 0 | $3.56 |
+| things to do cozumel port | 140 | 0 | $0.52 |
+| cozumel mexico things to do near cruise port | 140 | 0 | $1.35 |
+| cozumel things to do near cruise port | 140 | 0 | $1.35 |
+| things to do in cozumel mexico port | 140 | 0 | $0.52 |
+| things to do in port cozumel mexico | 140 | 0 | $0.52 |
+| things to do in cozumel near cruise port | 110 | 0 | $0.68 |
+
+_Seeds: cruise ports near Juneau, things to do in Cozumel cruise port, best shore excursions from Barcelona cruise terminal. Data cost: US$0.107._
+
 ## US public library branches by city: 46/100
 
 **Verdict:** The data is real and free: IMLS PLS outlet-level stats plus OSM branch geometry can support thousands of city and branch pages. But the search demand is mostly navigational ("tulsa public library", "hardesty library hours") and is already answered by the official library sites and Google Maps, and the commercial intent that pays is thin. The 1.1M/mo top-100 figure can't be checked against the list supplied, which shows roughly 40k/mo across about 33 queries.
@@ -1683,35 +1730,77 @@ _Seeds: how long to get from parramatta to central by train, train from wollongo
 
 _Seeds: dog boarding cost in portland oregon, dog daycare prices near seattle, how much to hire dog walker in chicago. Data cost: US$0.09._
 
+## Hunting and fishing licence prices by US state: 21/100
+
+**Verdict:** Official state fee schedules are public and structured enough to build 50 state templates, but the top results are the state agencies themselves, and the affiliate money is thin per visitor. It only works if each page adds something the agency page lacks, such as a total-cost calculator or a comparison of vendor fees.
+
+**Site angle:** A state-by-state 'true cost to hunt and fish' site. Each state page shows official resident and non-resident licence, tag, stamp and habitat fees from the agency schedule, computes the total for a typical season, flags the vendor convenience fee, and links to the agency's own sales page alongside affiliate vendors. Add a yearly price-change log so pages stay current and differ from the static official PDFs.
+
+**Data sources:** State wildlife/fish and game agency fee schedules and regulation digests (HTML and PDF, one parser per state); State agency licence sales pages (for vendor and convenience-fee detection); US Fish & Wildlife Service Federal Duck Stamp and Migratory Bird fee pages; State open-data portals where licence fee tables are published; Manual verification of each state's annual fee table as a fallback
+
+**Money:** Huntin' Fool affiliate links (licence vendor, where a program exists); OnX referral programme (verify current terms and commission before building); Bass Pro Shops / Cabela's affiliate programme via an affiliate network (verify rate, reportedly around 4%); Amazon Associates for gear and licence-adjacent products; Display ads once traffic clears ad-network thresholds
+
+**Page types:** /[state]/hunting-license-cost (resident and non-resident fee table with season total); /[state]/fishing-license-cost (daily, annual and multi-year fishing licence prices); /[state]/[license-type] e.g. /texas/nonresident-small-game-license; /[state]/[species]-tag-cost e.g. /colorado/elk-tag-cost (where the agency publishes tag fees); /[state]/where-to-buy-licence (official agency sales page plus vendor comparison with fee notes); /compare/[state-a]-vs-[state-b]-hunting-cost (combinatorial pages only where the numbers differ meaningfully)
+
+**Risks:** State agencies and official sales portals likely outrank the site on most high-intent queries; Fees change annually; stale tables become misleading and damage trust quickly; Many states publish fees only in PDFs or behind forms, so scraping is brittle and needs per-state maintenance; Search volume figures may be inflated by brand and official-site queries that the site cannot win; Vendor affiliate commissions and terms can change or be restricted; some programmes may exclude licence sales; Pages can look near-duplicate across states without real differentiation (bag limits, draw systems, season dates), inviting thin-content penalties; Ad RPM in hunting and fishing is modest, so the site needs significant traffic to earn meaningful money; Misquoted licence prices or unclear vendor fees could draw complaints from users buying real licences
+
+**Biggest searches:**
+
+| Search | /mo | Difficulty | CPC |
+|---|---:|---:|---:|
+
+_Seeds: fishing license cost Michigan 7 day, deer tag price Pennsylvania resident, nonresident hunting license cost Utah. Data cost: US$0.09._
+
+## Wedding venue and caterer prices by US metro: 17/100
+
+**Verdict:** The keyword demand is real, but there is no free or cheap source of per-venue, per-metro pricing, and scraping The Knot or WeddingWire breaks their terms and copyright. Without actual price data, the AI-written 'average cost in [city]' pages would be fabricated or generic, which is exactly the thin content Google penalises. Only a narrow, data-backed version is worth testing.
+
+**Site angle:** A single-purpose metro directory (e.g. venuemetro.com) listing venues by capacity, type and rating for the largest 50 US metros, built from Google Places data plus the venues' own published pricing where they provide it. Do not publish estimated prices. Start with 10 metros and check whether the pages get indexed and earn impressions before scaling.
+
+**Data sources:** US Census Bureau ACS (population, median household income, age structure per metro/county); Google Places API (venue name, category, rating, review count, coordinates, opening status; check caching limits in its terms); Venue and caterer websites' published price lists (manual or permitted collection only); The Knot Real Weddings Study annual national average cost (attributed citation, national level only)
+
+**Money:** Zola affiliate programme (verify current commission terms); Joy affiliate programme or similar registry/planning-tool affiliates (verify availability); Display ads, realistic only at meaningful traffic; wedding audiences often have decent RPM; Lead sales to wedding enquiry buyers only once the site has its own enquiry-quality traffic; buyers typically set minimums and quality rules
+
+**Page types:** /[metro]/wedding-venues/ (venue list with capacity, type, rating, count); /[metro]/wedding-caterers/ (caterer list, only where a verified source exists); /[metro]/[venue-type]/ (barn, hotel, garden, etc., only where at least 10 real listings exist); Noindex or skip any metro page with fewer than about 15 verified venues
+
+**Risks:** No free structured pricing source at metro level; the core promise of 'real price data' is hard to meet; Scraping The Knot, WeddingWire, or venue sites likely breaches their terms and may infringe copyright on descriptions and photos; Google Places data has display and caching restrictions that limit how it can be stored and republished; Estimated or AI-generated price figures would be inaccurate and could mislead couples on large spending decisions (FTC affiliate disclosure and misleading-claims exposure); Search volume figures are grouped by Google Ads close variants, so the 5.1M/mo total overstates the real addressable pool; Lead buyers pay for enquiry quality and volume; a new site will not meet that bar for a long time; Wedding is seasonal and high-consideration, so traffic and conversions will be lumpy; Competition from The Knot, Zola, WeddingWire and Google's own local results is strong, with high authority on the head terms
+
+**Biggest searches:**
+
+| Search | /mo | Difficulty | CPC |
+|---|---:|---:|---:|
+
+_Seeds: wedding venues in Austin under 10000, average caterer cost per guest Denver, barn wedding venue prices in Nashville. Data cost: US$0.09._
+
 ## Money map: estimated revenue at maturity
 
 Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits × affiliate clicks × conversion × payout (average of the top 3 matching programmes), plus display ads. These numbers rank ideas against each other; they are not forecasts. They get replaced by our own measured rates as our sites earn.
 
-**Model:** Calibrated from 551 page views, 2 affiliate clicks and 0 reported sales (trailers, vic, community-help-co, trade-admin, paycalc, simon-says-travel, imn): click rate 4.0% (assumed 5.0%), conversion 5.0% (assumed 5.0%). The assumption weighs as much as 2,000 views / 200 clicks, so real data takes over as it grows.
+**Model:** Calibrated from 562 page views, 1 affiliate clicks and 0 reported sales (trailers, vic, community-help-co, trade-admin, paycalc, simon-says-travel, imn): click rate 3.9% (assumed 5.0%), conversion 5.0% (assumed 5.0%). The assumption weighs as much as 2,000 views / 200 clicks, so real data takes over as it grows.
 
 | Idea | Market | Visits/mo (mid) | Est. revenue/mo (low · mid · high) | Avg payout per sale | Score |
 |---|---|---:|---|---:|---:|
-| Dog breeds | United States | 274,520 | $1,398 · **$12,905** · $62,042 | $18.33 | 75 |
-| US national parks and hiking trails | United States | 89,156 | $295 · **$2,537** · $11,689 | $9 | 74 |
-| US take-home pay by salary and state | United States | 58,948 | $313 · **$2,465** · $10,682 | $9 | 77 |
-| Anime: where to watch and watch order | United States | 102,419 | $194 · **$1,418** · $5,790 | $1.7 | 70 |
-| TV shows: where to watch | United States | 27,719 | $109 · **$759** · $2,972 | $1.7 | 73 |
-| Video games: release dates and trailers | United States | 70,520 | $58 · **$445** · $1,892 | $1.17 | 62 |
-| AU pay and tax calculators (take-home pay by salary) | Australia | 8,647 | $46 · **$362** · $1,567 | $9 | 76 |
-| US cost of living by city | United States | 6,358 | $35 · **$313** · $1,490 | $18.33 | 66 |
-| Book series in reading order | United States | 24,564 | $21 · **$168** · $725 | $1.43 | 53 |
-| Victoria: where to stay by town | Australia | 3,903 | $15 · **$135** · $625 | $11.33 | 66 |
-| AU electric car running costs vs petrol by model | Australia | 2,312 | $11 · **$95** · $428 | $11.5 | 69 |
-| Movie soundtracks and film music | United States | 11,888 | $10 · **$81** · $351 | $1.43 | 53 |
-| Car rental cost by airport and car type | United States | 1,815 | $10 · **$81** · $353 | $10.33 | 69 |
-| AU stamp duty and home buying costs by state | Australia | 2,985 | $11 · **$78** · $299 | $1 | 64 |
-| Board games | United States | 11,226 | $10 · **$76** · $328 | $1.4 | 61 |
-| Victoria: things to do by town | Australia | 1,769 | $5 · **$49** · $237 | $11.33 | 60 |
-| Retro game finder: where to play classic games today (US) | United States | 6,967 | $5 · **$40** · $166 | $0.87 | 58 |
+| Dog breeds | United States | 274,520 | $1,389 · **$12,814** · $61,575 | $18.33 | 75 |
+| US national parks and hiking trails | United States | 89,156 | $293 · **$2,522** · $11,615 | $9 | 74 |
+| US take-home pay by salary and state | United States | 58,948 | $312 · **$2,455** · $10,633 | $9 | 77 |
+| Anime: where to watch and watch order | United States | 102,419 | $194 · **$1,415** · $5,773 | $1.7 | 70 |
+| TV shows: where to watch | United States | 27,719 | $109 · **$758** · $2,968 | $1.7 | 73 |
+| Video games: release dates and trailers | United States | 70,520 | $58 · **$443** · $1,884 | $1.17 | 62 |
+| AU pay and tax calculators (take-home pay by salary) | Australia | 8,647 | $46 · **$360** · $1,560 | $9 | 76 |
+| US cost of living by city | United States | 6,358 | $34 · **$311** · $1,480 | $18.33 | 66 |
+| Book series in reading order | United States | 24,564 | $21 · **$167** · $722 | $1.43 | 53 |
+| Victoria: where to stay by town | Australia | 3,903 | $15 · **$134** · $621 | $11.33 | 66 |
+| AU electric car running costs vs petrol by model | Australia | 2,312 | $11 · **$95** · $426 | $11.5 | 69 |
+| Movie soundtracks and film music | United States | 11,888 | $10 · **$81** · $349 | $1.43 | 53 |
+| Car rental cost by airport and car type | United States | 1,815 | $10 · **$80** · $352 | $10.33 | 69 |
+| AU stamp duty and home buying costs by state | Australia | 2,985 | $11 · **$77** · $299 | $1 | 64 |
+| Board games | United States | 11,226 | $10 · **$76** · $326 | $1.4 | 61 |
+| Victoria: things to do by town | Australia | 1,769 | $5 · **$48** · $235 | $11.33 | 60 |
+| Retro game finder: where to play classic games today (US) | United States | 6,967 | $5 · **$40** · $165 | $0.87 | 58 |
 | AU electricity prices by postcode and retailer | Australia | 604 | $3 · **$20** · $85 | $5 | 61 |
 | AU solar and home battery payback by postcode | Australia | 624 | $3 · **$19** · $78 | $3.5 | 66 |
-| Victoria: where to eat by town | Australia | 779 | $2 · **$17** · $83 | $9 | 51 |
-| Australian clothing brands directory (beason.com.au) | Australia | 949 | $2 · **$15** · $65 | $3.5 | 50 |
+| Victoria: where to eat by town | Australia | 779 | $2 · **$17** · $82 | $9 | 51 |
+| Australian clothing brands directory (beason.com.au) | Australia | 949 | $2 · **$15** · $64 | $3.5 | 50 |
 | AU suburb profiles: prices, rent and demographics | Australia | 134 | $1 · **$5** · $22 | $9 | 55 |
 | Retro game finder: where to play classic games today (AU) | Australia | 423 | $0 · **$3** · $11 | $1 | 42 |
 | Australian winter wear: beanies, jackets and knitwear | Australia | 122 | $0 · **$3** · $14 | $9 | 50 |
@@ -1719,6 +1808,7 @@ Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits �
 | US public library branches by city | United States | 226 | $0 · **$2** · $9 | $1.43 | 46 |
 | Mattress and sleep product buyer guides by size and firmness | United States | 46 | $0 · **$2** · $8 | $9 | 54 |
 | Australian loungewear and comfortwear brands | Australia | 36 | $0 · **$1** · $4 | $9 | 42 |
+| Cruise line port guide: ship itineraries by port with shore excursion booking | United States | 34 | $0 · **$1** · $4 | $9 | 47 |
 | Hurricane history by coastal state | United States | 0 | $0 · **$0** · $0 | $3.83 | 33 |
 | Freshwater fish species by state | United States | 3 | $0 · **$0** · $0 | $7 | 28 |
 | Rail travel times between NSW stations | Australia | 0 | $0 · **$0** · $0 | $11.33 | 21 |
@@ -1727,6 +1817,8 @@ Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits �
 | Pet insurance quotes by breed and state | United States | 2 | $0 · **$0** · $0 | $18.33 | 52 |
 | Dog walking and boarding rates by city | United States | 0 | $0 · **$0** · $0 | $18.33 | 21 |
 | Heat pump and furnace installer cost by state | United States | 1 | $0 · **$0** · $0 | $4.33 | 52 |
+| Wedding venue and caterer prices by US metro | United States | 0 | $0 · **$0** · $0 | $9 | 17 |
+| Hunting and fishing licence prices by US state | United States | 0 | $0 · **$0** · $0 | $7 | 21 |
 
 ## Programmes to consider, by idea
 
@@ -2020,6 +2112,19 @@ Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits �
 | Impact (affiliate network) | varies by brand | moderate | Publisher account; verify site by meta tag; then apply to each brand | applying |
 | Agoda Partners | ~4–7% on completed stays | moderate | Travel content site | approved |
 
+### Cruise line port guide: ship itineraries by port with shore excursion booking
+
+| Programme | Pays | Approval | To qualify | Status |
+|---|---|---|---|---|
+| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | applying |
+| Hotel groups (Marriott, Hilton, IHG) | ~3–7% | moderate | check | not applied |
+| Expedia Group Affiliate | ~2–6% by product | moderate | Travel content site | approved |
+| Viator Partner Program | ~8% of booking value | easy | Website with travel content | approved |
+| Travel insurance (World Nomads, SafetyWing, Allianz) | ~10–40% | moderate | check | not applied |
+| GetYourGuide Partner Program | ~8% baseline, tiered up for volume | easy | Website with travel content | approved |
+| Klook Affiliate | 2–5% per booking | easy | Application via CJ with site + audience details; $50 payout threshold | approved |
+| Impact (affiliate network) | varies by brand | moderate | Publisher account; verify site by meta tag; then apply to each brand | applying |
+
 ### Hurricane history by coastal state
 
 | Programme | Pays | Approval | To qualify | Status |
@@ -2112,6 +2217,31 @@ Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits �
 | Bookshop.org affiliates *(check)* | check (commonly quoted ~10%) | easy | check | not applied |
 | Amazon Associates US: sports and outdoors | 3% | easy | Same Associates account | approved |
 | Amazon Associates US: physical books | 4.5% | easy | Same Associates account | approved |
+
+### Wedding venue and caterer prices by US metro
+
+| Programme | Pays | Approval | To qualify | Status |
+|---|---|---|---|---|
+| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | applying |
+| Hotel groups (Marriott, Hilton, IHG) | ~3–7% | moderate | check | not applied |
+| Expedia Group Affiliate | ~2–6% by product | moderate | Travel content site | approved |
+| Viator Partner Program | ~8% of booking value | easy | Website with travel content | approved |
+| GetYourGuide Partner Program | ~8% baseline, tiered up for volume | easy | Website with travel content | approved |
+| Klook Affiliate | 2–5% per booking | easy | Application via CJ with site + audience details; $50 payout threshold | approved |
+| Impact (affiliate network) | varies by brand | moderate | Publisher account; verify site by meta tag; then apply to each brand | applying |
+| Agoda Partners | ~4–7% on completed stays | moderate | Travel content site | approved |
+
+### Hunting and fishing licence prices by US state
+
+| Programme | Pays | Approval | To qualify | Status |
+|---|---|---|---|---|
+| Viator Partner Program | ~8% of booking value | easy | Website with travel content | approved |
+| GetYourGuide Partner Program | ~8% baseline, tiered up for volume | easy | Website with travel content | approved |
+| Ruffwear (dog gear) | ~8% | easy | check | not applied |
+| REI | 5% per sale | moderate | Apply via AvantLink with site + audience details; $50 payout threshold | not applied |
+| Klook Affiliate | 2–5% per booking | easy | Application via CJ with site + audience details; $50 payout threshold | approved |
+| Amazon Associates US: sports and outdoors | 3% | easy | Same Associates account | approved |
+| Impact (affiliate network) | varies by brand | moderate | Publisher account; verify site by meta tag; then apply to each brand | applying |
 
 ## Ad networks (when traffic qualifies)
 
