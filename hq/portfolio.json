@@ -184,7 +184,7 @@
  "actions": [
   {
    "who": "Claude",
-   "what": "Vic towns: 9 published 23 Nov (73 live). 14 more probing (Gisborne, Colac, Heathcote, Wonthaggi…); publish those with 25+ places next Monday",
+   "what": "Vic towns: 4 published 30 Nov (Wonthaggi, Ararat, Stawell, Mount Martha; 77 live). Re-probing 7 (Nagambie, Colac, Heathcote, Yackandandah, Timboon, Kinglake, Skenes Creek) after Overpass outages; then the list is used up and needs new towns",
    "site": "vic"
   },
   {
@@ -194,7 +194,7 @@
   },
   {
    "who": "Claude",
-   "what": "Trailers: classics stuck in review. 23 Nov: a pinned imdbId now keeps the trailer's year, so Ip Man, Hard Boiled, Picnic at Hanging Rock, Drunken Master II and Seven are back in the queue. Check they publish; High Life has a wrong imdbId",
+   "what": "Trailers: classics stuck in review. 30 Nov: imdbIds pinned for From Russia with Love, Hoosiers, Sunset Blvd. and The Philadelphia Story; check they publish. High Life has a wrong imdbId; Paddington 2 and A Fox Under a Pink Moon need genres by hand (enrich has no genre override yet)",
    "site": "trailers"
   },
   {
@@ -260,14 +260,19 @@
    "id": "mtc-gsc-reindex",
    "kind": "do",
    "sprint": true,
-   "mins": 5,
-   "what": "Search Console for movietrailer.channel: (1) URL Inspection → https://www.movietrailer.channel/ → Request indexing. (2) Sitemaps → submit https://www.movietrailer.channel/sitemap.xml again. (3) Request indexing for 5 big films: /movies/jaws-1975, /movies/rocky-1976, /movies/the-usual-suspects-1995, /movies/twister-1996, /movies/armageddon-1998",
-   "why": "Index check 24 Nov (reports/trailers/index-status.md): Google last read the home page on 11 Oct, still thinks it redirects, and hasn't crawled 22 of 24 sampled film pages at all (0 rejected for quality). The home page is where Google finds every other page. Needs your Google sign-in; the API can't request indexing.",
+   "mins": 10,
+   "what": "Search Console for movietrailer.channel (at the computer, 2 short sittings): submit the sitemap again, then paste each URL into the top bar → Request indexing (Google allows about 10 a day)",
+   "why": "Index check 24 Nov (reports/trailers/index-status.md): Google last read the home page on 11 Oct, still thinks it redirects, and hasn't crawled 22 of 24 sampled film pages at all (0 rejected for quality). The home page is where Google finds every other page. Needs your Google sign-in; the API can't request indexing. Merged 30 Nov with the 'request indexing' list (same job, same screen); Christmas movies peaks in December so it goes first.",
    "link": "https://search.google.com/search-console?resource_id=https%3A%2F%2Fwww.movietrailer.channel%2F",
    "linkLabel": "Search Console",
    "done": false,
    "addedAt": "2026-11-24",
-   "brand": "trailers"
+   "brand": "trailers",
+   "ready": {
+    "what": "In order. (1) Sitemaps → Add a new sitemap → https://www.movietrailer.channel/sitemap.xml → Submit. (2) Today, Request indexing for: https://www.movietrailer.channel/ https://www.movietrailer.channel/discover/christmas-movies https://www.movietrailer.channel/movies/jaws-1975 https://www.movietrailer.channel/movies/rocky-1976 https://www.movietrailer.channel/movies/the-usual-suspects-1995 https://www.movietrailer.channel/movies/twister-1996 https://www.movietrailer.channel/movies/armageddon-1998 https://www.movietrailer.channel/discover/james-bond-movies-in-order https://www.movietrailer.channel/movies/home-alone-1990 https://www.movietrailer.channel/movies/the-prestige-2006 . (3) Tomorrow: https://www.movietrailer.channel/discover/christopher-nolan-feature-films https://www.movietrailer.channel/movies/jurassic-park-1993 https://www.movietrailer.channel/movies/selma-2014 https://www.movietrailer.channel/movies/insomnia-2002 https://www.movietrailer.channel/movies/schindlers-list-1994 https://www.movietrailer.channel/movies/star-wars-episode-v---the-empire-strikes-back-1980",
+    "link": "https://search.google.com/search-console?resource_id=https%3A%2F%2Fwww.movietrailer.channel%2F",
+    "at": "2026-11-30"
+   }
   },
   {
    "id": "always-https",
@@ -313,7 +318,7 @@
    "sprint": false,
    "mins": 2,
    "what": "Paste the 2 best Google reviews (text + first name) into the Site Factory chat; Claude adds them to the CHC home page as quotes linked to Google",
-   "why": "Named quotes convert better than a star badge",
+   "why": "Named quotes convert better than a star badge. Needs the review text from your Business Profile sign-in, so Claude can't prep it.",
    "link": "https://business.google.com",
    "linkLabel": "Business Profile",
    "done": false,
@@ -958,17 +963,6 @@
    }
   },
   {
-   "id": "trailers-request-indexing",
-   "kind": "do",
-   "mins": 10,
-   "what": "At the computer: Search Console → paste each URL into the top bar → Request indexing (10 a day): https://www.movietrailer.channel/discover/christmas-movies https://www.movietrailer.channel/discover/james-bond-movies-in-order https://www.movietrailer.channel/discover/christopher-nolan-feature-films https://www.movietrailer.channel/movies/the-prestige-2006 https://www.movietrailer.channel/movies/jurassic-park-1993 https://www.movietrailer.channel/movies/home-alone-1990 https://www.movietrailer.channel/movies/selma-2014 https://www.movietrailer.channel/movies/insomnia-2002 https://www.movietrailer.channel/movies/schindlers-list-1994 https://www.movietrailer.channel/movies/star-wars-episode-v---the-empire-strikes-back-1980",
-   "why": "Google shows only 31 of 489 pages; these already get Google impressions or visits, and Christmas movies peaks in December",
-   "link": "https://search.google.com/search-console?resource_id=sc-domain:movietrailer.channel",
-   "linkLabel": "Search Console",
-   "done": false,
-   "addedAt": "2026-11-23"
-  },
-  {
    "id": "opp-daylesford-things-to-do",
    "kind": "do",
    "mins": 3,
@@ -1012,7 +1006,29 @@
    "linkLabel": "Workers & Pages",
    "done": false,
    "addedAt": "2026-11-25",
-   "brand": "imn"
+   "brand": "imn",
+   "ready": {
+    "what": "Steps in order, for each of the 12 Workers: open https://dash.cloudflare.com/bd71912d12f39531b15f3686dfc10512/workers-and-pages → click the Worker → Settings → Build → Disconnect → confirm. Order: site-factory, victours, community-help-co, trade-admin, paycalc, simon-says-travel, imn, backyard-wild, imn-hq, imn-mail, trailer-pipeline, chc-checkin. Nothing breaks: deploys already run from GitHub.",
+    "link": "https://dash.cloudflare.com/bd71912d12f39531b15f3686dfc10512/workers-and-pages",
+    "at": "2026-11-30"
+   }
+  },
+  {
+   "id": "sprint-first-dollar-extend",
+   "kind": "decide",
+   "sprint": true,
+   "mins": 1,
+   "what": "The 'First $1' sprint ends today (30 Nov) with A$0. Extend it 6 weeks to 11 Jan 2027? Reply 'extend sprint' in the Site Factory chat",
+   "why": "No sale yet: 1 affiliate click in the last 28 days across all sites. The fastest paths are Amazon AU (Australian visitors can't buy through amazon.com links), the Trade Admin mail hub (outreach for the Tradify/Fergus links) and getting Google to index the trailer site (19 of 521 pages shown).",
+   "link": "https://www.movietrailer.channel/hq",
+   "linkLabel": "HQ",
+   "done": false,
+   "addedAt": "2026-11-30",
+   "brand": "imn",
+   "ready": {
+    "what": "Recommendation: yes, extend to 11 Jan 2027 and keep the same 3 sprint steps (Amazon AU, Trade Admin mail hub, Search Console). Reason: the level isn't reached, and the summer travel and Christmas film peak gives the best traffic of the year to convert.",
+    "at": "2026-11-30"
+   }
   }
  ],
  "notes": [
