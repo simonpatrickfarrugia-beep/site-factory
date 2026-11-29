@@ -64,3 +64,27 @@ for start, assets in blocks:
 os.makedirs("reports/ratchet", exist_ok=True)
 open("reports/ratchet/aggressive.md", "w").write("\n".join(out) + "\n")
 print("\n".join(out))
+
+# Stress test: simulated 2x / 3x Nasdaq from daily QQQ since 1999 (through the dot-com crash).
+q = yf.download("QQQ", start="1999-03-10", auto_adjust=True, progress=False)["Close"].squeeze().pct_change().dropna()
+ief = yf.download("IEF", start="2002-07-30", auto_adjust=True, progress=False)["Close"].squeeze().pct_change()
+fee = 0.0095 / 252
+lines = ["## Stress test: Mar 1999 to now, in USD (simulated from daily Nasdaq 100)", "",
+         "Before 2002 the trend switch moves to cash (0%) as bond data starts then.", "",
+         "| Strategy | End value | Worst fall | Value at the Oct 2002 bottom |", "|---|---|---|---|"]
+for lev in [1, 2, 3]:
+    daily = (q * lev - (fee if lev > 1 else 0)).clip(lower=-0.99)
+    lvl = (1 + daily).cumprod()
+    mth = lvl.resample("ME").last()
+    mret = mth.pct_change().fillna(mth.iloc[0] - 1)
+    qm = (1 + q).cumprod().resample("ME").last()
+    sig = (qm > qm.rolling(10).mean()).astype(float).shift(1).fillna(1)
+    safe = ief.resample("ME").apply(lambda x: (1 + x).prod() - 1).reindex(mret.index).fillna(0)
+    for trend in [False, True]:
+        r = mret * sig + safe * (1 - sig) if trend else mret
+        t = START * (1 + r).cumprod()
+        bottom = t.loc[:"2002-10-31"].iloc[-1]
+        lab = f"{lev}x Nasdaq" if lev > 1 else "Nasdaq 100"
+        lines.append(f"| {lab} {'trend' if trend else 'buy & hold'} | ${t.iloc[-1]:,.0f} | {(t / t.cummax() - 1).min()*100:.0f}% | ${bottom:,.0f} |")
+open("reports/ratchet/aggressive.md", "a").write("\n" + "\n".join(lines) + "\n")
+print("\n".join(lines))
