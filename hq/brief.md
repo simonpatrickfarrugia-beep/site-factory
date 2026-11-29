@@ -1,40 +1,40 @@
-# Site Factory brief — Sat 28 Nov 2026 (generated 03:28 UTC)
+# Site Factory brief — Sun 29 Nov 2026 (generated 02:34 UTC)
 
 _Auto-written daily by scripts/hq/brief.py. Read this first in any new chat. Refresh: scripts/claude/brief.sh_
 
 ## Headline
 
-Revenue to date **A$0.00** · sprint "First $1" ends in 2 days · Simon has **15** open items (~129 min)
+Revenue to date **A$0.00** · sprint "First $1" ends in 1 days · Simon has **15** open items (~129 min)
 
 ## Traffic (last 28 days)
 
 | Site | Station | Views (prev) | Last 7 days | CTA clicks | Google clicks / impressions |
 |---|---|---|---|---|---|
-| movietrailer.channel | Measure | 71 (221) | 1 33 3 9 1 2 1 | films_banner 2, justwatch 1, prime 1 | 0 / 82 |
-| victours.com.au | Launch | 45 (66) | 1 1 3 2 3 6 3 | 0 | 0 / 908 |
-| Community Help Co | Launch | 137 (9) | 11 9 5 2 11 1 2 | journal_90 9, google_reviews 3, email_chat 1 | 11 / 562 |
-| tradeadmin.com.au | Launch | 50 (11) | 1 1 9 1 5 1 4 | admin_help 1 | 2 / 1063 |
+| movietrailer.channel | Measure | 68 (215) | 33 3 9 1 2 1 1 | films_banner 2, justwatch 1, prime 1 | 0 / 77 |
+| victours.com.au | Launch | 44 (69) | 1 3 2 3 6 3 2 | 0 | 0 / 941 |
+| Community Help Co | Launch | 138 (9) | 9 5 2 11 1 2 1 | journal_90 9, google_reviews 3, email_chat 1 | 11 / 512 |
+| tradeadmin.com.au | Launch | 50 (11) | 1 1 9 1 5 1 4 | admin_help 1 | 2 / 1114 |
 
-- **movietrailer.channel** (stats 8h ago) — top pages: /browse 29, / 23, /original-films 5, /free-classic-movies 3, /movies/weird-science-1985 3
-  - Google: "the prestige trailer" 22 impr, pos 58; "insomnia film trailer" 10 impr, pos 63.6; "number 1 movie in 1999" 8 impr, pos 71.4; "jurassic park film trailer" 7 impr, pos 75.3; "free trailer" 6 impr, pos 67
-- **victours.com.au** (stats 8h ago) — top pages: / 31, /st-kilda 2, /towns 1, /daylesford 1, /weekends 1
-  - Google: "1004 mornington-flinders road red hill vic 3937" 70 impr, pos 70.4; "110 metung road metung vic 3904" 63 impr, pos 82.7; "kyneton" 56 impr, pos 82.7; "lake entrance vic" 50 impr, pos 81; "hotham vic" 43 impr, pos 78.8
-- **Community Help Co** (stats 8h ago) — top pages: / 49, /free-daily-journal 19, /resume-builder 14, /job-finder 11, /contact 9
-  - Google: "community service placement" 317 impr, pos 6.7; "simon support" 44 impr, pos 12; "back to you journal pdf free download" 38 impr, pos 5.2; "part time jobs in australia" 35 impr, pos 21.5; "simon farrugia" 27 impr, pos 6.1
+- **movietrailer.channel** (stats 8h ago) — top pages: /browse 29, / 22, /original-films 5, /free-classic-movies 3, /movies/home-alone-1990 1
+  - Google: "the prestige trailer" 24 impr, pos 58.5; "free trailer" 9 impr, pos 63.7; "insomnia film trailer" 9 impr, pos 70; "number 1 movie in 1999" 9 impr, pos 70.8; "jurassic park film trailer" 7 impr, pos 75.3
+- **victours.com.au** (stats 8h ago) — top pages: / 32, /st-kilda 2, /towns 1, /daylesford 1, /weekends 1
+  - Google: "1004 mornington-flinders road red hill vic 3937" 72 impr, pos 70.6; "110 metung road metung vic 3904" 65 impr, pos 82.7; "kyneton" 57 impr, pos 82.4; "lake entrance vic" 53 impr, pos 81.5; "hotham vic" 43 impr, pos 78.8
+- **Community Help Co** (stats 8h ago) — top pages: / 49, /free-daily-journal 20, /resume-builder 14, /job-finder 11, /contact 9
+  - Google: "community service placement" 312 impr, pos 6.8; "simon support" 44 impr, pos 12; "back to you journal pdf free download" 35 impr, pos 5.3; "part time jobs in australia" 35 impr, pos 21.5; "simon farrugia" 26 impr, pos 6.3
 - **tradeadmin.com.au** (stats 8h ago) — top pages: / 17, /job-management-software 7, /how-we-make-money 4, /quote-builder 2, /tradify-vs-servicem8 2
-  - Google: "servicem8 tradify comparison" 430 impr, pos 72.4; "job management app" 152 impr, pos 76.5; "cleaning invoice examples" 90 impr, pos 61.3; "tradesman quote template" 67 impr, pos 73.1; "servicem8 pricing" 64 impr, pos 48.6
+  - Google: "servicem8 tradify comparison" 438 impr, pos 72.3; "job management app" 173 impr, pos 76.1; "cleaning invoice examples" 94 impr, pos 61.5; "tradesman quote template" 69 impr, pos 72.8; "servicem8 pricing" 69 impr, pos 47.6
 
 Latest milestones: 2026-11-08 community-help-co: First Google clicks (6 in 28 days, Search Console daily data); 2026-11-11 community-help-co: Daily visits crossed 10 and best day ever: 24 visits (9 Nov); 2026-11-19 trade-admin: First Google click (1 in 28 days, Search Console daily data)
 
 ## Confidence
 
-90 days: **amber** (3 green, 2 amber, 0 red · trend up on 3, down on 1 of 5 sites). This week (repo work): site check fixes cleared 19/3 green, site improvements shipped 17/3 green, your to-dos done 3/3 green. Outreach and the top line: IMN HQ Home.
+90 days: **amber** (3 green, 2 amber, 0 red · trend up on 3, down on 1 of 5 sites). This week (repo work): site check fixes cleared 19/3 green, site improvements shipped 12/3 green, your to-dos done 3/3 green. Outreach and the top line: IMN HQ Home.
 
-- movietrailer.channel: green, trend up — 71 visits vs 956 expected by day 42 (7% of pace)
-- victours.com.au: green, trend up — 45 visits vs 285 expected by day 39 (16% of pace)
+- movietrailer.channel: green, trend up — 68 visits vs 991 expected by day 43 (7% of pace)
+- victours.com.au: green, trend up — 44 visits vs 296 expected by day 40 (15% of pace)
 - Community Help Co: amber, trend flat — no 90-day target yet: judged on trend only
-- tradeadmin.com.au: green, trend up — 50 visits vs 70 expected by day 34 (72% of pace)
-- mypaycalc.com.au: amber, trend down — 209 visits vs 289 expected by day 30 (72% of pace)
+- tradeadmin.com.au: green, trend up — 50 visits vs 73 expected by day 35 (69% of pace)
+- mypaycalc.com.au: amber, trend down — 202 visits vs 303 expected by day 31 (67% of pace)
 
 ## Site check
 
@@ -59,21 +59,21 @@ All checks passing ✅ (sites up, pipeline jobs fresh, live builds current, no f
 ## Pipeline jobs (last run)
 
 - ✅ `intake` 3h ago: Intake: 0 new trailer(s) queued.
-- ✅ `enrich` 6h ago: Enrich: looked at 1, published 1 (The Quiet Earth (1985) → /movies/the-quiet-earth-1985). Queue: 4 waiting for OMDb, 17 need review.
-- ✅ `stats` 8h ago: trailers: 71 views, 4 CTA clicks, 0 Google clicks. | imn: 41 views, 4 CTA clicks, 0 Google clicks. | simon-says-travel: 19 views, 0 CTA clic
-- ✅ `indexcheck` 4d ago: MovieTrailer.Channel: 34 of 34 pages inspected. Discovered – currently not indexed: 16 · URL is unknown to Google: 10 · Submitted and indexe
-- ✅ `competition` 4d ago: Competition: checked 4; 6 still to check (run again). | Rail travel times between NSW stations: openness 0/100; big players none (US$0). | D
-- ✅ `niches` 5d ago: Niches: scored 0 of 0. | Calibrated from 551 page views, 2 affiliate clicks and 0 reported sales (trailers, vic, community-help-co, trade-ad
-- ✅ `catalogue` 5d ago: Catalogue: queued 30 film(s): 10 Things I Hate About You (1999): 551900/mo, Napoleon Dynamite (2004): 451300/mo, Hocus Pocus (1993): 369000/
-- ✅ `discover` 6d ago: Discover: screened 0 new ideas for US$0.00; 0 promoted to scoring. | Claude proposed 0; dropped 0 ads-only and 0 incomplete. Reply: {"ideas"
-- ✅ `ratings` 12d ago: Ratings: checked 40, updated 0, facts added to 0; 42 never checked.
-- ✅ `towns` 12d ago: Towns: top 5 by searches: Melbourne CBD 97,200, Geelong 38,400, Southbank 36,880, Ballarat 32,800, Mornington Peninsula 23,800. | Looked up 
-- ✅ `travel` 22d ago: 36 searches, 9 calls, US$0.099. Top now: Sydney 36.5, Melbourne 34, Travel insurance 33.3, Brisbane 24.3, Perth 20.9.
-- ✅ `collections` 24d ago: Collections: created 3: 90s Romance Movies (13 films, 3920/mo) → /discover/90s-romance-movies; 2000s Action Movies (18 films, 3900/mo) → /di
-- ✅ `collcheck` 25d ago: Collection check: 0 idea(s) checked (US$0.000). Most winnable: Tom Hanks Movies 305400/mo × 21%; Christian Bale Movies 166600/mo × 16%; 90s 
-- ✅ `demand` 25d ago: Demand: 212 searches analysed; 0 film ideas, 0 new collection ideas. Saved to reports/trailers/demand-2026-10.md.
-- ✅ `recheck` 26d ago: Recheck: looked at 1, published 0. Queue: 1 waiting for OMDb, 15 need review.
-- ✅ `keywords` 38d ago: Victorian road trips and itineraries: day trips from melbourne 2900, great alpine road 1900, weekend getaways from melbourne 1900, romantic 
+- ✅ `enrich` 6h ago: Enrich: looked at 0, published 0. Queue: 4 waiting for OMDb, 17 need review.
+- ✅ `stats` 8h ago: vic: 44 views, 0 CTA clicks, 0 Google clicks. | trailers: 68 views, 4 CTA clicks, 0 Google clicks. | imn: 41 views, 4 CTA clicks, 0 Google c
+- ✅ `discover` 9h ago: Discover: screened 13 new ideas for US$0.29; 3 promoted to scoring: Wedding venue and caterer prices by US metro (3 free domains), Cruise li
+- ✅ `indexcheck` 5d ago: MovieTrailer.Channel: 34 of 34 pages inspected. Discovered – currently not indexed: 16 · URL is unknown to Google: 10 · Submitted and indexe
+- ✅ `competition` 5d ago: Competition: checked 4; 6 still to check (run again). | Rail travel times between NSW stations: openness 0/100; big players none (US$0). | D
+- ✅ `niches` 6d ago: Niches: scored 0 of 0. | Calibrated from 551 page views, 2 affiliate clicks and 0 reported sales (trailers, vic, community-help-co, trade-ad
+- ✅ `catalogue` 6d ago: Catalogue: queued 30 film(s): 10 Things I Hate About You (1999): 551900/mo, Napoleon Dynamite (2004): 451300/mo, Hocus Pocus (1993): 369000/
+- ✅ `ratings` 13d ago: Ratings: checked 40, updated 0, facts added to 0; 42 never checked.
+- ✅ `towns` 13d ago: Towns: top 5 by searches: Melbourne CBD 97,200, Geelong 38,400, Southbank 36,880, Ballarat 32,800, Mornington Peninsula 23,800. | Looked up 
+- ✅ `travel` 23d ago: 36 searches, 9 calls, US$0.099. Top now: Sydney 36.5, Melbourne 34, Travel insurance 33.3, Brisbane 24.3, Perth 20.9.
+- ✅ `collections` 25d ago: Collections: created 3: 90s Romance Movies (13 films, 3920/mo) → /discover/90s-romance-movies; 2000s Action Movies (18 films, 3900/mo) → /di
+- ✅ `collcheck` 26d ago: Collection check: 0 idea(s) checked (US$0.000). Most winnable: Tom Hanks Movies 305400/mo × 21%; Christian Bale Movies 166600/mo × 16%; 90s 
+- ✅ `demand` 26d ago: Demand: 212 searches analysed; 0 film ideas, 0 new collection ideas. Saved to reports/trailers/demand-2026-10.md.
+- ✅ `recheck` 27d ago: Recheck: looked at 1, published 0. Queue: 1 waiting for OMDb, 15 need review.
+- ✅ `keywords` 39d ago: Victorian road trips and itineraries: day trips from melbourne 2900, great alpine road 1900, weekend getaways from melbourne 1900, romantic 
 
 ## Simon's list (open)
 
@@ -104,12 +104,21 @@ Done in the last 7 days: Turn on Always Use HTTPS for the 5 domains still missin
 
 ## Open GitHub issues
 
-- #15 Site Factory health check: something needs attention [health]
+- none
 
 ## Changes in the last 7 days
 
-100 commits (25 automated data updates). Hand-made changes:
+100 commits (26 automated data updates). Hand-made changes:
 
+- 2026-11-29 Backyard Wild: say the live stream has calm original background music (Simon added it 29 Nov)
+- 2026-11-29 Backyard Wild status for the wallpaper
+- 2026-11-29 Leads: daily call list [skip ci]
+- 2026-11-29 Site check: nothing due today [skip ci]
+- 2026-11-28 HQ: auto-fix run [skip ci]
+- 2026-11-28 HQ: outreach snapshot
+- 2026-11-28 Backyard Wild status for the wallpaper
+- 2026-11-28 Backyard Wild status for the wallpaper
+- 2026-11-28 Wallpaper: Backyard Wild panel (live cam, highlights, birds today, Shorts queue) from hq/backyard-wild.json
 - 2026-11-28 Leads: daily call list [skip ci]
 - 2026-11-28 Site check: nothing due today [skip ci]
 - 2026-11-27 HQ: auto-fix run [skip ci]
@@ -126,15 +135,6 @@ Done in the last 7 days: Turn on Always Use HTTPS for the 5 domains still missin
 - 2026-11-25 HQ: auto-fix run [skip ci]
 - 2026-11-25 Site check: movietrailer.channel A 99 (+7) [skip ci]
 - 2026-11-25 Trailers: auto-fix: home 'Popular right now' leads with this month's visited film pages so Google finds uninde
-- 2026-11-25 HQ: morning-report run [skip ci]
-- 2026-11-25 HQ: outreach snapshot
-- 2026-11-25 HQ: imn-radar run [skip ci]
-- 2026-11-25 Health check: ask for compressed pages; empty alt (decorative images) counts as described
-- 2026-11-25 One free website check + tracked IMN emails
-- 2026-11-25 Health: version check understands per-brand deploys; watch IMN, MyPayCalc, Health Check, Mail Tracker
-- 2026-11-25 Deploy sites and all Workers from GitHub Actions (Workers Builds failing since 25 Nov)
-- 2026-11-25 Mail Tracker + Health Check: add code and deploy them (connected via service binding)
-- 2026-11-25 Deploy Workers workflow: wrangler deploy + secrets from GitHub (mail-tracker, health-check, chc-checkin)
 
 ## Where things live
 
