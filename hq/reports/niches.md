@@ -1776,23 +1776,23 @@ _Seeds: wedding venues in Austin under 10000, average caterer cost per guest Den
 
 Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits × affiliate clicks × conversion × payout (average of the top 3 matching programmes), plus display ads. These numbers rank ideas against each other; they are not forecasts. They get replaced by our own measured rates as our sites earn.
 
-**Model:** Calibrated from 562 page views, 1 affiliate clicks and 0 reported sales (trailers, vic, community-help-co, trade-admin, paycalc, simon-says-travel, imn): click rate 3.9% (assumed 5.0%), conversion 5.0% (assumed 5.0%). The assumption weighs as much as 2,000 views / 200 clicks, so real data takes over as it grows.
+**Model:** Calibrated from 565 page views, 1 affiliate clicks and 0 reported sales (trailers, vic, community-help-co, trade-admin, paycalc, simon-says-travel, imn): click rate 3.9% (assumed 5.0%), conversion 5.0% (assumed 5.0%). The assumption weighs as much as 2,000 views / 200 clicks, so real data takes over as it grows.
 
 | Idea | Market | Visits/mo (mid) | Est. revenue/mo (low · mid · high) | Avg payout per sale | Score |
 |---|---|---:|---|---:|---:|
-| Dog breeds | United States | 274,520 | $1,389 · **$12,814** · $61,575 | $18.33 | 75 |
-| US national parks and hiking trails | United States | 89,156 | $293 · **$2,522** · $11,615 | $9 | 74 |
-| US take-home pay by salary and state | United States | 58,948 | $312 · **$2,455** · $10,633 | $9 | 77 |
-| Anime: where to watch and watch order | United States | 102,419 | $194 · **$1,415** · $5,773 | $1.7 | 70 |
-| TV shows: where to watch | United States | 27,719 | $109 · **$758** · $2,968 | $1.7 | 73 |
-| Video games: release dates and trailers | United States | 70,520 | $58 · **$443** · $1,884 | $1.17 | 62 |
-| AU pay and tax calculators (take-home pay by salary) | Australia | 8,647 | $46 · **$360** · $1,560 | $9 | 76 |
-| US cost of living by city | United States | 6,358 | $34 · **$311** · $1,480 | $18.33 | 66 |
+| Dog breeds | United States | 274,520 | $1,388 · **$12,802** · $61,516 | $18.33 | 75 |
+| US national parks and hiking trails | United States | 89,156 | $293 · **$2,521** · $11,606 | $9 | 74 |
+| US take-home pay by salary and state | United States | 58,948 | $312 · **$2,454** · $10,627 | $9 | 77 |
+| Anime: where to watch and watch order | United States | 102,419 | $194 · **$1,414** · $5,771 | $1.7 | 70 |
+| TV shows: where to watch | United States | 27,719 | $109 · **$758** · $2,967 | $1.7 | 73 |
+| Video games: release dates and trailers | United States | 70,520 | $58 · **$443** · $1,883 | $1.17 | 62 |
+| AU pay and tax calculators (take-home pay by salary) | Australia | 8,647 | $46 · **$360** · $1,559 | $9 | 76 |
+| US cost of living by city | United States | 6,358 | $34 · **$311** · $1,478 | $18.33 | 66 |
 | Book series in reading order | United States | 24,564 | $21 · **$167** · $722 | $1.43 | 53 |
 | Victoria: where to stay by town | Australia | 3,903 | $15 · **$134** · $621 | $11.33 | 66 |
-| AU electric car running costs vs petrol by model | Australia | 2,312 | $11 · **$95** · $426 | $11.5 | 69 |
+| AU electric car running costs vs petrol by model | Australia | 2,312 | $11 · **$94** · $426 | $11.5 | 69 |
 | Movie soundtracks and film music | United States | 11,888 | $10 · **$81** · $349 | $1.43 | 53 |
-| Car rental cost by airport and car type | United States | 1,815 | $10 · **$80** · $352 | $10.33 | 69 |
+| Car rental cost by airport and car type | United States | 1,815 | $10 · **$80** · $351 | $10.33 | 69 |
 | AU stamp duty and home buying costs by state | Australia | 2,985 | $11 · **$77** · $299 | $1 | 64 |
 | Board games | United States | 11,226 | $10 · **$76** · $326 | $1.4 | 61 |
 | Victoria: things to do by town | Australia | 1,769 | $5 · **$48** · $235 | $11.33 | 60 |
