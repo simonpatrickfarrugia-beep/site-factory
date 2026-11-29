@@ -1,0 +1,27 @@
+# The Ratchet: backtest Simon's rules-based market bot on daily ASX/US/global prices (paper only).
+# Runs when the bot's code changes, monthly, or on demand. Writes reports/ratchet/backtest.md.
+name: ratchet
+on:
+  push:
+    branches: [main]
+    paths: ['tools/ratchet/**', '.github/workflows/ratchet.yml']
+  schedule:
+    - cron: '41 21 1 * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  backtest:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - run: pip install -q yfinance pandas numpy
+      - run: python3 tools/ratchet/backtest.py && cat reports/ratchet/backtest.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Commit report
+        run: |
+          git config user.name "Ratchet backtest" && git config user.email "pipeline@imnetwork.com.au"
+          git add reports/ratchet/backtest.md
+          git diff --cached --quiet && exit 0
+          git commit -qm "Ratchet: backtest report [skip ci]"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done; exit 1
