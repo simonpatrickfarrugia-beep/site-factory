@@ -26,7 +26,20 @@ Ratchet = half of each doubling locked in a vault (50/50 ASX + US, never traded)
 | Nasdaq 100 buy & hold | $6,918 | 18.6% | -28% | - |
 | Nasdaq 100 trend | $4,437 | 14.0% | -25% | - |
 | Nasdaq 100 trend + Ratchet | $4,573 | 14.4% | -21% | $2,083 (2 doublings) |
-| Bitcoin buy & hold | $233,095 | 61.8% | -74% | - |
-| Bitcoin trend | $373,470 | 68.6% | -60% | - |
-| Bitcoin trend + Ratchet | $103,164 | 50.5% | -34% | $66,791 (7 doublings) |
+| Bitcoin buy & hold | $233,353 | 61.8% | -74% | - |
+| Bitcoin trend | $373,883 | 68.7% | -60% | - |
+| Bitcoin trend + Ratchet | $103,204 | 50.5% | -34% | $66,791 (7 doublings) |
 
+
+## Stress test: Mar 1999 to now, in USD (simulated from daily Nasdaq 100)
+
+Before 2002 the trend switch moves to cash (0%) as bond data starts then.
+
+| Strategy | End value | Worst fall | Value at the Oct 2002 bottom |
+|---|---|---|---|
+| Nasdaq 100 buy & hold | $15,146 | -81% | $481 |
+| Nasdaq 100 trend | $12,696 | -37% | $829 |
+| 2x Nasdaq buy & hold | $23,621 | -98% | $95 |
+| 2x Nasdaq trend | $41,094 | -65% | $522 |
+| 3x Nasdaq buy & hold | $6,240 | -100% | $8 |
+| 3x Nasdaq trend | $63,828 | -83% | $268 |
