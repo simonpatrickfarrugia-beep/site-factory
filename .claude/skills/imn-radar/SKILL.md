@@ -1,6 +1,6 @@
 ---
 name: imn-radar
-description: IMN Radar — find real organisations that could embed an IMN widget or link to an IMN site, verify why them and why now, draft the first email, and queue it in IMN HQ for Simon to review. Run by the weekday 07:34 Melbourne scheduled task, or when Simon asks for more Radar prospects.
+description: IMN Radar — find real organisations that could embed an IMN widget or link to an IMN site, verify why them and why now, draft the first email, and queue it in IMN HQ for Simon to review. Run by the Mon/Wed/Fri 07:34 Melbourne scheduled task, or when Simon asks for more Radar prospects.
 ---
 
 # IMN Radar

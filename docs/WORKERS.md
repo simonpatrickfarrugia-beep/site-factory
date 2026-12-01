@@ -18,13 +18,13 @@ To change what a worker does, edit its SKILL.md and push. The scheduled task pic
 | Worker | Skill | When (Melbourne) | Model | Connectors (only these) | Writes to |
 |---|---|---|---|---|---|
 | Morning report | `morning-report` | daily 08:56 | Sonnet | Cloudflare, Claude Code Remote | `hq/milestones.json`, `hq/runs.json` |
-| IMN Radar | `imn-radar` | weekdays 07:34 | Opus | Cloudflare, Claude Code Remote | D1 orgs/contacts/touches, hq_kv, `hq/runs.json` |
+| IMN Radar | `imn-radar` | Mon/Wed/Fri 07:34 | Opus | Cloudflare, Claude Code Remote | D1 orgs/contacts/touches, hq_kv, `hq/runs.json` |
 | Weekly autopilot | `weekly-autopilot` | Mon 07:59 | Opus | Gmail (read), Claude Code Remote | repo data, todo, reports, `hq/runs.json` |
 | RBA rate day | `rba-rate-day` | each RBA decision day 15:15 | Opus | Claude Code Remote | `data/paycalc/rates.json` |
 | Opportunity engine | `opportunity-engine` | Tue 07:47 | Opus | Claude Code Remote | titles in code/data, `hq/opportunities.json`, `hq/ready/opportunities/`, todo, `hq/reports/opportunity-log.md`, `hq/runs.json` |
-| Claude queue | `claude-queue` | 09:03, 13:03, 19:03 daily | Opus | Cloudflare, Claude Code Remote | whatever the queued job needs (under CLAUDE.md), D1 `claude_jobs` status |
-| Auto-fix | `auto-fix` | Mon + Thu 10:47 | Opus | Cloudflare, Claude Code Remote | safe site check fixes in code/data, D1 `claude_jobs` log, `hq/runs.json` |
-| DiscountMate worker | `discountmate-worker` | Mon/Wed/Fri 05:37 | Opus | Claude Code Remote | `data/discountmate/stores.json`, `data/discountmate/queue.json`, `hq/runs.json` |
+| Claude queue | `claude-queue` | 09:03, 13:03, 19:03 daily | Sonnet | Cloudflare, Claude Code Remote | whatever the queued job needs (under CLAUDE.md), D1 `claude_jobs` status |
+| Auto-fix | `auto-fix` | Mon + Thu 10:47 | Sonnet | Cloudflare, Claude Code Remote | safe site check fixes in code/data, D1 `claude_jobs` log, `hq/runs.json` |
+| DiscountMate worker | `discountmate-worker` | Mon/Wed/Fri 05:37 | Sonnet | Claude Code Remote | `data/discountmate/stores.json`, `data/discountmate/queue.json`, `hq/runs.json` |
 | IMN preview | `imn-preview` | on demand ("preview for <business>" or queued from HQ) | Opus | Cloudflare, Claude Code Remote | D1 `previews` only |
 
 Claude Code Remote is what lets a scheduled run attach and push to this repo; web search is built in.
@@ -57,4 +57,4 @@ GitHub Actions uses ~8,000 minutes a month here (measured 11 Nov 2026; the 8-bra
 Private repos get 2,000 free minutes, so going private would stop the builds and daily jobs mid-month or cost ~US$50/month.
 Private material (Project docs, finances, day-job lists) goes in a separate private repo instead.
 
-Schedules trimmed 1 Dec 2026 to save Claude usage (Simon): queue hourly → 3x daily, auto-fix daily → Mon + Thu, DiscountMate daily → Mon/Wed/Fri.
+Schedules trimmed 1 Dec 2026 to save Claude usage (Simon): queue hourly → 3x daily, auto-fix daily → Mon + Thu, DiscountMate daily → Mon/Wed/Fri, IMN Radar weekdays → Mon/Wed/Fri; queue, auto-fix and DiscountMate moved to Sonnet.
