@@ -35,7 +35,7 @@ export function routes(): Route[] {
     itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it.name, item: `${SITE}/${it.path}`.replace(/\/$/, '') })),
   });
   const list = stores.map((s) => ({
-    slug: s.slug, name: s.name, category: s.category, href: `/${s.slug}-discount-code`, headline: headline(s),
+    slug: s.slug, name: s.name, category: s.category, href: `/${s.path ?? `${s.slug}-discount-code`}`, headline: headline(s),
     live: s.offers.filter((o) => o.status === 'live').length,
     codes: s.offers.filter((o) => o.status === 'live' && o.kind === 'code').length,
   }));
@@ -58,22 +58,24 @@ export function routes(): Route[] {
   });
 
   for (const s of stores) {
-    const path = `${s.slug}-discount-code`;
+    const path = s.path ?? `${s.slug}-discount-code`;
+    const term = s.term ?? 'discount codes';
+    const Term = term.replace(/(^|\s)\S/g, (c) => c.toUpperCase());
     const live = s.offers.filter((o) => o.status === 'live');
     const when = month(data.checked);
     const faq = [
-      { q: `Does ${s.name} have a discount code right now?`, a: live.length ? `Yes: ${live.map((o) => o.title).join('; ')}. Each offer above shows where we saw it and when.` : `We haven't found a public code or offer for ${s.name} this week. The store facts below show the other ways to save.` },
+      { q: `Does ${s.name} have ${term === 'discount codes' ? 'a discount code' : term} right now?`, a: live.length ? `Yes: ${live.map((o) => o.title).join('; ')}. Each offer above shows where we saw it and when.` : `We haven't found a public code or offer for ${s.name} this week. The store facts below show the other ways to save.` },
       ...s.facts.map((f) => ({ q: `What does ${s.name} say about ${f.k.toLowerCase()}?`, a: `${f.v} (from ${s.name}'s own website).` })),
     ];
     out.push({
       path,
       template: 'dmStore',
       seo: {
-        title: `${s.name} Discount Codes: Checked ${when}${SUFFIX}`,
+        title: `${s.name} ${Term}: Checked ${when}${SUFFIX}`,
         rawTitle: true,
         description: live.length
           ? `${s.name}: ${live.length} offer${live.length === 1 ? '' : 's'} seen on the store's own site, including ${live[0].title.toLowerCase()}. See when each code last worked.`
-          : `${s.name} discount codes: none live this week. Store facts, the ways to save and the full code history, checked ${when}.`,
+          : `${s.name} ${term}: none live this week. Store facts, the ways to save and the full code history, checked ${when}.`,
       },
       noindex: s.offers.length < MIN_OFFERS_TO_INDEX,
       lastmod: data.checked,
@@ -81,7 +83,7 @@ export function routes(): Route[] {
         crumbs([{ name: 'Home', path: '' }, { name: 'Stores', path: 'stores' }, { name: s.name, path }]),
         { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
       ],
-      props: { store: s, faq, checked: data.checked, others: list.filter((o) => o.slug !== s.slug).slice(0, 6) },
+      props: { store: s, term, faq, checked: data.checked, others: list.filter((o) => o.slug !== s.slug).slice(0, 6) },
     });
   }
 
@@ -90,7 +92,7 @@ export function routes(): Route[] {
     template: 'dmStill',
     seo: { title: 'Codes That Still Work After Their End Date' + SUFFIX, rawTitle: true, description: 'Australian discount codes past their stated end date that shoppers say still work. Updated live from shopper reports.' },
     schema: [crumbs([{ name: 'Home', path: '' }, { name: 'Still working', path: 'still-working' }])],
-    props: { stores: stores.map((s) => ({ slug: s.slug, name: s.name, href: `/${s.slug}-discount-code`, offers: s.offers.filter((o) => o.kind === 'code').map((o) => ({ id: o.id, code: o.code, title: o.title, ends: o.ends })) })) },
+    props: { stores: stores.map((s) => ({ slug: s.slug, name: s.name, href: `/${s.path ?? `${s.slug}-discount-code`}`, offers: s.offers.filter((o) => o.kind === 'code').map((o) => ({ id: o.id, code: o.code, title: o.title, ends: o.ends })) })) },
   });
 
   for (const slug of ['about', 'how-we-check-codes', 'how-we-make-money', 'privacy-policy'] as const) {

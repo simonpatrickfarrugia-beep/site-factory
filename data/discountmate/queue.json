@@ -1,0 +1,491 @@
+{
+ "_note": "DiscountMate's new-store queue, worked top to bottom by the discountmate-worker skill (3 stores a run). Food first (Simon, 1 Dec 2026), then the other stores by Australian monthly searches (DataForSEO, 1 Dec 2026). `path` = page URL, matching how people search (food: vouchers/deals/promo code). Status per entry: queued | added (date) | skipped (date + why; retried after 7 days). URLs are the store's home page to start from; the worker confirms them.",
+ "queue": [
+  {
+   "name": "Domino's",
+   "slug": "dominos",
+   "url": "https://www.dominos.com.au/",
+   "category": "Food & takeaway",
+   "path": "dominos-vouchers",
+   "searches": 135000,
+   "status": "queued"
+  },
+  {
+   "name": "Pizza Hut",
+   "slug": "pizza-hut",
+   "url": "https://www.pizzahut.com.au/",
+   "category": "Food & takeaway",
+   "path": "pizza-hut-deals",
+   "searches": 27100,
+   "status": "queued"
+  },
+  {
+   "name": "Hungry Jack's",
+   "slug": "hungry-jacks",
+   "url": "https://www.hungryjacks.com.au/",
+   "category": "Food & takeaway",
+   "path": "hungry-jacks-vouchers",
+   "searches": 18100,
+   "status": "queued"
+  },
+  {
+   "name": "KFC",
+   "slug": "kfc",
+   "url": "https://www.kfc.com.au/",
+   "category": "Food & takeaway",
+   "path": "kfc-deals",
+   "searches": 14800,
+   "status": "queued"
+  },
+  {
+   "name": "Uber Eats",
+   "slug": "uber-eats",
+   "url": "https://www.ubereats.com/au",
+   "category": "Food & takeaway",
+   "path": "uber-eats-promo-code",
+   "searches": 14800,
+   "status": "queued"
+  },
+  {
+   "name": "DoorDash",
+   "slug": "doordash",
+   "url": "https://www.doordash.com/en-AU/",
+   "category": "Food & takeaway",
+   "path": "doordash-promo-code",
+   "searches": 9900,
+   "status": "queued"
+  },
+  {
+   "name": "Red Rooster",
+   "slug": "red-rooster",
+   "url": "https://www.redrooster.com.au/",
+   "category": "Food & takeaway",
+   "path": "red-rooster-deals",
+   "searches": 5400,
+   "status": "queued"
+  },
+  {
+   "name": "Subway",
+   "slug": "subway",
+   "url": "https://www.subway.com/en-AU",
+   "category": "Food & takeaway",
+   "path": "subway-deals",
+   "searches": 2400,
+   "status": "queued"
+  },
+  {
+   "name": "Oporto",
+   "slug": "oporto",
+   "url": "https://www.oporto.com.au/",
+   "category": "Food & takeaway",
+   "path": "oporto-deals",
+   "searches": 880,
+   "status": "queued"
+  },
+  {
+   "name": "Crust Pizza",
+   "slug": "crust-pizza",
+   "url": "https://www.crust.com.au/",
+   "category": "Food & takeaway",
+   "path": "crust-pizza-deals",
+   "searches": 720,
+   "status": "queued"
+  },
+  {
+   "name": "Grill'd",
+   "slug": "grilld",
+   "url": "https://www.grilld.com.au/",
+   "category": "Food & takeaway",
+   "path": "grilld-deals",
+   "searches": 590,
+   "status": "queued"
+  },
+  {
+   "name": "Nando's",
+   "slug": "nandos",
+   "url": "https://www.nandos.com.au/",
+   "category": "Food & takeaway",
+   "path": "nandos-deals",
+   "searches": 480,
+   "status": "queued"
+  },
+  {
+   "name": "Coles",
+   "slug": "coles",
+   "url": "https://www.coles.com.au/",
+   "category": "Groceries",
+   "path": "coles-discount-code",
+   "searches": 22200,
+   "status": "queued"
+  },
+  {
+   "name": "Jetstar",
+   "slug": "jetstar",
+   "url": "https://www.jetstar.com/au/en",
+   "category": "Travel",
+   "path": "jetstar-discount-code",
+   "searches": 18100,
+   "status": "queued"
+  },
+  {
+   "name": "JB Hi-Fi",
+   "slug": "jb-hi-fi",
+   "url": "https://www.jbhifi.com.au/",
+   "category": "Tech",
+   "path": "jb-hi-fi-discount-code",
+   "searches": 6600,
+   "status": "queued"
+  },
+  {
+   "name": "Harvey Norman",
+   "slug": "harvey-norman",
+   "url": "https://www.harveynorman.com.au/",
+   "category": "Tech & home",
+   "path": "harvey-norman-discount-code",
+   "searches": 6600,
+   "status": "queued"
+  },
+  {
+   "name": "eBay",
+   "slug": "ebay",
+   "url": "https://www.ebay.com.au/",
+   "category": "Marketplace",
+   "path": "ebay-discount-code",
+   "searches": 5400,
+   "status": "queued"
+  },
+  {
+   "name": "Shein",
+   "slug": "shein",
+   "url": "https://au.shein.com/",
+   "category": "Fashion",
+   "path": "shein-discount-code",
+   "searches": 5400,
+   "status": "queued"
+  },
+  {
+   "name": "Woolworths",
+   "slug": "woolworths",
+   "url": "https://www.woolworths.com.au/",
+   "category": "Groceries",
+   "path": "woolworths-discount-code",
+   "searches": 5400,
+   "status": "queued"
+  },
+  {
+   "name": "Cotton On",
+   "slug": "cotton-on",
+   "url": "https://cottonon.com/AU/",
+   "category": "Fashion",
+   "path": "cotton-on-discount-code",
+   "searches": 4400,
+   "status": "queued"
+  },
+  {
+   "name": "Universal Store",
+   "slug": "universal-store",
+   "url": "https://www.universalstore.com/",
+   "category": "Fashion",
+   "path": "universal-store-discount-code",
+   "searches": 4400,
+   "status": "queued"
+  },
+  {
+   "name": "Big W",
+   "slug": "big-w",
+   "url": "https://www.bigw.com.au/",
+   "category": "Department store",
+   "path": "big-w-discount-code",
+   "searches": 4400,
+   "status": "queued"
+  },
+  {
+   "name": "ASOS",
+   "slug": "asos",
+   "url": "https://www.asos.com/au/",
+   "category": "Fashion",
+   "path": "asos-discount-code",
+   "searches": 3600,
+   "status": "queued"
+  },
+  {
+   "name": "David Jones",
+   "slug": "david-jones",
+   "url": "https://www.davidjones.com/",
+   "category": "Department store",
+   "path": "david-jones-discount-code",
+   "searches": 3600,
+   "status": "queued"
+  },
+  {
+   "name": "Kogan",
+   "slug": "kogan",
+   "url": "https://www.kogan.com/au/",
+   "category": "Tech & home",
+   "path": "kogan-discount-code",
+   "searches": 3600,
+   "status": "queued"
+  },
+  {
+   "name": "Culture Kings",
+   "slug": "culture-kings",
+   "url": "https://www.culturekings.com.au/",
+   "category": "Fashion",
+   "path": "culture-kings-discount-code",
+   "searches": 3600,
+   "status": "queued"
+  },
+  {
+   "name": "Temu",
+   "slug": "temu",
+   "url": "https://www.temu.com/au",
+   "category": "Marketplace",
+   "path": "temu-discount-code",
+   "searches": 2900,
+   "status": "queued"
+  },
+  {
+   "name": "Qantas",
+   "slug": "qantas",
+   "url": "https://www.qantas.com/au/en.html",
+   "category": "Travel",
+   "path": "qantas-discount-code",
+   "searches": 2900,
+   "status": "queued"
+  },
+  {
+   "name": "adidas",
+   "slug": "adidas",
+   "url": "https://www.adidas.com.au/",
+   "category": "Sport",
+   "path": "adidas-discount-code",
+   "searches": 2900,
+   "status": "queued"
+  },
+  {
+   "name": "The Good Guys",
+   "slug": "the-good-guys",
+   "url": "https://www.thegoodguys.com.au/",
+   "category": "Tech & home",
+   "path": "the-good-guys-discount-code",
+   "searches": 2900,
+   "status": "queued"
+  },
+  {
+   "name": "Sephora",
+   "slug": "sephora",
+   "url": "https://www.sephora.com.au/",
+   "category": "Beauty",
+   "path": "sephora-discount-code",
+   "searches": 2900,
+   "status": "queued"
+  },
+  {
+   "name": "Gymshark",
+   "slug": "gymshark",
+   "url": "https://au.gymshark.com/",
+   "category": "Sport",
+   "path": "gymshark-discount-code",
+   "searches": 2900,
+   "status": "queued"
+  },
+  {
+   "name": "iHerb",
+   "slug": "iherb",
+   "url": "https://au.iherb.com/",
+   "category": "Health",
+   "path": "iherb-discount-code",
+   "searches": 2900,
+   "status": "queued"
+  },
+  {
+   "name": "Booking.com",
+   "slug": "booking-com",
+   "url": "https://www.booking.com/",
+   "category": "Travel",
+   "path": "booking-com-discount-code",
+   "searches": 2400,
+   "status": "queued"
+  },
+  {
+   "name": "Mecca",
+   "slug": "mecca",
+   "url": "https://www.mecca.com/en-au/",
+   "category": "Beauty",
+   "path": "mecca-discount-code",
+   "searches": 2400,
+   "status": "queued"
+  },
+  {
+   "name": "Adairs",
+   "slug": "adairs",
+   "url": "https://www.adairs.com.au/",
+   "category": "Home",
+   "path": "adairs-discount-code",
+   "searches": 2400,
+   "status": "queued"
+  },
+  {
+   "name": "Petbarn",
+   "slug": "petbarn",
+   "url": "https://www.petbarn.com.au/",
+   "category": "Pets",
+   "path": "petbarn-discount-code",
+   "searches": 2400,
+   "status": "queued"
+  },
+  {
+   "name": "Booktopia",
+   "slug": "booktopia",
+   "url": "https://www.booktopia.com.au/",
+   "category": "Books",
+   "path": "booktopia-discount-code",
+   "searches": 2400,
+   "status": "queued"
+  },
+  {
+   "name": "Bonds",
+   "slug": "bonds",
+   "url": "https://www.bonds.com.au/",
+   "category": "Fashion",
+   "path": "bonds-discount-code",
+   "searches": 2400,
+   "status": "queued"
+  },
+  {
+   "name": "Dyson",
+   "slug": "dyson",
+   "url": "https://www.dyson.com.au/",
+   "category": "Tech & home",
+   "path": "dyson-discount-code",
+   "searches": 2400,
+   "status": "queued"
+  },
+  {
+   "name": "Amazon",
+   "slug": "amazon",
+   "url": "https://www.amazon.com.au/",
+   "category": "Marketplace",
+   "path": "amazon-discount-code",
+   "searches": 1900,
+   "status": "queued"
+  },
+  {
+   "name": "Virgin Australia",
+   "slug": "virgin-australia",
+   "url": "https://www.virginaustralia.com/",
+   "category": "Travel",
+   "path": "virgin-australia-discount-code",
+   "searches": 1900,
+   "status": "queued"
+  },
+  {
+   "name": "Chemist Warehouse",
+   "slug": "chemist-warehouse",
+   "url": "https://www.chemistwarehouse.com.au/",
+   "category": "Health",
+   "path": "chemist-warehouse-discount-code",
+   "searches": 1900,
+   "status": "queued"
+  },
+  {
+   "name": "Koala",
+   "slug": "koala",
+   "url": "https://au.koala.com/",
+   "category": "Home",
+   "path": "koala-discount-code",
+   "searches": 1900,
+   "status": "queued"
+  },
+  {
+   "name": "Target",
+   "slug": "target",
+   "url": "https://www.target.com.au/",
+   "category": "Department store",
+   "path": "target-discount-code",
+   "searches": 1900,
+   "status": "queued"
+  },
+  {
+   "name": "lululemon",
+   "slug": "lululemon",
+   "url": "https://www.lululemon.com.au/",
+   "category": "Sport",
+   "path": "lululemon-discount-code",
+   "searches": 1900,
+   "status": "queued"
+  },
+  {
+   "name": "Peter Alexander",
+   "slug": "peter-alexander",
+   "url": "https://www.peteralexander.com.au/",
+   "category": "Fashion",
+   "path": "peter-alexander-discount-code",
+   "searches": 1900,
+   "status": "queued"
+  },
+  {
+   "name": "DiDi",
+   "slug": "didi",
+   "url": "https://web.didiglobal.com/au/",
+   "category": "Transport",
+   "path": "didi-discount-code",
+   "searches": 1900,
+   "status": "queued"
+  },
+  {
+   "name": "Vistaprint",
+   "slug": "vistaprint",
+   "url": "https://www.vistaprint.com.au/",
+   "category": "Printing",
+   "path": "vistaprint-discount-code",
+   "searches": 1600,
+   "status": "queued"
+  },
+  {
+   "name": "Nike",
+   "slug": "nike",
+   "url": "https://www.nike.com/au/",
+   "category": "Sport",
+   "path": "nike-discount-code",
+   "searches": 1300,
+   "status": "queued"
+  },
+  {
+   "name": "Hoyts",
+   "slug": "hoyts",
+   "url": "https://www.hoyts.com.au/",
+   "category": "Entertainment",
+   "path": "hoyts-discount-code",
+   "searches": 1300,
+   "status": "queued"
+  },
+  {
+   "name": "HelloFresh",
+   "slug": "hellofresh",
+   "url": "https://www.hellofresh.com.au/",
+   "category": "Food & takeaway",
+   "path": "hellofresh-discount-code",
+   "searches": 1000,
+   "status": "queued"
+  },
+  {
+   "name": "Officeworks",
+   "slug": "officeworks",
+   "url": "https://www.officeworks.com.au/",
+   "category": "Office",
+   "path": "officeworks-discount-code",
+   "searches": 1000,
+   "status": "queued"
+  },
+  {
+   "name": "Event Cinemas",
+   "slug": "event-cinemas",
+   "url": "https://www.eventcinemas.com.au/",
+   "category": "Entertainment",
+   "path": "event-cinemas-discount-code",
+   "searches": 1000,
+   "status": "queued"
+  }
+ ]
+}

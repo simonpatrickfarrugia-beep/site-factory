@@ -19,6 +19,10 @@ export interface Offer {
 }
 export interface Store {
   slug: string; name: string; url: string; category: string;
+  /** Page URL without slashes. Default `<slug>-discount-code`; food uses how people search, e.g. `dominos-vouchers`. */
+  path?: string;
+  /** What the page calls the offers in its title and heading: "discount codes" (default), "vouchers", "deals", "promo codes". */
+  term?: string;
   facts: Fact[]; offers: Offer[]; history: { date: string; text: string }[];
 }
 export interface Stores { checked: string; note: string; stores: Store[] }

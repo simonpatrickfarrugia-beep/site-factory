@@ -1,8 +1,8 @@
 ---
 import DmSignup from './DmSignup.astro';
 import type { Store } from '../../../brands/discountmate/model';
-interface Props { store: Store; faq: { q: string; a: string }[]; checked: string; others: { href: string; name: string; headline: string }[] }
-const { store: s, faq, others } = Astro.props;
+interface Props { store: Store; term?: string; faq: { q: string; a: string }[]; checked: string; others: { href: string; name: string; headline: string }[] }
+const { store: s, term = 'discount codes', faq, others } = Astro.props;
 const day = (iso: string) => new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-AU', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 const live = s.offers.filter((o) => o.status === 'live');
 const ended = s.offers.filter((o) => o.status === 'ended');
@@ -13,7 +13,7 @@ const host = (u: string) => new URL(u).hostname.replace(/^www\./, '');
 ---
 <div class="dm-wrap dm-section" data-store={s.slug}>
   <p class="dm-crumb"><a href="/">Home</a> / <a href="/stores">Stores</a> / {s.name}</p>
-  <h1 class="dm-h1">{s.name} discount codes</h1>
+  <h1 class="dm-h1">{s.name} {term}</h1>
   <p class="dm-lede">{live.length ? `${live.length} offer${live.length === 1 ? '' : 's'} on ${s.name}’s own site right now. Each shows the page we saw it on and the date.` : `No public code for ${s.name} right now. Below: the ways to save that the store publishes, and every code we’ve seen before.`}</p>
 
   {live.length > 0 && (
