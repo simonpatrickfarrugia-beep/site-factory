@@ -2,9 +2,9 @@
  "_about": "Last run of each AI worker (claude.ai scheduled task). Each skill's final step updates only its own entry. Checked daily by scripts/health.py (limits in hq/health.json).",
  "workers": {
   "imn-radar": {
-   "at": "2026-11-29T20:45:01Z",
+   "at": "2026-12-01T20:41:35Z",
    "ok": true,
-   "note": "2 Vic added (Be.Bendigo, Commerce Ballarat); IMN full, CHC paced, trailers held; queue 23"
+   "note": "0 added: queue 23 of 25, IMN full, CHC paced (12 drafts + 3 follow-ups waiting), 3 Vic dead ends"
   },
   "morning-report": {
    "at": "2026-11-29T21:58:06Z",
