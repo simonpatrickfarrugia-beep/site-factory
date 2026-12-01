@@ -1,8 +1,8 @@
 # IMN brain
 
-Updated 2026-11-30. Every site check fix is recorded, then measured 35 days later against a control (rest of the site, or rest of the portfolio for site-wide fixes). Proven fix types climb the top-5 on every other site.
+Updated 2026-12-01. Every site check fix is recorded, then measured 35 days later against a control (rest of the site, or rest of the portfolio for site-wide fixes). Proven fix types climb the top-5 on every other site.
 
-**3 fixes recorded** · 3 measuring · 0 wins · 0 flat · 0 worse · 0 too little data
+**5 fixes recorded** · 5 measuring · 0 wins · 0 flat · 0 worse · 0 too little data
 
 ## Playbook
 
@@ -10,9 +10,13 @@ Updated 2026-11-30. Every site check fix is recorded, then measured 35 days late
 |---|---|---:|---:|---:|---:|---:|---|
 | broken-outside | health | 0 | 0 | 0 | 1 | — |  |
 | not-indexed | indexing | 0 | 0 | 0 | 2 | — |  |
+| seo-desc | seo | 0 | 0 | 0 | 1 | — |  |
+| seo-title | seo | 0 | 0 | 0 | 1 | — |  |
 
 ## Latest fixes (IMN sites)
 
+- 2026-12-01 · communityhelp.com.au: 1 title outside 30–65 characters → measuring from 2027-01-05
+- 2026-12-01 · communityhelp.com.au: 1 description outside 70–160 characters → measuring from 2027-01-05
 - 2026-11-25 · tradeadmin.com.au: 1 of your top 8 pages aren't in Google's index → measuring from 2026-12-30
 - 2026-11-25 · movietrailer.channel: 4 of your top 8 pages aren't in Google's index → measuring from 2026-12-31
 - 2026-11-23 · communityhelp.com.au: 2 outside link(s) go to a missing page → measuring from 2026-12-29
