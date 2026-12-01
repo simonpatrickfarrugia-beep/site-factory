@@ -27,7 +27,7 @@ const host = (u: string) => new URL(u).hostname.replace(/^www\./, '');
           </div>
           <div class="dm-ticket__body">
             <h2 class="dm-ticket__title">{o.title}</h2>
-            {o.code ? <p class="dm-ticket__code"><span class="dm-sr">Code: </span><span class="dm-sticker">{o.code}</span></p>
+            {o.code ? <p class="dm-ticket__code"><span class="dm-sr">Code: </span><button type="button" class="dm-sticker" data-copy aria-label={`Copy code ${o.code}`}>{o.code}</button><button type="button" class="dm-copy" data-copy data-cta="copy_only">Copy</button></p>
               : <p class="dm-ticket__kind">{o.kind === 'signup' ? 'No code to copy: the store emails it when you sign up' : 'No code needed: prices are already cut'}</p>}
             {o.minSpend && <p class="dm-ticket__min">Minimum spend ${o.minSpend}</p>}
             <p class="dm-ticket__terms">{o.terms}</p>

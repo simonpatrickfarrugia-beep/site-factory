@@ -1854,7 +1854,11 @@ main { display: block; }
 .dm-ticket__unit { font-size: 0.9rem; color: #CFE0D5; }
 .dm-ticket__body { padding: 1rem 1rem 1.1rem; min-width: 0; }
 .dm-ticket__title { font-size: 1.25rem; margin: 0 0 0.5rem; }
-.dm-ticket__code { margin: 0 0 0.5rem; }
+.dm-ticket__code { margin: 0 0 0.5rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; }
+button.dm-sticker { border: 0; cursor: pointer; }
+.dm-copy { font: 700 1rem var(--font-display); padding: 0.5rem 0.9rem; border-radius: var(--radius); border: 2px solid var(--gum); background: var(--panel); color: var(--gum); cursor: pointer; min-height: 44px; }
+.dm-copy:hover { background: #EEF3EF; }
+.dm-copy.is-done { background: var(--ok); border-color: var(--ok); color: #fff; }
 .dm-sticker { display: inline-block; background: var(--wattle); color: var(--paper); font: 800 1.35rem var(--font-body); letter-spacing: 0.08em; padding: 0.3rem 0.7rem;
   border-radius: 6px; transform: rotate(-1.5deg); box-shadow: 0 2px 0 #C99A0E; }
 .dm-ticket__kind, .dm-ticket__min { font-weight: 700; margin: 0 0 0.35rem; }

@@ -72,6 +72,23 @@ export function initStore() {
     const go = t.querySelector<HTMLAnchorElement>('[data-go]');
     const ask = t.querySelector<HTMLElement>('[data-ask]');
     const toast = t.querySelector<HTMLElement>('[data-toast]');
+    // Copy-only buttons (the code sticker and the Copy button next to it): copy, confirm, open nothing.
+    for (const c of t.querySelectorAll<HTMLButtonElement>('[data-copy]')) {
+      c.addEventListener('click', async () => {
+        const code = t.dataset.code;
+        if (!code) return;
+        const btn = t.querySelector<HTMLButtonElement>('.dm-copy');
+        try {
+          await navigator.clipboard.writeText(code);
+          if (btn) { btn.textContent = 'Copied ✓'; btn.classList.add('is-done'); setTimeout(() => { btn.textContent = 'Copy'; btn.classList.remove('is-done'); }, 2500); }
+          if (toast) toast.textContent = `Copied ${code}. Paste it at checkout.`;
+        } catch {
+          if (toast) toast.textContent = `Couldn't copy automatically. The code is ${code}.`;
+        }
+        track('copy_code', { store, offer: id, via: 'copy_button' });
+        if (ask) ask.hidden = false;
+      });
+    }
     go?.addEventListener('click', async () => {
       // The link opens the store (target=_blank) because the shopper tapped it; we only copy alongside.
       const code = t.dataset.code;
