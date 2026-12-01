@@ -1,7 +1,7 @@
 {
  "_about": "Written by scripts/hq/value.py (daily, brief workflow). Estimates, not offers. Settings and benchmarks: hq/value-config.json.",
- "generatedAt": "2026-11-30T02:54:42Z",
- "month": "2026-11",
+ "generatedAt": "2026-12-01T10:08:16Z",
+ "month": "2026-12",
  "worthSelling": 50000,
  "multiple": {
   "low": 25,
@@ -11,7 +11,7 @@
  "total": {
   "low": 0,
   "high": 0,
-  "profitMonthly": -36.72
+  "profitMonthly": -23.9
  },
  "sites": [
   {
@@ -21,127 +21,13 @@
    "kind": "lab",
    "window": [
     "2026-11",
-    "2026-11"
-   ],
-   "months": 1,
-   "ageMonths": 1,
-   "revenue12": 0.0,
-   "costs12": 0.0,
-   "profitMonthly": 0.0,
-   "sources": [],
-   "multiple": {
-    "low": 22.0,
-    "high": 27.0,
-    "why": [
-     "1 month old: low end until it has a 12-month record",
-     "no income yet"
-    ]
-   },
-   "value": {
-    "low": 0,
-    "high": 0
-   },
-   "series": [
-    {
-     "month": "2026-11",
-     "revenue": 0.0,
-     "costs": 0.0,
-     "profit": 0.0
-    }
-   ],
-   "trend": null,
-   "flags": []
-  },
-  {
-   "id": "imnetwork",
-   "name": "imnetwork.com.au",
-   "url": "https://imnetwork.com.au",
-   "kind": "site",
-   "window": [
-    "2026-11",
-    "2026-11"
-   ],
-   "months": 1,
-   "ageMonths": 1,
-   "revenue12": 0.0,
-   "costs12": 0.86,
-   "profitMonthly": -0.86,
-   "sources": [],
-   "multiple": {
-    "low": 22.0,
-    "high": 27.0,
-    "why": [
-     "1 month old: low end until it has a 12-month record",
-     "no income yet"
-    ]
-   },
-   "value": {
-    "low": 0,
-    "high": 0
-   },
-   "series": [
-    {
-     "month": "2026-11",
-     "revenue": 0.0,
-     "costs": 0.86,
-     "profit": -0.86
-    }
-   ],
-   "trend": null,
-   "flags": []
-  },
-  {
-   "id": "simon-says-travel",
-   "name": "simonsaystravel.com.au",
-   "url": "https://simonsaystravel.com.au",
-   "kind": "site",
-   "window": [
-    "2026-11",
-    "2026-11"
-   ],
-   "months": 1,
-   "ageMonths": 1,
-   "revenue12": 0.0,
-   "costs12": 0.86,
-   "profitMonthly": -0.86,
-   "sources": [],
-   "multiple": {
-    "low": 22.0,
-    "high": 27.0,
-    "why": [
-     "1 month old: low end until it has a 12-month record",
-     "no income yet"
-    ]
-   },
-   "value": {
-    "low": 0,
-    "high": 0
-   },
-   "series": [
-    {
-     "month": "2026-11",
-     "revenue": 0.0,
-     "costs": 0.86,
-     "profit": -0.86
-    }
-   ],
-   "trend": null,
-   "flags": []
-  },
-  {
-   "id": "community-help-co",
-   "name": "communityhelp.com.au",
-   "url": "https://communityhelp.com.au",
-   "kind": "site",
-   "window": [
-    "2026-10",
-    "2026-11"
+    "2026-12"
    ],
    "months": 2,
    "ageMonths": 2,
    "revenue12": 0.0,
-   "costs12": 14.0,
-   "profitMonthly": -7.0,
+   "costs12": 0.0,
+   "profitMonthly": 0.0,
    "sources": [],
    "multiple": {
     "low": 22.0,
@@ -157,16 +43,201 @@
    },
    "series": [
     {
+     "month": "2026-11",
+     "revenue": 0.0,
+     "costs": 0.0,
+     "profit": 0.0
+    },
+    {
+     "month": "2026-12",
+     "revenue": 0.0,
+     "costs": 0.0,
+     "profit": 0.0
+    }
+   ],
+   "trend": {
+    "change": 0,
+    "dir": "flat"
+   },
+   "flags": []
+  },
+  {
+   "id": "discountmate",
+   "name": "discountmate.com.au",
+   "url": "https://discountmate.com.au",
+   "kind": "site",
+   "window": [
+    "2026-12",
+    "2026-12"
+   ],
+   "months": 1,
+   "ageMonths": 1,
+   "revenue12": 0.0,
+   "costs12": 0.75,
+   "profitMonthly": -0.75,
+   "sources": [],
+   "multiple": {
+    "low": 22.0,
+    "high": 27.0,
+    "why": [
+     "1 month old: low end until it has a 12-month record",
+     "no income yet"
+    ]
+   },
+   "value": {
+    "low": 0,
+    "high": 0
+   },
+   "series": [
+    {
+     "month": "2026-12",
+     "revenue": 0.0,
+     "costs": 0.75,
+     "profit": -0.75
+    }
+   ],
+   "trend": null,
+   "flags": []
+  },
+  {
+   "id": "imnetwork",
+   "name": "imnetwork.com.au",
+   "url": "https://imnetwork.com.au",
+   "kind": "site",
+   "window": [
+    "2026-11",
+    "2026-12"
+   ],
+   "months": 2,
+   "ageMonths": 2,
+   "revenue12": 0.0,
+   "costs12": 1.5,
+   "profitMonthly": -0.75,
+   "sources": [],
+   "multiple": {
+    "low": 22.0,
+    "high": 27.0,
+    "why": [
+     "2 months old: low end until it has a 12-month record",
+     "no income yet"
+    ]
+   },
+   "value": {
+    "low": 0,
+    "high": 0
+   },
+   "series": [
+    {
+     "month": "2026-11",
+     "revenue": 0.0,
+     "costs": 0.75,
+     "profit": -0.75
+    },
+    {
+     "month": "2026-12",
+     "revenue": 0.0,
+     "costs": 0.75,
+     "profit": -0.75
+    }
+   ],
+   "trend": {
+    "change": 0,
+    "dir": "flat"
+   },
+   "flags": []
+  },
+  {
+   "id": "simon-says-travel",
+   "name": "simonsaystravel.com.au",
+   "url": "https://simonsaystravel.com.au",
+   "kind": "site",
+   "window": [
+    "2026-11",
+    "2026-12"
+   ],
+   "months": 2,
+   "ageMonths": 2,
+   "revenue12": 0.0,
+   "costs12": 1.5,
+   "profitMonthly": -0.75,
+   "sources": [],
+   "multiple": {
+    "low": 22.0,
+    "high": 27.0,
+    "why": [
+     "2 months old: low end until it has a 12-month record",
+     "no income yet"
+    ]
+   },
+   "value": {
+    "low": 0,
+    "high": 0
+   },
+   "series": [
+    {
+     "month": "2026-11",
+     "revenue": 0.0,
+     "costs": 0.75,
+     "profit": -0.75
+    },
+    {
+     "month": "2026-12",
+     "revenue": 0.0,
+     "costs": 0.75,
+     "profit": -0.75
+    }
+   ],
+   "trend": {
+    "change": 0,
+    "dir": "flat"
+   },
+   "flags": []
+  },
+  {
+   "id": "community-help-co",
+   "name": "communityhelp.com.au",
+   "url": "https://communityhelp.com.au",
+   "kind": "site",
+   "window": [
+    "2026-10",
+    "2026-12"
+   ],
+   "months": 3,
+   "ageMonths": 3,
+   "revenue12": 0.0,
+   "costs12": 13.0,
+   "profitMonthly": -4.33,
+   "sources": [],
+   "multiple": {
+    "low": 22.0,
+    "high": 27.0,
+    "why": [
+     "3 months old: low end until it has a 12-month record",
+     "no income yet"
+    ]
+   },
+   "value": {
+    "low": 0,
+    "high": 0
+   },
+   "series": [
+    {
      "month": "2026-10",
      "revenue": 0.0,
-     "costs": 13.14,
-     "profit": -13.14
+     "costs": 11.5,
+     "profit": -11.5
     },
     {
      "month": "2026-11",
      "revenue": 0.0,
-     "costs": 0.86,
-     "profit": -0.86
+     "costs": 0.75,
+     "profit": -0.75
+    },
+    {
+     "month": "2026-12",
+     "revenue": 0.0,
+     "costs": 0.75,
+     "profit": -0.75
     }
    ],
    "trend": {
@@ -182,19 +253,19 @@
    "kind": "site",
    "window": [
     "2026-10",
-    "2026-11"
+    "2026-12"
    ],
-   "months": 2,
-   "ageMonths": 2,
+   "months": 3,
+   "ageMonths": 3,
    "revenue12": 0.0,
-   "costs12": 14.0,
-   "profitMonthly": -7.0,
+   "costs12": 13.0,
+   "profitMonthly": -4.33,
    "sources": [],
    "multiple": {
     "low": 24.0,
     "high": 29.0,
     "why": [
-     "2 months old: low end until it has a 12-month record",
+     "3 months old: low end until it has a 12-month record",
      "no income yet",
      "runs hands-off"
     ]
@@ -207,14 +278,20 @@
     {
      "month": "2026-10",
      "revenue": 0.0,
-     "costs": 13.14,
-     "profit": -13.14
+     "costs": 11.5,
+     "profit": -11.5
     },
     {
      "month": "2026-11",
      "revenue": 0.0,
-     "costs": 0.86,
-     "profit": -0.86
+     "costs": 0.75,
+     "profit": -0.75
+    },
+    {
+     "month": "2026-12",
+     "revenue": 0.0,
+     "costs": 0.75,
+     "profit": -0.75
     }
    ],
    "trend": {
@@ -230,19 +307,19 @@
    "kind": "site",
    "window": [
     "2026-10",
-    "2026-11"
+    "2026-12"
    ],
-   "months": 2,
-   "ageMonths": 2,
+   "months": 3,
+   "ageMonths": 3,
    "revenue12": 0.0,
-   "costs12": 14.0,
-   "profitMonthly": -7.0,
+   "costs12": 13.0,
+   "profitMonthly": -4.33,
    "sources": [],
    "multiple": {
     "low": 24.0,
     "high": 29.0,
     "why": [
-     "2 months old: low end until it has a 12-month record",
+     "3 months old: low end until it has a 12-month record",
      "no income yet",
      "runs hands-off"
     ]
@@ -255,14 +332,20 @@
     {
      "month": "2026-10",
      "revenue": 0.0,
-     "costs": 13.14,
-     "profit": -13.14
+     "costs": 11.5,
+     "profit": -11.5
     },
     {
      "month": "2026-11",
      "revenue": 0.0,
-     "costs": 0.86,
-     "profit": -0.86
+     "costs": 0.75,
+     "profit": -0.75
+    },
+    {
+     "month": "2026-12",
+     "revenue": 0.0,
+     "costs": 0.75,
+     "profit": -0.75
     }
    ],
    "trend": {
@@ -278,19 +361,19 @@
    "kind": "site",
    "window": [
     "2026-10",
-    "2026-11"
+    "2026-12"
    ],
-   "months": 2,
-   "ageMonths": 2,
+   "months": 3,
+   "ageMonths": 3,
    "revenue12": 0.0,
-   "costs12": 14.0,
-   "profitMonthly": -7.0,
+   "costs12": 13.0,
+   "profitMonthly": -4.33,
    "sources": [],
    "multiple": {
     "low": 22.0,
     "high": 27.0,
     "why": [
-     "2 months old: low end until it has a 12-month record",
+     "3 months old: low end until it has a 12-month record",
      "no income yet"
     ]
    },
@@ -302,14 +385,20 @@
     {
      "month": "2026-10",
      "revenue": 0.0,
-     "costs": 13.14,
-     "profit": -13.14
+     "costs": 11.5,
+     "profit": -11.5
     },
     {
      "month": "2026-11",
      "revenue": 0.0,
-     "costs": 0.86,
-     "profit": -0.86
+     "costs": 0.75,
+     "profit": -0.75
+    },
+    {
+     "month": "2026-12",
+     "revenue": 0.0,
+     "costs": 0.75,
+     "profit": -0.75
     }
    ],
    "trend": {
@@ -325,19 +414,19 @@
    "kind": "site",
    "window": [
     "2026-10",
-    "2026-11"
+    "2026-12"
    ],
-   "months": 2,
-   "ageMonths": 2,
+   "months": 3,
+   "ageMonths": 3,
    "revenue12": 0.0,
-   "costs12": 14.0,
-   "profitMonthly": -7.0,
+   "costs12": 13.0,
+   "profitMonthly": -4.33,
    "sources": [],
    "multiple": {
     "low": 22.0,
     "high": 27.0,
     "why": [
-     "2 months old: low end until it has a 12-month record",
+     "3 months old: low end until it has a 12-month record",
      "no income yet"
     ]
    },
@@ -349,14 +438,20 @@
     {
      "month": "2026-10",
      "revenue": 0.0,
-     "costs": 13.14,
-     "profit": -13.14
+     "costs": 11.5,
+     "profit": -11.5
     },
     {
      "month": "2026-11",
      "revenue": 0.0,
-     "costs": 0.86,
-     "profit": -0.86
+     "costs": 0.75,
+     "profit": -0.75
+    },
+    {
+     "month": "2026-12",
+     "revenue": 0.0,
+     "costs": 0.75,
+     "profit": -0.75
     }
    ],
    "trend": {
