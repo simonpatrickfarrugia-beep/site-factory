@@ -132,6 +132,7 @@ export function hqAnswersProps() {
  */
 const TRAFFIC_SITES: { id: string; name: string; url: string; stats: string; money: string[]; moneyNote?: string }[] = [
   { id: 'paycalc', name: 'MyPayCalc', url: 'https://mypaycalc.com.au', stats: 'data/paycalc/stats.json', money: [] as string[], moneyNote: 'ads later' },
+  { id: 'discountmate', name: 'DiscountMate', url: 'https://discountmate.com.au', stats: 'data/discountmate/stats.json', money: [] as string[], moneyNote: 'affiliate links later' },
   { id: 'simon-says-travel', name: 'Simon Says Travel', url: 'https://simonsaystravel.com.au', stats: 'data/simon-says-travel/stats.json', money: ['book_stay', 'book_tour'] as string[], moneyNote: 'hotel and tour clicks' },
   { id: 'vic', name: 'Vic Tours', url: 'https://victours.com.au', stats: 'data/vic/stats.json', money: ['book_stay', 'book_tour', 'book_car'] },
   { id: 'trade-admin', name: 'Trade Admin', url: 'https://tradeadmin.com.au', stats: 'data/trade-admin/stats.json', money: ['quiz_trial_servicem8', 'quiz_trial_tradify', 'quiz_trial_fergus', 'partner_fergus', 'app_site'] },
@@ -365,7 +366,7 @@ export function funnelProps() {
   const now = Date.now();
   const daysSince = (iso: string | null) => (iso ? Math.floor((now - Date.parse(iso)) / 86400000) : null);
 
-  const ORDER = ['trade-admin', 'community-help-co', 'vic', 'trailers', 'paycalc', 'simon-says-travel'];
+  const ORDER = ['trade-admin', 'community-help-co', 'vic', 'trailers', 'paycalc', 'simon-says-travel', 'discountmate'];
   const brands = [...TRAFFIC_SITES].sort((a, b) => ORDER.indexOf(a.id === 'chc' ? 'community-help-co' : a.id) - ORDER.indexOf(b.id === 'chc' ? 'community-help-co' : b.id)).map((cfg) => {
     const slug = cfg.id === 'chc' ? 'community-help-co' : cfg.id;
     const s = read<any>(cfg.stats, null);
@@ -507,7 +508,7 @@ export function wallpaperProps() {
   const labsReg = read<any>('data/imn/labs.json', { labs: [] });
   const runs = read<any>('hq/runs.json', { workers: {} });
   const progs = read<any>('hq/affiliate-programs.json', { programs: [] });
-  const MODE: Record<string, string> = { trailers: 'autopilot', paycalc: 'autopilot', vic: 'hands-on', 'community-help-co': 'hands-on', 'trade-admin': 'hands-on', imn: 'sales site', 'simon-says-travel': 'built' };
+  const MODE: Record<string, string> = { trailers: 'autopilot', paycalc: 'autopilot', vic: 'hands-on', 'community-help-co': 'hands-on', 'trade-admin': 'hands-on', imn: 'sales site', 'simon-says-travel': 'built', discountmate: 'autopilot' };
 
   const sites = (cfg.sites ?? []).filter((s: any) => (s.owner ?? 'imn') === 'imn').map((s: any) => {
     const st = read<any>(s.stats, null);

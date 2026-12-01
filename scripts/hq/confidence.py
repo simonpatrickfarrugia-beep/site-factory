@@ -28,7 +28,7 @@ MONEY = {  # money clicks (CLAUDE.md)
 }
 COMMIT_PREFIX = {  # hand-made commit subjects that are site work
     'trailers': ('trailers', 'movietrailer'), 'vic': ('vic',), 'community-help-co': ('community help co', 'chc'),
-    'trade-admin': ('trade admin',), 'paycalc': ('mypaycalc', 'paycalc'), 'simon-says-travel': ('simon says travel',),
+    'trade-admin': ('trade admin',), 'paycalc': ('mypaycalc', 'paycalc'), 'simon-says-travel': ('simon says travel',), 'discountmate': ('discountmate', 'discount mate'),
 }
 MIN_RED_AGE = 45     # days live before a site can go red (Google indexing lag)
 HORIZONS = [28, 90, 180, 365]  # 28 is only for scoring the model early; HQ shows 90 / 180 / 365

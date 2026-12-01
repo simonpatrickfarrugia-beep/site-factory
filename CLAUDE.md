@@ -43,6 +43,7 @@ Give full, exact values to type or paste (complete URLs and emails), never place
 | trade-admin | tradeadmin.com.au | live, hands-on |
 | paycalc | mypaycalc.com.au | live, autopilot |
 | simon-says-travel | simonsaystravel.com.au | built |
+| discountmate | discountmate.com.au | live, autopilot (worker Mon/Wed/Fri) |
 | backyard-wild | — | building |
 | shortlisted | — | parked |
 

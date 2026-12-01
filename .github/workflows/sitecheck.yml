@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
     inputs:
       site:
-        description: 'Site id to scan now (vic, trailers, community-help-co, trade-admin, paycalc, simon-says-travel), "all", or blank for whatever is due'
+        description: 'Site id to scan now (vic, trailers, community-help-co, trade-admin, paycalc, simon-says-travel, discountmate), "all", or blank for whatever is due'
         required: false
         default: ''
       live:

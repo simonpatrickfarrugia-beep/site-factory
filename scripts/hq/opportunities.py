@@ -27,6 +27,7 @@ BRAND_TERMS = {
     'trade-admin': ['tradeadmin', 'trade admin'],
     'community-help-co': ['community help co', 'communityhelp'],
     'simon-says-travel': ['simon says travel', 'simonsaystravel'],
+    'discountmate': ['discountmate', 'discount mate'],
 }
 SPELLING = {'paycalculator': 'pay calculator', 'accomodation': 'accommodation', 'accomadation': 'accommodation', 'restraunts': 'restaurants', 'resturants': 'restaurants'}
 STOP = {'in', 'the', 'a', 'to', 'of', 'for', 'and', 'my', 'i', 'am', 'what', 'is', 'near', 'best', 'vic', 'victoria', 'victorian', 'australia', 'australian', 'au', 'current'}
