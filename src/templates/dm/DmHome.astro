@@ -1,0 +1,49 @@
+---
+import DmSignup from './DmSignup.astro';
+interface Row { slug: string; name: string; category: string; href: string; headline: string; live: number; codes: number }
+interface Props { stores: Row[]; checked: string }
+const { stores } = Astro.props;
+---
+<section class="dm-hero">
+  <div class="dm-wrap">
+    <h1 class="dm-hero__title">Codes that actually work.</h1>
+    <p class="dm-lede">Australian stores only. Every code shows when we saw it on the store’s own site and when a shopper last said it worked.</p>
+    <form class="dm-search" role="search" action="/stores">
+      <label class="dm-label" for="q">Which store are you shopping at?</label>
+      <input id="q" name="q" type="search" autocomplete="off" placeholder="Try Myer, Pet Circle, THE ICONIC" data-search />
+    </form>
+    <p class="dm-saved" data-savings hidden>Shoppers told us they saved <strong data-total></strong> with codes from here <span class="dm-muted">(<span data-count></span>)</span>.</p>
+  </div>
+</section>
+
+<section class="dm-wrap dm-section">
+  <h2 class="dm-h2">Stores we check</h2>
+  <ul class="dm-list">
+    {stores.map((s) => (
+      <li data-name={s.name.toLowerCase()}>
+        <a class="dm-list__row" href={s.href}>
+          <span class="dm-list__name">{s.name}</span>
+          <span class="dm-list__best">{s.headline}</span>
+          <span class="dm-list__meta">{s.codes > 0 ? `${s.codes} code${s.codes === 1 ? '' : 's'}` : s.live > 0 ? `${s.live} offer${s.live === 1 ? '' : 's'}` : 'Store facts'}</span>
+        </a>
+      </li>
+    ))}
+  </ul>
+  <p class="dm-empty" data-empty hidden>We don’t check <strong data-q></strong> yet. <a href="mailto:hello@discountmate.com.au">Tell us which store</a> and we’ll add it.</p>
+</section>
+
+<section class="dm-band">
+  <div class="dm-wrap dm-section dm-how">
+    <div><h3>Seen on the store’s own site</h3><p>Every offer links to the page we found it on, with the date. We don’t copy other coupon sites.</p></div>
+    <div><h3>Checked by shoppers</h3><p>Tap “It worked” or “Didn’t work” after checkout. Codes that keep failing drop down; dead ones go to history.</p></div>
+    <div><h3>A memory for every store</h3><p>Each store page keeps its code and sale history, so you know what a good deal looks like there.</p></div>
+  </div>
+</section>
+
+<div class="dm-wrap dm-section"><DmSignup /></div>
+
+<script>
+  import { initSearch, savingsTotal } from './client';
+  initSearch();
+  savingsTotal(document.querySelector('[data-savings]'));
+</script>

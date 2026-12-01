@@ -1,0 +1,30 @@
+---
+/** Sunday code list signup (posts to /api/subscribe, table `subscribers`, brand discountmate). Works without JavaScript too. */
+interface Props { heading?: string; text?: string; interests?: string; button?: string }
+const {
+  heading = 'The Sunday code list',
+  text = 'Every code that worked this week, in one email on Sunday morning. Nothing else, and one tap to unsubscribe.',
+  interests = 'sunday',
+  button = 'Send me the list',
+} = Astro.props;
+---
+<section class="dm-signup" id="signup" aria-labelledby="signup-h">
+  <h2 id="signup-h" class="dm-h2">{heading}</h2>
+  <p>{text}</p>
+  <form method="post" action="/api/subscribe" data-signup>
+    <label class="dm-label" for="signup-email">Email address</label>
+    <div class="dm-row">
+      <input id="signup-email" name="email" type="email" autocomplete="email" inputmode="email" required placeholder="you@example.com" />
+      <button class="dm-btn" type="submit" data-cta="signup">{button}</button>
+    </div>
+    <input type="hidden" name="source" value={Astro.url.pathname} />
+    <input type="hidden" name="interests" value={interests} />
+    <div class="dm-hp" aria-hidden="true"><label>Leave this empty <input name="company_website" tabindex="-1" autocomplete="off" /></label></div>
+    <p class="dm-msg" role="status" aria-live="polite" data-msg></p>
+    <p class="dm-fine">By joining you agree to get DiscountMate emails. Unsubscribe any time. <a href="/privacy-policy">Privacy</a>.</p>
+  </form>
+</section>
+<script>
+  import { initSignup } from './client';
+  initSignup();
+</script>

@@ -66,6 +66,8 @@ const featuredHeading = brand.launched && !isPrivate ? FEATURED_HEADINGS[__BRAND
     <link rel="canonical" href={canonical} />
     {(!brand.launched || isPrivate) && <meta name="robots" content="noindex, nofollow" />}
     {brand.launched && !isPrivate && noindex && <meta name="robots" content="noindex, follow" />}
+    {/* Before launch every page is noindex, so mark pages that stay out of Google after launch too (verify-build counts them). */}
+    {!brand.launched && !isPrivate && noindex && <meta name="factory-route" content="noindex" />}
     <meta name="theme-color" content={brand.colors.brand} />
     {Object.entries(brand.verify ?? {}).map(([name, content]) => <meta name={name} content={content} value={content} />)}
     {brand.favicon && <link rel="icon" type={brand.favicon.endsWith('.svg') ? 'image/svg+xml' : 'image/png'} href={brand.favicon} />}

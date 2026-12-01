@@ -47,6 +47,11 @@ import TaCompare from './ta/TaCompare.astro';
 import TaPage from './ta/TaPage.astro';
 import TaQuiz from './ta/TaQuiz.astro';
 import TaHelp from './ta/TaHelp.astro';
+import DmHome from './dm/DmHome.astro';
+import DmStores from './dm/DmStores.astro';
+import DmStore from './dm/DmStore.astro';
+import DmStill from './dm/DmStill.astro';
+import DmPage from './dm/DmPage.astro';
 import PcCalc from './pc/PcCalc.astro';
 import PcMortgage from './pc/PcMortgage.astro';
 import PcLoan from './pc/PcLoan.astro';
@@ -130,6 +135,11 @@ export const templates = {
   taPage: TaPage,
   taQuiz: TaQuiz,
   taHelp: TaHelp,
+  dmHome: DmHome,
+  dmStores: DmStores,
+  dmStore: DmStore,
+  dmStill: DmStill,
+  dmPage: DmPage,
   pcCalc: PcCalc,
   pcMortgage: PcMortgage,
   pcLoan: PcLoan,

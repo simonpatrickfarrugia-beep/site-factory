@@ -1,0 +1,19 @@
+---
+interface Props { stores: { slug: string; name: string; href: string; offers: { id: string; code: string | null; title: string; ends: string | null }[] }[] }
+const { stores } = Astro.props;
+---
+<div class="dm-wrap dm-section dm-measure" data-still-root data-index={JSON.stringify(stores)}>
+  <h1 class="dm-h1">Codes that still work</h1>
+  <p class="dm-lede">Some codes keep working after the store’s end date. These are the ones shoppers have told us worked in the last 14 days, with nobody saying they failed since.</p>
+  <p data-still-wait>Checking the latest reports…</p>
+  <ul class="dm-still__list" data-still-list hidden></ul>
+  <div data-still-none hidden>
+    <p>Nothing on the list yet. A code joins it when two shoppers say it worked after its end date.</p>
+    <p>Used an old code that still went through? Find the store, copy the code and tap “It worked”. <a href="/stores">Browse stores</a></p>
+  </div>
+  <p class="dm-small">How this works: <a href="/how-we-check-codes">how we check codes</a>. We only list codes that were public to begin with, never staff or one-off codes.</p>
+</div>
+<script>
+  import { initStill } from './client';
+  initStill();
+</script>

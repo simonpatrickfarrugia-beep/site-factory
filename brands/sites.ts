@@ -12,6 +12,7 @@ import { routes as paycalc } from './paycalc/site';
 import { routes as simonSaysTravel } from './simon-says-travel/site';
 import { routes as backyardWild } from './backyard-wild/site';
 import { routes as imn } from './imn/site';
+import { routes as discountmate } from './discountmate/site';
 
 export const sites: Record<string, () => Route[]> = {
   trailers,
@@ -23,4 +24,5 @@ export const sites: Record<string, () => Route[]> = {
   'simon-says-travel': simonSaysTravel,
   'backyard-wild': backyardWild,
   imn,
+  discountmate,
 };

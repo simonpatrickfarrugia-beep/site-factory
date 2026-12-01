@@ -1,0 +1,95 @@
+---
+import DmSignup from './DmSignup.astro';
+import type { Store } from '../../../brands/discountmate/model';
+interface Props { store: Store; faq: { q: string; a: string }[]; checked: string; others: { href: string; name: string; headline: string }[] }
+const { store: s, faq, others } = Astro.props;
+const day = (iso: string) => new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-AU', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+const live = s.offers.filter((o) => o.status === 'live');
+const ended = s.offers.filter((o) => o.status === 'ended');
+const big = (o: Store['offers'][number]) => (!o.value ? 'Deal' : o.value.type === 'amount' ? `$${o.value.n}` : `${o.value.n}%`);
+const unit = (o: Store['offers'][number]) => (o.kind === 'sale' ? 'up to' : 'off');
+const action = (o: Store['offers'][number]) => (o.kind === 'code' ? `Copy code and open ${s.name}` : o.kind === 'signup' ? `Get it on ${s.name}’s site` : 'Shop the sale');
+const host = (u: string) => new URL(u).hostname.replace(/^www\./, '');
+---
+<div class="dm-wrap dm-section" data-store={s.slug}>
+  <p class="dm-crumb"><a href="/">Home</a> / <a href="/stores">Stores</a> / {s.name}</p>
+  <h1 class="dm-h1">{s.name} discount codes</h1>
+  <p class="dm-lede">{live.length ? `${live.length} offer${live.length === 1 ? '' : 's'} on ${s.name}’s own site right now. Each shows the page we saw it on and the date.` : `No public code for ${s.name} right now. Below: the ways to save that the store publishes, and every code we’ve seen before.`}</p>
+
+  {live.length > 0 && (
+    <ol class="dm-tickets">
+      {live.map((o) => (
+        <li class="dm-ticket" data-offer={o.id} data-code={o.code ?? undefined}>
+          <div class="dm-ticket__stub" aria-hidden="true">
+            {o.kind === 'sale' && <span class="dm-ticket__unit">{unit(o)}</span>}
+            <span class="dm-ticket__big">{big(o)}</span>
+            {o.kind !== 'sale' && <span class="dm-ticket__unit">{unit(o)}</span>}
+          </div>
+          <div class="dm-ticket__body">
+            <h2 class="dm-ticket__title">{o.title}</h2>
+            {o.code ? <p class="dm-ticket__code"><span class="dm-sr">Code: </span><span class="dm-sticker">{o.code}</span></p>
+              : <p class="dm-ticket__kind">{o.kind === 'signup' ? 'No code to copy: the store emails it when you sign up' : 'No code needed: prices are already cut'}</p>}
+            {o.minSpend && <p class="dm-ticket__min">Minimum spend ${o.minSpend}</p>}
+            <p class="dm-ticket__terms">{o.terms}</p>
+            <p class="dm-ticket__seen">Seen on <a href={o.source} rel="nofollow noopener" target="_blank">{host(o.source)}</a> {day(o.lastSeen)}{o.ends ? ` · store says it ends ${day(o.ends)}` : ''}</p>
+            <p class="dm-still" data-still hidden>Still works: past its end date, but shoppers say it worked in the last 14 days</p>
+            <p class="dm-proof" data-proof hidden></p>
+            <a class="dm-btn dm-btn--go" href={s.url} target="_blank" rel="nofollow noopener" data-go data-cta={o.code ? 'copy_code' : 'store_click'}>{action(o)}</a>
+            <p class="dm-toast" role="status" aria-live="polite" data-toast></p>
+            <div class="dm-ask" data-ask hidden>
+              <div class="dm-ask__row" data-vote-row>
+                <span>Did it work?</span>
+                <button type="button" class="dm-btn dm-btn--small" data-vote="1">It worked</button>
+                <button type="button" class="dm-btn dm-btn--small dm-btn--quiet" data-vote="0">Didn’t work</button>
+              </div>
+              <form class="dm-ask__save" data-save hidden>
+                <label for={`save-${o.id}`}>Nice. Roughly how much did you save? <span class="dm-muted">(optional)</span></label>
+                <div class="dm-row"><span class="dm-dollar">$</span><input id={`save-${o.id}`} type="number" inputmode="decimal" min="0" max="2000" step="0.01" value={o.value?.type === 'amount' ? o.value.n : undefined} /><button class="dm-btn dm-btn--small" type="submit">Send</button></div>
+              </form>
+              <p class="dm-thanks" role="status" aria-live="polite" data-thanks hidden></p>
+            </div>
+          </div>
+        </li>
+      ))}
+    </ol>
+  )}
+
+  {s.facts.length > 0 && (
+    <section class="dm-block">
+      <h2 class="dm-h2">Other ways to save at {s.name}</h2>
+      <dl class="dm-facts">
+        {s.facts.map((f) => (<><dt>{f.k}</dt><dd>{f.v} <a class="dm-src" href={f.source} rel="nofollow noopener" target="_blank">source</a></dd></>))}
+      </dl>
+    </section>
+  )}
+
+  <section class="dm-block">
+    <h2 class="dm-h2">{s.name} code history</h2>
+    {s.history.length === 0 && ended.length === 0
+      ? <p>We started tracking {s.name} on {day(live[0]?.firstSeen ?? Astro.props.checked)}. Every code we see from now on stays here with its dates, so this page becomes a record of {s.name}’s deals.</p>
+      : (
+        <ol class="dm-history">
+          {s.history.map((h) => <li><time datetime={h.date}>{day(h.date)}</time><p>{h.text}</p></li>)}
+          {ended.map((o) => <li><time datetime={o.lastSeen}>{day(o.lastSeen)}</time><p>{o.code ? `${o.code}: ` : ''}{o.title} (ended)</p></li>)}
+        </ol>
+      )}
+  </section>
+
+  <section class="dm-block">
+    <h2 class="dm-h2">Questions</h2>
+    {faq.map((f) => <details class="dm-faq"><summary>{f.q}</summary><p>{f.a}</p></details>)}
+  </section>
+
+  <div class="dm-block"><DmSignup heading={`Get ${s.name} code alerts`} text={`We’ll email you when a new ${s.name} code turns up, plus the Sunday list of everything that worked this week. Unsubscribe any time.`} interests={`sunday,store:${s.slug}`} button="Alert me" /></div>
+
+  {others.length > 0 && (
+    <section class="dm-block">
+      <h2 class="dm-h2">More stores</h2>
+      <ul class="dm-list dm-list--compact">{others.map((o) => <li><a class="dm-list__row" href={o.href}><span class="dm-list__name">{o.name}</span><span class="dm-list__best">{o.headline}</span></a></li>)}</ul>
+    </section>
+  )}
+</div>
+<script>
+  import { initStore } from './client';
+  initStore();
+</script>

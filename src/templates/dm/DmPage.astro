@@ -1,0 +1,9 @@
+---
+interface Props { title: string; paragraphs: string[] }
+const { title, paragraphs } = Astro.props;
+---
+<div class="dm-wrap dm-section dm-measure">
+  <h1 class="dm-h1">{title}</h1>
+  {paragraphs.map((p) => <p>{p}</p>)}
+  <p><a class="dm-btn" href="/stores">Find a store</a></p>
+</div>

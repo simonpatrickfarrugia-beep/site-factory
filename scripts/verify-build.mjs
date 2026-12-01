@@ -99,7 +99,7 @@ if (existsSync(sitemap)) {
   const count = (readFileSync(sitemap, 'utf8').match(/<loc>/g) ?? []).length;
   notice(`Sitemap lists ${count} URLs`);
   // 404 and private (noindex) pages are left out of the sitemap on purpose.
-  const hidden = pages.filter((f) => f.endsWith('404.html') || (brandLaunched() && /<meta name="robots" content="noindex/.test(readFileSync(f, 'utf8')))).length;
+  const hidden = pages.filter((f) => f.endsWith('404.html') || (brandLaunched() ? /<meta name="robots" content="noindex/ : /<meta name="factory-route" content="noindex"/).test(readFileSync(f, 'utf8'))).length;
   if (count < pages.length - hidden) problems.push(`Sitemap lists ${count} URLs but ${pages.length - hidden} public pages were built`);
 } else {
   problems.push('No sitemap.xml');

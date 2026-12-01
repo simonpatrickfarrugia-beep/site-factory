@@ -1,0 +1,191 @@
+{
+  "checked": "2026-12-01",
+  "note": "Every offer comes from the store's own website, with the page and the date we saw it. Codes go to history when they end; they're never shown as live after that.",
+  "stores": [
+    {
+      "slug": "pet-circle",
+      "name": "Pet Circle",
+      "url": "https://www.petcircle.com.au/",
+      "category": "Pets",
+      "facts": [
+        { "k": "Auto delivery", "v": "Up to 20% off your first 3 orders on participating brands", "source": "https://www.petcircle.com.au/collection/auto-delivery-offer" }
+      ],
+      "offers": [
+        {
+          "id": "newbestie20",
+          "kind": "code",
+          "code": "NEWBESTIE20",
+          "title": "$20 off your first order",
+          "value": { "type": "amount", "n": 20 },
+          "minSpend": null,
+          "terms": "First order only. The store says T&Cs apply; it doesn't list them on the banner.",
+          "source": "https://www.petcircle.com.au/sale?page=2",
+          "firstSeen": "2026-12-01",
+          "lastSeen": "2026-12-01",
+          "ends": null,
+          "status": "live"
+        }
+      ],
+      "history": [
+        { "date": "2025-11-10", "text": "An earlier version of Pet Circle's sale banner said NEWBESTIE20 ended on 10 Nov 2025. On 1 Dec 2026 the same banner still shows the code, with no end date." }
+      ]
+    },
+    {
+      "slug": "adore-beauty",
+      "name": "Adore Beauty",
+      "url": "https://www.adorebeauty.com.au/",
+      "category": "Beauty",
+      "facts": [
+        { "k": "Free shipping", "v": "On orders of $75 or more", "source": "https://www.adorebeauty.com.au/new-customer-offer.html" },
+        { "k": "Free express shipping", "v": "On orders of $125 or more", "source": "https://www.adorebeauty.com.au/new-customer-offer.html" }
+      ],
+      "offers": [
+        {
+          "id": "welcome-15",
+          "kind": "signup",
+          "code": null,
+          "title": "15% off your first order",
+          "value": { "type": "percent", "n": 15 },
+          "minSpend": 30,
+          "terms": "Join Adore Rewards (free) and the code is emailed to you. First order only, valid 7 days, full-price items only, can't be combined with other codes, online only.",
+          "source": "https://www.adorebeauty.com.au/new-customer-offer.html",
+          "firstSeen": "2026-12-01",
+          "lastSeen": "2026-12-01",
+          "ends": null,
+          "status": "live"
+        }
+      ],
+      "history": []
+    },
+    {
+      "slug": "showpo",
+      "name": "Showpo",
+      "url": "https://www.showpo.com/au/",
+      "category": "Fashion",
+      "facts": [
+        { "k": "Free shipping", "v": "On Australian orders over $100", "source": "https://www.showpo.com/au/" }
+      ],
+      "offers": [
+        {
+          "id": "mailing-list-15",
+          "kind": "signup",
+          "code": null,
+          "title": "$15 off your first order",
+          "value": { "type": "amount", "n": 15 },
+          "minSpend": null,
+          "terms": "Join Showpo's mailing list and the discount comes by email. First order only.",
+          "source": "https://www.showpo.com/au/",
+          "firstSeen": "2026-12-01",
+          "lastSeen": "2026-12-01",
+          "ends": null,
+          "status": "live"
+        }
+      ],
+      "history": []
+    },
+    {
+      "slug": "the-iconic",
+      "name": "THE ICONIC",
+      "url": "https://www.theiconic.com.au/",
+      "category": "Fashion",
+      "facts": [
+        { "k": "Loyalty program", "v": "THE ICONIC Front Row: new accounts join automatically", "source": "https://www.theiconic.com.au/new-customer20/" }
+      ],
+      "offers": [
+        {
+          "id": "welcome-reward",
+          "kind": "signup",
+          "code": null,
+          "title": "Up to $75 off your first shop",
+          "value": { "type": "amount", "n": 75 },
+          "minSpend": null,
+          "terms": "Create a new account and the Welcome Reward waits at checkout in THE ICONIC app. Minimum spend applies (the amount off depends on what you spend). First order only, one use, valid 14 days, full-price items, brand exclusions apply.",
+          "source": "https://www.theiconic.com.au/new-customer20/",
+          "firstSeen": "2026-12-01",
+          "lastSeen": "2026-12-01",
+          "ends": null,
+          "status": "live"
+        }
+      ],
+      "history": []
+    },
+    {
+      "slug": "myer",
+      "name": "Myer",
+      "url": "https://www.myer.com.au/",
+      "category": "Department store",
+      "facts": [
+        { "k": "Loyalty program", "v": "MYER one (double points on selected Breville appliances right now)", "source": "https://www.myer.com.au/" }
+      ],
+      "offers": [
+        {
+          "id": "sale-womens-50",
+          "kind": "sale",
+          "code": null,
+          "title": "Up to 50% off women's clothing",
+          "value": { "type": "percent", "n": 50 },
+          "minSpend": null,
+          "terms": "Sale prices on the site, no code needed.",
+          "source": "https://www.myer.com.au/",
+          "firstSeen": "2026-12-01",
+          "lastSeen": "2026-12-01",
+          "ends": null,
+          "status": "live"
+        },
+        {
+          "id": "sale-mens-50",
+          "kind": "sale",
+          "code": null,
+          "title": "Up to 50% off men's fashion",
+          "value": { "type": "percent", "n": 50 },
+          "minSpend": null,
+          "terms": "Sale prices on the site, no code needed.",
+          "source": "https://www.myer.com.au/",
+          "firstSeen": "2026-12-01",
+          "lastSeen": "2026-12-01",
+          "ends": null,
+          "status": "live"
+        },
+        {
+          "id": "sale-christmas-40",
+          "kind": "sale",
+          "code": null,
+          "title": "40% off a range of Christmas decorations and trees",
+          "value": { "type": "percent", "n": 40 },
+          "minSpend": null,
+          "terms": "40% off the original price, selected range. No code needed.",
+          "source": "https://www.myer.com.au/",
+          "firstSeen": "2026-12-01",
+          "lastSeen": "2026-12-01",
+          "ends": null,
+          "status": "live"
+        }
+      ],
+      "history": []
+    },
+    {
+      "slug": "rebel-sport",
+      "name": "rebel",
+      "url": "https://www.rebelsport.com.au/",
+      "category": "Sport",
+      "facts": [
+        { "k": "Free delivery", "v": "On orders over $150", "source": "https://www.rebelsport.com.au/" },
+        { "k": "Loyalty program", "v": "rebel active: 100 points gives you $5 to spend", "source": "https://www.rebelsport.com.au/" }
+      ],
+      "offers": [],
+      "history": []
+    },
+    {
+      "slug": "princess-polly",
+      "name": "Princess Polly",
+      "url": "https://www.princesspolly.com.au/",
+      "category": "Fashion",
+      "facts": [
+        { "k": "Returns", "v": "30 days to start a return", "source": "https://support.princesspolly.com.au/en-US/articles/return-policy-41243" },
+        { "k": "Exchanges", "v": "Free instant exchanges for Australian customers", "source": "https://support.princesspolly.com.au/en-US/articles/return-policy-41243" }
+      ],
+      "offers": [],
+      "history": []
+    }
+  ]
+}

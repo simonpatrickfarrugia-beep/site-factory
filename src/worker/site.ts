@@ -25,6 +25,7 @@
  *
  *   GET/POST /api/social, /api/social/vote, /api/comments  public likes, reactions, saves and comments (SOCIAL="1";
  *                            src/worker/social.ts, spam filter src/worker/spam.ts, moderated in IMN HQ).
+ *   GET/POST /api/codes, /api/codes/report, /api/codes/savings  DiscountMate code reports and savings (CODES="1"; src/worker/codes.ts).
  *   GET  /api/webcheck?url=  free website check for IMN Labs (WEBCHECK="1"; src/worker/webcheck.ts).
  *   /labs/<slug>/*           IMN Labs (imn only, LABS="1"; rules from data/imn/labs.json, bundled at deploy): a closed lab
  *                            answers 410 Gone, a graduated lab 301s to the same path on its own domain; anything else is
@@ -37,6 +38,7 @@ import { preview, freeSite } from './preview';
 import LAB_REGISTRY from '../../data/imn/labs.json';
 import { webcheck } from './webcheck';
 import { social, watchPage } from './social';
+import { codes } from './codes';
 
 export interface Env {
   /** "1" serves IMN website previews at /preview/<slug> from D1 `previews` (imn only). */
@@ -67,6 +69,8 @@ export interface Env {
   LABS?: string;
   /** "1" turns on public likes, reactions, saves and comments (src/worker/social.ts; trailers /watch). */
   SOCIAL?: string;
+  /** "1" turns on DiscountMate's /api/codes, /api/codes/report and /api/codes/savings (src/worker/codes.ts). */
+  CODES?: string;
   /** R2 bucket with the free classic movies (trailers brand only). */
   FILMS?: R2Bucket;
 }
@@ -450,6 +454,7 @@ export default {
     }
     if (env.SOCIAL === '1' && pathname === '/watch' && request.method === 'GET') return watchPage(request, env);
     if (env.SOCIAL === '1' && (pathname === '/api/social' || pathname === '/api/social/vote' || pathname === '/api/comments')) return social(request, env, pathname);
+    if (env.CODES === '1' && pathname.startsWith('/api/codes')) return codes(request, env, pathname);
     const emb = pathname.match(/^\/api\/embed(?:\/([a-z0-9-]{1,60}))?$/);
     if (emb) return embed(request, env, emb[1]);
     if (pathname.startsWith('/api/')) return new Response('Not found', { status: 404 });

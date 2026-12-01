@@ -1,0 +1,34 @@
+---
+interface Row { slug: string; name: string; category: string; href: string; headline: string; live: number; codes: number }
+interface Props { stores: Row[]; checked: string }
+const { stores, checked } = Astro.props;
+const date = new Date(`${checked}T00:00:00Z`).toLocaleDateString('en-AU', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+---
+<div class="dm-wrap dm-section">
+  <h1 class="dm-h1">All stores, A to Z</h1>
+  <p class="dm-lede">{stores.length} Australian stores so far, last checked {date}. Start typing to find yours.</p>
+  <form class="dm-search dm-search--inline" role="search">
+    <label class="dm-label" for="q">Store name</label>
+    <input id="q" name="q" type="search" autocomplete="off" data-search />
+  </form>
+  <ul class="dm-list">
+    {stores.map((s) => (
+      <li data-name={s.name.toLowerCase()}>
+        <a class="dm-list__row" href={s.href}>
+          <span class="dm-list__name">{s.name}</span>
+          <span class="dm-list__best">{s.headline}</span>
+          <span class="dm-list__meta">{s.category}</span>
+        </a>
+      </li>
+    ))}
+  </ul>
+  <p class="dm-empty" data-empty hidden>We don’t check <strong data-q></strong> yet. <a href="mailto:hello@discountmate.com.au">Tell us which store</a> and we’ll add it.</p>
+</div>
+<script>
+  import { initSearch } from './client';
+  const q = new URLSearchParams(location.search).get('q');
+  const input = document.querySelector<HTMLInputElement>('[data-search]');
+  if (q && input) input.value = q;
+  initSearch();
+  input?.dispatchEvent(new Event('input'));
+</script>

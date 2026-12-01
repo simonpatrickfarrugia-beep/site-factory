@@ -1755,3 +1755,144 @@ main { display: block; }
 .wc__tick { display: flex !important; gap: 0.5rem; align-items: flex-start; font-weight: 400 !important; }
 .wc__hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 .wc__nosite { margin-top: 1.2rem; font-weight: 600; }
+
+/* ---------------------------------------------------------------- DiscountMate (theme: receipt, 1 Dec 2026)
+   Eucalypt green on a cool leaf-white; wattle yellow only on the code sticker. Offers are torn-off tickets:
+   the stub holds the number people came for, the body holds the proof (where and when we saw it). */
+[data-theme='receipt'] {
+  color-scheme: light;
+  --ink: #FBFCF8;        /* page: leaf-white */
+  --paper: #17211C;      /* text */
+  --muted: #5B6B63;      /* gum-leaf grey */
+  --line: #D9E2DB;
+  --panel: #FFFFFF;
+  --gum: #1F4D3A;        /* eucalypt green */
+  --wattle: #F2C230;     /* sticker yellow */
+  --ok: #2E7D4F;
+  --wrap: 68rem;
+  --radius: 10px;
+  --step-0: 1.0625rem;
+  --step--1: 0.94rem;
+}
+[data-theme='receipt'] body { line-height: 1.55; }
+[data-theme='receipt'] h1, [data-theme='receipt'] h2, [data-theme='receipt'] h3 { font-family: var(--font-display); letter-spacing: -0.015em; }
+[data-theme='receipt'] a { color: var(--gum); text-underline-offset: 3px; }
+[data-theme='receipt'] :focus-visible { outline: 3px solid var(--wattle); outline-offset: 2px; }
+[data-theme='receipt'] .site-header { background: var(--gum); }
+[data-theme='receipt'] .site-header__inner { flex-wrap: wrap; row-gap: 0.4rem; }
+[data-theme='receipt'] .wordmark--logo { display: inline-flex; align-items: center; gap: 0.5rem; text-decoration: none; font-size: 1.4rem; }
+[data-theme='receipt'] .wordmark { font-family: var(--font-display); font-weight: 800; color: #fff; }
+[data-theme='receipt'] .site-nav { flex-wrap: wrap; gap: 0.3rem 1.1rem; }
+[data-theme='receipt'] .site-nav a { color: #fff; font-weight: 700; text-decoration: none; white-space: nowrap; }
+[data-theme='receipt'] .site-nav a[aria-current='page'] { text-decoration: underline; text-decoration-color: var(--wattle); text-decoration-thickness: 3px; }
+[data-theme='receipt'] .site-footer { background: #13301F; color: #CFDAD3; border-top: 0; margin-top: 0; }
+[data-theme='receipt'] .site-footer a { color: #fff; }
+
+.dm-wrap { width: min(100% - 2rem, var(--wrap)); margin-inline: auto; }
+.dm-section { padding-block: clamp(1.75rem, 5vw, 3.5rem); }
+.dm-measure { max-width: 66ch; }
+.dm-h1 { font-size: clamp(2rem, 6vw, 3rem); line-height: 1.05; font-weight: 800; margin: 0 0 0.6rem; }
+.dm-h2 { font-size: clamp(1.35rem, 3.2vw, 1.75rem); line-height: 1.15; margin: 0 0 0.8rem; }
+.dm-lede { font-size: clamp(1.08rem, 2.4vw, 1.22rem); max-width: 60ch; }
+.dm-muted, .dm-small { color: var(--muted); }
+.dm-small { font-size: var(--step--1); }
+.dm-crumb { font-size: var(--step--1); color: var(--muted); margin: 0 0 0.4rem; }
+.dm-crumb a { color: var(--muted); }
+.dm-label { display: block; font-weight: 700; margin-bottom: 0.35rem; }
+.dm-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.dm-block { margin-top: clamp(2rem, 5vw, 3rem); }
+.dm-row { display: flex; gap: 0.5rem; align-items: stretch; }
+.dm-row input { flex: 1; min-width: 0; }
+[data-theme='receipt'] input[type='email'], [data-theme='receipt'] input[type='search'], [data-theme='receipt'] input[type='number'] {
+  font: inherit; font-size: 1.05rem; padding: 0.75rem 0.9rem; border: 2px solid var(--gum); border-radius: var(--radius); background: var(--panel); color: var(--paper); }
+.dm-btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.4rem; background: var(--gum); color: #fff !important; font: 700 1.05rem var(--font-display);
+  padding: 0.8rem 1.2rem; border-radius: var(--radius); border: 2px solid var(--gum); text-decoration: none; cursor: pointer; }
+.dm-btn:hover { background: #163A2B; }
+.dm-btn--small { font-size: 0.95rem; padding: 0.5rem 0.85rem; }
+.dm-btn--quiet { background: var(--panel); color: var(--gum) !important; }
+.dm-btn--quiet:hover { background: #EEF3EF; }
+.dm-btn--go { width: 100%; margin-top: 0.9rem; font-size: 1.1rem; }
+@media (min-width: 40rem) { .dm-btn--go { width: auto; } }
+
+/* Hero: the question people arrive with, answered by a search box */
+.dm-hero { background: var(--gum); color: #fff; padding-block: clamp(2rem, 7vw, 4.5rem) clamp(2.2rem, 6vw, 4rem); }
+.dm-hero__title { font-size: clamp(2.6rem, 10vw, 5.2rem); line-height: 0.95; font-weight: 800; margin: 0 0 0.9rem; color: #fff; max-width: 12ch; }
+.dm-hero .dm-lede { color: #DDE9E1; }
+.dm-search { margin-top: 1.4rem; max-width: 34rem; }
+.dm-hero .dm-label { color: #fff; }
+.dm-hero input[type='search'] { width: 100%; border-color: var(--wattle) !important; font-size: 1.15rem !important; padding: 0.95rem 1rem !important; }
+.dm-search--inline { margin: 1rem 0 1.4rem; }
+.dm-search--inline input { width: 100%; max-width: 30rem; }
+.dm-saved { margin-top: 1.2rem; font-size: 1.05rem; }
+.dm-saved strong { background: var(--wattle); color: var(--paper); padding: 0.05rem 0.4rem; border-radius: 4px; font-family: var(--font-display); }
+.dm-hero .dm-muted { color: #B9CEC1; }
+
+/* Store list: rows, not cards — name, best offer, count */
+.dm-list { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); }
+.dm-list li { border-bottom: 1px solid var(--line); }
+.dm-list__row { display: grid; grid-template-columns: 1fr auto; gap: 0.15rem 1rem; padding: 0.95rem 0.25rem; text-decoration: none; color: var(--paper) !important; }
+.dm-list__row:hover { background: #F1F5F1; }
+.dm-list__name { font: 800 1.15rem var(--font-display); }
+.dm-list__best { grid-column: 1; color: var(--muted); }
+.dm-list__meta { grid-column: 2; grid-row: 1 / span 2; align-self: center; font-size: var(--step--1); color: var(--gum); font-weight: 700; }
+.dm-list--compact .dm-list__row { padding-block: 0.7rem; }
+.dm-empty { margin-top: 1rem; }
+
+.dm-band { background: #EEF3EF; }
+.dm-how { display: grid; gap: 1.4rem; }
+@media (min-width: 48rem) { .dm-how { grid-template-columns: repeat(3, 1fr); } }
+.dm-how h3 { font-size: 1.2rem; margin: 0 0 0.3rem; }
+.dm-how p { margin: 0; color: var(--muted); }
+
+/* The ticket: stub with the number, perforated edge, body with proof */
+.dm-tickets { list-style: none; padding: 0; margin: 1.4rem 0 0; display: grid; gap: 1rem; }
+.dm-ticket { display: grid; grid-template-columns: 5.6rem 1fr; background: var(--panel); border: 2px solid var(--gum); border-radius: var(--radius); overflow: hidden; }
+@media (min-width: 40rem) { .dm-ticket { grid-template-columns: 8rem 1fr; } }
+.dm-ticket__stub { background: var(--gum); color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 0.8rem 0.3rem;
+  border-right: 3px dashed var(--ink); text-align: center; }
+.dm-ticket__big { font: 800 clamp(1.7rem, 6vw, 2.6rem) / 1 var(--font-display); }
+.dm-ticket__unit { font-size: 0.9rem; color: #CFE0D5; }
+.dm-ticket__body { padding: 1rem 1rem 1.1rem; min-width: 0; }
+.dm-ticket__title { font-size: 1.25rem; margin: 0 0 0.5rem; }
+.dm-ticket__code { margin: 0 0 0.5rem; }
+.dm-sticker { display: inline-block; background: var(--wattle); color: var(--paper); font: 800 1.35rem var(--font-body); letter-spacing: 0.08em; padding: 0.3rem 0.7rem;
+  border-radius: 6px; transform: rotate(-1.5deg); box-shadow: 0 2px 0 #C99A0E; }
+.dm-ticket__kind, .dm-ticket__min { font-weight: 700; margin: 0 0 0.35rem; }
+.dm-ticket__terms { margin: 0 0 0.45rem; font-size: var(--step--1); }
+.dm-ticket__seen { margin: 0; font-size: var(--step--1); color: var(--muted); }
+.dm-ticket__seen a { color: var(--muted); }
+.dm-proof { margin: 0.45rem 0 0; font-weight: 700; color: var(--ok); }
+.dm-still { margin: 0.45rem 0 0; display: inline-block; background: #E5F2E9; color: var(--ok); font-weight: 700; padding: 0.2rem 0.5rem; border-radius: 4px; }
+.dm-toast { margin: 0.5rem 0 0; font-weight: 700; min-height: 0; }
+.dm-toast:empty { display: none; }
+.dm-ask { margin-top: 0.7rem; padding-top: 0.7rem; border-top: 1px dashed var(--line); }
+.dm-ask__row { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+.dm-ask__row span { font-weight: 700; margin-right: 0.2rem; }
+.dm-ask__save label { display: block; margin-bottom: 0.4rem; }
+.dm-ask__save .dm-row { max-width: 20rem; align-items: center; }
+.dm-dollar { font-weight: 800; font-size: 1.2rem; }
+.dm-thanks { margin: 0.4rem 0 0; font-weight: 700; color: var(--ok); }
+
+.dm-facts { display: grid; grid-template-columns: minmax(8rem, max-content) 1fr; gap: 0.5rem 1.2rem; margin: 0; }
+.dm-facts dt { font-weight: 700; }
+.dm-facts dd { margin: 0; }
+.dm-src { font-size: var(--step--1); color: var(--muted) !important; margin-left: 0.3rem; }
+.dm-history { list-style: none; padding: 0; margin: 0; border-left: 3px solid var(--line); }
+.dm-history li { position: relative; padding: 0 0 1rem 1.1rem; }
+.dm-history li::before { content: ''; position: absolute; left: -0.45rem; top: 0.35rem; width: 0.7rem; height: 0.7rem; border-radius: 50%; background: var(--gum); }
+.dm-history time { font-weight: 700; display: block; }
+.dm-history p { margin: 0.15rem 0 0; }
+.dm-faq { border-bottom: 1px solid var(--line); padding: 0.7rem 0; }
+.dm-faq summary { cursor: pointer; font-weight: 700; }
+.dm-faq p { margin: 0.5rem 0 0; }
+
+.dm-signup { background: var(--panel); border: 2px dashed var(--gum); border-radius: var(--radius); padding: clamp(1.1rem, 4vw, 1.8rem); max-width: 40rem; }
+.dm-signup p { margin: 0 0 0.9rem; }
+.dm-msg { font-weight: 700; margin: 0.6rem 0 0 !important; }
+.dm-msg:empty { display: none; }
+.dm-fine { font-size: var(--step--1); color: var(--muted); margin: 0.6rem 0 0 !important; }
+.dm-hp { position: absolute; left: -9999px; }
+.dm-still__list { padding-left: 1.1rem; }
+.dm-still__item { margin-bottom: 0.6rem; }
+.dm-code-inline { background: var(--wattle); padding: 0 0.3rem; border-radius: 3px; font-weight: 800; }
+@media (prefers-reduced-motion: reduce) { .dm-sticker { transform: none; } }
