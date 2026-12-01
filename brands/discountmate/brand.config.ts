@@ -38,5 +38,6 @@ export default defineBrand({
 
   data: { source: 'snapshot' },
   forms: [],
+  analytics: { ga4Id: 'G-ZV7EP77DRH' }, // GA4 property "DiscountMate" 566468474 (1 Dec 2026)
   payments: { enabled: false },
 });

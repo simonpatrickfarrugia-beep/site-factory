@@ -9,7 +9,7 @@ Simon's ONLY daily ping from Claude, so it replaces separate notifications. One 
 Follow `CLAUDE.md`. The only repo changes allowed here: recording a milestone (step 0), refreshing `hq/outreach.json` (below) and logging the run (last step).
 
 ## Data
-- Stats per site: `data/{trailers,vic,community-help-co,trade-admin,paycalc}/stats.json`
+- Stats per site: `data/{trailers,vic,community-help-co,trade-admin,paycalc,discountmate}/stats.json`
   (generatedAt; totals {views, prevViews, users, cta, gscClicks, gscImpressions}; daily [{date, views, cta}]; pages). Skip a missing file.
 - Money clicks: the CTA keys listed in `CLAUDE.md`.
 - `hq/portfolio.json` (nodes[] with launched + target90 {views, moneyClicks}; todo[]), `hq/finance.json`, `hq/milestones.json`.
