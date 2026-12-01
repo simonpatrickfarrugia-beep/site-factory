@@ -5,7 +5,7 @@ export default defineBrand({
   // AU discount codes site, promoted 1 Dec 2026 (project doc DISCOUNT-CODES.md). Domain not bought yet.
   name: 'DiscountMate',
   domain: 'discountmate.com.au',
-  launched: false, // preview on discountmate.simonpatrickfarrugia.workers.dev until the domain is bought
+  launched: true, // live on discountmate.com.au from 1 Dec 2026 (store pages stay noindex until they have 3+ offers)
 
   theme: 'receipt',
   // Eucalypt green (trust, "checked") on a cool leaf-white; wattle yellow only on the code itself, like a price sticker.
