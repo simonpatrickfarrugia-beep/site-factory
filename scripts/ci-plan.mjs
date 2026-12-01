@@ -4,9 +4,9 @@
 // Test: printf 'data/vic/towns.json\n' | node scripts/ci-plan.mjs
 import { readFileSync } from 'node:fs';
 
-const ALL = ['trailers', 'vic', 'community-help-co', 'shortlisted', 'trade-admin', 'paycalc', 'simon-says-travel', 'backyard-wild', 'imn'];
+const ALL = ['trailers', 'vic', 'community-help-co', 'shortlisted', 'trade-admin', 'paycalc', 'simon-says-travel', 'backyard-wild', 'imn', 'discountmate'];
 const HQ = ['trailers', 'vic'];
-const TEMPLATE = { bw: 'backyard-wild', imn: 'imn', chc: 'community-help-co', pc: 'paycalc', sl: 'shortlisted', sst: 'simon-says-travel', ta: 'trade-admin', vic: 'vic' };
+const TEMPLATE = { bw: 'backyard-wild', imn: 'imn', chc: 'community-help-co', pc: 'paycalc', sl: 'shortlisted', sst: 'simon-says-travel', ta: 'trade-admin', vic: 'vic', dm: 'discountmate' };
 // Files that never change a site build.
 const NONE = [
   /^docs\//, /^reports\//, /^leads\//, /^backups\//, /^\.claude\//, /^workers\//,
