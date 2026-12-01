@@ -1029,6 +1029,33 @@
     "what": "Recommendation: yes, extend to 11 Jan 2027 and keep the same 3 sprint steps (Amazon AU, Trade Admin mail hub, Search Console). Reason: the level isn't reached, and the summer travel and Christmas film peak gives the best traffic of the year to convert.",
     "at": "2026-11-30"
    }
+  },
+  {
+   "id": "discountmate-domain",
+   "kind": "do",
+   "mins": 10,
+   "brand": "imn",
+   "done": false,
+   "addedAt": "2026-12-01",
+   "what": "DiscountMate: trademark search, then buy discountmate.com.au + discountmate.au on Cloudflare Registrar (IMN ABN for .com.au).",
+   "why": "New AU discount codes site promoted 1 Dec (plan: project doc DISCOUNT-CODES.md). Both domains had no DNS on 1 Dec, so almost certainly free. ~A$25–40 a year each.",
+   "link": "https://search.ipaustralia.gov.au/trademarks/search/quick",
+   "linkLabel": "IP Australia search",
+   "ready": {
+    "what": "1) Search \"DiscountMate\" at https://search.ipaustralia.gov.au/trademarks/search/quick and check nothing live in class 35. 2) Buy discountmate.com.au and discountmate.au at https://dash.cloudflare.com/bd71912d12f39531b15f3686dfc10512/domains/register. 3) Tell Claude \"domain done\".",
+    "link": "https://dash.cloudflare.com/bd71912d12f39531b15f3686dfc10512/domains/register",
+    "at": "2026-12-01"
+   }
+  },
+  {
+   "id": "discountmate-email-send",
+   "kind": "decide",
+   "mins": 1,
+   "brand": "imn",
+   "done": false,
+   "addedAt": "2026-12-01",
+   "what": "DiscountMate weekly \"Sunday code list\" email: Claude drafts it and you press send, or allow an automated send to opted-in subscribers?",
+   "why": "House rule: Claude never emails anyone but Simon unless you approve. Either way: opt-in only, unsubscribe in every email (Spam Act 2003)."
   }
  ],
  "notes": [
