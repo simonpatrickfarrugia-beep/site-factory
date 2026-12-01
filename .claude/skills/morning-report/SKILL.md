@@ -59,7 +59,7 @@ Commit with the milestone/log commit (`[skip ci]` is NOT used for this file: HQ 
 4b. **🩺 Site check** (only if a card's `scannedAt` is in the last 24 h): ONE line, e.g.
    "victours.com.au B 82 (+4) · top fix: 3 broken internal links · 2 broken". Several new cards: same line, separated by " · ".
    Link straight to that site's app: https://imn-hq.simonpatrickfarrugia.workers.dev/#app=<site id> (e.g. #app=vic): it opens with the fixes and a "Fix with Claude" button on each. Broken things already have a `sitecheck` GitHub issue; don't repeat them under Needs you.
-4c. **🏷️ DiscountMate** (only if `hq/runs.json` has a `discountmate-worker` run in the last 30 h): its `note` as one line, e.g.
+4c. **🏷️ DiscountMate** (only if `hq/runs.json` has a `discountmate-worker` run in the last 30 h (it runs Mon/Wed/Fri)): its `note` as one line, e.g.
    "DiscountMate: +3 stores (Domino's, Pizza Hut, KFC) · 2 new offers · 1 ended". If `ok` is false: "DiscountMate worker failed: <note>".
 5. **🔎 Google**: total clicks and impressions (28 days, all sites); the best-placed page in the top 20 if any (path, position, query).
 6. **📞 Day job**: top 3 from `leads/latest.md` (company (city) — why — opener in quotes), then

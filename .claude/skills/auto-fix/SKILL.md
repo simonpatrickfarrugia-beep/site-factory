@@ -1,6 +1,6 @@
 ---
 name: auto-fix
-description: Daily auto-fixer — clear the top 1–2 safe, mechanical site check fixes on every IMN site (titles, descriptions, schema, broken links, image weight, internal links) without waiting for Simon, and log each one in IMN HQ. Run by the daily 10:47 Melbourne scheduled task, or when Simon says "run the auto-fixer".
+description: Daily auto-fixer — clear the top 1–2 safe, mechanical site check fixes on every IMN site (titles, descriptions, schema, broken links, image weight, internal links) without waiting for Simon, and log each one in IMN HQ. Run by the Mon + Thu 10:47 Melbourne scheduled task, or when Simon says "run the auto-fixer".
 ---
 
 # Auto-fix

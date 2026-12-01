@@ -1,6 +1,6 @@
 ---
 name: discountmate-worker
-description: DiscountMate daily store worker — re-check every store's own offer pages (new offers in, ended ones to history) and add the next 3 stores from data/discountmate/queue.json (food first). Run by the daily 05:37 Melbourne scheduled task, or when Simon says "run the DiscountMate worker".
+description: DiscountMate daily store worker — re-check every store's own offer pages (new offers in, ended ones to history) and add the next 3 stores from data/discountmate/queue.json (food first). Run by the Mon/Wed/Fri 05:37 Melbourne scheduled task, or when Simon says "run the DiscountMate worker".
 ---
 
 # DiscountMate worker

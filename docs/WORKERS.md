@@ -22,9 +22,9 @@ To change what a worker does, edit its SKILL.md and push. The scheduled task pic
 | Weekly autopilot | `weekly-autopilot` | Mon 07:59 | Opus | Gmail (read), Claude Code Remote | repo data, todo, reports, `hq/runs.json` |
 | RBA rate day | `rba-rate-day` | each RBA decision day 15:15 | Opus | Claude Code Remote | `data/paycalc/rates.json` |
 | Opportunity engine | `opportunity-engine` | Tue 07:47 | Opus | Claude Code Remote | titles in code/data, `hq/opportunities.json`, `hq/ready/opportunities/`, todo, `hq/reports/opportunity-log.md`, `hq/runs.json` |
-| Claude queue | `claude-queue` | hourly 07:03–23:03 | Opus | Cloudflare, Claude Code Remote | whatever the queued job needs (under CLAUDE.md), D1 `claude_jobs` status |
-| Auto-fix | `auto-fix` | daily 10:47 | Opus | Cloudflare, Claude Code Remote | safe site check fixes in code/data, D1 `claude_jobs` log, `hq/runs.json` |
-| DiscountMate worker | `discountmate-worker` | daily 05:37 | Opus | Claude Code Remote | `data/discountmate/stores.json`, `data/discountmate/queue.json`, `hq/runs.json` |
+| Claude queue | `claude-queue` | 09:03, 13:03, 19:03 daily | Opus | Cloudflare, Claude Code Remote | whatever the queued job needs (under CLAUDE.md), D1 `claude_jobs` status |
+| Auto-fix | `auto-fix` | Mon + Thu 10:47 | Opus | Cloudflare, Claude Code Remote | safe site check fixes in code/data, D1 `claude_jobs` log, `hq/runs.json` |
+| DiscountMate worker | `discountmate-worker` | Mon/Wed/Fri 05:37 | Opus | Claude Code Remote | `data/discountmate/stores.json`, `data/discountmate/queue.json`, `hq/runs.json` |
 | IMN preview | `imn-preview` | on demand ("preview for <business>" or queued from HQ) | Opus | Cloudflare, Claude Code Remote | D1 `previews` only |
 
 Claude Code Remote is what lets a scheduled run attach and push to this repo; web search is built in.
@@ -56,3 +56,5 @@ Read CLAUDE.md, then read and follow .claude/skills/<name>/SKILL.md exactly.
 GitHub Actions uses ~8,000 minutes a month here (measured 11 Nov 2026; the 8-brand "Check build" on every push is ~6,400).
 Private repos get 2,000 free minutes, so going private would stop the builds and daily jobs mid-month or cost ~US$50/month.
 Private material (Project docs, finances, day-job lists) goes in a separate private repo instead.
+
+Schedules trimmed 1 Dec 2026 to save Claude usage (Simon): queue hourly → 3x daily, auto-fix daily → Mon + Thu, DiscountMate daily → Mon/Wed/Fri.

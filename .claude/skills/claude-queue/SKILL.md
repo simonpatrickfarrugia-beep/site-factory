@@ -1,6 +1,6 @@
 ---
 name: claude-queue
-description: Work through the jobs Simon queued from IMN HQ ("Queue for Claude"): do each one under the house rules, push, and write back status and a one-line summary. Run by the hourly 07:00–23:00 Melbourne scheduled task, or when Simon says "run the Claude queue".
+description: Work through the jobs Simon queued from IMN HQ ("Queue for Claude"): do each one under the house rules, push, and write back status and a one-line summary. Run by the 9:03 / 13:03 / 19:03 Melbourne scheduled task, or when Simon says "run the Claude queue".
 ---
 
 # Claude queue
