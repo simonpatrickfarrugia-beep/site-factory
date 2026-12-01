@@ -1037,13 +1037,13 @@
    "brand": "imn",
    "done": false,
    "addedAt": "2026-12-01",
-   "what": "DiscountMate: trademark search, then buy discountmate.com.au + discountmate.au on Cloudflare Registrar (IMN ABN for .com.au).",
-   "why": "New AU discount codes site promoted 1 Dec (plan: project doc DISCOUNT-CODES.md). Both domains had no DNS on 1 Dec, so almost certainly free. ~A$25–40 a year each.",
-   "link": "https://search.ipaustralia.gov.au/trademarks/search/quick",
-   "linkLabel": "IP Australia search",
+   "what": "DiscountMate: buy discountmate.com.au + discountmate.au at an Australian registrar (Cloudflare can't register .au), then point the nameservers to Cloudflare.",
+   "why": "Trademark search done 1 Dec: only MATES DISCOUNT PHARMACY (classes 35, 44) came up, no DiscountMate mark. Cloudflare Registrar doesn't sell .au domains, so buy at Panthur, VentraIP or Quantum Core (about A$10–25 a year each), then Claude moves DNS to Cloudflare.",
+   "link": "https://ventraip.com.au/domain-names/extensions/com-au/",
+   "linkLabel": "VentraIP .com.au",
    "ready": {
-    "what": "1) Search \"DiscountMate\" at https://search.ipaustralia.gov.au/trademarks/search/quick and check nothing live in class 35. 2) Buy discountmate.com.au and discountmate.au at https://dash.cloudflare.com/bd71912d12f39531b15f3686dfc10512/domains/register. 3) Tell Claude \"domain done\".",
-    "link": "https://dash.cloudflare.com/bd71912d12f39531b15f3686dfc10512/domains/register",
+    "what": "1) Buy discountmate.com.au and discountmate.au (IMN ABN for .com.au). 2) Tell Claude \"domain done\": Claude adds the zone in Cloudflare and gives you the 2 nameservers to paste at the registrar.",
+    "link": "https://ventraip.com.au/domain-names/extensions/com-au/",
     "at": "2026-12-01"
    }
   },
