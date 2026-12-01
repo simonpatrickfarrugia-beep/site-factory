@@ -137,6 +137,7 @@ const TRAFFIC_SITES: { id: string; name: string; url: string; stats: string; mon
   { id: 'vic', name: 'Vic Tours', url: 'https://victours.com.au', stats: 'data/vic/stats.json', money: ['book_stay', 'book_tour', 'book_car'] },
   { id: 'trade-admin', name: 'Trade Admin', url: 'https://tradeadmin.com.au', stats: 'data/trade-admin/stats.json', money: ['quiz_trial_servicem8', 'quiz_trial_tradify', 'quiz_trial_fergus', 'partner_fergus', 'app_site'] },
   { id: 'chc', name: 'Community Help Co', url: 'https://communityhelp.com.au', stats: 'data/community-help-co/stats.json', money: [] as string[], moneyNote: 'enquiries by email' },
+  { id: 'imn', name: 'Independent Media Network', url: 'https://imnetwork.com.au', stats: 'data/imn/stats.json', money: [] as string[], moneyNote: 'website clients (enquiries)' },
   { id: 'trailers', name: 'Movie Trailer Channel', url: 'https://www.movietrailer.channel', stats: 'data/trailers/stats.json', money: ['prime', 'disc'] },
 ];
 
@@ -366,7 +367,7 @@ export function funnelProps() {
   const now = Date.now();
   const daysSince = (iso: string | null) => (iso ? Math.floor((now - Date.parse(iso)) / 86400000) : null);
 
-  const ORDER = ['trade-admin', 'community-help-co', 'vic', 'trailers', 'paycalc', 'simon-says-travel', 'discountmate'];
+  const ORDER = ['trade-admin', 'community-help-co', 'vic', 'trailers', 'paycalc', 'simon-says-travel', 'discountmate', 'imn'];
   const brands = [...TRAFFIC_SITES].sort((a, b) => ORDER.indexOf(a.id === 'chc' ? 'community-help-co' : a.id) - ORDER.indexOf(b.id === 'chc' ? 'community-help-co' : b.id)).map((cfg) => {
     const slug = cfg.id === 'chc' ? 'community-help-co' : cfg.id;
     const s = read<any>(cfg.stats, null);
