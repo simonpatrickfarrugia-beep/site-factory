@@ -19,7 +19,7 @@ const month = (iso: string) => new Date(`${iso}T00:00:00Z`).toLocaleDateString('
 export function headline(s: Store): string {
   const live = s.offers.filter((o) => o.status === 'live');
   const best = live.find((o) => o.kind === 'code') ?? live.find((o) => o.kind === 'signup') ?? live[0];
-  return best ? best.title : s.facts[0] ? `${s.facts[0].k}: ${s.facts[0].v}` : 'No live offers right now';
+  return best ? best.title : s.facts[0] ? `${s.facts[0].k}: ${s.facts[0].v.charAt(0).toLowerCase()}${s.facts[0].v.slice(1)}` : 'No live offers right now';
 }
 
 export function routes(): Route[] {
