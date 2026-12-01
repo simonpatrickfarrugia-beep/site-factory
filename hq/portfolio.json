@@ -1035,7 +1035,7 @@
    "kind": "do",
    "mins": 10,
    "brand": "imn",
-   "done": false,
+   "done": true,
    "addedAt": "2026-12-01",
    "what": "DiscountMate: buy discountmate.com.au + discountmate.au at an Australian registrar (Cloudflare can't register .au), then point the nameservers to Cloudflare.",
    "why": "Trademark search done 1 Dec: only MATES DISCOUNT PHARMACY (classes 35, 44) came up, no DiscountMate mark. Cloudflare Registrar doesn't sell .au domains, so buy at Panthur, VentraIP or Quantum Core (about A$10–25 a year each), then Claude moves DNS to Cloudflare.",
@@ -1045,7 +1045,9 @@
     "what": "1) Buy discountmate.com.au and discountmate.au (IMN ABN for .com.au). 2) Tell Claude \"domain done\": Claude adds the zone in Cloudflare and gives you the 2 nameservers to paste at the registrar.",
     "link": "https://ventraip.com.au/domain-names/extensions/com-au/",
     "at": "2026-12-01"
-   }
+   },
+   "doneAt": "2026-12-01",
+   "answer": "discountmate.com.au bought by Simon 1 Dec 2026 (discountmate.au not bought for now)."
   },
   {
    "id": "discountmate-email-send",
@@ -1058,6 +1060,23 @@
    "why": "House rule: Claude never emails anyone but Simon unless you approve. Either way: opt-in only, unsubscribe in every email (Spam Act 2003).",
    "doneAt": "2026-12-01",
    "answer": "Automated weekly send to opted-in subscribers approved by Simon (1 Dec 2026). Opt-in only, unsubscribe in every email (Spam Act 2003)."
+  },
+  {
+   "id": "discountmate-cloudflare-zone",
+   "kind": "do",
+   "mins": 5,
+   "brand": "imn",
+   "done": false,
+   "addedAt": "2026-12-01",
+   "what": "DiscountMate: add discountmate.com.au to Cloudflare (Free plan) and paste Cloudflare's 2 nameservers at the registrar.",
+   "why": "Domain bought 1 Dec. Once the zone is active in Cloudflare, Claude attaches it to the site, switches it on for Google and sets up the email.",
+   "link": "https://dash.cloudflare.com/bd71912d12f39531b15f3686dfc10512/add-site",
+   "linkLabel": "Cloudflare: add a domain",
+   "ready": {
+    "what": "1) https://dash.cloudflare.com/bd71912d12f39531b15f3686dfc10512/add-site → enter discountmate.com.au → Free plan → continue (skip DNS import). 2) Copy the 2 nameservers Cloudflare shows. 3) At the registrar where you bought it: DNS/nameservers → custom → paste both, save (turn DNSSEC off there if it's on). 4) Tell Claude \"nameservers done\".",
+    "link": "https://dash.cloudflare.com/bd71912d12f39531b15f3686dfc10512/add-site",
+    "at": "2026-12-01"
+   }
   }
  ],
  "notes": [
