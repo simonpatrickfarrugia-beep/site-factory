@@ -1066,15 +1066,28 @@
    "kind": "do",
    "mins": 5,
    "brand": "imn",
-   "done": false,
+   "done": true,
    "addedAt": "2026-12-01",
    "what": "DiscountMate: add discountmate.com.au to Cloudflare (Free plan) and paste Cloudflare's 2 nameservers at the registrar.",
    "why": "Domain bought 1 Dec. Once the zone is active in Cloudflare, Claude attaches it to the site, switches it on for Google and sets up the email.",
    "link": "https://dash.cloudflare.com/bd71912d12f39531b15f3686dfc10512/add-site",
    "linkLabel": "Cloudflare: add a domain",
+   "doneAt": "2026-12-01"
+  },
+  {
+   "id": "discountmate-launch-finish",
+   "kind": "do",
+   "mins": 10,
+   "brand": "imn",
+   "done": false,
+   "addedAt": "2026-12-01",
+   "what": "DiscountMate live: www redirect rule, hello@ email, Search Console sitemap.",
+   "why": "discountmate.com.au went live 1 Dec 2026. These three need the Cloudflare/Google dashboards.",
+   "link": "https://dash.cloudflare.com/bd71912d12f39531b15f3686dfc10512",
+   "linkLabel": "Cloudflare",
    "ready": {
-    "what": "1) https://dash.cloudflare.com/bd71912d12f39531b15f3686dfc10512/add-site → enter discountmate.com.au → Free plan → continue (skip DNS import). 2) Copy the 2 nameservers Cloudflare shows. 3) At the registrar where you bought it: DNS/nameservers → custom → paste both, save (turn DNSSEC off there if it's on). 4) Tell Claude \"nameservers done\".",
-    "link": "https://dash.cloudflare.com/bd71912d12f39531b15f3686dfc10512/add-site",
+    "what": "1) Cloudflare → discountmate.com.au → Rules → Redirect Rules → Create from template \"Redirect from WWW to root\" → Deploy. 2) Cloudflare → discountmate.com.au → Email → Email Routing → Enable → custom address hello → forward to your inbox → verify. 3) https://search.google.com/search-console → Add property → Domain → discountmate.com.au (verify through Cloudflare) → Sitemaps → https://discountmate.com.au/sitemap.xml → Submit.",
+    "link": "https://search.google.com/search-console",
     "at": "2026-12-01"
    }
   }
