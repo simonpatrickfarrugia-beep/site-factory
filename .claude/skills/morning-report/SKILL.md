@@ -6,7 +6,7 @@ description: Simon's one daily morning report (sites, Radar queue, day-job call 
 # Morning report
 
 Simon's ONLY daily ping from Claude, so it replaces separate notifications. One phone screen.
-Follow `CLAUDE.md`. The only repo changes allowed here: recording a milestone (step 0), refreshing `hq/outreach.json` (below) and logging the run (last step).
+Follow `CLAUDE.md`. The only repo changes allowed here: recording a milestone (step 0), refreshing `hq/outreach.json` (below), the Backyard Wild daily snapshot (step 4d) and logging the run (last step).
 
 ## Data
 - Stats per site: `data/{trailers,vic,community-help-co,trade-admin,paycalc,discountmate}/stats.json`
@@ -61,6 +61,11 @@ Commit with the milestone/log commit (`[skip ci]` is NOT used for this file: HQ 
    Link straight to that site's app: https://imn-hq.simonpatrickfarrugia.workers.dev/#app=<site id> (e.g. #app=vic): it opens with the fixes and a "Fix with Claude" button on each. Broken things already have a `sitecheck` GitHub issue; don't repeat them under Needs you.
 4c. **🏷️ DiscountMate** (only if `hq/runs.json` has a `discountmate-worker` run in the last 30 h (it runs Mon/Wed/Fri)): its `note` as one line, e.g.
    "DiscountMate: +3 stores (Domino's, Pizza Hut, KFC) · 2 new offers · 1 ended". If `ok` is false: "DiscountMate worker failed: <note>".
+4d. **🐦 Backyard Wild** (always): run `python3 scripts/backyard-wild/snapshot.py`. Line 1 is the report line (YouTube numbers from
+   the ThinkStation, change since yesterday, day X of 90 vs `youtube90` on its portfolio node); paste it as is. Line 2, if not empty,
+   is an alert (live cam off, PC not reporting, no Shorts queued): put it under **🔔 Needs you** instead. The script writes
+   `hq/backyard-wild-history.json`; commit it with the run log. Backyard Wild has no GA4 stats file: never list it under Sites.
+   Milestones for it: first 10/50/100/500/1,000 subscribers, channel views crossing 5,000/10,000/50,000.
 5. **🔎 Google**: total clicks and impressions (28 days, all sites); the best-placed page in the top 20 if any (path, position, query).
 6. **📞 Day job**: top 3 from `leads/latest.md` (company (city) — why — opener in quotes), then
    https://github.com/simonpatrickfarrugia-beep/site-factory/blob/main/leads/latest.md . If the file isn't dated today (Melbourne) or has
@@ -73,6 +78,6 @@ Commit with the milestone/log commit (`[skip ci]` is NOT used for this file: HQ 
 
 ## Log the run (always, even if something failed)
 `python3 scripts/hq/log_run.py morning-report ok "<one-line summary>"` (use `fail` and say why if a step failed), commit
-`HQ: morning-report run [skip ci]`, push. The daily health check flags this worker if the log goes stale.
+`HQ: morning-report run [skip ci]` (include `hq/backyard-wild-history.json`), push. The daily health check flags this worker if the log goes stale.
 
 Then send the report as your final message.

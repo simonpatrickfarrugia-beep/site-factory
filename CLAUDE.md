@@ -44,7 +44,7 @@ Give full, exact values to type or paste (complete URLs and emails), never place
 | paycalc | mypaycalc.com.au | live, autopilot |
 | simon-says-travel | simonsaystravel.com.au | built |
 | discountmate | discountmate.com.au | live, autopilot (worker Mon/Wed/Fri) |
-| backyard-wild | — | building |
+| backyard-wild | youtube.com/@BackyardWildAU (site: preview) | live on YouTube, autopilot from the ThinkStation; in the morning report |
 | shortlisted | — | parked |
 
 **Money clicks** (CTA keys in `data/<brand>/stats.json`): trailers `prime` + `disc`; vic `book_stay` + `book_tour` + `book_car`;
