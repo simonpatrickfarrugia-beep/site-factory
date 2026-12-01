@@ -69,7 +69,7 @@ export function routes(): Route[] {
       path,
       template: 'dmStore',
       seo: {
-        title: `${s.name} Discount Codes (${when}): Checked Offers${SUFFIX}`,
+        title: `${s.name} Discount Codes: Checked ${when}${SUFFIX}`,
         rawTitle: true,
         description: live.length
           ? `${s.name}: ${live.length} offer${live.length === 1 ? '' : 's'} seen on the store's own site, including ${live[0].title.toLowerCase()}. See when each code last worked.`
