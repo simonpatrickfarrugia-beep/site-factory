@@ -1079,17 +1079,13 @@
    "kind": "do",
    "mins": 10,
    "brand": "imn",
-   "done": false,
+   "done": true,
    "addedAt": "2026-12-01",
    "what": "DiscountMate live: www redirect rule, hello@ email, Search Console sitemap.",
    "why": "discountmate.com.au went live 1 Dec 2026. These three need the Cloudflare/Google dashboards.",
    "link": "https://dash.cloudflare.com/bd71912d12f39531b15f3686dfc10512",
    "linkLabel": "Cloudflare",
-   "ready": {
-    "what": "1) Cloudflare → discountmate.com.au → Rules → Redirect Rules → Create from template \"Redirect from WWW to root\" → Deploy. 2) Cloudflare → discountmate.com.au → Email → Email Routing → Enable → custom address hello → forward to your inbox → verify. 3) https://search.google.com/search-console → Add property → Domain → discountmate.com.au (verify through Cloudflare) → Sitemaps → https://discountmate.com.au/sitemap.xml → Submit.",
-    "link": "https://search.google.com/search-console",
-    "at": "2026-12-01"
-   }
+   "doneAt": "2026-12-01"
   }
  ],
  "notes": [
