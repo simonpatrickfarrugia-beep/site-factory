@@ -95,7 +95,7 @@ export function routes(): Route[] {
     props: { stores: stores.map((s) => ({ slug: s.slug, name: s.name, href: `/${s.path ?? `${s.slug}-discount-code`}`, offers: s.offers.filter((o) => o.kind === 'code').map((o) => ({ id: o.id, code: o.code, title: o.title, ends: o.ends })) })) },
   });
 
-  for (const slug of ['about', 'how-we-check-codes', 'how-we-make-money', 'privacy-policy'] as const) {
+  for (const slug of ['about', 'contact', 'how-we-check-codes', 'how-we-make-money', 'privacy-policy'] as const) {
     const p = pages[slug];
     out.push({
       path: slug,

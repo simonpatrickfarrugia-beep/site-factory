@@ -27,4 +27,4 @@ export interface Store {
 }
 export interface Stores { checked: string; note: string; stores: Store[] }
 export interface TextPage { title: string; seoTitle?: string; description: string; paragraphs: string[] }
-export type Pages = Record<'about' | 'how-we-check-codes' | 'how-we-make-money' | 'privacy-policy', TextPage>;
+export type Pages = Record<'about' | 'contact' | 'how-we-check-codes' | 'how-we-make-money' | 'privacy-policy', TextPage>;

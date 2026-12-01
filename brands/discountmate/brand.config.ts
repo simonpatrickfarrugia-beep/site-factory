@@ -26,6 +26,7 @@ export default defineBrand({
     { label: 'How we check codes', href: '/how-we-check-codes' },
     { label: 'How we make money', href: '/how-we-make-money' },
     { label: 'About', href: '/about' },
+    { label: 'Contact', href: '/contact' },
     { label: 'Privacy', href: '/privacy-policy' },
   ],
   footerNote: 'DiscountMate is run by Independent Media Network Pty Ltd, Melbourne. Some store links may earn us a commission; it never changes which codes we show or the order they appear in.',
