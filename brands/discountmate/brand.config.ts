@@ -16,6 +16,7 @@ export default defineBrand({
   logo: { src: '/logo-mark.svg', alt: '', width: 30, height: 30 },
   wordmark: 'DiscountMate',
   favicon: '/favicon.svg',
+  shareImage: '/share.png', // default og:image: logo + tagline, no dated figures so it never goes stale (auto-fix, 3 Dec 2026)
 
   nav: [
     { label: 'Stores', href: '/stores' },
