@@ -84,41 +84,79 @@
    "name": "movietrailer.channel",
    "url": "https://www.movietrailer.channel",
    "owner": "imn",
-   "scannedAt": "2026-11-25T23:54:45Z",
-   "score": 99,
+   "scannedAt": "2026-12-02T15:44:35Z",
+   "score": 92,
    "grade": "A",
-   "change": 7,
+   "change": -7,
    "first": false,
    "stage": "building",
    "cadenceDays": 7,
-   "nextDue": "2026-12-02",
-   "topFix": "Google shows only 19 of 521 pages (site is 40 days old)",
+   "nextDue": "2026-12-10",
+   "topFix": "4 of your top 8 pages aren't in Google's index",
    "broken": 0,
-   "newIssues": 0,
-   "fixed": 6,
-   "costUsd": 0,
+   "newIssues": 6,
+   "fixed": 0,
+   "costUsd": 0.01,
    "top": [
     {
+     "id": "not-indexed",
+     "title": "4 of your top 8 pages aren't in Google's index",
+     "severity": "high",
+     "area": "indexing",
+     "fix": "Make the page more useful than what ranks, link to it from the home page, then request indexing in Search Console.",
+     "pages": [
+      "/original-films",
+      "/movies/the-imitation-game-2014",
+      "/movies/weird-science-1985",
+      "/movies/the-rocky-horror-picture-show-1975"
+     ],
+     "detail": "/original-films: Crawled - currently not indexed; /movies/the-imitation-game-2014: Crawled - currently not indexed; /movies/weird-science-1985: Discovered – currently not indexed; /movies/the-rocky-ho",
+     "broken": false
+    },
+    {
      "id": "few-pages-in-google",
-     "title": "Google shows only 19 of 521 pages (site is 40 days old)",
+     "title": "Google shows only 12 of 557 pages (site is 47 days old)",
      "severity": "low",
      "area": "indexing",
-     "fix": "Nothing to do yet: new sites take about 2 months to show in Google. If it is still under 78 pages on 16 Dec 2026, cut or merge weak pages and earn a few links.",
+     "fix": "Nothing to do yet: new sites take about 2 months to show in Google. If it is still under 83 pages on 16 Dec 2026, cut or merge weak pages and earn a few links.",
      "pages": [],
      "detail": "",
      "broken": false
     },
     {
-     "id": "seo-words",
-     "title": "2 page(s) under 250 words",
+     "id": "rival-free-trailer",
+     "title": "\"free trailer\": we're not in the top 10 (Search Console avg 72); unknown site leads",
      "severity": "low",
-     "area": "seo",
-     "fix": "Fine for tools; for guides add the answer people search for.",
+     "area": "rivals",
+     "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
-      "/movies/mr-irrelevant",
-      "/movies/whalefall-2026"
+      "/browse"
      ],
-     "detail": "",
+     "detail": "Top 5: 1. unknown site, 2. play.google.com, 3. unknown site, 4. facebook.com, 5. unknown site",
+     "broken": false
+    },
+    {
+     "id": "rival-the-prestige-trailer",
+     "title": "\"the prestige trailer\": we're not in the top 10 (Search Console avg 63); ebay.co.uk leads",
+     "severity": "low",
+     "area": "rivals",
+     "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+     "pages": [
+      "/movies/the-prestige-2006"
+     ],
+     "detail": "Top 5: 1. ebay.co.uk, 2. imdb.com, 3. unknown site, 4. comingsoon.it, 5. unknown site",
+     "broken": false
+    },
+    {
+     "id": "rival-number-1-movie-in-1999",
+     "title": "\"number 1 movie in 1999\": we're not in the top 10 (Search Console avg 90); en.wikipedia.org leads",
+     "severity": "low",
+     "area": "rivals",
+     "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+     "pages": [
+      "/discover/1999-box-office-highlights"
+     ],
+     "detail": "Top 5: 1. en.wikipedia.org, 2. boxofficemojo.com, 3. imdb.com, 4. the-numbers.com, 5. en.wikipedia.org",
      "broken": false
     }
    ]
@@ -207,20 +245,81 @@
    "name": "tradeadmin.com.au",
    "url": "https://tradeadmin.com.au",
    "owner": "imn",
-   "scannedAt": "2026-11-25T00:01:26Z",
-   "score": 100,
+   "scannedAt": "2026-12-02T15:44:35Z",
+   "score": 93,
    "grade": "A",
-   "change": 7,
+   "change": -7,
    "first": false,
    "stage": "building",
    "cadenceDays": 7,
-   "nextDue": "2026-12-02",
-   "topFix": null,
+   "nextDue": "2026-12-10",
+   "topFix": "1 of your top 8 pages aren't in Google's index",
    "broken": 0,
-   "newIssues": 0,
-   "fixed": 6,
-   "costUsd": 0,
-   "top": []
+   "newIssues": 6,
+   "fixed": 0,
+   "costUsd": 0.01,
+   "top": [
+    {
+     "id": "not-indexed",
+     "title": "1 of your top 8 pages aren't in Google's index",
+     "severity": "high",
+     "area": "indexing",
+     "fix": "Make the page more useful than what ranks, link to it from the home page, then request indexing in Search Console.",
+     "pages": [
+      "/job-management-software"
+     ],
+     "detail": "/job-management-software: URL is unknown to Google",
+     "broken": false
+    },
+    {
+     "id": "rival-servicem8-vs",
+     "title": "\"servicem8 vs\": we're not in the top 10 (Search Console avg 77); itqlick.com leads",
+     "severity": "low",
+     "area": "rivals",
+     "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+     "pages": [
+      "/tradify-vs-servicem8"
+     ],
+     "detail": "Top 5: 1. itqlick.com, 2. tpstech.au, 3. softwareworld.co, 4. cleverops.com.au, 5. softwareworld.co",
+     "broken": false
+    },
+    {
+     "id": "rival-servicem8-tradify-comparison",
+     "title": "\"servicem8 tradify comparison\": we're not in the top 10 (Search Console avg 76); tradifyhq.com leads",
+     "severity": "low",
+     "area": "rivals",
+     "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+     "pages": [
+      "/tradify-vs-servicem8"
+     ],
+     "detail": "Top 5: 1. tradifyhq.com, 2. tradieautomate.com, 3. kindraai.dev, 4. profitgeeks.com.au, 5. gladstonedigital.com.au",
+     "broken": false
+    },
+    {
+     "id": "rival-servicem8-pricing",
+     "title": "\"servicem8 pricing\": we're not in the top 10 (Search Console avg 74); servicescale.com.au leads",
+     "severity": "low",
+     "area": "rivals",
+     "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+     "pages": [
+      "/tradify-vs-servicem8"
+     ],
+     "detail": "Top 5: 1. servicescale.com.au, 2. stack18.com, 3. sysbilt.com, 4. servly.au, 5. bizzieapp.com",
+     "broken": false
+    },
+    {
+     "id": "rival-job-management-app",
+     "title": "\"job management app\": we're not in the top 10 (Search Console avg 94); play.google.com leads",
+     "severity": "low",
+     "area": "rivals",
+     "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+     "pages": [
+      "/which-job-app"
+     ],
+     "detail": "Top 5: 1. play.google.com, 2. play.google.com, 3. capterra.com.au, 4. tradifyhq.com, 5. invoiceflexi.com",
+     "broken": false
+    }
+   ]
   },
   "paycalc": {
    "name": "mypaycalc.com.au",
@@ -437,14 +536,77 @@
      "broken": false
     }
    ]
+  },
+  "discountmate": {
+   "name": "discountmate.com.au",
+   "url": "https://discountmate.com.au",
+   "owner": "imn",
+   "scannedAt": "2026-12-02T15:44:35Z",
+   "score": 93,
+   "grade": "A",
+   "change": null,
+   "first": true,
+   "stage": "building",
+   "cadenceDays": 7,
+   "nextDue": "2026-12-10",
+   "topFix": "1 of your top 8 pages aren't in Google's index",
+   "broken": 0,
+   "newIssues": 0,
+   "fixed": 0,
+   "costUsd": 0,
+   "top": [
+    {
+     "id": "not-indexed",
+     "title": "1 of your top 8 pages aren't in Google's index",
+     "severity": "high",
+     "area": "indexing",
+     "fix": "Make the page more useful than what ranks, link to it from the home page, then request indexing in Search Console.",
+     "pages": [
+      "/contact"
+     ],
+     "detail": "/contact: URL is unknown to Google",
+     "broken": false
+    },
+    {
+     "id": "seo-og",
+     "title": "9 page(s) without a share image",
+     "severity": "low",
+     "area": "seo",
+     "fix": "Add an og:image so shared links show a picture.",
+     "pages": [
+      "/",
+      "/stores",
+      "/myer-discount-code",
+      "/still-working"
+     ],
+     "detail": "",
+     "broken": false
+    },
+    {
+     "id": "seo-words",
+     "title": "5 page(s) under 250 words",
+     "severity": "low",
+     "area": "seo",
+     "fix": "Fine for tools; for guides add the answer people search for.",
+     "pages": [
+      "/",
+      "/stores",
+      "/still-working",
+      "/about"
+     ],
+     "detail": "",
+     "broken": false
+    }
+   ]
   }
  },
- "updated": "2026-12-01T09:02:53Z",
+ "updated": "2026-12-02T15:44:35Z",
  "lastRun": {
-  "at": "2026-12-01T09:02:53Z",
+  "at": "2026-12-02T15:44:35Z",
   "scanned": [
-   "vic",
-   "community-help-co"
+   "discountmate",
+   "trailers",
+   "trade-admin"
   ]
  }
 }

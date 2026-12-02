@@ -1,0 +1,246 @@
+{
+ "id": "discountmate",
+ "name": "discountmate.com.au",
+ "url": "https://discountmate.com.au",
+ "owner": "imn",
+ "scannedAt": "2026-12-02T15:44:35Z",
+ "stage": "building",
+ "stageWhy": "no revenue in the last 60 days",
+ "cadenceDays": 7,
+ "nextDue": "2026-12-10",
+ "score": 93,
+ "grade": "A",
+ "areas": {
+  "health": {
+   "score": 100,
+   "grade": "A",
+   "label": "Broken pages & links"
+  },
+  "tracking": {
+   "score": 100,
+   "grade": "A",
+   "label": "Tracking & money links"
+  },
+  "indexing": {
+   "score": 84,
+   "grade": "B",
+   "label": "Sitemap & indexing"
+  },
+  "seo": {
+   "score": 90,
+   "grade": "A",
+   "label": "Titles, descriptions & schema"
+  },
+  "content": {
+   "score": 100,
+   "grade": "A",
+   "label": "Thin & duplicate pages"
+  },
+  "speed": {
+   "score": 100,
+   "grade": "A",
+   "label": "Speed"
+  },
+  "google": {
+   "score": 55,
+   "grade": "D",
+   "label": "Google trend"
+  },
+  "rivals": {
+   "score": null,
+   "grade": null,
+   "label": "Competitors"
+  }
+ },
+ "pages": 9,
+ "findings": [
+  {
+   "id": "not-indexed",
+   "area": "indexing",
+   "severity": "high",
+   "title": "1 of your top 8 pages aren't in Google's index",
+   "fix": "Make the page more useful than what ranks, link to it from the home page, then request indexing in Search Console.",
+   "pages": [
+    "/contact"
+   ],
+   "count": 1,
+   "detail": "/contact: URL is unknown to Google",
+   "impact": 5.0,
+   "broken": false
+  },
+  {
+   "id": "seo-og",
+   "area": "seo",
+   "severity": "low",
+   "title": "9 page(s) without a share image",
+   "fix": "Add an og:image so shared links show a picture.",
+   "pages": [
+    "/",
+    "/stores",
+    "/myer-discount-code",
+    "/still-working",
+    "/about",
+    "/contact",
+    "/how-we-check-codes",
+    "/how-we-make-money"
+   ],
+   "count": 9,
+   "detail": "",
+   "impact": 1.0,
+   "broken": false
+  },
+  {
+   "id": "seo-words",
+   "area": "seo",
+   "severity": "low",
+   "title": "5 page(s) under 250 words",
+   "fix": "Fine for tools; for guides add the answer people search for.",
+   "pages": [
+    "/",
+    "/stores",
+    "/still-working",
+    "/about",
+    "/how-we-make-money"
+   ],
+   "count": 5,
+   "detail": "",
+   "impact": 1.0,
+   "broken": false
+  }
+ ],
+ "google": {
+  "impr7": 0,
+  "imprPrev7": 0,
+  "clicks7": 0,
+  "clicksPrev7": 0,
+  "impr28": 0,
+  "clicks28": 0,
+  "views28": 0,
+  "viewsPrev28": 0,
+  "recentViews": 0,
+  "lastGa4Day": null,
+  "gscTo": "2026-11-28"
+ },
+ "queries": [],
+ "live": {
+  "serps": [],
+  "index": [
+   {
+    "url": "https://discountmate.com.au/",
+    "verdict": "PASS",
+    "coverage": "Submitted and indexed",
+    "lastCrawl": "2026-12-01T16:44:06Z",
+    "googleCanonical": "https://discountmate.com.au/",
+    "robots": "ALLOWED",
+    "fetch": "SUCCESSFUL"
+   },
+   {
+    "url": "https://discountmate.com.au/stores",
+    "verdict": "PASS",
+    "coverage": "Submitted and indexed",
+    "lastCrawl": "2026-12-01T17:14:41Z",
+    "googleCanonical": "https://discountmate.com.au/stores",
+    "robots": "ALLOWED",
+    "fetch": "SUCCESSFUL"
+   },
+   {
+    "url": "https://discountmate.com.au/myer-discount-code",
+    "verdict": "PASS",
+    "coverage": "Submitted and indexed",
+    "lastCrawl": "2026-12-01T17:21:22Z",
+    "googleCanonical": "https://discountmate.com.au/myer-discount-code",
+    "robots": "ALLOWED",
+    "fetch": "SUCCESSFUL"
+   },
+   {
+    "url": "https://discountmate.com.au/still-working",
+    "verdict": "PASS",
+    "coverage": "Submitted and indexed",
+    "lastCrawl": "2026-12-01T15:45:56Z",
+    "googleCanonical": "https://discountmate.com.au/still-working",
+    "robots": "ALLOWED",
+    "fetch": "SUCCESSFUL"
+   },
+   {
+    "url": "https://discountmate.com.au/about",
+    "verdict": "PASS",
+    "coverage": "Submitted and indexed",
+    "lastCrawl": "2026-12-01T14:56:39Z",
+    "googleCanonical": "https://discountmate.com.au/about",
+    "robots": "ALLOWED",
+    "fetch": "SUCCESSFUL"
+   },
+   {
+    "url": "https://discountmate.com.au/contact",
+    "verdict": "NEUTRAL",
+    "coverage": "URL is unknown to Google",
+    "lastCrawl": null,
+    "googleCanonical": null,
+    "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "fetch": "PAGE_FETCH_STATE_UNSPECIFIED"
+   },
+   {
+    "url": "https://discountmate.com.au/how-we-check-codes",
+    "verdict": "PASS",
+    "coverage": "Submitted and indexed",
+    "lastCrawl": "2026-12-01T16:54:57Z",
+    "googleCanonical": "https://discountmate.com.au/how-we-check-codes",
+    "robots": "ALLOWED",
+    "fetch": "SUCCESSFUL"
+   },
+   {
+    "url": "https://discountmate.com.au/how-we-make-money",
+    "verdict": "PASS",
+    "coverage": "Submitted and indexed",
+    "lastCrawl": "2026-12-01T13:13:42Z",
+    "googleCanonical": "https://discountmate.com.au/how-we-make-money",
+    "robots": "ALLOWED",
+    "fetch": "SUCCESSFUL"
+   }
+  ],
+  "error": null
+ },
+ "costUsd": 0,
+ "speed": [
+  {
+   "url": "https://discountmate.com.au/",
+   "lite": true,
+   "serverSecs": 0.18,
+   "htmlKb": 12,
+   "blocking": 1,
+   "images": 1,
+   "noDims": 0,
+   "imageKb": 0,
+   "psiError": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "url": "https://discountmate.com.au/stores",
+   "lite": true,
+   "serverSecs": 0.15,
+   "htmlKb": 9,
+   "blocking": 1,
+   "images": 1,
+   "noDims": 0,
+   "imageKb": 0,
+   "psiError": "HTTP Error 429: Too Many Requests"
+  }
+ ],
+ "quality": {
+  "summary": "9 indexable pages · average 169 words of their own per page · 0 thin · 0 near-duplicate pairs · 0 hard fails",
+  "thin": 0,
+  "near": 0
+ },
+ "links": {
+  "internal": 15,
+  "outside": 4,
+  "checkedOutside": 4,
+  "unsureOutside": 0
+ },
+ "affiliateOk": 0,
+ "secs": 138,
+ "change": {
+  "first": true
+ },
+ "history": [],
+ "issue": null
+}

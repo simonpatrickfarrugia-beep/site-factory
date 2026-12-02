@@ -3,12 +3,12 @@
  "name": "tradeadmin.com.au",
  "url": "https://tradeadmin.com.au",
  "owner": "imn",
- "scannedAt": "2026-11-25T00:01:26Z",
+ "scannedAt": "2026-12-02T15:44:35Z",
  "stage": "building",
  "stageWhy": "no revenue in the last 60 days",
  "cadenceDays": 7,
- "nextDue": "2026-12-02",
- "score": 100,
+ "nextDue": "2026-12-10",
+ "score": 93,
  "grade": "A",
  "areas": {
   "health": {
@@ -22,8 +22,8 @@
    "label": "Tracking & money links"
   },
   "indexing": {
-   "score": 100,
-   "grade": "A",
+   "score": 84,
+   "grade": "B",
    "label": "Sitemap & indexing"
   },
   "seo": {
@@ -47,101 +47,211 @@
    "label": "Google trend"
   },
   "rivals": {
-   "score": null,
-   "grade": null,
+   "score": 35,
+   "grade": "F",
    "label": "Competitors"
   }
  },
  "pages": 25,
- "findings": [],
+ "findings": [
+  {
+   "id": "not-indexed",
+   "area": "indexing",
+   "severity": "high",
+   "title": "1 of your top 8 pages aren't in Google's index",
+   "fix": "Make the page more useful than what ranks, link to it from the home page, then request indexing in Search Console.",
+   "pages": [
+    "/job-management-software"
+   ],
+   "count": 1,
+   "detail": "/job-management-software: URL is unknown to Google",
+   "impact": 6.9,
+   "broken": false
+  },
+  {
+   "id": "rival-servicem8-vs",
+   "area": "rivals",
+   "severity": "low",
+   "title": "\"servicem8 vs\": we're not in the top 10 (Search Console avg 77); itqlick.com leads",
+   "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+   "pages": [
+    "/tradify-vs-servicem8"
+   ],
+   "count": 1,
+   "detail": "Top 5: 1. itqlick.com, 2. tpstech.au, 3. softwareworld.co, 4. cleverops.com.au, 5. softwareworld.co",
+   "impact": 1.8,
+   "broken": false
+  },
+  {
+   "id": "rival-servicem8-tradify-comparison",
+   "area": "rivals",
+   "severity": "low",
+   "title": "\"servicem8 tradify comparison\": we're not in the top 10 (Search Console avg 76); tradifyhq.com leads",
+   "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+   "pages": [
+    "/tradify-vs-servicem8"
+   ],
+   "count": 1,
+   "detail": "Top 5: 1. tradifyhq.com, 2. tradieautomate.com, 3. kindraai.dev, 4. profitgeeks.com.au, 5. gladstonedigital.com.au",
+   "impact": 1.8,
+   "broken": false
+  },
+  {
+   "id": "rival-servicem8-pricing",
+   "area": "rivals",
+   "severity": "low",
+   "title": "\"servicem8 pricing\": we're not in the top 10 (Search Console avg 74); servicescale.com.au leads",
+   "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+   "pages": [
+    "/tradify-vs-servicem8"
+   ],
+   "count": 1,
+   "detail": "Top 5: 1. servicescale.com.au, 2. stack18.com, 3. sysbilt.com, 4. servly.au, 5. bizzieapp.com",
+   "impact": 1.8,
+   "broken": false
+  },
+  {
+   "id": "rival-job-management-app",
+   "area": "rivals",
+   "severity": "low",
+   "title": "\"job management app\": we're not in the top 10 (Search Console avg 94); play.google.com leads",
+   "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+   "pages": [
+    "/which-job-app"
+   ],
+   "count": 1,
+   "detail": "Top 5: 1. play.google.com, 2. play.google.com, 3. capterra.com.au, 4. tradifyhq.com, 5. invoiceflexi.com",
+   "impact": 1.4,
+   "broken": false
+  },
+  {
+   "id": "rival-tradesman-quote-template",
+   "area": "rivals",
+   "severity": "low",
+   "title": "\"tradesman quote template\": we're not in the top 10 (Search Console avg 73); kr.pinterest.com leads",
+   "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+   "pages": [
+    "/builder-quote-template"
+   ],
+   "count": 1,
+   "detail": "Top 5: 1. kr.pinterest.com, 2. templateroller.com, 3. pinterest.com, 4. utequote.com.au, 5. etsy.com",
+   "impact": 1.1,
+   "broken": false
+  }
+ ],
  "google": {
-  "impr7": 326,
-  "imprPrev7": 230,
-  "clicks7": 2,
-  "clicksPrev7": 0,
-  "impr28": 874,
-  "clicks28": 2,
-  "views28": 56,
-  "viewsPrev28": 0,
-  "recentViews": 15,
-  "lastGa4Day": "2026-11-23",
-  "gscTo": "2026-11-21"
+  "impr7": 442,
+  "imprPrev7": 316,
+  "clicks7": 1,
+  "clicksPrev7": 2,
+  "impr28": 1240,
+  "clicks28": 3,
+  "views28": 55,
+  "viewsPrev28": 11,
+  "recentViews": 9,
+  "lastGa4Day": "2026-11-29",
+  "gscTo": "2026-11-27"
  },
  "queries": [
   {
    "query": "servicem8 vs",
-   "position": 79.5,
-   "impressions": 76
-  },
-  {
-   "query": "servicem8 tradify comparison",
    "position": 77.3,
-   "impressions": 72
+   "impressions": 89
   },
   {
    "query": "servicem8 vs tradify",
-   "position": 64.4,
-   "impressions": 71
+   "position": 64.5,
+   "impressions": 80
+  },
+  {
+   "query": "servicem8 tradify comparison",
+   "position": 75.6,
+   "impressions": 79
   },
   {
    "query": "servicem8 pricing",
-   "position": 75.3,
-   "impressions": 64
-  },
-  {
-   "query": "service mate vs tradify",
-   "position": 76.9,
-   "impressions": 51
-  },
-  {
-   "query": "tradify vs servicem8",
-   "position": 65.2,
-   "impressions": 51
-  },
-  {
-   "query": "tradesman quote template",
-   "position": 75.4,
-   "impressions": 48
+   "position": 73.5,
+   "impressions": 76
   },
   {
    "query": "job management app",
-   "position": 94.2,
-   "impressions": 21
+   "position": 93.6,
+   "impressions": 64
   },
   {
-   "query": "fieldhive vs servicem8",
-   "position": 62.2,
-   "impressions": 20
+   "query": "tradesman quote template",
+   "position": 73.1,
+   "impressions": 58
   },
   {
-   "query": "cleaning invoice examples",
-   "position": 69.3,
-   "impressions": 19
+   "query": "service mate vs tradify",
+   "position": 76.1,
+   "impressions": 54
   },
   {
-   "query": "cleaning invoice template",
-   "position": 69.2,
-   "impressions": 17
+   "query": "tradify vs servicem8",
+   "position": 65,
+   "impressions": 52
   },
   {
    "query": "job management app australia",
-   "position": 70.2,
-   "impressions": 17
+   "position": 67.5,
+   "impressions": 46
   },
   {
-   "query": "fergus job management",
-   "position": 59.9,
-   "impressions": 15
+   "query": "cleaning invoice examples",
+   "position": 69.4,
+   "impressions": 27
   },
   {
-   "query": "electrical invoice template",
-   "position": 82.4,
-   "impressions": 14
+   "query": "cleaning invoice template",
+   "position": 66.4,
+   "impressions": 25
   },
   {
    "query": "cleaning invoice",
-   "position": 65.8,
-   "impressions": 13
+   "position": 67.5,
+   "impressions": 24
+  },
+  {
+   "query": "electrical invoice template",
+   "position": 80.3,
+   "impressions": 23
+  },
+  {
+   "query": "fieldhive vs servicem8",
+   "position": 65.9,
+   "impressions": 23
+  },
+  {
+   "query": "fergus job management",
+   "position": 53.5,
+   "impressions": 20
+  },
+  {
+   "query": "best job management app",
+   "position": 90.6,
+   "impressions": 17
+  },
+  {
+   "query": "best job management software australia",
+   "position": 88.6,
+   "impressions": 17
+  },
+  {
+   "query": "house cleaning invoice",
+   "position": 72.9,
+   "impressions": 16
+  },
+  {
+   "query": "tradify vs fergus",
+   "position": 56.4,
+   "impressions": 16
+  },
+  {
+   "query": "apps like servicem8",
+   "position": 64.4,
+   "impressions": 14
   },
   {
    "query": "painter invoice template",
@@ -149,43 +259,68 @@
    "impressions": 12
   },
   {
-   "query": "house cleaning invoice",
-   "position": 72.1,
+   "query": "best invoice app for tradesmen",
+   "position": 88.5,
+   "impressions": 11
+  },
+  {
+   "query": "fergus vs tradify",
+   "position": 58.5,
+   "impressions": 11
+  },
+  {
+   "query": "apps for tradesmen",
+   "position": 81.5,
+   "impressions": 11
+  },
+  {
+   "query": "builder quotes",
+   "position": 89.1,
+   "impressions": 10
+  },
+  {
+   "query": "tradify vs service m8",
+   "position": 62.5,
    "impressions": 10
   },
   {
    "query": "builder quote",
-   "position": 78.1,
+   "position": 79.3,
    "impressions": 9
   },
   {
+   "query": "best invoice app for tradesmen australia",
+   "position": 92.3,
+   "impressions": 8
+  },
+  {
+   "query": "dream admin services",
+   "position": 54.9,
+   "impressions": 8
+  },
+  {
    "query": "progress claim template",
-   "position": 78.1,
-   "impressions": 7
+   "position": 77.6,
+   "impressions": 8
+  },
+  {
+   "query": "trade quote",
+   "position": 87.8,
+   "impressions": 8
+  },
+  {
+   "query": "best apps for tradesmen",
+   "position": 83.6,
+   "impressions": 8
   },
   {
    "query": "electrician quotes",
-   "position": 94.3,
+   "position": 89.7,
    "impressions": 7
   },
   {
-   "query": "tradify vs fergus",
-   "position": 59.9,
-   "impressions": 7
-  },
-  {
-   "query": "apps like servicem8",
-   "position": 66.6,
-   "impressions": 7
-  },
-  {
-   "query": "best job management app",
-   "position": 91.9,
-   "impressions": 7
-  },
-  {
-   "query": "builder quotes",
-   "position": 88.7,
+   "query": "electrical invoice",
+   "position": 85.3,
    "impressions": 6
   },
   {
@@ -199,11 +334,6 @@
    "impressions": 6
   },
   {
-   "query": "best invoice app for tradesmen",
-   "position": 86,
-   "impressions": 6
-  },
-  {
    "query": "servicem8 setup and training adelaide",
    "position": 71.8,
    "impressions": 5
@@ -214,24 +344,34 @@
    "impressions": 5
   },
   {
-   "query": "trade quote",
-   "position": 90.5,
+   "query": "building quote template",
+   "position": 78.3,
    "impressions": 4
   },
   {
-   "query": "best apps for tradesmen",
+   "query": "electrician invoice sample",
    "position": 84,
    "impressions": 4
   },
   {
-   "query": "best job management software australia",
-   "position": 91.3,
+   "query": "free tax invoice template australia",
+   "position": 51.5,
    "impressions": 4
   },
   {
-   "query": "fergus vs tradify",
-   "position": 57.8,
+   "query": "plumbing invoice",
+   "position": 82,
    "impressions": 4
+  },
+  {
+   "query": "virtual admin for tradies",
+   "position": 82.3,
+   "impressions": 3
+  },
+  {
+   "query": "builder quote template",
+   "position": 72.3,
+   "impressions": 3
   },
   {
    "query": "builders quotes",
@@ -249,6 +389,11 @@
    "impressions": 3
   },
   {
+   "query": "tradesman invoice template",
+   "position": 69,
+   "impressions": 3
+  },
+  {
    "query": "electrician invoice template word",
    "position": 58,
    "impressions": 3
@@ -257,75 +402,402 @@
    "query": "free invoice template australia",
    "position": 72.7,
    "impressions": 3
-  },
-  {
-   "query": "sole trader invoice template free",
-   "position": 77.7,
-   "impressions": 3
-  },
-  {
-   "query": "tradify pricing",
-   "position": 73.7,
-   "impressions": 3
-  },
-  {
-   "query": "apps for tradesmen",
-   "position": 86.3,
-   "impressions": 3
-  },
-  {
-   "query": "electrical invoice",
-   "position": 85.7,
-   "impressions": 3
-  },
-  {
-   "query": "electrician invoice sample",
-   "position": 85.7,
-   "impressions": 3
-  },
-  {
-   "query": "fergus pricing",
-   "position": 7.3,
-   "impressions": 3
-  },
-  {
-   "query": "invoice for painting job",
-   "position": 88.7,
-   "impressions": 3
-  },
-  {
-   "query": "painting quotes",
-   "position": 84.7,
-   "impressions": 3
-  },
-  {
-   "query": "best invoice app for tradesmen australia",
-   "position": 94,
-   "impressions": 2
-  },
-  {
-   "query": "job quoting admin",
-   "position": 75,
-   "impressions": 2
-  },
-  {
-   "query": "tradesman invoicing software",
-   "position": 60.5,
-   "impressions": 2
-  },
-  {
-   "query": "hire virtual assistant for tradies",
-   "position": 80,
-   "impressions": 2
   }
  ],
- "live": null,
- "costUsd": 0,
+ "live": {
+  "serps": [
+   {
+    "keyword": "servicem8 vs",
+    "top": [
+     {
+      "rank": 1,
+      "domain": "itqlick.com",
+      "url": "https://google.com/goto?url=CAEScQHEIkXX57mlkRLyrzTYPQbdlH9tO81KU1vBJHCgcXADsijPdZRzXfm0a76xqIYsJDeiGkBWc3pusgVdgTrZjJ10EI7RvVg-Lxkl0Sl-KeACrWkErZ9ZTr1mlU6F6bkU9YVhtHCWOWOktQ0GeG9Dir1V&gsessionid=CtInBXBewdZfdCejcCstOQ2dBc1PWOwd3lysHWXOMt86-vQZ15911Q",
+      "title": "ServiceBox vs ServiceM8 (2026): Pricing & Hidden Fees ..."
+     },
+     {
+      "rank": 2,
+      "domain": "tpstech.au",
+      "url": "https://google.com/goto?url=CAESdAHEIkXXlNwZqq8m9gt8qc1uT64IY2rure5Ru8Eo8hHneqG4WCZScjC13-J1QjfefXzE_jz7xnbsJ9ksKLCCHzrA7mPQJnvKBFUKcybO3PL7ZOivATD8v8pHgjDPyViDKgKOp7eaaOtBbrOfU-NMSPZ0C7aC&gsessionid=CtInBXBewdZfdCejcCstOQ2dBc1PWOwd3lysHWXOMt86-vQZ15911Q",
+      "title": "ServiceM8 vs Tradify 2024 Feature Guide | Software Review"
+     },
+     {
+      "rank": 3,
+      "domain": "softwareworld.co",
+      "url": "https://google.com/goto?url=CAESfQHEIkXXjCzllaxYDtAlqlVT6NqU4UDZXAw9wGxFgub0pKBCu9pOq-S0Xx1rCpAUctumm6X66G5n_nt_ohv05vgMcP95GpxGG9vcySnPoWzOzxag00svV5xM0uiSHZZxwFWPggt9DKcpUfSX4uTN1GaFi178NCXfRMyBgIRS&gsessionid=CtInBXBewdZfdCejcCstOQ2dBc1PWOwd3lysHWXOMt86-vQZ15911Q",
+      "title": "Compare ServiceM8 vs Service Fusion 2026"
+     },
+     {
+      "rank": 4,
+      "domain": "cleverops.com.au",
+      "url": "https://google.com/goto?url=CAESdAHEIkXXLlo5Z4M89KyrR0dP97TqJmCzXjlBy-BW-oP1qsxBeS5AYw9x05As8IPeQ_N6tXsA40bMW-C4WikLbhF4ZNHk4gv2SKzsx7aadb31rmoYvUC6lJ00nytOvLRbr7DhzU-eOYIjASrVDnDLZA8dRK5_&gsessionid=CtInBXBewdZfdCejcCstOQ2dBc1PWOwd3lysHWXOMt86-vQZ15911Q",
+      "title": "Choosing Between Salesforce and ServiceM8 - Clever Ops"
+     },
+     {
+      "rank": 5,
+      "domain": "softwareworld.co",
+      "url": "https://google.com/goto?url=CAESdwHEIkXXQGKzjPpxxZyoeRnIpjRq4s8n6vallXZ3LsxtOo6sK8vkIkQ8en3bMjQaeg5uXHdHpGyfzCS8hYaZ2YM5tZ8jRHIgohhihTwWf6V4iztnKlZMoLWf6BlmZdOPHRSyYR344eOtV6aSyqK_EgJZowDt0_Fy&gsessionid=CtInBXBewdZfdCejcCstOQ2dBc1PWOwd3lysHWXOMt86-vQZ15911Q",
+      "title": "Compare ServiceM8 vs Kickserv 2026"
+     },
+     {
+      "rank": 6,
+      "domain": "itqlick.com",
+      "url": "https://google.com/goto?url=CAESaQHEIkXX8cKtm9CxqwQELqOjZ4QIfRTG1hDoPl1EOonDAlmQIluu4cEJvxU6OKVlzTk7_LSKx4uwyxVxzR8yRdvTFIgFERF5gjIDNq_CHfAeTbwgSH2ew82WDMZOtGfAF7f3HlN9QUP77w&gsessionid=CtInBXBewdZfdCejcCstOQ2dBc1PWOwd3lysHWXOMt86-vQZ15911Q",
+      "title": "IFS vs ServiceM8 (2026): Pricing & Hidden Fees Revealed"
+     },
+     {
+      "rank": 7,
+      "domain": "blurstudio.ai",
+      "url": "https://google.com/goto?url=CAESdAHEIkXXkCBTfQLXjPZFfQceNOt4sWiVo1XnbbasMPAJW0CjXUVFvxZC26Fzm4sBKsr5Na1ATNTNZbWc_6Du5hCW7zvrztYLLouV250VSVExSPplWXbOT5LXPoPx-3rbHjul3yNVxNgtWlnDbfjU4Lgz_4PF&gsessionid=CtInBXBewdZfdCejcCstOQ2dBc1PWOwd3lysHWXOMt86-vQZ15911Q",
+      "title": "ServiceM8 vs Tradify: Which Fits a Crew of 2 to 10? - Blur Studio"
+     },
+     {
+      "rank": 8,
+      "domain": "fergus.com",
+      "url": "https://google.com/goto?url=CAESZgHEIkXX0LD-bElfL0LAhQOayUfXQRi_XzU8TTiUSo2S6SFlCh-YdNwhwzmnYZeGU8vS3dAhpdTATrOheV84PUZr7eo12gRk11JY2Z_t5eElJwLt4fVZUxHp4bcc5wwKprMOuC10Tw&gsessionid=CtInBXBewdZfdCejcCstOQ2dBc1PWOwd3lysHWXOMt86-vQZ15911Q",
+      "title": "ServiceM8 Alternative: Cut Admin by 50%"
+     },
+     {
+      "rank": 9,
+      "domain": "softwarebuddy.co.uk",
+      "url": "https://google.com/goto?url=CAESfgHEIkXX1g5PMsutFxqaGSnXR_ZRe8dhn6rcBIesHh91DwQgWg2EQFHdZO8V9b7sOmpKeSMGtlnQ-GJex_dL-WIuNFSHxiZrqBWnHzXqu0faQnytAMjWOtjGwLhLy5-4h1sID4ZDMkx42odlbu9UWnIEwFWqd-l7t6b1sj9ivA&gsessionid=CtInBXBewdZfdCejcCstOQ2dBc1PWOwd3lysHWXOMt86-vQZ15911Q",
+      "title": "ServiceM8 Versus The Competition"
+     }
+    ],
+    "impressions": 89,
+    "gscPosition": 77.3,
+    "ourPage": "/tradify-vs-servicem8",
+    "ourRank": null
+   },
+   {
+    "keyword": "servicem8 tradify comparison",
+    "top": [
+     {
+      "rank": 1,
+      "domain": "tradifyhq.com",
+      "url": "https://google.com/goto?url=CAESeQHEIkXXKwrtWq7NviUjs5vkRY0vtBShKYId72M8HAx7wZhBFBoH3gGNxk_xKvpFgKGtVr40-fX-cTX8saBajnPwNEUvzwMFQ4vKQVDShSSGrALMGqiEKTpKmHOGj7UPn0z1qJFYwDmJU5blEcSP2QFUVjAfXGBKbNk&gsessionid=AiTDwYCioXH5YpS6PlZBC-V2G3rpvlfWV5Z8ojrBNUBnPyOr7DP-dQ",
+      "title": "Tradify vs ServiceM8 | Compare Job Management Apps"
+     },
+     {
+      "rank": 2,
+      "domain": "tradieautomate.com",
+      "url": "https://google.com/goto?url=CAESggEBxCJF17BKQL1sVuhKIXiVFCh7OrZZWbhvZaanoCK8QCvLgqIojNuzHXwx0vZnJV5XBDdAOrFNExPPnjm8ruU8KT-p2uxlqj6yFQk-lYUAOTdkm489_4znk0QmOUjRfF_nXpHEX-vkbgdckD414mTosZDmqO8D30svDmKM6NSmOgRh&gsessionid=AiTDwYCioXH5YpS6PlZBC-V2G3rpvlfWV5Z8ojrBNUBnPyOr7DP-dQ",
+      "title": "ServiceM8 vs Tradify for Solar and Electrical Businesses"
+     },
+     {
+      "rank": 3,
+      "domain": "kindraai.dev",
+      "url": "https://google.com/goto?url=CAESbQHEIkXXL5E0MgmIIcBqGWdRsNIQ-AAofqXfL3jRBAnH5HspR2cEwL28ELq2qIIUjPvc1Nk48Y_sdByPi5QxrUPpTuGeKQDvK0OnYX9XqdY6npibR2QB4wxw2iRpqfSDskg5EaSRb6KWU8hDZDo&gsessionid=AiTDwYCioXH5YpS6PlZBC-V2G3rpvlfWV5Z8ojrBNUBnPyOr7DP-dQ",
+      "title": "ServiceM8 vs Tradify — pricing, API and the crossover point"
+     },
+     {
+      "rank": 4,
+      "domain": "profitgeeks.com.au",
+      "url": "https://google.com/goto?url=CAESfgHEIkXXNVBs_TTBuuvszmTQpG1A67DUC3cIoH85fGusIItcczbllBPOBsNr45XwIHTSv4-vhPH6YDYfDSbTDLZ0tRz1ujwtRDqIk1lOFCcpKbE15Y0jNP8iMI--xzf3yt0bPl18iKWn9NMnTnoFwaU-YWg2Aq559_iyXAnOkA&gsessionid=AiTDwYCioXH5YpS6PlZBC-V2G3rpvlfWV5Z8ojrBNUBnPyOr7DP-dQ",
+      "title": "ServiceM8 vs Tradify vs simPRO for Tradie Marketing"
+     },
+     {
+      "rank": 5,
+      "domain": "gladstonedigital.com.au",
+      "url": "https://google.com/goto?url=CAESdQHEIkXXnl07_IA-2LA81fZrp-oekoir9KUXhREZrml_2OV4FWpXMgURhk6qfvX5JCoZY_gSfPhmx66XnW1Obz8meGvEwOlhJyVoso5mL05P8giDWdbVRm45RMerXGY2670KAsQqtUNUdXi5t6zUwy-n4bbi0w&gsessionid=AiTDwYCioXH5YpS6PlZBC-V2G3rpvlfWV5Z8ojrBNUBnPyOr7DP-dQ",
+      "title": "Tradify vs ServiceM8: Which Job Management App ..."
+     },
+     {
+      "rank": 6,
+      "domain": "taskrs.com.au",
+      "url": "https://google.com/goto?url=CAEScgHEIkXXRShdNMVvOuc4FhbjFDHjtCLNNNDEDVhkkv0Ui1BWyDRy1aiSsJOvPbR8EytZDnDK-GIIRH6rzqkkIhIR1cs2ECmqv5HT3pCiqymtKa7OxaLU1RZN504SFZFt32bKg4WdHzL1s_DToR8sqfswAg&gsessionid=AiTDwYCioXH5YpS6PlZBC-V2G3rpvlfWV5Z8ojrBNUBnPyOr7DP-dQ",
+      "title": "ServiceM8 vs Tradify: Which Suits Your Trade? - Taskr"
+     },
+     {
+      "rank": 7,
+      "domain": "unknown site",
+      "url": "https://google.com/goto?url=CAESowEBxCJF18PXKzUW0qYB5LYFSsm2dQhfTgi_trJUmfTbHUJEmdsfff6laEy9v7mD0dH-AmeHvDblo7Sb01uR7_gC3BeKRonq-nSs8CsKSfnt6zBZfF1-eigOBwY_HK3_XyFqbQyGgfJhBfcl1mc90pfJwyGAUjM1yw64vBeY1LcA6F00xUMx128fziRqbLlMU52fHkbKbsDGSJSr8S5x6SgM8eBW&gsessionid=AiTDwYCioXH5YpS6PlZBC-V2G3rpvlfWV5Z8ojrBNUBnPyOr7DP-dQ",
+      "title": "Any experience with Tradify and/or ServiceM8 for job ..."
+     },
+     {
+      "rank": 8,
+      "domain": "ctrlshift.au",
+      "url": "https://google.com/goto?url=CAESdAHEIkXXcpMxqo4XOjRRZ9q_kjR0N1kuviCENKjs94KW4C6xwvb0eDMiS1UPPasOA0ep_JxI_XnAKJk2kne4r-oqQEIJ6YBJdFE3rR2lBe_tsJzzdGey1kOf18icGLyrLZv9tPuiUjXi16biExQncrAUdBXj&gsessionid=AiTDwYCioXH5YpS6PlZBC-V2G3rpvlfWV5Z8ojrBNUBnPyOr7DP-dQ",
+      "title": "ServiceM8 vs Tradify vs simPRO: what each one really costs ..."
+     },
+     {
+      "rank": 9,
+      "domain": "technographics.6sense.com",
+      "url": "https://google.com/goto?url=CAESegHEIkXXFckXV2l746jGTQWM26KIWms-s2CeqaezOLvZhw-Qo_YfGwF9BDjG0QzY2GPsvm5-GLKFiI5tFE_vdzeyB1qdwiYMpO71QXf9Fgd1D4JV_jG-j5JtYjNW33HIACUMNS87nOECk5I27HL9pJ_ajgrDLQncosAg&gsessionid=AiTDwYCioXH5YpS6PlZBC-V2G3rpvlfWV5Z8ojrBNUBnPyOr7DP-dQ",
+      "title": "ServiceM8 vs Tradify: Quoting Comparison"
+     }
+    ],
+    "impressions": 79,
+    "gscPosition": 75.6,
+    "ourPage": "/tradify-vs-servicem8",
+    "ourRank": null
+   },
+   {
+    "keyword": "servicem8 pricing",
+    "top": [
+     {
+      "rank": 1,
+      "domain": "servicescale.com.au",
+      "url": "https://google.com/goto?url=CAEShQEBxCJF1y1sFk13Gn9oFCixIqwI_rhhMUlF3x5El_tAidcb0eFd_7BVIoAELYoyV_Q9rq-GCFx6YkKIZhP5lfQpHzX2oZscxNNztOW_IF6aA7lS7gaJoRGL1L1Tl9-rvlFDxHo2IPPywPWgAUPgnKV4H7FUsoH4m4TYEWBdtH0B2dklfSjQ&gsessionid=ZJq0ofwuxP7h9cbKJNkk4CIRrg7ZTVz5hZWQvuEjRjs9mECowg0eXQ",
+      "title": "ServiceM8 Review for Tradies: Pros, Cons &"
+     },
+     {
+      "rank": 2,
+      "domain": "stack18.com",
+      "url": "https://google.com/goto?url=CAEScgHEIkXXLwiKH-6W5F-pwzHBjAcjgiUDD98stD22gNJrnnfT9tYUQLbmOwOvBqDRyf2NJ3d-JyjeezKIv4v8bXMFaaW5hSowSoyFu9PF7S0FX0tkbcqqTjlX1zwl6dUWoRTfgzBHChAY0Xqdd2Qc_7X1mg&gsessionid=ZJq0ofwuxP7h9cbKJNkk4CIRrg7ZTVz5hZWQvuEjRjs9mECowg0eXQ",
+      "title": "ServiceM8 Pricing, Features & Alternatives (2026) - Software"
+     },
+     {
+      "rank": 3,
+      "domain": "sysbilt.com",
+      "url": "https://google.com/goto?url=CAESfQHEIkXXojTcfBr2xcQrfCX1EdiI-JpWpdL80BXqJSkUOXZaBOiWzEEiuLyAfEj7CwyERlqNGfD54NS5E4NDhpxWptHciY_Em-TaLYJ5nAEVEInynu2TfMxXkIxqXBKjiKhUOXrV-P8XrGyncxDCmsk3JlFwd1WPaeWiVHAS&gsessionid=ZJq0ofwuxP7h9cbKJNkk4CIRrg7ZTVz5hZWQvuEjRjs9mECowg0eXQ",
+      "title": "ServiceM8 vs Tradify for Australian Businesses - SYSBILT"
+     },
+     {
+      "rank": 4,
+      "domain": "servly.au",
+      "url": "https://google.com/goto?url=CAESZgHEIkXXwocxUtcUYXrcaiRNYO1NOrdKncGRTdD4ShF9_tH7bbyxzvp13vAHR8DKNdRgpOEXkBzzTqqYU9PSz4iaEgsUWKvSDCmZM_I_h1-j6U7EAsOXt1zvV_KazK2r7rsmmsXEPg&gsessionid=ZJq0ofwuxP7h9cbKJNkk4CIRrg7ZTVz5hZWQvuEjRjs9mECowg0eXQ",
+      "title": "ServiceM8 vs Servly: which fits a growing trade business"
+     },
+     {
+      "rank": 5,
+      "domain": "bizzieapp.com",
+      "url": "https://google.com/goto?url=CAESYwHEIkXXfqoqKILzpxOX_kD-q4tlF_hPhYTT4mlYJ1gvz4A15dRR6TkbTs8wvNNumIBHd6drAMhWEuZaR12YkhHSG-0aGnSPtEVCH3xjYc0UdP4eLlpEE2GVYA6gn71-13RApw&gsessionid=ZJq0ofwuxP7h9cbKJNkk4CIRrg7ZTVz5hZWQvuEjRjs9mECowg0eXQ",
+      "title": "ServiceM8 Alternatives for Australian Trades - Bizzie"
+     },
+     {
+      "rank": 6,
+      "domain": "capterra.com.sg",
+      "url": "https://google.com/goto?url=CAEScQHEIkXX0x486r-Axm0H4XKDpKNLTwuE9Y1lAYXrc_v-kney0BS1H3aF-7LxWR55kQNB2YjlEtAI2h2_3XPwDAK_xL3hmhQqC6SpcFnZL1-pRqf7H4wR8qs8fxTT2xF6qvvb3q9NlF1BxEAG_yy2NdWH&gsessionid=ZJq0ofwuxP7h9cbKJNkk4CIRrg7ZTVz5hZWQvuEjRjs9mECowg0eXQ",
+      "title": "ServiceM8 Pricing, Cost & Reviews"
+     },
+     {
+      "rank": 7,
+      "domain": "ctrlshift.au",
+      "url": "https://google.com/goto?url=CAESdAHEIkXXZLXQZqqSxONC0Q2-Ph5Ty73ijyukNySvgToViLNidqaiqK6WnXlkKGIlj6FNuUD-eQ67R5Db64UKki78yJECjDL1KrudEUJerSy9mAS5JayDC9Dz1gqJoBwXmyMxZZWO4XNSTdmZ9col4h8xwtgv&gsessionid=ZJq0ofwuxP7h9cbKJNkk4CIRrg7ZTVz5hZWQvuEjRjs9mECowg0eXQ",
+      "title": "ServiceM8 vs Tradify vs simPRO: what each one really costs ..."
+     },
+     {
+      "rank": 8,
+      "domain": "centriweb.com",
+      "url": "https://google.com/goto?url=CAESfAHEIkXXkLNqn2D-2HuMAjPWPuvLTafwPpUqWCzlflnVl6dqdGv4GHXE1ERfIOAjoZqwdaeb0-Vk_UHCa4CyI6K5xUQkg34GnqF8h7m01MJywqktYTpHq7o8tT6yGwn1hzkYSJfurjtSpKan5Dy8R0mYAdxhoTGZ_-Tyvcw&gsessionid=ZJq0ofwuxP7h9cbKJNkk4CIRrg7ZTVz5hZWQvuEjRjs9mECowg0eXQ",
+      "title": "ServiceM8 vs Tradify vs simPRO: Which Suits Your Team?"
+     },
+     {
+      "rank": 9,
+      "domain": "zynktrascheduling.com.au",
+      "url": "https://google.com/goto?url=CAEShwEBxCJF187Yrx0hoGAtVGvgs06zGdZ1-FAOy-EfX4azcZycy4qQ5CUzwT1w8vhUczz7jrrI63OYWtgxI1_AuJEQuSvfv4_5yFY78hUk6xpBcyj6W4r0F1tz5643Pkz9FLxB8n37OYfjtAC1b8nxTZrmSFpyImZ-hJiOwe9Mq24jY13x_kR61js&gsessionid=ZJq0ofwuxP7h9cbKJNkk4CIRrg7ZTVz5hZWQvuEjRjs9mECowg0eXQ",
+      "title": "ServiceM8 Alternatives in Australia (2026 Compared)"
+     }
+    ],
+    "impressions": 76,
+    "gscPosition": 73.5,
+    "ourPage": "/tradify-vs-servicem8",
+    "ourRank": null
+   },
+   {
+    "keyword": "job management app",
+    "top": [
+     {
+      "rank": 1,
+      "domain": "play.google.com",
+      "url": "https://play.google.com/store/apps/details?id=bfa433543.rgf3rga&hl=en_AU",
+      "title": "Work Needs Tracker – Apps on Google Play"
+     },
+     {
+      "rank": 2,
+      "domain": "play.google.com",
+      "url": "https://play.google.com/store/apps/details?id=com.harris.cayenta.mwm&hl=en_AU",
+      "title": "Work Management – Apps on Google Play"
+     },
+     {
+      "rank": 3,
+      "domain": "capterra.com.au",
+      "url": "https://google.com/goto?url=CAESfwHEIkXXfrwfYiR41ppJgOTGr_OwR_q5lgStAujcTS8h_7-nhBZJ63Hg-zssGIMEmiA8aEPL6kreTpuKJs7CAkMrll44OhxDOTtslMx5-7FMl4iT0uEBeoURH35e4Ux9TL5zkh8Aohu0Ij3JrKJPMwHqsLUABjdnLGVvGqxW_qE&gsessionid=5-d3-EC_KoU_wku_YMZLJZsY5FikRRj8kkYdPiO2lOiqCXa0FlZg1A",
+      "title": "Alternatives to Job Tracking system"
+     },
+     {
+      "rank": 4,
+      "domain": "tradifyhq.com",
+      "url": "https://google.com/goto?url=CAESigEBxCJF1w_kj2Nm0hntpFI6SHPXD4Pd8FNfrzIuHOGtJIHEGA1SYKD-ybaEznvcWm6sZ8wi13FlEm4ZAnmLL6N8Le-cMLIfjbdMRsTM--AybQmeDhMWGUedhRWalRgS-9aS6n74EluZK8Ab-Qdp2nb3kTlMWwsATENs8ZNX4iecer_B06rbaAhoZMU&gsessionid=5-d3-EC_KoU_wku_YMZLJZsY5FikRRj8kkYdPiO2lOiqCXa0FlZg1A",
+      "title": "Best Tradie Apps For Australian Business Owners | Tradify™"
+     },
+     {
+      "rank": 5,
+      "domain": "invoiceflexi.com",
+      "url": "https://google.com/goto?url=CAESgAEBxCJF1zjTlMLtSddoVGzBhStV-7AuGROoownm_ojA_ItM5bopAiH9wU_KR25MGuQIItm8eBbi_zlM2u5bw-Ea7Z07ZnEYtoHAoR_OFTMMe223WepwZhVS1wnaBFdOY5JrzUC2zdhIQvkf86AALityRF44IEbFl7qgntuilIbKxg&gsessionid=5-d3-EC_KoU_wku_YMZLJZsY5FikRRj8kkYdPiO2lOiqCXa0FlZg1A",
+      "title": "Best Job Management Software Australia 2026"
+     },
+     {
+      "rank": 6,
+      "domain": "play.google.com",
+      "url": "https://play.google.com/store/apps/details?id=com.memonade.apptracker&hl=en_AU",
+      "title": "Job AppTracker – Apps on Google Play"
+     },
+     {
+      "rank": 7,
+      "domain": "tradieflow.net.au",
+      "url": "https://google.com/goto?url=CAESeAHEIkXXKaFIezv8WMogR9XvCZT13qoWpGre_i8MBSEmC0-rT9OFcHrVdQu-LeKAPzwJcfd-_w_iNN2QJHh-947G0si_aLbtweuMmrTMIA-QyFNxaRSR4enB8K3RurEbdguVD5xXjgXBiAoIu6wjmOwPV_oQWctdeQ&gsessionid=5-d3-EC_KoU_wku_YMZLJZsY5FikRRj8kkYdPiO2lOiqCXa0FlZg1A",
+      "title": "Best Tradie Scheduling Software Australia 2026 | TradieFlow"
+     },
+     {
+      "rank": 8,
+      "domain": "flywheelmedia.com.au",
+      "url": "https://google.com/goto?url=CAESewHEIkXXPoHQ6_pYddMp3pX4vp8VEhSKHhA5YGwKqpJkMUEwKZD91YCI3CkyNuKztzBSfYgk4-IDq0fiUAg1P_UHtcQdoRc2oLoExP1ysJPzvSIAqFJ3bRyD4ibj2AQJNDT3UZnM9tqlde-YZCW4xbhgU-HXgp1eEvnHhw&gsessionid=5-d3-EC_KoU_wku_YMZLJZsY5FikRRj8kkYdPiO2lOiqCXa0FlZg1A",
+      "title": "Job scheduling software: test a real day before you buy"
+     },
+     {
+      "rank": 9,
+      "domain": "facebook.com",
+      "url": "https://google.com/goto?url=CAESyQEBxCJF13GgXCFys_IhRdIEzXG0Rwinui5llAbK9cnvV00dyPgw5lJN7iGV9d0M8RSrR8PkRwN4cE3exkbXr8563OBRMnemkLk8e7nDfi4KGGT-QH9lg6M6P3_CQz6tuXsNAiqHKMiMT1qmCGSAMh6ptfCNqAlt6U49IcTa7Wcihd76T9MXhKpXiniTc8vA0T6C4GH0eSlqBcrvMjLwDGzg_wsXo97c3SrYQAqAYxqqboHHS9LrzTeEhm8qHcu6CcHtrKdHPfNvY7U&gsessionid=5-d3-EC_KoU_wku_YMZLJZsY5FikRRj8kkYdPiO2lOiqCXa0FlZg1A",
+      "title": "Thinking of switching job management software? We set it ..."
+     }
+    ],
+    "impressions": 64,
+    "gscPosition": 93.6,
+    "ourPage": "/which-job-app",
+    "ourRank": null
+   },
+   {
+    "keyword": "tradesman quote template",
+    "top": [
+     {
+      "rank": 1,
+      "domain": "kr.pinterest.com",
+      "url": "https://google.com/goto?url=CAESbQHEIkXXkZZDluo6OMVvS846jPVUK3evCJBWP8T-Gc5ju_nBaq37pRq1GOAi0OH8Gva5mv1fNWm-4rHBGmm90k0SBu5FZbiKIcfGbazB6-EK8_sjsrAnwUkf7KuOELgtFQeSMAFjLubPV3Dq2pI&gsessionid=vnWJyerN8zn4xqORtxrkklPzaU30tZVNbq7hQEODpc2MhwQwdd8PRg",
+      "title": "All Quote Templates Archives"
+     },
+     {
+      "rank": 2,
+      "domain": "templateroller.com",
+      "url": "https://google.com/goto?url=CAESigEBxCJF1wXC0YJGcyBbKmx1AdOJChsnGE2FACpabu8iF_vtejqBkVRBVl4cFEnMFYFJf2io-wHSqTu6bxdSAE7Ii9nBs8X6_MN_vHu5IZ1ONjgq7Q1Gn-9Fqi0NFZUj4_goIeXOX73akenSiNJYBiclLE4cnEXiiB9APwnSF3IEw3YZN31qJFbJwR8&gsessionid=vnWJyerN8zn4xqORtxrkklPzaU30tZVNbq7hQEODpc2MhwQwdd8PRg",
+      "title": "Contractor Quote Template - Fill Out, Sign Online and ..."
+     },
+     {
+      "rank": 3,
+      "domain": "pinterest.com",
+      "url": "https://google.com/goto?url=CAESbAHEIkXXM42WhGAFNkoAcv0ofgvi0dqmRjV2aLRONFl9fsoPz_tQXjZK4App4DU1BHmJ-XbA-2HAHRnkHEUeyI2d_c0_61Qr1NoLXXXAolqYyEtP4KqaIduCqXLe-CqxXoofsKOe8ZpF-KKqMg&gsessionid=vnWJyerN8zn4xqORtxrkklPzaU30tZVNbq7hQEODpc2MhwQwdd8PRg",
+      "title": "9+ Free Word Quote Templates"
+     },
+     {
+      "rank": 4,
+      "domain": "utequote.com.au",
+      "url": "https://google.com/goto?url=CAESdgHEIkXXnnRFAmQwSYkQCAjuDAdDruU779VkbTS7YMk-FJGdzi81cCTeepGITKRjhODEQp-PFcqlKApvaf29N_wLyU6WWLlSnyWoGSW2ECtorbZa3fp1c3brCZLD3DDzcneR-Ivp7XXnftuq7F8K5uH8ePOoYTk&gsessionid=vnWJyerN8zn4xqORtxrkklPzaU30tZVNbq7hQEODpc2MhwQwdd8PRg",
+      "title": "How to Write a Trade Quote That Wins Jobs"
+     },
+     {
+      "rank": 5,
+      "domain": "etsy.com",
+      "url": "https://google.com/goto?url=CAESkwEBxCJF151E-AgwbsYuPuIzkNngBVoT-ECYA1Bao59RxjfoNuufamWX427KNTW2s5DXNMhbppBrfgPOHoKZ895qUzIFrMNlL757T5qRmxVPEsU4vh18MCUSNo7mrbLQMjPD-BjqZAA2tUkEHg_vfoeYpvm6W5DYf7BG0ZjanbbVSUCujLtyLEb9JwWquGdU4N0B03o&gsessionid=vnWJyerN8zn4xqORtxrkklPzaU30tZVNbq7hQEODpc2MhwQwdd8PRg",
+      "title": "https://www.etsy.com/listing/1011528029/contractor..."
+     },
+     {
+      "rank": 6,
+      "domain": "uk.pinterest.com",
+      "url": "https://google.com/goto?url=CAESgAEBxCJF12jbmoprfngruHeXN7kq26LhVbWdD8mC7NyxH3bHklWX81V7oP15WEIJ0lFXQbo8JUylVai8CrhTjYdl0HpM0qpOcNqHEbrs0uc-vi8MmUFyNybAN0A6o8y6kEsCiAS3V6fjmsfEEUxHyMNB9Bsq1JPOMHdvsBAdTCu7jQ&gsessionid=vnWJyerN8zn4xqORtxrkklPzaU30tZVNbq7hQEODpc2MhwQwdd8PRg",
+      "title": "22 Quoting Tips for Tradespeople ideas in 2026"
+     },
+     {
+      "rank": 7,
+      "domain": "legalzoom.com",
+      "url": "https://google.com/goto?url=CAEScgHEIkXXhXaKXBY5LmddDxBj2jWOzbQBboOW3HotzzMXbin_aHYI5KtpvWqtmiR7wb_DeHLZXsbsxjBq3fYfhdBnaaeAwCpQcbOhSAKOKBsSncwIqoquIIClqbydVbA9ZoPS7Sasnu-vSP3dolwz66ZDqA&gsessionid=vnWJyerN8zn4xqORtxrkklPzaU30tZVNbq7hQEODpc2MhwQwdd8PRg",
+      "title": "Contractor Quote Template"
+     },
+     {
+      "rank": 8,
+      "domain": "pinterest.com",
+      "url": "https://google.com/goto?url=CAESfgHEIkXXRi3A9j9Gy-5rMySqvBdYrXTz-jXJ0AFOaVEn1w6sFJllaZekYz0Ad3Ap-Po8KC5S7WdDPYGPeE6plSsXDyEEYsFI-ruRPtELyw_pwuLEu626ueFArWkOLu9A7smGrxsef2bDyhp6xp-orcPTR_GnAeGg8QNfWBQv1w&gsessionid=vnWJyerN8zn4xqORtxrkklPzaU30tZVNbq7hQEODpc2MhwQwdd8PRg",
+      "title": "Labor Quote Template"
+     }
+    ],
+    "impressions": 58,
+    "gscPosition": 73.1,
+    "ourPage": "/builder-quote-template",
+    "ourRank": null
+   }
+  ],
+  "index": [
+   {
+    "url": "https://tradeadmin.com.au/",
+    "verdict": "PASS",
+    "coverage": "Submitted and indexed",
+    "lastCrawl": "2026-11-30T12:29:30Z",
+    "googleCanonical": "https://tradeadmin.com.au/",
+    "robots": "ALLOWED",
+    "fetch": "SUCCESSFUL"
+   },
+   {
+    "url": "https://tradeadmin.com.au/tradify-vs-servicem8",
+    "verdict": "PASS",
+    "coverage": "Submitted and indexed",
+    "lastCrawl": "2026-11-30T22:36:05Z",
+    "googleCanonical": "https://tradeadmin.com.au/tradify-vs-servicem8",
+    "robots": "ALLOWED",
+    "fetch": "SUCCESSFUL"
+   },
+   {
+    "url": "https://tradeadmin.com.au/which-job-app",
+    "verdict": "PASS",
+    "coverage": "Submitted and indexed",
+    "lastCrawl": "2026-11-29T03:52:51Z",
+    "googleCanonical": "https://tradeadmin.com.au/which-job-app",
+    "robots": "ALLOWED",
+    "fetch": "SUCCESSFUL"
+   },
+   {
+    "url": "https://tradeadmin.com.au/job-management-software",
+    "verdict": "NEUTRAL",
+    "coverage": "URL is unknown to Google",
+    "lastCrawl": null,
+    "googleCanonical": null,
+    "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "fetch": "PAGE_FETCH_STATE_UNSPECIFIED"
+   },
+   {
+    "url": "https://tradeadmin.com.au/cleaning-invoice-template",
+    "verdict": "PASS",
+    "coverage": "Submitted and indexed",
+    "lastCrawl": "2026-11-30T03:09:12Z",
+    "googleCanonical": "https://tradeadmin.com.au/cleaning-invoice-template",
+    "robots": "ALLOWED",
+    "fetch": "SUCCESSFUL"
+   },
+   {
+    "url": "https://tradeadmin.com.au/electrician-invoice-template",
+    "verdict": "PASS",
+    "coverage": "Submitted and indexed",
+    "lastCrawl": "2026-11-30T16:14:43Z",
+    "googleCanonical": "https://tradeadmin.com.au/electrician-invoice-template",
+    "robots": "ALLOWED",
+    "fetch": "SUCCESSFUL"
+   },
+   {
+    "url": "https://tradeadmin.com.au/builder-quote-template",
+    "verdict": "PASS",
+    "coverage": "Submitted and indexed",
+    "lastCrawl": "2026-11-30T04:24:12Z",
+    "googleCanonical": "https://tradeadmin.com.au/builder-quote-template",
+    "robots": "ALLOWED",
+    "fetch": "SUCCESSFUL"
+   },
+   {
+    "url": "https://tradeadmin.com.au/how-we-make-money",
+    "verdict": "PASS",
+    "coverage": "Submitted and indexed",
+    "lastCrawl": "2026-11-26T11:13:07Z",
+    "googleCanonical": "https://tradeadmin.com.au/how-we-make-money",
+    "robots": "ALLOWED",
+    "fetch": "SUCCESSFUL"
+   }
+  ],
+  "error": null
+ },
+ "costUsd": 0.01,
  "speed": [
   {
    "url": "https://tradeadmin.com.au/",
    "lite": true,
-   "serverSecs": 0.07,
+   "serverSecs": 0.14,
    "htmlKb": 13,
    "blocking": 1,
    "images": 1,
@@ -336,7 +808,7 @@
   {
    "url": "https://tradeadmin.com.au/tradify-vs-servicem8",
    "lite": true,
-   "serverSecs": 0.09,
+   "serverSecs": 0.08,
    "htmlKb": 19,
    "blocking": 1,
    "images": 1,
@@ -357,29 +829,49 @@
   "unsureOutside": 0
  },
  "affiliateOk": 3,
- "secs": 126,
+ "secs": 144,
  "change": {
   "first": false,
-  "since": "2026-11-24T04:23:10Z",
-  "score": 7,
-  "newIssues": [],
-  "fixed": [
+  "since": "2026-11-25T00:01:26Z",
+  "score": -7,
+  "newIssues": [
    "1 of your top 8 pages aren't in Google's index",
-   "\"servicem8 vs\": we're not in the top 10 (Search Console avg 80); tpstech.au leads",
-   "\"servicem8 tradify comparison\": we're not in the top 10 (Search Console avg 78); trackyatradie.com leads",
-   "\"servicem8 pricing\": we're not in the top 10 (Search Console avg 75); itqlick.com leads",
-   "\"service mate vs tradify\": we're not in the top 10 (Search Console avg 77); 6sense.com leads",
-   "\"tradesman quote template\": we're not in the top 10 (Search Console avg 76); facebook.com leads"
+   "\"servicem8 vs\": we're not in the top 10 (Search Console avg 77); itqlick.com leads",
+   "\"servicem8 tradify comparison\": we're not in the top 10 (Search Console avg 76); tradifyhq.com leads",
+   "\"servicem8 pricing\": we're not in the top 10 (Search Console avg 74); servicescale.com.au leads",
+   "\"job management app\": we're not in the top 10 (Search Console avg 94); play.google.com leads",
+   "\"tradesman quote template\": we're not in the top 10 (Search Console avg 73); kr.pinterest.com leads"
   ],
-  "impr28": 51,
-  "clicks28": 0,
-  "views28": 5,
+  "fixed": [],
+  "impr28": 366,
+  "clicks28": 1,
+  "views28": -1,
   "rivals": [],
   "positions": [
    {
-    "query": "builders quotes",
-    "was": 99.5,
-    "now": 95.3
+    "query": "fergus job management",
+    "was": 59.9,
+    "now": 53.5
+   },
+   {
+    "query": "apps for tradesmen",
+    "was": 86.3,
+    "now": 81.5
+   },
+   {
+    "query": "electrician quotes",
+    "was": 94.3,
+    "now": 89.7
+   },
+   {
+    "query": "tradify vs fergus",
+    "was": 59.9,
+    "now": 56.4
+   },
+   {
+    "query": "fieldhive vs servicem8",
+    "was": 62.2,
+    "now": 65.9
    }
   ]
  },
@@ -438,6 +930,13 @@
    "score": 93,
    "grade": "A",
    "impr28": 823,
+   "clicks28": 2
+  },
+  {
+   "at": "2026-11-25T00:01:26Z",
+   "score": 100,
+   "grade": "A",
+   "impr28": 874,
    "clicks28": 2
   }
  ],
