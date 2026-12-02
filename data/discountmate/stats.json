@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-01T19:00:08.777Z",
+ "generatedAt": "2026-12-02T19:00:08.791Z",
  "period": {
-  "start": "2026-11-03",
-  "end": "2026-11-30"
+  "start": "2026-11-04",
+  "end": "2026-12-01"
  },
  "gscPeriod": {
-  "start": "2026-11-01",
-  "end": "2026-11-28"
+  "start": "2026-11-02",
+  "end": "2026-11-29"
  },
  "sources": {
   "ga4": true,
@@ -14,20 +14,66 @@
   "notes": []
  },
  "totals": {
-  "views": 0,
+  "views": 3,
   "prevViews": 0,
-  "users": 0,
+  "users": 3,
   "cta": {},
   "gscClicks": 0,
   "gscImpressions": 0
  },
- "daily": [],
- "pages": [],
+ "daily": [
+  {
+   "date": "2026-12-01",
+   "views": 3,
+   "cta": 0
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "views": 3,
+   "prevViews": 0,
+   "users": 3,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 3,
+   "d7": 3
+  }
+ ],
  "queries": [],
  "gscDaily": [],
+ "allTime": {
+  "start": "2026-12-01",
+  "views": 3,
+  "users": 3,
+  "cta": {},
+  "daily": [
+   {
+    "date": "2026-12-01",
+    "views": 3,
+    "cta": 0
+   }
+  ]
+ },
  "traffic": {
-  "channels": [],
+  "channels": [
+   {
+    "source": "(direct)",
+    "medium": "(none)",
+    "sessions": 3
+   }
+  ],
   "referrers": [],
-  "daily": []
+  "daily": [
+   {
+    "date": "2026-12-01",
+    "source": "(direct)",
+    "medium": "(none)",
+    "sessions": 3
+   }
+  ]
  }
 }
