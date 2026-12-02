@@ -2,19 +2,22 @@
 
 Updated 2026-12-03. Every site check fix is recorded, then measured 35 days later against a control (rest of the site, or rest of the portfolio for site-wide fixes). Proven fix types climb the top-5 on every other site.
 
-**5 fixes recorded** · 5 measuring · 0 wins · 0 flat · 0 worse · 0 too little data
+**7 fixes recorded** · 7 measuring · 0 wins · 0 flat · 0 worse · 0 too little data
 
 ## Playbook
 
 | Fix type | Area | Wins | Flat | Worse | Measuring | Median lift | Proven |
 |---|---|---:|---:|---:|---:|---:|---|
 | broken-outside | health | 0 | 0 | 0 | 1 | — |  |
-| not-indexed | indexing | 0 | 0 | 0 | 2 | — |  |
+| not-indexed | indexing | 0 | 0 | 0 | 3 | — |  |
 | seo-desc | seo | 0 | 0 | 0 | 1 | — |  |
+| seo-og | seo | 0 | 0 | 0 | 1 | — |  |
 | seo-title | seo | 0 | 0 | 0 | 1 | — |  |
 
 ## Latest fixes (IMN sites)
 
+- 2026-12-02 · discountmate.com.au: 1 of your top 8 pages aren't in Google's index → measuring from 2027-01-07
+- 2026-12-02 · discountmate.com.au: 9 page(s) without a share image → measuring from 2027-01-07
 - 2026-12-01 · communityhelp.com.au: 1 title outside 30–65 characters → measuring from 2027-01-05
 - 2026-12-01 · communityhelp.com.au: 1 description outside 70–160 characters → measuring from 2027-01-05
 - 2026-11-25 · tradeadmin.com.au: 1 of your top 8 pages aren't in Google's index → measuring from 2026-12-30

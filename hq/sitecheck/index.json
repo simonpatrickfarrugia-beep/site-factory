@@ -91,7 +91,7 @@
    "first": false,
    "stage": "building",
    "cadenceDays": 7,
-   "nextDue": "2026-12-10",
+   "nextDue": "2026-12-09",
    "topFix": "4 of your top 8 pages aren't in Google's index",
    "broken": 0,
    "newIssues": 6,
@@ -252,7 +252,7 @@
    "first": false,
    "stage": "building",
    "cadenceDays": 7,
-   "nextDue": "2026-12-10",
+   "nextDue": "2026-12-09",
    "topFix": "1 of your top 8 pages aren't in Google's index",
    "broken": 0,
    "newIssues": 6,
@@ -541,47 +541,20 @@
    "name": "discountmate.com.au",
    "url": "https://discountmate.com.au",
    "owner": "imn",
-   "scannedAt": "2026-12-02T15:44:35Z",
-   "score": 93,
+   "scannedAt": "2026-12-02T23:55:53Z",
+   "score": 96,
    "grade": "A",
-   "change": null,
-   "first": true,
+   "change": 3,
+   "first": false,
    "stage": "building",
    "cadenceDays": 7,
    "nextDue": "2026-12-10",
-   "topFix": "1 of your top 8 pages aren't in Google's index",
+   "topFix": "5 page(s) under 250 words",
    "broken": 0,
    "newIssues": 0,
-   "fixed": 0,
+   "fixed": 2,
    "costUsd": 0,
    "top": [
-    {
-     "id": "not-indexed",
-     "title": "1 of your top 8 pages aren't in Google's index",
-     "severity": "high",
-     "area": "indexing",
-     "fix": "Make the page more useful than what ranks, link to it from the home page, then request indexing in Search Console.",
-     "pages": [
-      "/contact"
-     ],
-     "detail": "/contact: URL is unknown to Google",
-     "broken": false
-    },
-    {
-     "id": "seo-og",
-     "title": "9 page(s) without a share image",
-     "severity": "low",
-     "area": "seo",
-     "fix": "Add an og:image so shared links show a picture.",
-     "pages": [
-      "/",
-      "/stores",
-      "/myer-discount-code",
-      "/still-working"
-     ],
-     "detail": "",
-     "broken": false
-    },
     {
      "id": "seo-words",
      "title": "5 page(s) under 250 words",
@@ -600,13 +573,11 @@
    ]
   }
  },
- "updated": "2026-12-02T15:44:35Z",
+ "updated": "2026-12-02T23:55:53Z",
  "lastRun": {
-  "at": "2026-12-02T15:44:35Z",
+  "at": "2026-12-02T23:55:53Z",
   "scanned": [
-   "discountmate",
-   "trailers",
-   "trade-admin"
+   "discountmate"
   ]
  }
 }

@@ -181,6 +181,85 @@
    },
    "status": "measuring",
    "measureFrom": "2027-01-05"
+  },
+  {
+   "site": "discountmate",
+   "owner": "imn",
+   "name": "discountmate.com.au",
+   "findingId": "not-indexed",
+   "area": "indexing",
+   "title": "1 of your top 8 pages aren't in Google's index",
+   "pages": [
+    "/contact"
+   ],
+   "scope": "site",
+   "fixedBy": "2026-12-02",
+   "seenFixedAfter": "2026-12-02",
+   "baseline": {
+    "target": {
+     "impr": 0,
+     "clicks": 0,
+     "views": 3,
+     "pos": null,
+     "window": "2026-11-29"
+    },
+    "site": {
+     "impr": 0,
+     "clicks": 0,
+     "views": 3,
+     "pos": null,
+     "window": "2026-11-29"
+    },
+    "portfolio": {
+     "impr": 4996,
+     "clicks": 19,
+     "views": 486
+    }
+   },
+   "status": "measuring",
+   "measureFrom": "2027-01-07"
+  },
+  {
+   "site": "discountmate",
+   "owner": "imn",
+   "name": "discountmate.com.au",
+   "findingId": "seo-og",
+   "area": "seo",
+   "title": "9 page(s) without a share image",
+   "pages": [
+    "/",
+    "/stores",
+    "/myer-discount-code",
+    "/still-working",
+    "/about",
+    "/contact",
+    "/how-we-check-codes",
+    "/how-we-make-money"
+   ],
+   "scope": "pages",
+   "fixedBy": "2026-12-02",
+   "seenFixedAfter": "2026-12-02",
+   "baseline": {
+    "target": {
+     "impr": 0,
+     "clicks": 0,
+     "views": 3,
+     "pos": null,
+     "window": "2026-11-29",
+     "pages": [
+      "/"
+     ]
+    },
+    "site": {
+     "impr": 0,
+     "clicks": 0,
+     "views": 3,
+     "pos": null,
+     "window": "2026-11-29"
+    }
+   },
+   "status": "measuring",
+   "measureFrom": "2027-01-07"
   }
  ],
  "updated": "2026-12-03"
