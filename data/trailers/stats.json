@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-02T19:00:08.791Z",
+ "generatedAt": "2026-12-03T19:00:08.801Z",
  "period": {
-  "start": "2026-11-04",
-  "end": "2026-12-01"
+  "start": "2026-11-05",
+  "end": "2026-12-02"
  },
  "gscPeriod": {
-  "start": "2026-11-02",
-  "end": "2026-11-29"
+  "start": "2026-11-03",
+  "end": "2026-11-30"
  },
  "sources": {
   "ga4": true,
@@ -14,23 +14,17 @@
   "notes": []
  },
  "totals": {
-  "views": 57,
-  "prevViews": 186,
-  "users": 30,
+  "views": 59,
+  "prevViews": 185,
+  "users": 31,
   "cta": {
    "films_banner": 1,
-   "justwatch": 1,
-   "prime": 1
+   "disc": 1
   },
   "gscClicks": 0,
-  "gscImpressions": 97
+  "gscImpressions": 102
  },
  "daily": [
-  {
-   "date": "2026-11-04",
-   "views": 3,
-   "cta": 2
-  },
   {
    "date": "2026-11-08",
    "views": 1,
@@ -85,28 +79,33 @@
    "date": "2026-11-27",
    "views": 1,
    "cta": 0
+  },
+  {
+   "date": "2026-12-02",
+   "views": 5,
+   "cta": 1
   }
  ],
  "pages": [
   {
    "path": "/browse",
-   "views": 28,
-   "prevViews": 13,
-   "users": 3,
+   "views": 27,
+   "prevViews": 14,
+   "users": 2,
    "cta": {},
    "gscClicks": 0,
    "gscImpressions": 9,
    "gscPosition": 63.7,
    "topQuery": "free trailer",
    "allViews": 41,
-   "d7": 1,
-   "prev7": 0
+   "prev7": 1,
+   "d7": 0
   },
   {
    "path": "/",
-   "views": 18,
-   "prevViews": 62,
-   "users": 16,
+   "views": 21,
+   "prevViews": 61,
+   "users": 18,
    "cta": {
     "films_banner": 1
    },
@@ -114,12 +113,12 @@
    "gscImpressions": 3,
    "gscPosition": 41,
    "topQuery": "movietr",
-   "allViews": 199,
+   "allViews": 203,
    "allCta": {
     "films_banner": 2
    },
-   "prev7": 9,
-   "d7": 2
+   "prev7": 10,
+   "d7": 5
   },
   {
    "path": "/original-films",
@@ -214,6 +213,25 @@
    "allViews": 2
   },
   {
+   "path": "/movies/captain-america-the-winter-soldier-2014",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {
+    "disc": 1
+   },
+   "gscClicks": 0,
+   "gscImpressions": 1,
+   "gscPosition": 94,
+   "topQuery": "captain america the winter soldier 2014 trailer",
+   "allViews": 1,
+   "allCta": {
+    "disc": 1
+   },
+   "d7": 1,
+   "prev7": 0
+  },
+  {
    "path": "/movies/father-of-the-bride-1991",
    "views": 1,
    "prevViews": 0,
@@ -224,25 +242,6 @@
    "gscPosition": null,
    "topQuery": null,
    "allViews": 1
-  },
-  {
-   "path": "/movies/the-rocky-horror-picture-show-1975",
-   "views": 1,
-   "prevViews": 0,
-   "users": 1,
-   "cta": {
-    "justwatch": 1,
-    "prime": 1
-   },
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 1,
-   "allCta": {
-    "justwatch": 1,
-    "prime": 1
-   }
   },
   {
    "path": "/movies/schindlers-list-1994",
@@ -259,7 +258,7 @@
   {
    "path": "/movies/star-wars-episode-v---the-empire-strikes-back-1980",
    "views": 0,
-   "prevViews": 8,
+   "prevViews": 7,
    "users": 0,
    "cta": {},
    "gscClicks": 0,
@@ -305,18 +304,6 @@
    "allViews": 4
   },
   {
-   "path": "/movies/whalefall-2026",
-   "views": 0,
-   "prevViews": 3,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 4
-  },
-  {
    "path": "/movies/independence-day-1996",
    "views": 0,
    "prevViews": 2,
@@ -341,19 +328,7 @@
    "allViews": 4
   },
   {
-   "path": "/movies/jurassic-park-1993",
-   "views": 0,
-   "prevViews": 2,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 6,
-   "gscPosition": 75,
-   "topQuery": "jurassic park film trailer",
-   "allViews": 3
-  },
-  {
-   "path": "/movies/robocop-1987",
+   "path": "/movies/whalefall-2026",
    "views": 0,
    "prevViews": 2,
    "users": 0,
@@ -362,10 +337,34 @@
    "gscImpressions": 0,
    "gscPosition": null,
    "topQuery": null,
+   "allViews": 4
+  },
+  {
+   "path": "/movies/jurassic-park-1993",
+   "views": 0,
+   "prevViews": 2,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 5,
+   "gscPosition": 76.8,
+   "topQuery": "jurassic park film trailer",
    "allViews": 3
   },
   {
    "path": "/movies/star-wars-episode-viii---the-last-jedi-2017",
+   "views": 0,
+   "prevViews": 2,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 1,
+   "gscPosition": 98,
+   "topQuery": null,
+   "allViews": 3
+  },
+  {
+   "path": "/movies/robocop-1987",
    "views": 0,
    "prevViews": 2,
    "users": 0,
@@ -407,8 +406,8 @@
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 37,
-   "gscPosition": 60.2,
+   "gscImpressions": 42,
+   "gscPosition": 61.2,
    "topQuery": "the prestige trailer",
    "allViews": 2
   },
@@ -953,6 +952,22 @@
    "allViews": 1
   },
   {
+   "path": "/movies/the-rocky-horror-picture-show-1975",
+   "views": 0,
+   "prevViews": 1,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "allCta": {
+    "justwatch": 1,
+    "prime": 1
+   }
+  },
+  {
    "path": "/movies/the-sandlot-1993",
    "views": 0,
    "prevViews": 1,
@@ -1261,17 +1276,6 @@
    "topQuery": "darjeeling limited trailer"
   },
   {
-   "path": "/movies/captain-america-the-winter-soldier-2014",
-   "views": 0,
-   "prevViews": 0,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 1,
-   "gscPosition": 94,
-   "topQuery": "captain america the winter soldier 2014 trailer"
-  },
-  {
    "path": "/movies/the-phoenician-scheme-2025",
    "views": 0,
    "prevViews": 0,
@@ -1283,14 +1287,14 @@
    "topQuery": "the phoenician scheme 2025 movie"
   },
   {
-   "path": "/movies/the-rock-1996",
+   "path": "/about",
    "views": 0,
    "prevViews": 0,
    "users": 0,
    "cta": {},
    "gscClicks": 0,
    "gscImpressions": 1,
-   "gscPosition": 49,
+   "gscPosition": 66,
    "topQuery": null
   }
  ],
@@ -1298,8 +1302,8 @@
   {
    "query": "the prestige trailer",
    "clicks": 0,
-   "impressions": 16,
-   "position": 63.1,
+   "impressions": 17,
+   "position": 62.9,
    "page": "/movies/the-prestige-2006"
   },
   {
@@ -1307,6 +1311,13 @@
    "clicks": 0,
    "impressions": 6,
    "position": 62,
+   "page": "/movies/the-prestige-2006"
+  },
+  {
+   "query": "the prestige movie trailer",
+   "clicks": 0,
+   "impressions": 6,
+   "position": 62.7,
    "page": "/movies/the-prestige-2006"
   },
   {
@@ -1324,17 +1335,17 @@
    "page": "/movies/jurassic-park-1993"
   },
   {
-   "query": "the prestige movie trailer",
-   "clicks": 0,
-   "impressions": 5,
-   "position": 62.4,
-   "page": "/movies/the-prestige-2006"
-  },
-  {
    "query": "prestige trailer",
    "clicks": 0,
    "impressions": 4,
    "position": 62.8,
+   "page": "/movies/the-prestige-2006"
+  },
+  {
+   "query": "trailer for the prestige",
+   "clicks": 0,
+   "impressions": 4,
+   "position": 63.8,
    "page": "/movies/the-prestige-2006"
   },
   {
@@ -1406,13 +1417,6 @@
    "impressions": 2,
    "position": 68,
    "page": "/movies/the-darjeeling-limited-2007"
-  },
-  {
-   "query": "trailer for the prestige",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 64,
-   "page": "/movies/the-prestige-2006"
   },
   {
    "query": "trailer prestige",
@@ -1499,13 +1503,6 @@
    "page": "/movies/captain-america-the-winter-soldier-2014"
   },
   {
-   "query": "jurassic park trailer",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 66,
-   "page": "/movies/jurassic-park-1993"
-  },
-  {
    "query": "selma movie",
    "clicks": 0,
    "impressions": 1,
@@ -1542,11 +1539,6 @@
   }
  ],
  "gscDaily": [
-  {
-   "date": "2026-11-02",
-   "clicks": 0,
-   "impressions": 2
-  },
   {
    "date": "2026-11-03",
    "clicks": 0,
@@ -1681,14 +1673,20 @@
    "date": "2026-11-29",
    "clicks": 0,
    "impressions": 2
+  },
+  {
+   "date": "2026-11-30",
+   "clicks": 0,
+   "impressions": 7
   }
  ],
  "allTime": {
   "start": "2026-09-13",
-  "views": 424,
-  "users": 259,
+  "views": 429,
+  "users": 262,
   "cta": {
    "films_banner": 2,
+   "disc": 1,
    "justwatch": 1,
    "prime": 1
   },
@@ -1987,6 +1985,11 @@
     "date": "2026-11-27",
     "views": 1,
     "cta": 0
+   },
+   {
+    "date": "2026-12-02",
+    "views": 5,
+    "cta": 1
    }
   ]
  },
@@ -1995,7 +1998,7 @@
    {
     "source": "(direct)",
     "medium": "(none)",
-    "sessions": 20
+    "sessions": 22
    },
    {
     "source": "chatgpt.com",
@@ -2054,6 +2057,18 @@
     "date": "2026-11-27",
     "source": "(direct)",
     "medium": "(none)",
+    "sessions": 1
+   },
+   {
+    "date": "2026-12-02",
+    "source": "(direct)",
+    "medium": "(none)",
+    "sessions": 2
+   },
+   {
+    "date": "2026-12-02",
+    "source": "google",
+    "medium": "organic",
     "sessions": 1
    }
   ]

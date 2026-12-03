@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-02T19:00:08.791Z",
+ "generatedAt": "2026-12-03T19:00:08.801Z",
  "period": {
-  "start": "2026-11-04",
-  "end": "2026-12-01"
+  "start": "2026-11-05",
+  "end": "2026-12-02"
  },
  "gscPeriod": {
-  "start": "2026-11-02",
-  "end": "2026-11-29"
+  "start": "2026-11-03",
+  "end": "2026-11-30"
  },
  "sources": {
   "ga4": true,
@@ -14,10 +14,12 @@
   "notes": []
  },
  "totals": {
-  "views": 3,
+  "views": 12,
   "prevViews": 0,
-  "users": 3,
-  "cta": {},
+  "users": 10,
+  "cta": {
+   "store_click": 3
+  },
   "gscClicks": 0,
   "gscImpressions": 0
  },
@@ -26,35 +28,102 @@
    "date": "2026-12-01",
    "views": 3,
    "cta": 0
+  },
+  {
+   "date": "2026-12-02",
+   "views": 9,
+   "cta": 3
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 3,
+   "views": 9,
    "prevViews": 0,
-   "users": 3,
+   "users": 7,
    "cta": {},
    "gscClicks": 0,
    "gscImpressions": 0,
    "gscPosition": null,
    "topQuery": null,
-   "allViews": 3,
-   "d7": 3
+   "allViews": 9,
+   "d7": 9
+  },
+  {
+   "path": "/contact",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1
+  },
+  {
+   "path": "/myer-discount-code",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {
+    "store_click": 2
+   },
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "allCta": {
+    "store_click": 2
+   },
+   "d7": 1
+  },
+  {
+   "path": "/the-iconic-discount-code",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {
+    "store_click": 1
+   },
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "allCta": {
+    "store_click": 1
+   },
+   "d7": 1
   }
  ],
  "queries": [],
- "gscDaily": [],
+ "gscDaily": [
+  {
+   "date": "2026-11-30",
+   "clicks": 0,
+   "impressions": 0
+  }
+ ],
  "allTime": {
   "start": "2026-12-01",
-  "views": 3,
-  "users": 3,
-  "cta": {},
+  "views": 12,
+  "users": 10,
+  "cta": {
+   "store_click": 3
+  },
   "daily": [
    {
     "date": "2026-12-01",
     "views": 3,
     "cta": 0
+   },
+   {
+    "date": "2026-12-02",
+    "views": 9,
+    "cta": 3
    }
   ]
  },
@@ -63,7 +132,7 @@
    {
     "source": "(direct)",
     "medium": "(none)",
-    "sessions": 3
+    "sessions": 9
    }
   ],
   "referrers": [],
@@ -73,6 +142,12 @@
     "source": "(direct)",
     "medium": "(none)",
     "sessions": 3
+   },
+   {
+    "date": "2026-12-02",
+    "source": "(direct)",
+    "medium": "(none)",
+    "sessions": 6
    }
   ]
  }
