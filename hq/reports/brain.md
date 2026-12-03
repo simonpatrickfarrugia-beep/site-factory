@@ -1,6 +1,6 @@
 # IMN brain
 
-Updated 2026-12-03. Every site check fix is recorded, then measured 35 days later against a control (rest of the site, or rest of the portfolio for site-wide fixes). Proven fix types climb the top-5 on every other site.
+Updated 2026-12-04. Every site check fix is recorded, then measured 35 days later against a control (rest of the site, or rest of the portfolio for site-wide fixes). Proven fix types climb the top-5 on every other site.
 
 **7 fixes recorded** · 7 measuring · 0 wins · 0 flat · 0 worse · 0 too little data
 
