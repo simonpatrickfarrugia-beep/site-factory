@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-01",
+  "checked": "2026-12-04",
   "note": "Every offer comes from the store's own website, with the page and the date we saw it. Codes go to history when they end; they're never shown as live after that.",
   "stores": [
     {
@@ -17,11 +17,11 @@
           "code": "NEWBESTIE20",
           "title": "$20 off your first order",
           "value": { "type": "amount", "n": 20 },
-          "minSpend": null,
-          "terms": "First order only. The store says T&Cs apply; it doesn't list them on the banner.",
-          "source": "https://www.petcircle.com.au/sale?page=2",
+          "minSpend": 100,
+          "terms": "First order only, minimum spend $100 (from the store's new-customer page). Not combinable with other offers; excludes prescription medication, Pet Circle Pharmacy and insurance items.",
+          "source": "https://www.petcircle.com.au/sale",
           "firstSeen": "2026-12-01",
-          "lastSeen": "2026-12-01",
+          "lastSeen": "2026-12-04",
           "ends": null,
           "status": "live"
         }
@@ -48,9 +48,9 @@
           "value": { "type": "percent", "n": 15 },
           "minSpend": 30,
           "terms": "Join Adore Rewards (free) and the code is emailed to you. First order only, valid 7 days, full-price items only, can't be combined with other codes, online only.",
-          "source": "https://www.adorebeauty.com.au/new-customer-offer.html",
+          "source": "https://www.adorebeauty.com.au/cms/new-customer-offer.html",
           "firstSeen": "2026-12-01",
-          "lastSeen": "2026-12-01",
+          "lastSeen": "2026-12-04",
           "ends": null,
           "status": "live"
         }
@@ -74,9 +74,9 @@
           "value": { "type": "amount", "n": 15 },
           "minSpend": null,
           "terms": "Join Showpo's mailing list and the discount comes by email. First order only.",
-          "source": "https://www.showpo.com/au/",
+          "source": "https://www.showpo.com/pages/delivery",
           "firstSeen": "2026-12-01",
-          "lastSeen": "2026-12-01",
+          "lastSeen": "2026-12-04",
           "ends": null,
           "status": "live"
         }
@@ -159,6 +159,20 @@
           "lastSeen": "2026-12-01",
           "ends": null,
           "status": "live"
+        },
+        {
+          "id": "sale-christmas-2for30",
+          "kind": "sale",
+          "code": null,
+          "title": "30% off when you buy 2 or more Christmas trees and decorations",
+          "value": { "type": "percent", "n": 30 },
+          "minSpend": null,
+          "terms": "Buy two or more. No code needed.",
+          "source": "https://www.myer.com.au/c/offers",
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-04",
+          "ends": null,
+          "status": "live"
         }
       ],
       "history": []
@@ -181,10 +195,114 @@
       "url": "https://www.princesspolly.com.au/",
       "category": "Fashion",
       "facts": [
-        { "k": "Returns", "v": "30 days to start a return", "source": "https://support.princesspolly.com.au/en-US/articles/return-policy-41243" },
-        { "k": "Exchanges", "v": "Free instant exchanges for Australian customers", "source": "https://support.princesspolly.com.au/en-US/articles/return-policy-41243" }
+        { "k": "Returns", "v": "30 days from delivery (refund less $6.95; free return for exchange or gift card). Orders placed 23 Nov to 15 Dec have until 15 Jan to book a return", "source": "https://www.princesspolly.com.au/pages/returns-exchanges/locale/" },
+        { "k": "Exchanges", "v": "Free instant exchanges for Australian customers", "source": "https://support.princesspolly.com.au/en-US/articles/return-policy-41243" },
+        { "k": "Student discount", "v": "At least 15% off for students verified with UNiDAYS or Student Beans, plus at least 5% extra on sale items", "source": "https://www.princesspolly.com.au/pages/student-discounts" }
+      ],
+      "offers": [
+        {
+          "id": "group-chat-15",
+          "kind": "signup",
+          "code": null,
+          "title": "15% off when you join the group chat",
+          "value": { "type": "percent", "n": 15 },
+          "minSpend": null,
+          "terms": "Join Princess Polly's group chat. The page doesn't list the terms.",
+          "source": "https://www.princesspolly.com.au/pages/student-discounts",
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-04",
+          "ends": null,
+          "status": "live"
+        }
+      ],
+      "history": [
+        { "date": "2026-12-04", "text": "Holiday returns: orders placed from 23 Nov to 15 Dec have until 15 Jan to book a return." }
+      ]
+    },
+    {
+      "slug": "dominos",
+      "name": "Domino's",
+      "url": "https://www.dominos.com.au/",
+      "category": "Food & takeaway",
+      "path": "dominos-vouchers",
+      "term": "vouchers",
+      "facts": [
+        { "k": "Minimum delivery order", "v": "Varies by store, no more than $22.90 including surcharges", "source": "https://www.dominos.com.au/offers/" },
+        { "k": "Surcharges", "v": "10% on Sundays, 10% after 10pm in selected stores, 15% on public holidays, 20% on Christmas Day", "source": "https://www.dominos.com.au/offers/" }
       ],
       "offers": [],
+      "history": []
+    },
+    {
+      "slug": "hungry-jacks",
+      "name": "Hungry Jack's",
+      "url": "https://www.hungryjacks.com.au/",
+      "category": "Food & takeaway",
+      "path": "hungry-jacks-vouchers",
+      "term": "vouchers",
+      "facts": [
+        { "k": "App deals", "v": "Jack's App Deals and weekly reward vouchers are exclusive to the Hungry Jack's app", "source": "https://www.hungryjacks.com.au/vouchers" },
+        { "k": "Shake & Win", "v": "Two shakes a day in the app to win a prize", "source": "https://www.hungryjacks.com.au/vouchers" }
+      ],
+      "offers": [
+        {
+          "id": "fifth-coffee-free",
+          "kind": "sale",
+          "code": null,
+          "title": "Every 5th Jack's Café barista coffee free",
+          "value": null,
+          "minSpend": null,
+          "terms": "Scan your Jack's Café digital loyalty card (in the Hungry Jack's app) in store or drive-thru. Conditions apply.",
+          "source": "https://www.hungryjacks.com.au/download",
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-04",
+          "ends": null,
+          "status": "live"
+        },
+        {
+          "id": "my-hjs-vouchers",
+          "kind": "signup",
+          "code": null,
+          "title": "My HJ's member vouchers",
+          "value": null,
+          "minSpend": null,
+          "terms": "Join My HJ's to receive vouchers to redeem in restaurant or online. The page doesn't list amounts.",
+          "source": "https://www.hungryjacks.com.au/vouchers",
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-04",
+          "ends": null,
+          "status": "live"
+        }
+      ],
+      "history": []
+    },
+    {
+      "slug": "red-rooster",
+      "name": "Red Rooster",
+      "url": "https://www.redrooster.com.au/",
+      "category": "Food & takeaway",
+      "path": "red-rooster-deals",
+      "term": "deals",
+      "facts": [
+        { "k": "Loyalty program", "v": "Red Royalty: earn Reward Dollars on full-price items", "source": "https://www.redrooster.com.au/red-rooster-red-royalty-loyalty-program-terms-conditions/" },
+        { "k": "Birthday offer", "v": "Red Royalty members get $3 to $10 depending on tier, valid 30 days, photo ID required", "source": "https://www.redrooster.com.au/red-rooster-red-royalty-loyalty-program-terms-conditions/" }
+      ],
+      "offers": [
+        {
+          "id": "whole-chicken-10",
+          "kind": "sale",
+          "code": null,
+          "title": "$10 whole roast chicken",
+          "value": null,
+          "minSpend": null,
+          "terms": "Monday to Wednesday only, 16 Nov to 9 Dec 2026. In-store limit 2, click and collect limit 1. $1 more in some stores. Not for delivery or at stadium and airport stores.",
+          "source": "https://www.redrooster.com.au/value/",
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-04",
+          "ends": "2026-12-09",
+          "status": "live"
+        }
+      ],
       "history": []
     }
   ]
