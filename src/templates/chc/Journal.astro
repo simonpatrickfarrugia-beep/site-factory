@@ -7,6 +7,7 @@ interface Props {
     howTo: { t: string; d: string }[]; prompts: Record<string, string[]>; affirmations: string[];
     files: { full: { href: string; label: string; note: string }; one: { href: string; label: string; note: string } };
     preview: string;
+    print?: { href: string; label: string; text: string };
   };
 }
 const { book, page: j } = Astro.props;
@@ -21,6 +22,9 @@ const { book, page: j } = Astro.props;
         <a class="chc-link" href={j.files.one.href} download data-cta="journal_1">{j.files.one.label}</a>
       </p>
       <p class="chc-small">{j.files.full.note}. Print it, or fill it in on a tablet.</p>
+      {j.print && (
+        <p class="chc-journal-print">{j.print.text} <a class="chc-link" href={j.print.href} target="_blank" rel="noopener" data-cta="journal_amazon">{j.print.label}</a></p>
+      )}
     </div>
     <img class="chc-journal-preview" src={j.preview} width="350" height="497" alt="A page from the journal: morning intentions (grateful for, what will make today great, affirmation) and evening reflection (amazing things, lesson learnt, daily win)." />
   </div>
