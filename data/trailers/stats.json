@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-03T19:00:08.801Z",
+ "generatedAt": "2026-12-04T19:00:08.977Z",
  "period": {
-  "start": "2026-11-05",
-  "end": "2026-12-02"
+  "start": "2026-11-06",
+  "end": "2026-12-03"
  },
  "gscPeriod": {
-  "start": "2026-11-03",
-  "end": "2026-11-30"
+  "start": "2026-11-04",
+  "end": "2026-12-01"
  },
  "sources": {
   "ga4": true,
@@ -15,14 +15,14 @@
  },
  "totals": {
   "views": 59,
-  "prevViews": 185,
+  "prevViews": 177,
   "users": 31,
   "cta": {
    "films_banner": 1,
    "disc": 1
   },
   "gscClicks": 0,
-  "gscImpressions": 102
+  "gscImpressions": 109
  },
  "daily": [
   {
@@ -104,7 +104,7 @@
   {
    "path": "/",
    "views": 21,
-   "prevViews": 61,
+   "prevViews": 56,
    "users": 18,
    "cta": {
     "films_banner": 1
@@ -145,8 +145,8 @@
    "gscPosition": null,
    "topQuery": null,
    "allViews": 4,
-   "d7": 1,
-   "prev7": 0
+   "prev7": 1,
+   "d7": 0
   },
   {
    "path": "/free-classic-movies",
@@ -258,7 +258,7 @@
   {
    "path": "/movies/star-wars-episode-v---the-empire-strikes-back-1980",
    "views": 0,
-   "prevViews": 7,
+   "prevViews": 4,
    "users": 0,
    "cta": {},
    "gscClicks": 0,
@@ -286,9 +286,9 @@
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
+   "gscImpressions": 3,
+   "gscPosition": 54.7,
+   "topQuery": "batman 2005 trailer",
    "allViews": 4
   },
   {
@@ -1265,6 +1265,17 @@
    "topQuery": "martin luther king film 2014"
   },
   {
+   "path": "/discover/wes-anderson-feature-films",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 4,
+   "gscPosition": 90.8,
+   "topQuery": "wes anderson movies"
+  },
+  {
    "path": "/movies/the-darjeeling-limited-2007",
    "views": 0,
    "prevViews": 0,
@@ -1398,6 +1409,13 @@
    "page": "/discover/1999-box-office-highlights"
   },
   {
+   "query": "wes anderson movies",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 92,
+   "page": "/discover/wes-anderson-feature-films"
+  },
+  {
    "query": "martin luther king film 2014",
    "clicks": 0,
    "impressions": 2,
@@ -1424,6 +1442,27 @@
    "impressions": 2,
    "position": 70.5,
    "page": "/movies/the-prestige-2006"
+  },
+  {
+   "query": "batman 2005 trailer",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 52,
+   "page": "/movies/batman-begins-2005"
+  },
+  {
+   "query": "batman begins movie trailer",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 57,
+   "page": "/movies/batman-begins-2005"
+  },
+  {
+   "query": "batman begins trailer",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 55,
+   "page": "/movies/batman-begins-2005"
   },
   {
    "query": "insomnia trailer",
@@ -1496,6 +1535,20 @@
    "page": "/discover/1999-box-office-highlights"
   },
   {
+   "query": "wes anderson movie",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 86,
+   "page": "/discover/wes-anderson-feature-films"
+  },
+  {
+   "query": "wes anderson movies streaming now",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 93,
+   "page": "/discover/wes-anderson-feature-films"
+  },
+  {
    "query": "captain america the winter soldier 2014 trailer",
    "clicks": 0,
    "impressions": 1,
@@ -1539,11 +1592,6 @@
   }
  ],
  "gscDaily": [
-  {
-   "date": "2026-11-03",
-   "clicks": 0,
-   "impressions": 0
-  },
   {
    "date": "2026-11-04",
    "clicks": 0,
@@ -1676,6 +1724,11 @@
   },
   {
    "date": "2026-11-30",
+   "clicks": 0,
+   "impressions": 7
+  },
+  {
+   "date": "2026-12-01",
    "clicks": 0,
    "impressions": 7
   }
