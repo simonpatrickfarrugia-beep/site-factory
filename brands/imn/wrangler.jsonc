@@ -15,7 +15,10 @@
     "html_handling": "drop-trailing-slash",
     "not_found_handling": "404-page"
   },
-  "vars": { "BRAND": "imn", "FORMS": "start,enquiry,check", "PREVIEWS": "1", "PREVIEW_GUARANTEE": "both", "LABS": "1", "WEBCHECK": "1" },
+  "vars": { "BRAND": "imn", "FORMS": "start,enquiry,check", "PREVIEWS": "1", "PREVIEW_GUARANTEE": "both", "LABS": "1", "WEBCHECK": "1",
+    // Instant "new enquiry" email to Simon's Outlook (src/worker/site.ts notifySimon). Backup: the enquiries workflow.
+    "NOTIFY_FROM": "forms@imnetwork.com.au", "NOTIFY_TO": "simon@communityhelp.com.au" },
+  "send_email": [{ "name": "NOTIFY", "destination_address": "simon@communityhelp.com.au" }],
   // The free website check's engine (workers/health-check): /api/webcheck asks it, so the Labs page, IMN HQ and
   // outreach reports all score a site the same way. Deploy health-check first if it's ever renamed.
   "services": [{ "binding": "HEALTH_CHECK", "service": "health-check" }],

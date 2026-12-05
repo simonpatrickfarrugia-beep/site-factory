@@ -39,6 +39,7 @@ import LAB_REGISTRY from '../../data/imn/labs.json';
 import { webcheck } from './webcheck';
 import { social, watchPage } from './social';
 import { codes } from './codes';
+import { EmailMessage } from 'cloudflare:email';
 
 export interface Env {
   /** "1" serves IMN website previews at /preview/<slug> from D1 `previews` (imn only). */
@@ -73,6 +74,36 @@ export interface Env {
   CODES?: string;
   /** R2 bucket with the free classic movies (trailers brand only). */
   FILMS?: R2Bucket;
+  /** Cloudflare send_email binding: an instant "new enquiry" email to Simon's Outlook on every form submission.
+   *  Its destination is locked in wrangler.jsonc (a verified Email Routing address), so it can only ever email Simon. */
+  NOTIFY?: SendEmail;
+  /** From address for the alert, on a domain with Email Routing on, e.g. "forms@imnetwork.com.au". */
+  NOTIFY_FROM?: string;
+  /** Simon's inbox (must match the binding's destination_address). */
+  NOTIFY_TO?: string;
+}
+
+/** Instant alert to Simon for a new form submission. Never throws: the row is already saved and the
+ *  thrice-daily `enquiries` workflow is the backup if this email fails. */
+async function notifySimon(env: Env, form: string, page: string, data: Record<string, string>): Promise<void> {
+  if (!env.NOTIFY || !env.NOTIFY_FROM || !env.NOTIFY_TO) return;
+  try {
+    const clean = (v: string) => v.replace(/[\r\n]+/g, ' ').trim();
+    const who = clean(data.business || data.name || data.email || 'someone');
+    const subject = `New ${form} enquiry on ${env.BRAND}: ${who}`.slice(0, 150);
+    const lines = Object.entries(data).filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`);
+    const body = [`New "${form}" form submission on ${env.BRAND} (page ${page}).`, '', ...lines, '',
+      'Reply to this email to answer them directly. It is also saved in D1 (table submissions).'].join('\r\n');
+    const b64 = (t: string) => btoa(String.fromCharCode(...new TextEncoder().encode(t)));
+    const replyTo = EMAIL.test(data.email ?? '') ? `Reply-To: ${data.email}\r\n` : '';
+    const raw = `From: IMN Forms <${env.NOTIFY_FROM}>\r\nTo: ${env.NOTIFY_TO}\r\n${replyTo}` +
+      `Subject: =?UTF-8?B?${b64(subject)}?=\r\nMessage-ID: <${crypto.randomUUID()}@${env.NOTIFY_FROM.split('@')[1]}>\r\n` +
+      `Date: ${new Date().toUTCString()}\r\nMIME-Version: 1.0\r\nContent-Type: text/plain; charset=utf-8\r\n` +
+      `Content-Transfer-Encoding: base64\r\n\r\n${(b64(body).match(/.{1,76}/g) ?? []).join('\r\n')}\r\n`;
+    await env.NOTIFY.send(new EmailMessage(env.NOTIFY_FROM, env.NOTIFY_TO, raw));
+  } catch (e) {
+    console.error('notify failed', e);
+  }
 }
 
 type LabRule = { slug: string; status: string; domain?: string };
@@ -141,7 +172,7 @@ function humanTiming(stamp: string | undefined): boolean {
   return Number.isFinite(age) && age >= 3000 && age <= 86_400_000;
 }
 
-async function submit(request: Request, env: Env, form: string): Promise<Response> {
+async function submit(request: Request, env: Env, form: string, ctx?: ExecutionContext): Promise<Response> {
   const wantsJson = (request.headers.get('accept') ?? '').includes('application/json') || request.headers.get('sec-fetch-mode') === 'cors';
   const page = (() => { try { return new URL(request.headers.get('referer') ?? '/', request.url).pathname; } catch { return '/'; } })();
   const back = (ok: boolean, message: string, status = ok ? 200 : 400) =>
@@ -159,6 +190,8 @@ async function submit(request: Request, env: Env, form: string): Promise<Respons
   }
   await env.DB.prepare('INSERT INTO submissions (id, brand, form, data, page) VALUES (?, ?, ?, ?, ?)')
     .bind(crypto.randomUUID(), env.BRAND, form, JSON.stringify(data), page.slice(0, 300)).run();
+  const alert = notifySimon(env, form, page, data);
+  if (ctx) ctx.waitUntil(alert); else await alert;
   return back(true, 'Sent.');
 }
 
@@ -382,7 +415,7 @@ async function embed(request: Request, env: Env, widget?: string): Promise<Respo
 }
 
 export default {
-  async fetch(request: Request, env: Env): Promise<Response> {
+  async fetch(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
     const reqUrl = new URL(request.url);
     const { pathname } = reqUrl;
     const gate = labGate(reqUrl, env);
@@ -418,7 +451,7 @@ export default {
     if (sub && allowed.includes(sub[1])) {
       if (request.method !== 'POST') return new Response('Method not allowed', { status: 405, headers: { allow: 'POST' } });
       try {
-        return await submit(request, env, sub[1]);
+        return await submit(request, env, sub[1], ctx);
       } catch (e) {
         console.error('submit failed', e);
         return Response.json({ ok: false, message: 'Something went wrong. Please try again.' }, { status: 500 });
