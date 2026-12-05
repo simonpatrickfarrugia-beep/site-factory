@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-04T19:00:08.977Z",
+ "generatedAt": "2026-12-05T19:00:08.740Z",
  "period": {
-  "start": "2026-11-06",
-  "end": "2026-12-03"
+  "start": "2026-11-07",
+  "end": "2026-12-04"
  },
  "gscPeriod": {
-  "start": "2026-11-04",
-  "end": "2026-12-01"
+  "start": "2026-11-05",
+  "end": "2026-12-02"
  },
  "sources": {
   "ga4": true,
@@ -14,15 +14,15 @@
   "notes": []
  },
  "totals": {
-  "views": 59,
+  "views": 61,
   "prevViews": 177,
-  "users": 31,
+  "users": 33,
   "cta": {
    "films_banner": 1,
    "disc": 1
   },
   "gscClicks": 0,
-  "gscImpressions": 109
+  "gscImpressions": 113
  },
  "daily": [
   {
@@ -84,6 +84,11 @@
    "date": "2026-12-02",
    "views": 5,
    "cta": 1
+  },
+  {
+   "date": "2026-12-04",
+   "views": 2,
+   "cta": 0
   }
  ],
  "pages": [
@@ -103,9 +108,9 @@
   },
   {
    "path": "/",
-   "views": 21,
+   "views": 23,
    "prevViews": 56,
-   "users": 18,
+   "users": 20,
    "cta": {
     "films_banner": 1
    },
@@ -113,12 +118,12 @@
    "gscImpressions": 3,
    "gscPosition": 41,
    "topQuery": "movietr",
-   "allViews": 203,
+   "allViews": 205,
    "allCta": {
     "films_banner": 2
    },
-   "prev7": 10,
-   "d7": 5
+   "prev7": 8,
+   "d7": 6
   },
   {
    "path": "/original-films",
@@ -286,8 +291,8 @@
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 3,
-   "gscPosition": 54.7,
+   "gscImpressions": 4,
+   "gscPosition": 57.3,
    "topQuery": "batman 2005 trailer",
    "allViews": 4
   },
@@ -406,8 +411,8 @@
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 42,
-   "gscPosition": 61.2,
+   "gscImpressions": 43,
+   "gscPosition": 61.3,
    "topQuery": "the prestige trailer",
    "allViews": 2
   },
@@ -1254,6 +1259,17 @@
    "topQuery": "insomnia film trailer"
   },
   {
+   "path": "/discover/wes-anderson-feature-films",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 6,
+   "gscPosition": 91.3,
+   "topQuery": "wes anderson movies"
+  },
+  {
    "path": "/movies/selma-2014",
    "views": 0,
    "prevViews": 0,
@@ -1263,17 +1279,6 @@
    "gscImpressions": 6,
    "gscPosition": 88.2,
    "topQuery": "martin luther king film 2014"
-  },
-  {
-   "path": "/discover/wes-anderson-feature-films",
-   "views": 0,
-   "prevViews": 0,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 4,
-   "gscPosition": 90.8,
-   "topQuery": "wes anderson movies"
   },
   {
    "path": "/movies/the-darjeeling-limited-2007",
@@ -1318,17 +1323,17 @@
    "page": "/movies/the-prestige-2006"
   },
   {
+   "query": "the prestige movie trailer",
+   "clicks": 0,
+   "impressions": 7,
+   "position": 62.6,
+   "page": "/movies/the-prestige-2006"
+  },
+  {
    "query": "the prestige film trailer",
    "clicks": 0,
    "impressions": 6,
    "position": 62,
-   "page": "/movies/the-prestige-2006"
-  },
-  {
-   "query": "the prestige movie trailer",
-   "clicks": 0,
-   "impressions": 6,
-   "position": 62.7,
    "page": "/movies/the-prestige-2006"
   },
   {
@@ -1374,6 +1379,13 @@
    "page": "/discover/1999-box-office-highlights"
   },
   {
+   "query": "wes anderson movies",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 92.3,
+   "page": "/discover/wes-anderson-feature-films"
+  },
+  {
    "query": "movietr",
    "clicks": 0,
    "impressions": 2,
@@ -1407,13 +1419,6 @@
    "impressions": 2,
    "position": 50.5,
    "page": "/discover/1999-box-office-highlights"
-  },
-  {
-   "query": "wes anderson movies",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 92,
-   "page": "/discover/wes-anderson-feature-films"
   },
   {
    "query": "martin luther king film 2014",
@@ -1462,6 +1467,13 @@
    "clicks": 0,
    "impressions": 1,
    "position": 55,
+   "page": "/movies/batman-begins-2005"
+  },
+  {
+   "query": "trailer batman begins",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 65,
    "page": "/movies/batman-begins-2005"
   },
   {
@@ -1592,11 +1604,6 @@
   }
  ],
  "gscDaily": [
-  {
-   "date": "2026-11-04",
-   "clicks": 0,
-   "impressions": 0
-  },
   {
    "date": "2026-11-05",
    "clicks": 0,
@@ -1731,12 +1738,17 @@
    "date": "2026-12-01",
    "clicks": 0,
    "impressions": 7
+  },
+  {
+   "date": "2026-12-02",
+   "clicks": 0,
+   "impressions": 4
   }
  ],
  "allTime": {
   "start": "2026-09-13",
-  "views": 429,
-  "users": 262,
+  "views": 431,
+  "users": 264,
   "cta": {
    "films_banner": 2,
    "disc": 1,
@@ -2043,6 +2055,11 @@
     "date": "2026-12-02",
     "views": 5,
     "cta": 1
+   },
+   {
+    "date": "2026-12-04",
+    "views": 2,
+    "cta": 0
    }
   ]
  },
@@ -2051,7 +2068,7 @@
    {
     "source": "(direct)",
     "medium": "(none)",
-    "sessions": 22
+    "sessions": 24
    },
    {
     "source": "chatgpt.com",
@@ -2076,12 +2093,6 @@
    }
   ],
   "daily": [
-   {
-    "date": "2026-11-20",
-    "source": "(direct)",
-    "medium": "(none)",
-    "sessions": 3
-   },
    {
     "date": "2026-11-22",
     "source": "(direct)",
@@ -2123,6 +2134,12 @@
     "source": "google",
     "medium": "organic",
     "sessions": 1
+   },
+   {
+    "date": "2026-12-04",
+    "source": "(direct)",
+    "medium": "(none)",
+    "sessions": 2
    }
   ]
  }
