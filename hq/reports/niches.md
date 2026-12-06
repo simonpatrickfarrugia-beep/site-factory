@@ -1,6 +1,6 @@
 # Niche finder
 
-Updated 2026-11-29. Google searches in the United States unless an idea says otherwise (Market column). Score = 30% demand + 25% money (CPC) + 25% ease (SEO difficulty) + 20% fit (Claude: data source, automation, monetisation, risk).
+Updated 2026-12-06. Google searches in the United States unless an idea says otherwise (Market column). Score = 30% demand + 25% money (CPC) + 25% ease (SEO difficulty) + 20% fit (Claude: data source, automation, monetisation, risk).
 
 Add ideas by chat: "score these niches: …". Rules: launch at most one new site a month, only while the last one is on track.
 
@@ -32,21 +32,24 @@ Add ideas by chat: "score these niches: …". Rules: launch at most one new site
 | 22 | Movie soundtracks and film music | United States | **53** | 79 | 0 | 81 | 45 | 2,377,600 | $0.08 | 19 |
 | 23 | Pet insurance quotes by breed and state | United States | **52** | 0 | 100 | 89 | 22 | 310 | $18.53 | 11 |
 | 24 | Heat pump and furnace installer cost by state | United States | **52** | 0 | 100 | 81 | 36 | 140 | $5.45 | 19 |
-| 25 | Victoria: where to eat by town | Australia | **51** | 40 | 41 | 96 | 22 | 155,710 | $0.50 | 4 |
-| 26 | Australian clothing brands directory (beason.com.au) | Australia | **50** | 43 | 61 | 60 | 34 | 189,760 | $1.09 | 40 |
-| 27 | Australian winter wear: beanies, jackets and knitwear | Australia | **50** | 13 | 57 | 96 | 38 | 24,330 | $0.92 | 4 |
-| 28 | Cruise line port guide: ship itineraries by port with shore excursion booking | United States | **47** | 0 | 64 | 98 | 30 | 6,770 | $1.24 | 2 |
-| 29 | US public library branches by city | United States | **46** | 22 | 54 | 77 | 34 | 45,100 | $0.84 | 23 |
-| 30 | Retro game finder: where to play classic games today (AU) | Australia | **42** | 31 | 19 | 82 | 38 | 84,660 | $0.21 | 18 |
-| 31 | Australian loungewear and comfortwear brands | Australia | **42** | 0 | 55 | 90 | 28 | 7,150 | $0.86 | 10 |
-| 32 | Hurricane history by coastal state | United States | **33** | 0 | 0 | 97 | 42 | 30 | — | 3 |
-| 33 | US airport runway and elevation facts | United States | **33** | 0 | 0 | 100 | 42 | 730 | — | 0 |
-| 34 | US school district enrollment by county | United States | **31** | 0 | 0 | 95 | 38 | 20 | — | 5 |
-| 35 | Freshwater fish species by state | United States | **28** | 0 | 0 | 94 | 22 | 650 | $0.03 | 6 |
-| 36 | Rail travel times between NSW stations | Australia | **21** | 0 | 0 | 50 | 44 | 0 | — | — |
-| 37 | Dog walking and boarding rates by city | United States | **21** | 0 | 0 | 50 | 42 | 0 | — | — |
-| 38 | Hunting and fishing licence prices by US state | United States | **21** | 0 | 0 | 50 | 42 | 0 | — | — |
-| 39 | Wedding venue and caterer prices by US metro | United States | **17** | 0 | 0 | 50 | 20 | 0 | — | — |
+| 25 | Pet-friendly RV and campground by park | United States | **52** | 8 | 65 | 99 | 42 | 17,130 | $1.26 | 1 |
+| 26 | Victoria: where to eat by town | Australia | **51** | 40 | 41 | 96 | 22 | 155,710 | $0.50 | 4 |
+| 27 | Australian clothing brands directory (beason.com.au) | Australia | **50** | 43 | 61 | 60 | 34 | 189,760 | $1.09 | 40 |
+| 28 | Australian winter wear: beanies, jackets and knitwear | Australia | **50** | 13 | 57 | 96 | 38 | 24,330 | $0.92 | 4 |
+| 29 | Hiking boot and trail shoe fit by brand and foot width | United States | **49** | 0 | 76 | 98 | 28 | 630 | $1.93 | 2 |
+| 30 | Cruise line port guide: ship itineraries by port with shore excursion booking | United States | **47** | 0 | 64 | 98 | 30 | 6,770 | $1.24 | 2 |
+| 31 | US public library branches by city | United States | **46** | 22 | 54 | 77 | 34 | 45,100 | $0.84 | 23 |
+| 32 | Retro game finder: where to play classic games today (AU) | Australia | **42** | 31 | 19 | 82 | 38 | 84,660 | $0.21 | 18 |
+| 33 | Australian loungewear and comfortwear brands | Australia | **42** | 0 | 55 | 90 | 28 | 7,150 | $0.86 | 10 |
+| 34 | Hurricane history by coastal state | United States | **33** | 0 | 0 | 97 | 42 | 30 | — | 3 |
+| 35 | US airport runway and elevation facts | United States | **33** | 0 | 0 | 100 | 42 | 730 | — | 0 |
+| 36 | US school district enrollment by county | United States | **31** | 0 | 0 | 95 | 38 | 20 | — | 5 |
+| 37 | Freshwater fish species by state | United States | **28** | 0 | 0 | 94 | 22 | 650 | $0.03 | 6 |
+| 38 | Whole-home water filter and softener cost by water quality | United States | **22** | 0 | 0 | 50 | 45 | 0 | — | — |
+| 39 | Rail travel times between NSW stations | Australia | **21** | 0 | 0 | 50 | 44 | 0 | — | — |
+| 40 | Dog walking and boarding rates by city | United States | **21** | 0 | 0 | 50 | 42 | 0 | — | — |
+| 41 | Hunting and fishing licence prices by US state | United States | **21** | 0 | 0 | 50 | 42 | 0 | — | — |
+| 42 | Wedding venue and caterer prices by US metro | United States | **17** | 0 | 0 | 50 | 20 | 0 | — | — |
 
 ## US take-home pay by salary and state: 77/100
 
@@ -1239,6 +1242,52 @@ _Seeds: how much is pet insurance for a labrador, cheapest dog insurance for sen
 
 _Seeds: heat pump installation cost in minnesota, furnace replacement cost in ohio, heat pump rebate in new york. Data cost: US$0.103._
 
+## Pet-friendly RV and campground by park: 52/100
+
+**Verdict:** The data is real and the core query ("dog friendly campsites") has steady demand, but the headline 2.25M/mo figure double-counts close variants, and the near-zero KD values need checking in a second tool. Pet-policy coverage in free sources is patchy, BringFido, The Dyrt, Campendium and Hipcamp already own much of this intent, and the affiliate yields look thin, so this only works as a narrow, well-verified directory, not a broad mass-generated one.
+
+**Site angle:** A state-by-state directory of dog-friendly campgrounds and RV parks, built from RIDB (Recreation.gov) plus state park APIs or open data, with a visible 'pet rules verified on [date]' field and a link to the official source on every page. Start with 2-3 states where pet-policy data is structured, then expand only where the data is verified.
+
+**Data sources:** Recreation.gov RIDB API (free key; check whether pet-policy fields are actually populated per facility); State park and campground open data portals (state-specific; check licence and attribution terms for each); USGS/NPS/USFS public open data for facility coordinates and names; Hipcamp and similar listing data only if the terms allow it (likely not; do not scrape); Manual verification sample: phone or site checks for a subset of pages to confirm pet rules
+
+**Money:** Amazon Associates for dog and camping gear (typically low single-digit percentages; verify current rates); REI affiliate programme via its network (verify current commission rates, do not assume 3-8%); Hipcamp affiliate or partner terms, if they exist and are open to a small site (verify before building around it); Display ads on state and campground pages once traffic justifies it
+
+**Page types:** /[state]/dog-friendly-campgrounds/ hub pages with a filterable list; /campgrounds/[state]/[campground-slug] detail pages: fees, hookups, pet rules, leash and breed or size limits, source link, last verified date; /[state]/dog-friendly-rv-parks/ for RV-specific intent; /[state]/[city]/dog-friendly-campsites/ only where at least 5 verified listings exist; /gear/[dog-camping-need]/ guides linking to affiliate products, written once, not generated per page
+
+**Risks:** Pet rules change often and out-of-date information can strand a dog or cause a refused booking; this needs a re-verification schedule and a clear disclaimer, which is close to a trust-sensitive niche even if not formally YMYL; Thin or near-duplicate pages with only a name and a pet yes/no will be treated as thin content; each page needs real, distinct facts; Many 'near me' searches are map-pack intent that a programmatic site will not win; Competition from BringFido, The Dyrt, Campendium, AllStays and Hipcamp, which already have reviews, photos and user data; Recreation.gov and state data licence and attribution terms may restrict commercial reuse or require specific credit; Affiliate economics are small: gear commissions at a few percent on modest traffic may not cover hosting and upkeep; Keyword volume figures are inflated by variant grouping; actual addressable traffic is likely much lower than 2.25M/mo; KD values of 0 and blank fields are unreliable and must be checked in a second SEO tool before committing
+
+**Easy wins** (500+ searches, difficulty ≤ 30):
+
+| Search | /mo | Difficulty | CPC |
+|---|---:|---:|---:|
+| dog friendly campsites | 2,400 | 0 | $0.65 |
+| campsites that allow dogs | 2,400 | 0 | $0.65 |
+| dog friendly campsites near me | 1,900 | 0 | $1.61 |
+| dog friendly camp sites | 1,900 | 0 | $0.90 |
+| dog friendly campsite near me | 1,900 | 0 | $1.61 |
+
+**Biggest searches:**
+
+| Search | /mo | Difficulty | CPC |
+|---|---:|---:|---:|
+| dog friendly campsites | 2,400 | 0 | $0.65 |
+| campsites that allow dogs | 2,400 | 0 | $0.65 |
+| dog friendly campsites near me | 1,900 | 0 | $1.61 |
+| dog friendly camp sites | 1,900 | 0 | $0.90 |
+| dog friendly campsite near me | 1,900 | 0 | $1.61 |
+| campsites that accept dogs | 1,900 | — | $0.90 |
+| campsites that take dogs | 1,900 | — | $0.90 |
+| dog friendly camp site near me | 1,900 | — | $1.61 |
+| rv park dog friendly | 390 | 0 | $2.61 |
+| campsites near me that allow dogs | 210 | 0 | $0.76 |
+| dog friendly rv park near me | 90 | 0 | $2.09 |
+| camp sites with dogs | 50 | — | — |
+| camp sites that allow dogs | 30 | 5 | $0.09 |
+| best dog friendly campsites | 20 | 0 | — |
+| campsites for dogs | 20 | — | $2.36 |
+
+_Seeds: dog friendly campground [park], pet friendly rv park [state], campsite with dog [park] price. Data cost: US$0.105._
+
 ## Victoria: where to eat by town: 51/100
 
 **Verdict:** The data can produce hundreds of venue pages, but OSM gives names, cuisine and hours only, with no ratings, menus or quality signal. The high-volume queries ask for judgement ('best', 'nice', 'good'), which generated lists can't honestly answer, and the commercial value is low (CPC about $0.50, weak affiliates).
@@ -1394,6 +1443,31 @@ _Seeds: australian clothing brands, australian made clothing, australian fashion
 | winter coat au | 480 | 0 | $0.92 |
 
 _Seeds: beanies australia, winter jackets australia, merino wool clothing australia, australian knitwear brands, best winter jacket australia. Data cost: US$0.114._
+
+## Hiking boot and trail shoe fit by brand and foot width: 49/100
+
+**Verdict:** The 2.09M/mo figure doesn't reconcile with the listed head terms, which total roughly 630/mo, and the 14,947 long-tail keywords are mostly tiny variants Google groups together. Width data is also inconsistent across brands, so the demand is small and the data is expensive to make reliable. It is workable only as one focused, hand-verified site, not a mass-generated network.
+
+**Site angle:** One site, bootwidths.com: a fit database of about 150-300 current men's and women's hiking and trail models, each with verified last width, toe-box and heel-volume notes, and width-specific comparison pages (e.g. /women-wide-hiking-boots/), with verified measurements and dated notes.
+
+**Data sources:** Manufacturer spec sheets and fit pages, collected manually or semi-manually and checked against each brand's terms of use; Amazon Product Advertising API, available only after Associates qualification, for titles, prices and images; Affiliate product feeds from Impact, CJ or Rakuten where REI or Backcountry offer them (verify availability); Your own measurement log of models (last width, toe-box shape) with dates and sources
+
+**Money:** Amazon Associates (about 3-4% on footwear); Backcountry affiliate program (about 5-8% on a roughly $150 shoe; verify current terms and network); REI affiliate program via its affiliate network (verify terms); Light display ads only once traffic is established; low value at this volume
+
+**Page types:** /[brand]-[model]/ spec pages with width, toe-box and heel-volume data and dated sources; /[category]-for-[gender]-wide-feet/ category pages (e.g. women's wide hiking boots); /compare/[model-a]-vs-[model-b]/ pages with measured differences; /[width-code]/ explainer pages covering D, 2E and 4E sizing for each brand
+
+**Risks:** Keyword volumes are small: the top terms total about 630/mo, so realistic traffic is a few thousand visits/month at best; The 2.09M/mo and 14,947-keyword figures look inflated or double-counted and should be verified in a keyword tool before any investment; Width data is inconsistent or missing across brands; scraped or unverified fit claims could mislead buyers and create liability; Scraping manufacturer or retailer sites may breach terms of use; manual collection is safer; Foot-health and fit advice edges toward YMYL if it implies medical or podiatric guidance; avoid that framing; Low affiliate commissions mean conversions must be high to earn meaningfully; Amazon Associates requires sales within 180 days of signup and ongoing qualification; Amazon and retailer price and product data must be refreshed; stale listings hurt trust and rankings
+
+**Biggest searches:**
+
+| Search | /mo | Difficulty | CPC |
+|---|---:|---:|---:|
+| best hiking boots for womens wide feet | 480 | 5 | $2.32 |
+| best women's hiking shoes for wide feet | 110 | 1 | $1.71 |
+| best hiking shoes for womens wide feet | 30 | 0 | $1.93 |
+| best wide hiking shoes womens | 10 | 0 | — |
+
+_Seeds: best hiking boots for wide feet [brand], trail runner sizing [brand] vs [brand], hiking boot width chart [brand]. Data cost: US$0.102._
 
 ## Cruise line port guide: ship itineraries by port with shore excursion booking: 47/100
 
@@ -1688,6 +1762,27 @@ _Seeds: school enrollment in harris county, how many students in austin isd, lar
 
 _Seeds: freshwater fish in ohio, what fish live in lake michigan, invasive fish species in texas. Data cost: US$0.103._
 
+## Whole-home water filter and softener cost by water quality: 22/100
+
+**Verdict:** The data is real and free for public water systems (hardness, nitrate, lead, PFAS results are published per system), so pages can be genuinely useful. The problem is that the money is thin and fragile: affiliate commissions on $300-1,000 filters are small, the installer-lead market is crowded and regulated, and the 534k/mo figure is inflated because Google groups close variants. Private wells, which often have the worst water, are mostly not covered by the free sources.
+
+**Site angle:** hardwaterrates.com: one page per public water system (and its county roll-up) showing measured hardness and iron from the system's Consumer Confidence Report, a softener sizing and cost range based on that hardness, and an installer quote request for the local area. Launch with 2-3 states first to test whether the lead-buyer model converts before scaling.
+
+**Data sources:** EPA SDWIS / Envirofacts API (public water system inventory, violations, sample results); State drinking-water Consumer Confidence Report (CCR) PDFs or open-data portals, parsed for hardness, iron, manganese, nitrate, TDS; USGS NWIS water-quality API (groundwater hardness where available, for county-level context); US Census / ZIP-to-county crosswalk (free, for routing searches to systems); Manually collected installer price points (small, sourced sample; do not present as market-wide averages)
+
+**Money:** Installer lead sales (the main earner; requires per-state licensing checks and consent language); Amazon Associates on salt, resin and filter products (low single-digit %, small revenue per page); Home Depot / Lowe's affiliate programmes via their affiliate networks (verify current terms); Display ads on high-CPC home-improvement pages (only worthwhile at high traffic)
+
+**Page types:** /water-softener-cost/[state]/[county]/ (hardness-driven cost range plus local quote form); /hard-water/[water-system-name]/ (CCR-sourced hardness and iron, sizing, what to expect); /[city]-water-hardness/ (city pages only where a single system clearly serves it); /whole-home-filter/[contaminant]/ (only for contaminants present in that system's CCR)
+
+**Risks:** Health-adjacent claims: wrong advice about lead, PFAS or nitrate could harm people and attract regulator or legal attention; every contaminant claim must cite the source and link to the state agency; Lead-gen compliance: TCPA on phone follow-up, state consent rules, and selling leads to installers who misrepresent themselves; Installer price data is not free and goes stale quickly; scraped or self-reported prices risk being misleading; CCR data is annual, per system rather than per household, and formats vary by state, so parsing is a maintenance burden; Private-well homes are excluded from SDWIS, which removes many of the highest-need searches; Keyword volume is inflated by variant grouping; commercial intent is likely far below 534k/mo; Strong incumbents in water treatment and home-services lead gen (large retailers, lead aggregators, directories) with large budgets; Affiliate and lead revenue is thin per page, so the site needs substantial traffic before it covers hosting and the founder's time
+
+**Biggest searches:**
+
+| Search | /mo | Difficulty | CPC |
+|---|---:|---:|---:|
+
+_Seeds: water softener cost in [county], whole house filter for [contaminant] well water, reverse osmosis system price [city]. Data cost: US$0.09._
+
 ## Rail travel times between NSW stations: 21/100
 
 **Verdict:** The data is real and free, and the page pattern can scale, but Google already answers most of these queries with transit cards and Transport NSW's own planner, and rail queries have almost no direct affiliate income. It only works as a utility site monetised through adjacent travel offers, and the 1.37M/mo figure is probably inflated by grouped variants.
@@ -1776,35 +1871,36 @@ _Seeds: wedding venues in Austin under 10000, average caterer cost per guest Den
 
 Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits × affiliate clicks × conversion × payout (average of the top 3 matching programmes), plus display ads. These numbers rank ideas against each other; they are not forecasts. They get replaced by our own measured rates as our sites earn.
 
-**Model:** Calibrated from 565 page views, 1 affiliate clicks and 0 reported sales (trailers, vic, community-help-co, trade-admin, paycalc, simon-says-travel, imn): click rate 3.9% (assumed 5.0%), conversion 5.0% (assumed 5.0%). The assumption weighs as much as 2,000 views / 200 clicks, so real data takes over as it grows.
+**Model:** Calibrated from 443 page views, 1 affiliate clicks and 0 reported sales (trailers, vic, community-help-co, trade-admin, paycalc, simon-says-travel, imn, discountmate): click rate 4.1% (assumed 5.0%), conversion 5.0% (assumed 5.0%). The assumption weighs as much as 2,000 views / 200 clicks, so real data takes over as it grows.
 
 | Idea | Market | Visits/mo (mid) | Est. revenue/mo (low · mid · high) | Avg payout per sale | Score |
 |---|---|---:|---|---:|---:|
-| Dog breeds | United States | 274,520 | $1,388 · **$12,802** · $61,516 | $18.33 | 75 |
-| US national parks and hiking trails | United States | 89,156 | $293 · **$2,521** · $11,606 | $9 | 74 |
-| US take-home pay by salary and state | United States | 58,948 | $312 · **$2,454** · $10,627 | $9 | 77 |
-| Anime: where to watch and watch order | United States | 102,419 | $194 · **$1,414** · $5,771 | $1.7 | 70 |
-| TV shows: where to watch | United States | 27,719 | $109 · **$758** · $2,967 | $1.7 | 73 |
-| Video games: release dates and trailers | United States | 70,520 | $58 · **$443** · $1,883 | $1.17 | 62 |
-| AU pay and tax calculators (take-home pay by salary) | Australia | 8,647 | $46 · **$360** · $1,559 | $9 | 76 |
-| US cost of living by city | United States | 6,358 | $34 · **$311** · $1,478 | $18.33 | 66 |
-| Book series in reading order | United States | 24,564 | $21 · **$167** · $722 | $1.43 | 53 |
-| Victoria: where to stay by town | Australia | 3,903 | $15 · **$134** · $621 | $11.33 | 66 |
-| AU electric car running costs vs petrol by model | Australia | 2,312 | $11 · **$94** · $426 | $11.5 | 69 |
-| Movie soundtracks and film music | United States | 11,888 | $10 · **$81** · $349 | $1.43 | 53 |
-| Car rental cost by airport and car type | United States | 1,815 | $10 · **$80** · $351 | $10.33 | 69 |
-| AU stamp duty and home buying costs by state | Australia | 2,985 | $11 · **$77** · $299 | $1 | 64 |
-| Board games | United States | 11,226 | $10 · **$76** · $326 | $1.4 | 61 |
-| Victoria: things to do by town | Australia | 1,769 | $5 · **$48** · $235 | $11.33 | 60 |
-| Retro game finder: where to play classic games today (US) | United States | 6,967 | $5 · **$40** · $165 | $0.87 | 58 |
-| AU electricity prices by postcode and retailer | Australia | 604 | $3 · **$20** · $85 | $5 | 61 |
-| AU solar and home battery payback by postcode | Australia | 624 | $3 · **$19** · $78 | $3.5 | 66 |
-| Victoria: where to eat by town | Australia | 779 | $2 · **$17** · $82 | $9 | 51 |
-| Australian clothing brands directory (beason.com.au) | Australia | 949 | $2 · **$15** · $64 | $3.5 | 50 |
-| AU suburb profiles: prices, rent and demographics | Australia | 134 | $1 · **$5** · $22 | $9 | 55 |
+| Dog breeds | United States | 274,520 | $1,435 · **$13,295** · $64,037 | $18.33 | 75 |
+| US national parks and hiking trails | United States | 89,156 | $301 · **$2,599** · $12,007 | $9 | 74 |
+| US take-home pay by salary and state | United States | 58,948 | $317 · **$2,506** · $10,892 | $9 | 77 |
+| Anime: where to watch and watch order | United States | 102,419 | $195 · **$1,431** · $5,859 | $1.7 | 70 |
+| TV shows: where to watch | United States | 27,719 | $109 · **$762** · $2,991 | $1.7 | 73 |
+| Video games: release dates and trailers | United States | 70,520 | $59 · **$451** · $1,924 | $1.17 | 62 |
+| AU pay and tax calculators (take-home pay by salary) | Australia | 8,647 | $46 · **$368** · $1,598 | $9 | 76 |
+| US cost of living by city | United States | 6,358 | $35 · **$322** · $1,537 | $18.33 | 66 |
+| Book series in reading order | United States | 24,564 | $22 · **$171** · $739 | $1.43 | 53 |
+| Victoria: where to stay by town | Australia | 3,903 | $16 · **$138** · $643 | $11.33 | 66 |
+| AU electric car running costs vs petrol by model | Australia | 2,312 | $12 · **$97** · $439 | $11.5 | 69 |
+| Movie soundtracks and film music | United States | 11,888 | $10 · **$83** · $358 | $1.43 | 53 |
+| Car rental cost by airport and car type | United States | 1,815 | $10 · **$82** · $361 | $10.33 | 69 |
+| AU stamp duty and home buying costs by state | Australia | 2,985 | $11 · **$78** · $300 | $1 | 64 |
+| Board games | United States | 11,226 | $10 · **$77** · $334 | $1.4 | 61 |
+| Victoria: things to do by town | Australia | 1,769 | $5 · **$50** · $245 | $11.33 | 60 |
+| Retro game finder: where to play classic games today (US) | United States | 6,967 | $5 · **$40** · $168 | $0.87 | 58 |
+| AU electricity prices by postcode and retailer | Australia | 604 | $3 · **$21** · $86 | $5 | 61 |
+| AU solar and home battery payback by postcode | Australia | 624 | $3 · **$19** · $79 | $3.5 | 66 |
+| Victoria: where to eat by town | Australia | 779 | $2 · **$18** · $85 | $9 | 51 |
+| Australian clothing brands directory (beason.com.au) | Australia | 949 | $2 · **$15** · $66 | $3.5 | 50 |
+| AU suburb profiles: prices, rent and demographics | Australia | 134 | $1 · **$5** · $23 | $9 | 55 |
+| Pet-friendly RV and campground by park | United States | 86 | $0 · **$4** · $20 | $18.33 | 52 |
 | Retro game finder: where to play classic games today (AU) | Australia | 423 | $0 · **$3** · $11 | $1 | 42 |
-| Australian winter wear: beanies, jackets and knitwear | Australia | 122 | $0 · **$3** · $14 | $9 | 50 |
-| Dog-friendly hotels by city | United States | 55 | $0 · **$3** · $15 | $18.33 | 54 |
+| Australian winter wear: beanies, jackets and knitwear | Australia | 122 | $0 · **$3** · $15 | $9 | 50 |
+| Dog-friendly hotels by city | United States | 55 | $0 · **$3** · $16 | $18.33 | 54 |
 | US public library branches by city | United States | 226 | $0 · **$2** · $9 | $1.43 | 46 |
 | Mattress and sleep product buyer guides by size and firmness | United States | 46 | $0 · **$2** · $8 | $9 | 54 |
 | Australian loungewear and comfortwear brands | Australia | 36 | $0 · **$1** · $4 | $9 | 42 |
@@ -1819,6 +1915,8 @@ Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits �
 | Heat pump and furnace installer cost by state | United States | 1 | $0 · **$0** · $0 | $4.33 | 52 |
 | Wedding venue and caterer prices by US metro | United States | 0 | $0 · **$0** · $0 | $9 | 17 |
 | Hunting and fishing licence prices by US state | United States | 0 | $0 · **$0** · $0 | $7 | 21 |
+| Hiking boot and trail shoe fit by brand and foot width | United States | 3 | $0 · **$0** · $0 | $4.27 | 49 |
+| Whole-home water filter and softener cost by water quality | United States | 0 | $0 · **$0** · $0 | $4.27 | 22 |
 
 ## Programmes to consider, by idea
 
@@ -2044,6 +2142,19 @@ Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits �
 | Impact (affiliate network) | varies by brand | moderate | Publisher account; verify site by meta tag; then apply to each brand | applying |
 | Agoda Partners | ~4–7% on completed stays | moderate | Travel content site | approved |
 
+### Pet-friendly RV and campground by park
+
+| Programme | Pays | Approval | To qualify | Status |
+|---|---|---|---|---|
+| BarkBox | $20.80 per sale | moderate | Application (likely via FlexOffers) with site + audience details; a website expected | not applied |
+| Embrace Pet Insurance | Listed as $36 per lead; one listing says ~$5 per lead / $36 per policy sale (confirm in Impact) | moderate | Join via Impact; traffic must be US-based (US pets only); no adult, religious or political content | not applied |
+| Chewy | $15 per new-customer order (Chewy says ~8% equivalent) | moderate | Join via Partnerize; no coupon/deal sites; required disclosure line; no "Chewy" in domain | not applied |
+| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | applying |
+| Hotel groups (Marriott, Hilton, IHG) | ~3–7% | moderate | check | not applied |
+| Expedia Group Affiliate | ~2–6% by product | moderate | Travel content site | approved |
+| Rover (pet sitting) | ~15% per referral | moderate | check | not applied |
+| Ruffwear (dog gear) | ~8% | easy | check | not applied |
+
 ### Retro game finder: where to play classic games today (AU)
 
 | Programme | Pays | Approval | To qualify | Status |
@@ -2242,6 +2353,22 @@ Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits �
 | Klook Affiliate | 2–5% per booking | easy | Application via CJ with site + audience details; $50 payout threshold | approved |
 | Amazon Associates US: sports and outdoors | 3% | easy | Same Associates account | approved |
 | Impact (affiliate network) | varies by brand | moderate | Publisher account; verify site by meta tag; then apply to each brand | applying |
+
+### Hiking boot and trail shoe fit by brand and foot width
+
+| Programme | Pays | Approval | To qualify | Status |
+|---|---|---|---|---|
+| Ruffwear (dog gear) | ~8% | easy | check | not applied |
+| REI | 5% per sale | moderate | Apply via AvantLink with site + audience details; $50 payout threshold | not applied |
+| Amazon Associates US: sports and outdoors | 3% | easy | Same Associates account | approved |
+
+### Whole-home water filter and softener cost by water quality
+
+| Programme | Pays | Approval | To qualify | Status |
+|---|---|---|---|---|
+| Ruffwear (dog gear) | ~8% | easy | check | not applied |
+| REI | 5% per sale | moderate | Apply via AvantLink with site + audience details; $50 payout threshold | not applied |
+| Amazon Associates US: sports and outdoors | 3% | easy | Same Associates account | approved |
 
 ## Ad networks (when traffic qualifies)
 
