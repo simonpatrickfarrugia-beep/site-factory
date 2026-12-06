@@ -1871,30 +1871,30 @@ _Seeds: wedding venues in Austin under 10000, average caterer cost per guest Den
 
 Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits × affiliate clicks × conversion × payout (average of the top 3 matching programmes), plus display ads. These numbers rank ideas against each other; they are not forecasts. They get replaced by our own measured rates as our sites earn.
 
-**Model:** Calibrated from 443 page views, 1 affiliate clicks and 0 reported sales (trailers, vic, community-help-co, trade-admin, paycalc, simon-says-travel, imn, discountmate): click rate 4.1% (assumed 5.0%), conversion 5.0% (assumed 5.0%). The assumption weighs as much as 2,000 views / 200 clicks, so real data takes over as it grows.
+**Model:** Calibrated from 457 page views, 1 affiliate clicks and 0 reported sales (trailers, vic, community-help-co, trade-admin, paycalc, simon-says-travel, imn, discountmate): click rate 4.1% (assumed 5.0%), conversion 5.0% (assumed 5.0%). The assumption weighs as much as 2,000 views / 200 clicks, so real data takes over as it grows.
 
 | Idea | Market | Visits/mo (mid) | Est. revenue/mo (low · mid · high) | Avg payout per sale | Score |
 |---|---|---:|---|---:|---:|
-| Dog breeds | United States | 274,520 | $1,435 · **$13,295** · $64,037 | $18.33 | 75 |
-| US national parks and hiking trails | United States | 89,156 | $301 · **$2,599** · $12,007 | $9 | 74 |
-| US take-home pay by salary and state | United States | 58,948 | $317 · **$2,506** · $10,892 | $9 | 77 |
-| Anime: where to watch and watch order | United States | 102,419 | $195 · **$1,431** · $5,859 | $1.7 | 70 |
-| TV shows: where to watch | United States | 27,719 | $109 · **$762** · $2,991 | $1.7 | 73 |
-| Video games: release dates and trailers | United States | 70,520 | $59 · **$451** · $1,924 | $1.17 | 62 |
-| AU pay and tax calculators (take-home pay by salary) | Australia | 8,647 | $46 · **$368** · $1,598 | $9 | 76 |
-| US cost of living by city | United States | 6,358 | $35 · **$322** · $1,537 | $18.33 | 66 |
-| Book series in reading order | United States | 24,564 | $22 · **$171** · $739 | $1.43 | 53 |
-| Victoria: where to stay by town | Australia | 3,903 | $16 · **$138** · $643 | $11.33 | 66 |
-| AU electric car running costs vs petrol by model | Australia | 2,312 | $12 · **$97** · $439 | $11.5 | 69 |
-| Movie soundtracks and film music | United States | 11,888 | $10 · **$83** · $358 | $1.43 | 53 |
-| Car rental cost by airport and car type | United States | 1,815 | $10 · **$82** · $361 | $10.33 | 69 |
+| Dog breeds | United States | 274,520 | $1,430 · **$13,236** · $63,735 | $18.33 | 75 |
+| US national parks and hiking trails | United States | 89,156 | $300 · **$2,590** · $11,959 | $9 | 74 |
+| US take-home pay by salary and state | United States | 58,948 | $316 · **$2,500** · $10,861 | $9 | 77 |
+| Anime: where to watch and watch order | United States | 102,419 | $195 · **$1,429** · $5,848 | $1.7 | 70 |
+| TV shows: where to watch | United States | 27,719 | $109 · **$762** · $2,988 | $1.7 | 73 |
+| Video games: release dates and trailers | United States | 70,520 | $58 · **$450** · $1,919 | $1.17 | 62 |
+| AU pay and tax calculators (take-home pay by salary) | Australia | 8,647 | $46 · **$367** · $1,593 | $9 | 76 |
+| US cost of living by city | United States | 6,358 | $35 · **$321** · $1,530 | $18.33 | 66 |
+| Book series in reading order | United States | 24,564 | $22 · **$170** · $737 | $1.43 | 53 |
+| Victoria: where to stay by town | Australia | 3,903 | $16 · **$138** · $640 | $11.33 | 66 |
+| AU electric car running costs vs petrol by model | Australia | 2,312 | $12 · **$97** · $437 | $11.5 | 69 |
+| Movie soundtracks and film music | United States | 11,888 | $10 · **$82** · $357 | $1.43 | 53 |
+| Car rental cost by airport and car type | United States | 1,815 | $10 · **$82** · $360 | $10.33 | 69 |
 | AU stamp duty and home buying costs by state | Australia | 2,985 | $11 · **$78** · $300 | $1 | 64 |
-| Board games | United States | 11,226 | $10 · **$77** · $334 | $1.4 | 61 |
-| Victoria: things to do by town | Australia | 1,769 | $5 · **$50** · $245 | $11.33 | 60 |
+| Board games | United States | 11,226 | $10 · **$77** · $333 | $1.4 | 61 |
+| Victoria: things to do by town | Australia | 1,769 | $5 · **$50** · $243 | $11.33 | 60 |
 | Retro game finder: where to play classic games today (US) | United States | 6,967 | $5 · **$40** · $168 | $0.87 | 58 |
 | AU electricity prices by postcode and retailer | Australia | 604 | $3 · **$21** · $86 | $5 | 61 |
 | AU solar and home battery payback by postcode | Australia | 624 | $3 · **$19** · $79 | $3.5 | 66 |
-| Victoria: where to eat by town | Australia | 779 | $2 · **$18** · $85 | $9 | 51 |
+| Victoria: where to eat by town | Australia | 779 | $2 · **$17** · $85 | $9 | 51 |
 | Australian clothing brands directory (beason.com.au) | Australia | 949 | $2 · **$15** · $66 | $3.5 | 50 |
 | AU suburb profiles: prices, rent and demographics | Australia | 134 | $1 · **$5** · $23 | $9 | 55 |
 | Pet-friendly RV and campground by park | United States | 86 | $0 · **$4** · $20 | $18.33 | 52 |
