@@ -59,3 +59,8 @@
 - Trailers: rejected 3 non-films (Severin Black Friday promo, the "Morbid Pleasures" compendium box set, "The Haunted Season Episode 3"). Pinned imdbIds for The African Queen (tt0043265), Old Yeller (tt0050798) and Freaky Friday 1976 (tt0074559); Sunset Blvd. renamed Sunset Boulevard (OMDb's title); all back to `new`. Still for Simon: Soul Patrol, The Second Act, Sunflower, Filipiñana (several films each), Gwendoline and Roadgames (no OMDb match), "War Cry of the Zulu: The Making of Zulu Dawn" (making-of documentary: keep or reject?). Rabbit-Proof Fence and Goldfinger: no trailer found. Christmas collection stays featured.
 - Money model: niches scored 0 (nothing waiting); calibration 4.1% click rate, 5.0% conversion. Priority report refreshed.
 - Todo: DiscountMate affiliate item moved to Claude's actions (it waits on 15+ stores or 100 visits: 13 stores, 19 visits now). Sprint "First $1" unchanged: still A$0, a week past its deadline; Simon's extend decision is open.
+
+## 2026-12-07 · Follow-up with Simon (chat)
+- "Extend sprint": First $1 sprint deadline moved to 11 Jan 2027, same 3 steps. Search Console and Amazon AU wait until he's at the computer.
+- "Yes towns": added 25 towns to data/vic/towns.json; towns job run, then the top 12 probed.
+- "Scrap those movies": rejected Soul Patrol, The Second Act, Sunflower, Filipiñana, Gwendoline, Roadgames and War Cry of the Zulu (making-of).

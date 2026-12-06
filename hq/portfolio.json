@@ -216,7 +216,7 @@
  "actions": [
   {
    "who": "Claude",
-   "what": "Vic towns: Colac and Heathcote published 7 Dec (79 live). Nagambie, Timboon, Kinglake and Skenes Creek held (under ~25 places). Yackandandah held: the probe failed 3 times, retry with the next batch. Next batch waits on Simon's 'yes towns'",
+   "what": "Vic towns: Colac and Heathcote published 7 Dec (79 live). Simon said yes to 25 new towns 7 Dec: volumes checked, top 12 being probed; publish the ones with ~25+ places next Monday",
    "site": "vic"
   },
   {
@@ -226,7 +226,7 @@
   },
   {
    "who": "Claude",
-   "what": "Trailers: classics stuck in review. 7 Dec: imdbIds pinned for The African Queen, Old Yeller and Freaky Friday (1976); Sunset Blvd. renamed Sunset Boulevard (OMDb's title); check they publish. High Life has a wrong imdbId; Paddington 2 and A Fox Under a Pink Moon need genres by hand (enrich has no genre override yet); Rabbit-Proof Fence and Goldfinger need a trailer found by hand",
+   "what": "Trailers: classics stuck in review. 7 Dec: imdbIds pinned for The African Queen, Old Yeller and Freaky Friday (1976); Sunset Blvd. renamed Sunset Boulevard (OMDb's title); check they publish. Simon, 7 Dec: scrap ambiguous feed trailers rather than chase them (7 rejected).",
    "site": "trailers"
   },
   {
@@ -280,8 +280,8 @@
   ],
   "sprint": {
    "name": "First $1",
-   "deadline": "2026-11-30",
-   "why": "Prove the loop: a real visitor clicks an affiliate link and buys."
+   "deadline": "2027-01-11",
+   "why": "Prove the loop: a real visitor clicks an affiliate link and buys. Extended 7 Dec 2026 (Simon) from 30 Nov to 11 Jan 2027, same steps: Amazon AU, Trade Admin mail hub, Search Console."
   },
   "rules": [
    {
@@ -299,7 +299,7 @@
    "sprint": true,
    "mins": 10,
    "what": "Search Console for movietrailer.channel (at the computer, 2 short sittings): submit the sitemap again, then paste each URL into the top bar → Request indexing (Google allows about 10 a day)",
-   "why": "Index check 24 Nov (reports/trailers/index-status.md): Google last read the home page on 11 Oct, still thinks it redirects, and hasn't crawled 22 of 24 sampled film pages at all (0 rejected for quality). The home page is where Google finds every other page. Needs your Google sign-in; the API can't request indexing. Merged 30 Nov with the 'request indexing' list (same job, same screen); Christmas movies peaks in December so it goes first.",
+   "why": "Index check 24 Nov (reports/trailers/index-status.md): Google last read the home page on 11 Oct, still thinks it redirects, and hasn't crawled 22 of 24 sampled film pages at all (0 rejected for quality). The home page is where Google finds every other page. Needs your Google sign-in; the API can't request indexing. Merged 30 Nov with the 'request indexing' list (same job, same screen); Christmas movies peaks in December so it goes first. Simon, 7 Dec: doing this next time he is at the computer.",
    "link": "https://search.google.com/search-console?resource_id=https%3A%2F%2Fwww.movietrailer.channel%2F",
    "linkLabel": "Search Console",
    "done": false,
@@ -972,7 +972,7 @@
    "sprint": false,
    "mins": 8,
    "what": "Apply to Amazon Associates Australia at https://affiliate-program.amazon.com.au (website: https://www.movietrailer.channel). Then paste the new tracking ID (ends in -22) into the Site Factory chat and Claude sends Australian visitors to amazon.com.au",
-   "why": "GA4, 18 Oct–16 Nov: Australia is 7 of 31 visitors (23%), over the 20% line. Those visitors can't buy through amazon.com links",
+   "why": "GA4, 18 Oct–16 Nov: Australia is 7 of 31 visitors (23%), over the 20% line. Those visitors can't buy through amazon.com links Simon, 7 Dec: doing this next time he is at the computer.",
    "link": "https://affiliate-program.amazon.com.au",
    "linkLabel": "Amazon AU",
    "done": false,
@@ -1059,13 +1059,14 @@
    "why": "No sale yet: 1 affiliate click in the last 28 days across all sites. The fastest paths are Amazon AU (Australian visitors can't buy through amazon.com links), the Trade Admin mail hub (outreach for the Tradify/Fergus links) and getting Google to index the trailer site (19 of 521 pages shown).",
    "link": "https://www.movietrailer.channel/hq",
    "linkLabel": "HQ",
-   "done": false,
+   "done": true,
    "addedAt": "2026-11-30",
    "brand": "imn",
    "ready": {
     "what": "Recommendation: yes, extend to 11 Jan 2027 and keep the same 3 sprint steps (Amazon AU, Trade Admin mail hub, Search Console). Reason: the level isn't reached, and the summer travel and Christmas film peak gives the best traffic of the year to convert.",
     "at": "2026-11-30"
-   }
+   },
+   "doneAt": "2026-12-07"
   },
   {
    "id": "discountmate-domain",
@@ -1153,7 +1154,7 @@
    "kind": "decide",
    "mins": 1,
    "brand": "vic",
-   "done": false,
+   "done": true,
    "addedAt": "2026-12-07",
    "what": "Vic Tours: volume-check 25 more towns (about US$0.05 of DataForSEO)? Reply 'yes towns' in the Site Factory chat",
    "why": "The towns list is used up: 79 towns live, the rest are held under the ~25-place bar. Each new town page is a new way in from Google. Proposed: Rosebud, Hastings, Werribee, Bacchus Marsh, Lancefield, Romsey, Kilmore, Seymour, Euroa, Alexandra, Horsham, Dimboola, Avoca, Camperdown, Koroit, Leongatha, Korumburra, Mirboo North, Orbost, Corryong, Chiltern, Albert Park, Elwood, Prahran, Northcote. Hastings, Horsham, Romsey, Camperdown and Northcote share names with places overseas or interstate, so their numbers may be inflated.",
@@ -1162,7 +1163,8 @@
    "ready": {
     "what": "Recommendation: yes. It costs about US$0.05, and the last batch of 27 gave 15 new town pages. Reply 'yes towns' and Claude adds them, checks volumes and probes the top 12.",
     "at": "2026-12-07"
-   }
+   },
+   "doneAt": "2026-12-07"
   }
  ],
  "notes": [
