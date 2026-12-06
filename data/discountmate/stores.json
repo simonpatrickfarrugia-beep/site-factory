@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-04",
+  "checked": "2026-12-07",
   "note": "Every offer comes from the store's own website, with the page and the date we saw it. Codes go to history when they end; they're never shown as live after that.",
   "stores": [
     {
@@ -95,7 +95,7 @@
       "url": "https://www.theiconic.com.au/",
       "category": "Fashion",
       "facts": [
-        { "k": "Loyalty program", "v": "THE ICONIC Front Row: new accounts join automatically", "source": "https://www.theiconic.com.au/new-customer20/", "way": "loyalty" }
+        { "k": "Loyalty program", "v": "THE ICONIC Front Row: new accounts join automatically. Earn ICONS on every dollar; reach 1,000 ICONS for a $10 Front Row Reward.", "source": "https://www.theiconic.com.au/new-customer20/", "way": "loyalty", "checked": "2026-12-07" }
       ],
       "offers": [
         {
@@ -105,10 +105,10 @@
           "title": "Up to $75 off your first shop",
           "value": { "type": "amount", "n": 75 },
           "minSpend": null,
-          "terms": "Create a new account and the Welcome Reward waits at checkout in THE ICONIC app. Minimum spend applies (the amount off depends on what you spend). First order only, one use, valid 14 days, full-price items, brand exclusions apply.",
+          "terms": "Create a new account and the Welcome Reward waits at checkout in THE ICONIC app: spend $100 get $20 off, $250 get $50 off, $350 get $75 off. First order only, one use, valid 14 days, app orders and full-price items only, brand exclusions apply.",
           "source": "https://www.theiconic.com.au/new-customer20/",
           "firstSeen": "2026-12-01",
-          "lastSeen": "2026-12-01",
+          "lastSeen": "2026-12-07",
           "ends": null,
           "status": "live"
         }
@@ -128,13 +128,13 @@
           "id": "sale-womens-50",
           "kind": "sale",
           "code": null,
-          "title": "Up to 50% off women's clothing",
+          "title": "Up to 50% off women's fashion",
           "value": { "type": "percent", "n": 50 },
           "minSpend": null,
-          "terms": "Sale prices on the site, no code needed.",
-          "source": "https://www.myer.com.au/",
+          "terms": "Online exclusive offer on a range of women's fashion, sale prices on the site, no code needed.",
+          "source": "https://www.myer.com.au/c/offers",
           "firstSeen": "2026-12-01",
-          "lastSeen": "2026-12-01",
+          "lastSeen": "2026-12-07",
           "ends": null,
           "status": "live"
         },
@@ -150,7 +150,7 @@
           "firstSeen": "2026-12-01",
           "lastSeen": "2026-12-01",
           "ends": null,
-          "status": "live"
+          "status": "ended"
         },
         {
           "id": "sale-christmas-40",
@@ -164,7 +164,7 @@
           "firstSeen": "2026-12-01",
           "lastSeen": "2026-12-01",
           "ends": null,
-          "status": "live"
+          "status": "ended"
         },
         {
           "id": "sale-christmas-2for30",
@@ -178,10 +178,54 @@
           "firstSeen": "2026-12-04",
           "lastSeen": "2026-12-04",
           "ends": null,
+          "status": "ended"
+        },
+        {
+          "id": "sale-mens-2nd-50",
+          "kind": "sale",
+          "code": null,
+          "title": "50% off the second item of men's fashion",
+          "value": { "type": "percent", "n": 50 },
+          "minSpend": null,
+          "terms": "50% off the second item of men's fashion, footwear and swimwear. No code needed.",
+          "source": "https://www.myer.com.au/c/offers",
+          "firstSeen": "2026-12-07",
+          "lastSeen": "2026-12-07",
+          "ends": null,
+          "status": "live"
+        },
+        {
+          "id": "sale-xmas-trees-40",
+          "kind": "sale",
+          "code": null,
+          "title": "40% off the original price of a range of Christmas trees",
+          "value": { "type": "percent", "n": 40 },
+          "minSpend": null,
+          "terms": "40% off the original price, selected range. No code needed.",
+          "source": "https://www.myer.com.au/c/offers",
+          "firstSeen": "2026-12-07",
+          "lastSeen": "2026-12-07",
+          "ends": null,
+          "status": "live"
+        },
+        {
+          "id": "sale-xmas-decor-20",
+          "kind": "sale",
+          "code": null,
+          "title": "20% off when you buy two or more Christmas decorations",
+          "value": { "type": "percent", "n": 20 },
+          "minSpend": null,
+          "terms": "Buy two or more on a great range of Christmas decorations. No code needed.",
+          "source": "https://www.myer.com.au/c/offers",
+          "firstSeen": "2026-12-07",
+          "lastSeen": "2026-12-07",
+          "ends": null,
           "status": "live"
         }
       ],
-      "history": []
+      "history": [
+        { "date": "2026-12-07", "text": "Myer's Christmas offers changed: Christmas decorations are now 20% off when you buy two or more (was 30%), and the 40% off now applies to Christmas trees." }
+      ]
     },
     {
       "slug": "rebel-sport",
@@ -190,9 +234,25 @@
       "category": "Sport",
       "facts": [
         { "k": "Free delivery", "v": "On orders over $150", "source": "https://www.rebelsport.com.au/" },
-        { "k": "Loyalty program", "v": "rebel active: 100 points gives you $5 to spend", "source": "https://www.rebelsport.com.au/", "way": "loyalty" }
+        { "k": "Loyalty program", "v": "rebel active: 100 points gives you $5 to spend", "source": "https://www.rebelsport.com.au/", "way": "loyalty" },
+        { "k": "Price Match Guarantee", "v": "rebel's home page advertises a Price Match Guarantee (conditions apply, see the store's terms).", "source": "https://www.rebelsport.com.au/", "way": "price-match", "checked": "2026-12-07" }
       ],
-      "offers": [],
+      "offers": [
+        {
+          "id": "afterpay-rb20",
+          "kind": "code",
+          "code": "RB20",
+          "title": "$20 off online orders of $100+ with Afterpay",
+          "value": { "type": "amount", "n": 20 },
+          "minSpend": 100,
+          "terms": "Discount applied at Afterpay checkout. Eligible online purchases of $100+ only, excludes gift cards and e-gift cards. Limited to the first 3,250 eligible transactions, so it may run out. Full T&Cs apply.",
+          "source": "https://www.rebelsport.com.au/",
+          "firstSeen": "2026-12-07",
+          "lastSeen": "2026-12-07",
+          "ends": null,
+          "status": "live"
+        }
+      ],
       "history": []
     },
     {
@@ -263,7 +323,7 @@
           "terms": "Scan your Jack's Café digital loyalty card (in the Hungry Jack's app) in store or drive-thru. Conditions apply.",
           "source": "https://www.hungryjacks.com.au/download",
           "firstSeen": "2026-12-04",
-          "lastSeen": "2026-12-04",
+          "lastSeen": "2026-12-07",
           "ends": null,
           "status": "live"
         },
@@ -277,7 +337,7 @@
           "terms": "Join My HJ's to receive vouchers to redeem in restaurant or online. The page doesn't list amounts.",
           "source": "https://www.hungryjacks.com.au/vouchers",
           "firstSeen": "2026-12-04",
-          "lastSeen": "2026-12-04",
+          "lastSeen": "2026-12-07",
           "ends": null,
           "status": "live"
         }
@@ -308,6 +368,122 @@
           "firstSeen": "2026-12-04",
           "lastSeen": "2026-12-04",
           "ends": "2026-12-09",
+          "status": "live"
+        }
+      ],
+      "history": []
+    },
+    {
+      "slug": "woolworths",
+      "name": "Woolworths",
+      "url": "https://www.woolworths.com.au/",
+      "category": "Groceries",
+      "facts": [
+        { "k": "Everyday Rewards", "v": "Free to join: 1 point per dollar, and every 2,000 points gives you $10 off a future shop (or 1,000 Qantas points). Spend $30+ at Woolworths Supermarkets and save 4c per litre on fuel at participating Ampol Foodary, U-GO and EG Ampol sites.", "source": "https://www.woolworths.com.au/shop/everyday", "way": "loyalty", "checked": "2026-12-07" }
+      ],
+      "offers": [
+        {
+          "id": "get15-market",
+          "kind": "code",
+          "code": "GET15",
+          "title": "$15 off $150+ at Everyday Market",
+          "value": { "type": "amount", "n": 15 },
+          "minSpend": 150,
+          "terms": "Everyday Market items only, bought 2 Dec 2026 to 5 Jan 2027. Single use, excludes shipping fees and Woolworths grocery items, can't be combined with other codes or offers.",
+          "source": "https://www.woolworths.com.au/shop/explore/christmas",
+          "firstSeen": "2026-12-07",
+          "lastSeen": "2026-12-07",
+          "ends": "2027-01-05",
+          "status": "live"
+        },
+        {
+          "id": "spend40-save10",
+          "kind": "sale",
+          "code": null,
+          "title": "Spend $40, save $10 on selected Christmas products",
+          "value": { "type": "amount", "n": 10 },
+          "minSpend": 40,
+          "terms": "Woolworths Online only, selected products on the Christmas page. Excludes delivery, bag and service fees. Applies automatically and can be redeemed more than once. Ends 11:59pm AEDT 8 Dec 2026.",
+          "source": "https://www.woolworths.com.au/shop/explore/christmas",
+          "firstSeen": "2026-12-07",
+          "lastSeen": "2026-12-07",
+          "ends": "2026-12-08",
+          "status": "live"
+        }
+      ],
+      "history": []
+    },
+    {
+      "slug": "cotton-on",
+      "name": "Cotton On",
+      "url": "https://cottonon.com/AU/",
+      "category": "Fashion",
+      "facts": [],
+      "offers": [
+        {
+          "id": "free-juicy-purse",
+          "kind": "sale",
+          "code": null,
+          "title": "Free Juicy Couture purse when you spend $80+",
+          "value": null,
+          "minSpend": 80,
+          "terms": "In store and online. While stocks last, T&Cs apply. Select the item at checkout to redeem.",
+          "source": "https://cottonon.com/AU/",
+          "firstSeen": "2026-12-07",
+          "lastSeen": "2026-12-07",
+          "ends": null,
+          "status": "live"
+        },
+        {
+          "id": "graphic-tees-bogo",
+          "kind": "sale",
+          "code": null,
+          "title": "Buy one, get one 50% off graphic tees",
+          "value": null,
+          "minSpend": null,
+          "terms": "Everyday graphic tees. See the store for full terms.",
+          "source": "https://cottonon.com/AU/",
+          "firstSeen": "2026-12-07",
+          "lastSeen": "2026-12-07",
+          "ends": null,
+          "status": "live"
+        },
+        {
+          "id": "tops-2for30",
+          "kind": "sale",
+          "code": null,
+          "title": "Tops 2 for $30",
+          "value": null,
+          "minSpend": null,
+          "terms": "Selected tops. See the store for full terms.",
+          "source": "https://cottonon.com/AU/",
+          "firstSeen": "2026-12-07",
+          "lastSeen": "2026-12-07",
+          "ends": null,
+          "status": "live"
+        }
+      ],
+      "history": []
+    },
+    {
+      "slug": "universal-store",
+      "name": "Universal Store",
+      "url": "https://www.universalstore.com/",
+      "category": "Fashion",
+      "facts": [],
+      "offers": [
+        {
+          "id": "up-to-30",
+          "kind": "sale",
+          "code": null,
+          "title": "Up to 30% off women's tops, men's shirts and jeans",
+          "value": { "type": "percent", "n": 30 },
+          "minSpend": null,
+          "terms": "Up to 30% off selected women's tops, men's shirts and women's and men's jeans. Sale prices on the site, no code needed; the store's asterisk terms apply.",
+          "source": "https://www.universalstore.com/",
+          "firstSeen": "2026-12-07",
+          "lastSeen": "2026-12-07",
+          "ends": null,
           "status": "live"
         }
       ],
