@@ -36,3 +36,24 @@ export interface Store {
 export interface Stores { checked: string; note: string; stores: Store[] }
 export interface TextPage { title: string; seoTitle?: string; description: string; paragraphs: string[] }
 export type Pages = Record<'about' | 'contact' | 'how-we-check-codes' | 'how-we-make-money' | 'privacy-policy', TextPage>;
+
+/** A sale event page (/sales/<slug>), e.g. Boxing Day. Data: data/discountmate/sales.json. */
+export interface SaleStore {
+  name: string;
+  /** DiscountMate store slug, when the store has a page here. */
+  store?: string;
+  url: string;
+  /** announced = the store's own page gives a date; waiting = not announced yet (re-checked by the worker). */
+  status: 'announced' | 'waiting';
+  starts: string | null;
+  ends: string | null;
+  detail: string | null;
+  source: string;
+  checked: string;
+}
+export interface SaleEvent {
+  slug: string; name: string; year: number; date: string; checked: string;
+  facts: { k: string; v: string; source: string }[];
+  stores: SaleStore[];
+}
+export interface Sales { events: SaleEvent[] }

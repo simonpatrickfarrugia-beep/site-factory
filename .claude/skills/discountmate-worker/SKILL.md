@@ -1,13 +1,13 @@
 ---
 name: discountmate-worker
-description: DiscountMate daily store worker — re-check every store's own offer pages (new offers in, ended ones to history) and add the next 3 stores from data/discountmate/queue.json (food first). Run by the Mon/Wed/Fri 05:37 Melbourne scheduled task, or when Simon says "run the DiscountMate worker".
+description: DiscountMate daily store worker — re-check every store's own offer pages (new offers in, ended ones to history) and add the next 3 stores from data/discountmate/queue.json (highest searches first). Run by the Mon/Wed/Fri 05:37 Melbourne scheduled task, or when Simon says "run the DiscountMate worker".
 ---
 
 # DiscountMate worker
 
 DiscountMate (brand `discountmate`, project doc DISCOUNT-CODES.md) lists Australian discount codes, vouchers and deals, each one
 dated and sourced from the **store's own website**. This worker keeps that data fresh and grows the store list. Follow `CLAUDE.md`.
-Data: `data/discountmate/stores.json` (live stores), `data/discountmate/queue.json` (stores to add, in order). Model: `brands/discountmate/model.ts`.
+Data: `data/discountmate/stores.json` (live stores), `data/discountmate/sales.json` (sale-event pages), `data/discountmate/queue.json` (stores to add, in order). Model: `brands/discountmate/model.ts`.
 
 ## Hard rules (on top of CLAUDE.md)
 - **Only the store's own pages** (its domain or its own help/support subdomain): home page banners, offers/deals/vouchers pages,
@@ -53,19 +53,25 @@ Data: `data/discountmate/stores.json` (live stores), `data/discountmate/queue.js
      or quote the email itself.
    - Then mark every row you read as used: `UPDATE code_inbox SET used_at = strftime('%Y-%m-%dT%H:%M:%SZ','now') WHERE id IN (...)`
      (ids through `params`). Count "N newsletter codes" in the log line.
-4. **Add up to 3 new stores** from `queue.json`, top to bottom, skipping entries with `status: "added"` and entries `skipped` less than
+4. **Sale pages** (`data/discountmate/sales.json`, pages `/sales/<slug>`), while an event's `date` is in the future or less than
+   14 days past: re-check every `waiting` store's own site (sale page, banner, FAQ) for that event's dates. When the store's own page
+   gives a date, set `status: "announced"`, `starts`, `ends` (or null), a one-or-two-sentence `detail` in plain words and `source`.
+   Update `checked` on every row you look at and the event's `checked`. Add new rows for stores from `stores.json` or the top of the
+   queue that aren't listed yet (`status: "waiting"`). Never take dates from news, deal or coupon sites; the page says every line is
+   from the store's own site. Max 8 stores a run.
+5. **Add up to 3 new stores** from `queue.json`, top to bottom, skipping entries with `status: "added"` and entries `skipped` less than
    7 days ago:
    - Confirm the store's real Australian site (the queue URL is a starting point). Use the queue's `name`, `slug`, `category`, `path`.
      Set `term` to match the path: `-vouchers` → "vouchers", `-deals` → "deals", `-promo-code` → "promo codes", else leave it out.
    - Collect at least ONE live offer or TWO facts from the store's own pages, and fill its Savings Stack (step 2). Otherwise mark the queue entry
      `status: "skipped", skippedAt: <today>, why: "<short reason>"` and move to the next entry (still max 3 added).
    - Append the store to `stores.json` (same shape as the others; `history: []`), set the queue entry `status: "added", addedAt`.
-5. Set `stores.json` `checked` to today. Keep JSON formatting (indent 2, as now: flat objects such as facts and history on one line, offers spread out).
-6. **Build check:** `npm install --no-audit --no-fund` (if needed), `BRAND=discountmate npm run build`,
+6. Set `stores.json` `checked` to today. Keep JSON formatting (indent 2, as now: flat objects such as facts and history on one line, offers spread out).
+7. **Build check:** `npm install --no-audit --no-fund` (if needed), `BRAND=discountmate npm run build`,
    `BRAND=discountmate node scripts/verify-build.mjs`. Fix data mistakes until both pass.
-7. Commit `DiscountMate: +N stores, X new offers, Y ended` (NOT `[skip ci]`: the site must rebuild) with the session's attribution
+8. Commit `DiscountMate: +N stores, X new offers, Y ended` (NOT `[skip ci]`: the site must rebuild) with the session's attribution
    lines, push (on rejection: fetch, rebase, push). Wait for "Check build" and confirm the `Deployed (discountmate)` annotation.
-8. **Log the run (always, even if something failed):**
+9. **Log the run (always, even if something failed):**
    `python3 scripts/hq/log_run.py discountmate-worker ok "+N stores (names) · X new offers · Y ended · Z skipped"`
    (`fail` and why if a step failed), commit `HQ: discountmate-worker run [skip ci]`, push.
    The morning report reads this line; don't send Simon a separate message.

@@ -1887,6 +1887,9 @@ button.dm-sticker { border: 0; cursor: pointer; }
 .dm-stack__item p { margin: 0.3rem 0 0; }
 .dm-stack__tag { display: inline-block; background: var(--wattle); color: var(--paper); font-weight: 800; font-size: 0.78rem; letter-spacing: 0.04em; text-transform: uppercase; padding: 0.12rem 0.5rem; border-radius: 0.3rem; }
 .dm-stack__title { margin: 0.45rem 0 0; font-size: 1.1rem; }
+.dm-waiting { padding-left: 1.1rem; }
+.dm-sale-link { margin: 0.9rem 0 0; font-weight: 700; }
+.dm-waiting li { margin: 0.35rem 0; }
 .dm-src { font-size: var(--step--1); color: var(--muted) !important; margin-left: 0.3rem; }
 .dm-history { list-style: none; padding: 0; margin: 0; border-left: 3px solid var(--line); }
 .dm-history li { position: relative; padding: 0 0 1rem 1.1rem; }

@@ -6,7 +6,7 @@
 import { getSingleton } from '../../src/lib/data';
 import { imnRef } from '../../src/lib/imn';
 import type { Route } from '../../src/lib/routes';
-import type { Pages, Store, Stores } from './model';
+import type { Pages, Sales, Store, Stores } from './model';
 
 const SITE = 'https://discountmate.com.au';
 const SUFFIX = ' | DiscountMate';
@@ -53,7 +53,7 @@ export function routes(): Route[] {
     template: 'dmHome',
     seo: { title: 'DiscountMate: Australian Discount Codes That Actually Work', rawTitle: true, description: 'Australian discount codes, checked and timestamped. See when each code last worked, copy it in one tap, and see every store’s sale history.' },
     schema: [org, { '@context': 'https://schema.org', '@type': 'WebSite', name: 'DiscountMate', url: SITE }],
-    props: { stores: list, checked: data.checked },
+    props: { stores: list, checked: data.checked, sales: getSingleton<Sales>('sales').events.map((ev) => ({ href: `/sales/${ev.slug}`, label: `${ev.name.replace(/ sales$/, '')} ${ev.year}: which stores have announced their sales` })) },
   });
 
   out.push({
@@ -103,6 +103,29 @@ export function routes(): Route[] {
     schema: [crumbs([{ name: 'Home', path: '' }, { name: 'Still working', path: 'still-working' }])],
     props: { stores: stores.map((s) => ({ slug: s.slug, name: s.name, href: `/${s.path ?? `${s.slug}-discount-code`}`, offers: s.offers.filter((o) => o.kind === 'code').map((o) => ({ id: o.id, code: o.code, title: o.title, ends: o.ends })) })) },
   });
+
+  const sales = getSingleton<Sales>('sales');
+  const storeHref = new Map(stores.map((s) => [s.slug, `/${s.path ?? `${s.slug}-discount-code`}`]));
+  for (const ev of sales.events) {
+    const path = `sales/${ev.slug}`;
+    const announced = ev.stores.filter((x) => x.status === 'announced');
+    const title = `${ev.name} ${ev.year}: dates and which stores have announced`;
+    out.push({
+      path,
+      template: 'dmSale',
+      seo: {
+        title: `${ev.name.replace(/ sales$/, '')} Sales ${ev.year} Australia: Store Dates` + SUFFIX,
+        rawTitle: true,
+        description: `${ev.name} ${ev.year} in Australia: ${announced.length} stores have announced dates so far (${announced.map((x) => x.name).join(', ')}). Every date from the store's own site, checked ${month(ev.checked)}.`,
+      },
+      schema: [crumbs([{ name: 'Home', path: '' }, { name: ev.name, path }])],
+      props: {
+        event: ev,
+        title,
+        stores: ev.stores.map((x) => ({ ...x, href: x.store ? storeHref.get(x.store) ?? null : null })),
+      },
+    });
+  }
 
   for (const slug of ['about', 'contact', 'how-we-check-codes', 'how-we-make-money', 'privacy-policy'] as const) {
     const p = pages[slug];

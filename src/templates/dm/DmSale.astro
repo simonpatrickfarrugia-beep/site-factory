@@ -1,0 +1,73 @@
+---
+/** A sale event page (/sales/<slug>): the event's dates plus each store's own announcement, dated. Data: data/discountmate/sales.json. */
+import DmSignup from './DmSignup.astro';
+import type { SaleEvent, SaleStore } from '../../../brands/discountmate/model';
+interface Props { event: SaleEvent; title: string; stores: (SaleStore & { href: string | null })[] }
+const { event: ev, title, stores } = Astro.props;
+const day = (iso: string) => new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-AU', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+const host = (u: string) => new URL(u).hostname.replace(/^www\./, '');
+const announced = stores.filter((s) => s.status === 'announced').sort((a, b) => (a.starts ?? '9').localeCompare(b.starts ?? '9') || a.name.localeCompare(b.name));
+const waiting = stores.filter((s) => s.status === 'waiting').sort((a, b) => a.name.localeCompare(b.name));
+const daysTo = Math.round((Date.parse(`${ev.date}T00:00:00Z`) - Date.parse(`${ev.checked}T00:00:00Z`)) / 86_400_000);
+---
+<div class="dm-wrap dm-section dm-measure">
+  <h1 class="dm-h1">{title}</h1>
+  <p class="dm-lede">
+    {ev.name.replace(/ sales$/, '')} {ev.year} is <strong>{day(ev.date)}</strong>.
+    So far <strong>{announced.length} store{announced.length === 1 ? ' has' : 's have'}</strong> announced dates on their own website.
+    We re-check every store a few times a week and date every line, so you know what’s confirmed and what’s still a guess.
+  </p>
+  <p class="dm-small">Last checked {day(ev.checked)}{daysTo > 0 ? `, ${daysTo} days before ${ev.name.replace(/ sales$/, '')}` : ''}.</p>
+
+  <section class="dm-block">
+    <h2 class="dm-h2">Stores that have announced</h2>
+    <ul class="dm-stack__list">
+      {announced.map((s) => (
+        <li class="dm-stack__item">
+          <span class="dm-stack__tag">{s.starts ? `From ${day(s.starts)}` : 'Announced'}</span>
+          <h3 class="dm-stack__title">{s.name}</h3>
+          <p>{s.detail}</p>
+          {s.ends && <p><strong>Ends:</strong> {day(s.ends)}</p>}
+          <p class="dm-ticket__seen">
+            <a class="dm-src" href={s.source} rel="nofollow noopener" target="_blank">{host(s.source)}</a> · checked {day(s.checked)}
+            {s.href && <> · <a href={s.href}>{s.name} codes and ways to save</a></>}
+          </p>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  {waiting.length > 0 && (
+    <section class="dm-block">
+      <h2 class="dm-h2">Not announced yet</h2>
+      <p class="dm-muted">We checked these stores’ own websites and found no {ev.year} dates yet. They move up the moment they announce.</p>
+      <ul class="dm-waiting">
+        {waiting.map((s) => (
+          <li>
+            {s.href ? <a href={s.href}>{s.name}</a> : <strong>{s.name}</strong>}
+            {s.detail ? ` · ${s.detail}` : ''}
+            <span class="dm-muted"> · checked {day(s.checked)}</span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+  <section class="dm-block">
+    <h2 class="dm-h2">Key dates</h2>
+    <dl class="dm-facts">
+      {ev.facts.map((f) => (<><dt>{f.k}</dt><dd>{f.v} <a class="dm-src" href={f.source} rel="nofollow noopener" target="_blank">source</a></dd></>))}
+    </dl>
+  </section>
+
+  <section class="dm-block">
+    <h2 class="dm-h2">How to get the most out of it</h2>
+    <ul>
+      <li>Check the store’s page here before you pay: a code or a free rewards program can often stack with the sale price.</li>
+      <li>Join the store’s free rewards program before the sale starts, so member pricing and points apply from day one.</li>
+      <li>Got a gift card for Christmas? Boxing Day is a good time to use it, while sale prices are on.</li>
+    </ul>
+  </section>
+
+  <DmSignup heading="The Sunday code list" text={`Every code that worked this week, plus any new ${ev.name.replace(/ sales$/, '')} dates stores have announced. One email on Sunday morning, one tap to unsubscribe.`} interests={`sunday,sale:${ev.slug}`} />
+</div>

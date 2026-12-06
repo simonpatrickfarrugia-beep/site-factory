@@ -51,6 +51,7 @@ import DmHome from './dm/DmHome.astro';
 import DmStores from './dm/DmStores.astro';
 import DmStore from './dm/DmStore.astro';
 import DmStill from './dm/DmStill.astro';
+import DmSale from './dm/DmSale.astro';
 import DmPage from './dm/DmPage.astro';
 import PcCalc from './pc/PcCalc.astro';
 import PcMortgage from './pc/PcMortgage.astro';
@@ -139,6 +140,7 @@ export const templates = {
   dmStores: DmStores,
   dmStore: DmStore,
   dmStill: DmStill,
+  dmSale: DmSale,
   dmPage: DmPage,
   pcCalc: PcCalc,
   pcMortgage: PcMortgage,

@@ -1,8 +1,8 @@
 ---
 import DmSignup from './DmSignup.astro';
 interface Row { slug: string; name: string; category: string; href: string; headline: string; live: number; codes: number }
-interface Props { stores: Row[]; checked: string }
-const { stores } = Astro.props;
+interface Props { stores: Row[]; checked: string; sales?: { href: string; label: string }[] }
+const { stores, sales = [] } = Astro.props;
 ---
 <section class="dm-hero">
   <div class="dm-wrap">
@@ -12,6 +12,7 @@ const { stores } = Astro.props;
       <label class="dm-label" for="q">Which store are you shopping at?</label>
       <input id="q" name="q" type="search" autocomplete="off" placeholder="Try Myer, Pet Circle, THE ICONIC" data-search />
     </form>
+    {sales.map((x) => <p class="dm-sale-link"><a href={x.href}>{x.label} →</a></p>)}
     <p class="dm-saved" data-savings hidden>Shoppers told us they saved <strong data-total></strong> with codes from here <span class="dm-muted">(<span data-count></span>)</span>.</p>
   </div>
 </section>
