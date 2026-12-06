@@ -146,7 +146,11 @@ export async function serpTop10(login: string, password: string, keyword: string
 
 /** Estimated monthly organic search visits per domain (DataForSEO Labs bulk traffic, ~US$0.01 + US$0.0001 per domain). */
 export async function domainTraffic(login: string, password: string, domains: string[], locationCode: number): Promise<{ etv: Map<string, number>; cost: number }> {
-  const list = [...new Set(domains)].slice(0, 1000);
+  // One malformed target (empty, a path, an IP, odd characters) fails the whole request with "Invalid Field: 'targets'"
+  // (collcheck, 3 Dec 2026), so send only plain domain names.
+  const list = [...new Set(domains.map((d) => d.trim().toLowerCase().replace(/^www\./, '')))]
+    .filter((d) => /^(?=.{4,253}$)([a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,24}$/.test(d))
+    .slice(0, 1000);
   const etv = new Map<string, number>();
   if (!list.length) return { etv, cost: 0 };
   const { result, cost } = await dfsTask<{ items?: { target: string; metrics?: { organic?: { etv?: number } } }[] }[]>(

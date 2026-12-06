@@ -447,14 +447,16 @@ async function ratingsJob(env: Env, repo: Repo, snap: Snap, now: Date, dryRun: b
   const gaps = (m: Movie) => !m.director || !m.cast.filter((c) => c !== 'N/A').length || !m.runtimeMinutes || m.imdbRating === null;
   const due = [...movies]
     .sort((a, b) => Number(gaps(b)) - Number(gaps(a)) || (a.ratingCheckedAt ?? '').localeCompare(b.ratingCheckedAt ?? ''))
-    .slice(0, 40);
-  let filled = 0, extra = 40;
+    .slice(0, 18);
+  // Workers allow 50 subrequests per run (the job failed with "Too many subrequests" on 5 Dec 2026 at 40 films + 40 extra
+  // calls). 18 films + 14 extra OMDb calls + the GitHub read/write stay well under it; the job runs monthly and catches up.
+  let filled = 0, extra = 14;
   let changed = 0, checked = 0;
   const notes: string[] = [];
   for (const m of due) {
     let found;
     try {
-      // Films with gaps get the fuller search (t= misses many classics); at most 40 extra calls a run.
+      // Films with gaps get the fuller search (t= misses many classics); at most 14 extra calls a run.
       found = gaps(m)
         ? await omdbFind(env.OMDB_API_KEY, m.name, Number(m.year) || null, sameFilmTitle, () => (extra > 0 ? (extra--, true) : false))
         : await omdbLookup(env.OMDB_API_KEY, m.name, Number(m.year) || null);
