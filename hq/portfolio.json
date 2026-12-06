@@ -216,7 +216,7 @@
  "actions": [
   {
    "who": "Claude",
-   "what": "Vic towns: 4 published 30 Nov (Wonthaggi, Ararat, Stawell, Mount Martha; 77 live). Re-probing 7 (Nagambie, Colac, Heathcote, Yackandandah, Timboon, Kinglake, Skenes Creek) after Overpass outages; then the list is used up and needs new towns",
+   "what": "Vic towns: Colac and Heathcote published 7 Dec (79 live). Nagambie, Timboon, Kinglake and Skenes Creek held (under ~25 places). Yackandandah held: the probe failed 3 times, retry with the next batch. Next batch waits on Simon's 'yes towns'",
    "site": "vic"
   },
   {
@@ -226,13 +226,18 @@
   },
   {
    "who": "Claude",
-   "what": "Trailers: classics stuck in review. 30 Nov: imdbIds pinned for From Russia with Love, Hoosiers, Sunset Blvd. and The Philadelphia Story; check they publish. High Life has a wrong imdbId; Paddington 2 and A Fox Under a Pink Moon need genres by hand (enrich has no genre override yet)",
+   "what": "Trailers: classics stuck in review. 7 Dec: imdbIds pinned for The African Queen, Old Yeller and Freaky Friday (1976); Sunset Blvd. renamed Sunset Boulevard (OMDb's title); check they publish. High Life has a wrong imdbId; Paddington 2 and A Fox Under a Pink Moon need genres by hand (enrich has no genre override yet); Rabbit-Proof Fence and Goldfinger need a trailer found by hand",
    "site": "trailers"
   },
   {
    "who": "Claude",
    "what": "Christmas Movies collection live 16 Nov: add the 15 queued Christmas films as they publish; unfeature after 6 Jan",
    "site": "trailers"
+  },
+  {
+   "who": "Claude",
+   "what": "DiscountMate affiliate applications: draft the Commission Factory, CJ, Awin and Impact answers for Simon once 15+ stores are live or stats show 100+ visits in 28 days (7 Dec: 13 stores, 19 visits). Moved off Simon's list until then",
+   "site": "discountmate"
   }
  ],
  "_stations": [
@@ -1120,16 +1125,6 @@
    "doneAt": "2026-12-01"
   },
   {
-   "id": "discountmate-affiliate-apply",
-   "kind": "decide",
-   "mins": 1,
-   "brand": "imn",
-   "done": false,
-   "addedAt": "2026-12-01",
-   "what": "DiscountMate: apply to affiliate networks once there's traffic proof (Simon, 1 Dec: wait for traffic first).",
-   "why": "Networks approve code sites faster with 15+ stores live and some visits in GA4/Search Console. Raise this when data/discountmate/stats.json shows 100+ visits in 28 days or 15+ stores are live, whichever comes first; then Claude drafts the Commission Factory, CJ, Awin and Impact answers."
-  },
-  {
    "id": "discountmate-codes-inbox",
    "kind": "do",
    "mins": 3,
@@ -1152,6 +1147,22 @@
    "what": "Sign codes@discountmate.com.au up to the newsletters of the 10 DiscountMate stores (sign-up box in each store's footer): Pet Circle, Adore Beauty, Showpo, THE ICONIC, Myer, rebel, Princess Polly, Domino's, Hungry Jack's, Red Rooster.",
    "why": "Newsletter-only codes are the 'hidden' codes shoppers want. Do it after the Email Routing step so nothing bounces; add new stores as the worker adds them (Claude never signs up to things itself).",
    "doneAt": "2026-12-06"
+  },
+  {
+   "id": "vic-towns-batch-3",
+   "kind": "decide",
+   "mins": 1,
+   "brand": "vic",
+   "done": false,
+   "addedAt": "2026-12-07",
+   "what": "Vic Tours: volume-check 25 more towns (about US$0.05 of DataForSEO)? Reply 'yes towns' in the Site Factory chat",
+   "why": "The towns list is used up: 79 towns live, the rest are held under the ~25-place bar. Each new town page is a new way in from Google. Proposed: Rosebud, Hastings, Werribee, Bacchus Marsh, Lancefield, Romsey, Kilmore, Seymour, Euroa, Alexandra, Horsham, Dimboola, Avoca, Camperdown, Koroit, Leongatha, Korumburra, Mirboo North, Orbost, Corryong, Chiltern, Albert Park, Elwood, Prahran, Northcote. Hastings, Horsham, Romsey, Camperdown and Northcote share names with places overseas or interstate, so their numbers may be inflated.",
+   "link": "https://victours.com.au/towns",
+   "linkLabel": "Vic towns",
+   "ready": {
+    "what": "Recommendation: yes. It costs about US$0.05, and the last batch of 27 gave 15 new town pages. Reply 'yes towns' and Claude adds them, checks volumes and probes the top 12.",
+    "at": "2026-12-07"
+   }
   }
  ],
  "notes": [
