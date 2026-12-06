@@ -1,6 +1,6 @@
 ---
 name: discountmate-worker
-description: DiscountMate daily store worker — re-check every store's own offer pages (new offers in, ended ones to history) and add the next 3 stores from data/discountmate/queue.json (highest searches first). Run by the Mon/Wed/Fri 05:37 Melbourne scheduled task, or when Simon says "run the DiscountMate worker".
+description: DiscountMate daily store worker — re-check every store's own offer pages (new offers in, ended ones to history) and add the next 5 stores from data/discountmate/queue.json (highest searches first). Run by the Mon/Wed/Fri 05:37 Melbourne scheduled task, or when Simon says "run the DiscountMate worker".
 ---
 
 # DiscountMate worker
@@ -59,7 +59,7 @@ Data: `data/discountmate/stores.json` (live stores), `data/discountmate/sales.js
    Update `checked` on every row you look at and the event's `checked`. Add new rows for stores from `stores.json` or the top of the
    queue that aren't listed yet (`status: "waiting"`). Never take dates from news, deal or coupon sites; the page says every line is
    from the store's own site. Max 8 stores a run.
-5. **Add up to 3 new stores** from `queue.json`, top to bottom, skipping entries with `status: "added"` and entries `skipped` less than
+5. **Add up to 5 new stores** from `queue.json`, top to bottom, skipping entries with `status: "added"` and entries `skipped` less than
    7 days ago:
    - Confirm the store's real Australian site (the queue URL is a starting point). Use the queue's `name`, `slug`, `category`, `path`.
      Set `term` to match the path: `-vouchers` → "vouchers", `-deals` → "deals", `-promo-code` → "promo codes", else leave it out.

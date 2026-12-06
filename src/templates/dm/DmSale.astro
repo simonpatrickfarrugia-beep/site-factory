@@ -27,7 +27,7 @@ const daysTo = Math.round((Date.parse(`${ev.date}T00:00:00Z`) - Date.parse(`${ev
           <span class="dm-stack__tag">{s.starts ? `From ${day(s.starts)}` : 'Announced'}</span>
           <h3 class="dm-stack__title">{s.name}</h3>
           <p>{s.detail}</p>
-          {s.ends && <p><strong>Ends:</strong> {day(s.ends)}</p>}
+          {s.ends && <p><strong>Ends:</strong> {new Date(`${s.ends}T00:00:00Z`).toLocaleDateString('en-AU', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' })}</p>}
           <p class="dm-ticket__seen">
             <a class="dm-src" href={s.source} rel="nofollow noopener" target="_blank">{host(s.source)}</a> · checked {day(s.checked)}
             {s.href && <> · <a href={s.href}>{s.name} codes and ways to save</a></>}

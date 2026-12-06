@@ -1,8 +1,9 @@
 ---
 import DmSignup from './DmSignup.astro';
 import type { Store, Way } from '../../../brands/discountmate/model';
-interface Props { store: Store; term?: string; faq: { q: string; a: string }[]; checked: string; others: { href: string; name: string; headline: string }[] }
-const { store: s, term = 'discount codes', faq, others } = Astro.props;
+import type { Verdict } from '../../../brands/discountmate/site';
+interface Props { store: Store; term?: string; faq: { q: string; a: string }[]; checked: string; verdict: Verdict | null; others: { href: string; name: string; headline: string }[] }
+const { store: s, term = 'discount codes', faq, verdict: v, others } = Astro.props;
 const day = (iso: string) => new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-AU', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 const live = s.offers.filter((o) => o.status === 'live');
 const ended = s.offers.filter((o) => o.status === 'ended');
@@ -21,6 +22,17 @@ const WAY_LABEL: Record<Way, string> = {
   <p class="dm-crumb"><a href="/">Home</a> / <a href="/stores">Stores</a> / {s.name}</p>
   <h1 class="dm-h1">{s.name} {term}</h1>
   <p class="dm-lede">{live.length ? `${live.length} offer${live.length === 1 ? '' : 's'} on ${s.name}’s own site right now. Each shows the page we saw it on and the date.` : `No public code for ${s.name} right now. Below: the other ways to save that the store publishes, and every code we’ve seen before.`}</p>
+
+  {v && (
+    <aside class="dm-verdict" aria-labelledby="verdict-h">
+      <h2 id="verdict-h" class="dm-verdict__h">Best way to save at {s.name} right now</h2>
+      <p class="dm-verdict__main">{v.main}</p>
+      {v.calc && <p class="dm-verdict__calc">{v.calc}</p>}
+      {v.also && <p><strong>Stack it:</strong> {v.also}</p>}
+      {v.next && <p><strong>Next big sale:</strong> {v.next} <a href="/sales/boxing-day">All store dates</a></p>}
+      <p class="dm-small">Worked out from the offers and terms below, all from {s.name}’s own site. Check the terms before you pay.</p>
+    </aside>
+  )}
 
   {live.length > 0 && (
     <ol class="dm-tickets">

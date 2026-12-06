@@ -1,5 +1,5 @@
 {
- "_note": "DiscountMate's new-store queue, worked top to bottom by the discountmate-worker skill (3 stores a run). Ordered by Australian monthly searches, highest first (DataForSEO, 1 Dec 2026); changed from food-first on 6 Dec 2026 (Simon) so each new store brings the most traffic. `path` = page URL, matching how people search (food: vouchers/deals/promo code). Status per entry: queued | added (date) | skipped (date + why; retried after 7 days). URLs are the store's home page to start from; the worker confirms them.",
+ "_note": "DiscountMate's new-store queue, worked top to bottom by the discountmate-worker skill (5 stores a run since 6 Dec 2026; was 3). Ordered by Australian monthly searches, highest first (DataForSEO, 1 Dec 2026); changed from food-first on 6 Dec 2026 (Simon) so each new store brings the most traffic. `path` = page URL, matching how people search (food: vouchers/deals/promo code). Status per entry: queued | added (date) | skipped (date + why; retried after 7 days). URLs are the store's home page to start from; the worker confirms them.",
  "queue": [
   {
    "name": "Domino's",

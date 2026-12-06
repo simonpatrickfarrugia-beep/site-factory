@@ -19,6 +19,56 @@ export function indexable(s: Store): boolean {
   return s.offers.length >= MIN_OFFERS_TO_INDEX || (s.offers.length >= 1 && s.offers.length + waysOf(s).length >= MIN_WITH_WAYS_TO_INDEX);
 }
 
+export interface Verdict { main: string; calc: string | null; also: string | null; next: string | null }
+const WAY_ORDER = ['price-match', 'loyalty', 'student', 'subscribe', 'gift-card', 'trade-in', 'app', 'birthday', 'refer', 'sale'];
+const KIND_ORDER = { code: 0, signup: 1, sale: 2 } as const;
+/** The whole text when it's short, else its first sentence. */
+const firstSentence = (t: string) => (t.length <= 170 ? t : (t.match(/^.*?[.!?](\s|$)/)?.[0] ?? t)).trim();
+const plainDay = (iso: string) => new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-AU', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+const shortDay = (iso: string) => new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-AU', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' });
+/**
+ * "Best way to save right now" for a store page: the strongest live offer, a worked example on a $100 order (only for
+ * exact $/% offers, never "up to" ones), the best extra way to save, and the next announced sale. Built only from the
+ * store's own data already on the page; no guesses.
+ */
+export function verdict(s: Store, sales: Sales, today: string): Verdict | null {
+  const live = s.offers.filter((o) => o.status === 'live');
+  const ways = waysOf(s).slice().sort((a, b) => WAY_ORDER.indexOf(a.way!) - WAY_ORDER.indexOf(b.way!));
+  const worth = (o: Store['offers'][number], basket: number) => (!o.value ? 0 : o.value.type === 'amount' ? Math.min(o.value.n, basket) : (basket * o.value.n) / 100);
+  const exact = (o: Store['offers'][number]) => !!o.value && !/^up to/i.test(o.title) && o.kind !== 'sale';
+  const best = live.slice().sort((a, b) => KIND_ORDER[a.kind] - KIND_ORDER[b.kind] || worth(b, 100) - worth(a, 100))[0];
+  let main: string; let calc: string | null = null;
+  if (best) {
+    const min = best.minSpend ? ` (min spend $${best.minSpend})` : '';
+    main = best.kind === 'code' && best.code ? `Use code ${best.code}: ${best.title.toLowerCase()}${min}.`
+      : best.kind === 'signup' ? `Sign up on ${s.name}’s site: ${best.title.toLowerCase()}${min}.`
+      : `Shop the sale: ${best.title.toLowerCase()}.`;
+    if (exact(best)) {
+      const basket = Math.max(100, best.minSpend ?? 0);
+      const save = Math.round(worth(best, basket) * 100) / 100;
+      const first = /first/i.test(best.title) ? ' first' : '';
+      if (save > 0) calc = `On a $${basket}${first} order that’s $${save % 1 ? save.toFixed(2) : save} off, so you pay $${(basket - save) % 1 ? (basket - save).toFixed(2) : basket - save}.`;
+    }
+  } else if (ways.length) {
+    main = `No code right now. Your best move: ${ways[0].k.toLowerCase()}. ${firstSentence(ways[0].v)}`;
+  } else return null;
+  const extra = best ? ways[0] : ways[1];
+  const also = extra ? `${extra.k}: ${firstSentence(extra.v)}` : null;
+  let next: string | null = null;
+  for (const ev of sales.events) {
+    const days = (Date.parse(`${ev.date}T00:00:00Z`) - Date.parse(`${today}T00:00:00Z`)) / 86_400_000;
+    if (days < -14) continue;
+    const row = ev.stores.find((x) => x.store === s.slug);
+    if (!row) continue;
+    const label = ev.name.replace(/ sales$/, '');
+    next = row.status === 'announced' && row.starts
+      ? `${label} sale from ${shortDay(row.starts)}${row.ends ? `, ending ${plainDay(row.ends)}` : ''}.`
+      : `${s.name} hasn’t announced its ${label} sale yet. We’re checking its site a few times a week.`;
+    break;
+  }
+  return { main, calc, also, next };
+}
+
 const month = (iso: string) => new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-AU', { month: 'long', year: 'numeric', timeZone: 'UTC' });
 
 /** Short summary for listings: the best live offer, or the most useful fact. */
@@ -64,6 +114,7 @@ export function routes(): Route[] {
     props: { stores: list, checked: data.checked },
   });
 
+  const salesData = getSingleton<Sales>('sales');
   for (const s of stores) {
     const path = s.path ?? `${s.slug}-discount-code`;
     const term = s.term ?? 'discount codes';
@@ -92,7 +143,7 @@ export function routes(): Route[] {
         crumbs([{ name: 'Home', path: '' }, { name: 'Stores', path: 'stores' }, { name: s.name, path }]),
         { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
       ],
-      props: { store: s, term, faq, checked: data.checked, others: list.filter((o) => o.slug !== s.slug).slice(0, 6) },
+      props: { store: s, term, faq, checked: data.checked, verdict: verdict(s, salesData, data.checked), others: list.filter((o) => o.slug !== s.slug).slice(0, 6) },
     });
   }
 
