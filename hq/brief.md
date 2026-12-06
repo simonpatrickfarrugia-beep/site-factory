@@ -1,40 +1,40 @@
-# Site Factory brief — Sat 05 Dec 2026 (generated 03:01 UTC)
+# Site Factory brief — Sun 06 Dec 2026 (generated 02:40 UTC)
 
 _Auto-written daily by scripts/hq/brief.py. Read this first in any new chat. Refresh: scripts/claude/brief.sh_
 
 ## Headline
 
-Revenue to date **A$0.00** · sprint "First $1" ended 5 days ago · Simon has **16** open items (~126 min)
+Revenue to date **A$0.00** · sprint "First $1" ended 6 days ago · Simon has **18** open items (~144 min)
 
 ## Traffic (last 28 days)
 
 | Site | Station | Views (prev) | Last 7 days | CTA clicks | Google clicks / impressions |
 |---|---|---|---|---|---|
-| movietrailer.channel | Measure | 59 (177) | 3 9 1 2 1 1 5 | films_banner 1, disc 1 | 0 / 109 |
-| victours.com.au | Launch | 37 (79) | 3 6 3 2 1 1 1 | 0 | 0 / 1386 |
-| Community Help Co | Launch | 129 (26) | 2 1 2 1 3 1 1 | journal_90 10, google_reviews 3, email_chat 1 | 13 / 462 |
-| tradeadmin.com.au | Launch | 40 (28) | 1 5 1 4 3 2 2 | admin_help 1 | 3 / 1350 |
+| movietrailer.channel | Measure | 61 (177) | 9 1 2 1 1 5 2 | films_banner 1, disc 1 | 0 / 113 |
+| victours.com.au | Launch | 35 (83) | 6 3 2 1 1 1 2 | 0 | 0 / 1434 |
+| Community Help Co | Launch | 125 (31) | 1 2 1 3 1 1 1 | journal_90 10, google_reviews 3, email_chat 1 | 13 / 468 |
+| tradeadmin.com.au | Launch | 40 (28) | 1 5 1 4 3 2 2 | admin_help 1 | 3 / 1379 |
 
-- **movietrailer.channel** (stats 8h ago) — top pages: /browse 27, / 21, /original-films 3, /movies/home-alone-1990 1, /free-classic-movies 1
-  - Google: "the prestige trailer" 42 impr, pos 61.2; "number 1 movie in 1999" 23 impr, pos 69.3; "free trailer" 9 impr, pos 63.7; "insomnia film trailer" 8 impr, pos 70.6; "martin luther king film 2014" 6 impr, pos 88.2
-- **victours.com.au** (stats 8h ago) — top pages: / 30, /st-kilda 2, /towns 1, /weekends 1, /day-trips 1
-  - Google: "kyneton" 95 impr, pos 83.8; "lake entrance vic" 90 impr, pos 80.2; "1004 mornington-flinders road red hill vic 3937" 89 impr, pos 69.2; "spargo's hut" 68 impr, pos 79.7; "110 metung road metung vic 3904" 62 impr, pos 81.4
-- **Community Help Co** (stats 8h ago) — top pages: / 45, /free-daily-journal 20, /resume-builder 13, /job-finder 11, /contact 9
-  - Google: "community services placement" 285 impr, pos 6.8; "part time jobs in australia" 42 impr, pos 21.9; "/free-daily-journal" 41 impr, pos 9.1; "simon support" 35 impr, pos 12.7; "simon farrugia" 21 impr, pos 9.4
+- **movietrailer.channel** (stats 8h ago) — top pages: /browse 27, / 23, /original-films 3, /movies/home-alone-1990 1, /free-classic-movies 1
+  - Google: "the prestige trailer" 43 impr, pos 61.3; "number 1 movie in 1999" 23 impr, pos 69.3; "free trailer" 9 impr, pos 63.7; "insomnia film trailer" 8 impr, pos 70.6; "wes anderson movies" 6 impr, pos 91.3
+- **victours.com.au** (stats 8h ago) — top pages: / 29, /st-kilda 2, /towns 1, /weekends 1, /day-trips 1
+  - Google: "kyneton" 98 impr, pos 83.8; "lake entrance vic" 91 impr, pos 80.1; "1004 mornington-flinders road red hill vic 3937" 90 impr, pos 68.6; "spargo's hut" 72 impr, pos 79.6; "110 metung road metung vic 3904" 62 impr, pos 81.4
+- **Community Help Co** (stats 8h ago) — top pages: / 41, /free-daily-journal 21, /resume-builder 13, /job-finder 11, /contact 9
+  - Google: "community services placement" 290 impr, pos 6.7; "gratitude journal pdf" 44 impr, pos 9.8; "part time jobs in australia" 42 impr, pos 21.9; "simon support" 37 impr, pos 12.3; "simon farrugia" 20 impr, pos 8.8
 - **tradeadmin.com.au** (stats 8h ago) — top pages: / 9, /job-management-software 9, /how-we-make-money 3, /tradify-vs-servicem8 3, /electrician-invoice-template 2
-  - Google: "servicem8 vs tradify" 407 impr, pos 72.5; "job management app" 281 impr, pos 76; "cleaning invoice template" 114 impr, pos 62.3; "servicem8 pricing" 92 impr, pos 48.8; "tradesman quote template" 85 impr, pos 73.7
+  - Google: "servicem8 vs tradify" 398 impr, pos 72.2; "job management app" 291 impr, pos 75.9; "cleaning invoice template" 116 impr, pos 62.3; "servicem8 pricing" 100 impr, pos 50.4; "tradesman quote template" 89 impr, pos 74.2
 
 Latest milestones: 2026-11-08 community-help-co: First Google clicks (6 in 28 days, Search Console daily data); 2026-11-11 community-help-co: Daily visits crossed 10 and best day ever: 24 visits (9 Nov); 2026-11-19 trade-admin: First Google click (1 in 28 days, Search Console daily data)
 
 ## Confidence
 
-90 days: **amber** (1 green, 4 amber, 0 red · trend up on 3, down on 2 of 5 sites). This week (repo work): site check fixes cleared 15/3 green, site improvements shipped 12/3 green, your to-dos done 4/3 green. Outreach and the top line: IMN HQ Home.
+90 days: **amber** (0 green, 5 amber, 0 red · trend up on 2, down on 2 of 5 sites). This week (repo work): site check fixes cleared 15/3 green, site improvements shipped 12/3 green, your to-dos done 4/3 green. Outreach and the top line: IMN HQ Home.
 
-- movietrailer.channel: amber, trend up — 59 visits vs 1,205 expected by day 49 (5% of pace)
-- victours.com.au: amber, trend up — 37 visits vs 365 expected by day 46 (10% of pace)
+- movietrailer.channel: amber, trend up — 61 visits vs 1,242 expected by day 50 (5% of pace)
+- victours.com.au: amber, trend up — 35 visits vs 377 expected by day 47 (9% of pace)
 - Community Help Co: amber, trend down — no 90-day target yet: judged on trend only
-- tradeadmin.com.au: green, trend up — 40 visits vs 92 expected by day 41 (43% of pace)
-- mypaycalc.com.au: amber, trend down — 117 visits vs 395 expected by day 37 (30% of pace)
+- tradeadmin.com.au: amber, trend flat — 40 visits vs 96 expected by day 42 (42% of pace)
+- mypaycalc.com.au: amber, trend down — 91 visits vs 412 expected by day 38 (22% of pace)
 
 ## Site check
 
@@ -56,27 +56,27 @@ Portfolio A$0–0 · profit A$-23.90/month (12-month average) · IMN HQ → Valu
 
 ## Health
 
-- Pipeline `ratings` failed 0.4 days ago: Too many subrequests by single Worker invocation. To configure this limit, refer to https://developers.cloudflare.com/workers/wrangler/configuration/#limits
-- AI worker `opportunity-engine` hasn't run for 11.3 days (expected within 9). Check claude.ai scheduled tasks: usage limit or a failed run.
+- Pipeline `ratings` failed 1.4 days ago: Too many subrequests by single Worker invocation. To configure this limit, refer to https://developers.cloudflare.com/workers/wrangler/configuration/#limits
+- AI worker `opportunity-engine` hasn't run for 12.2 days (expected within 9). Check claude.ai scheduled tasks: usage limit or a failed run.
 
 ## Pipeline jobs (last run)
 
 - ✅ `intake` 3h ago: Intake: 0 new trailer(s) queued.
-- ✅ `enrich` 6h ago: Enrich: looked at 2, published 2 (Ford v Ferrari (2019) → /movies/ford-v-ferrari-2019; Winnie-the-Pooh: Blood and Honey 3 (2025) → /movies/w
-- ✅ `stats` 8h ago: simon-says-travel: 19 views, 0 CTA clicks, 0 Google clicks. | paycalc: 117 views, 1 CTA clicks, 2 Google clicks. | trade-admin: 40 views, 1 
-- ❌ `ratings` 9h ago: Too many subrequests by single Worker invocation. To configure this limit, refer to https://developers.cloudflare.com/workers/wrangler/confi
-- ✅ `collections` 33h ago: Collections: created 3: 90s Drama Movies (69 films, 890/mo) → /discover/90s-drama-movies; 90s Adventure Movies (36 films, 460/mo) → /discove
-- ❌ `collcheck` 2d ago: DataForSEO dataforseo_labs/google/bulk_traffic_estimation/live: Invalid Field: 'targets'.
-- ✅ `demand` 2d ago: Demand: 35 searches analysed; 0 film ideas, 0 new collection ideas. Saved to reports/trailers/demand-2026-11.md.
-- ✅ `catalogue` 3d ago: Catalogue: queued 30 film(s): Mamma Mia! (2008): 302000/mo, The Proposal (2009): 202000/mo, Lady and the Tramp (1955): 135320/mo, The Hand T
-- ✅ `recheck` 3d ago: Recheck: looked at 4, published 0. Queue: 4 waiting for OMDb, 14 need review.
-- ✅ `competition` 4d ago: Competition: checked 4; 9 still to check (run again). | Rail travel times between NSW stations: openness 0/100; big players none (US$0). | P
-- ✅ `niches` 5d ago: Niches: scored 0 of 0. | Calibrated from 565 page views, 1 affiliate clicks and 0 reported sales (trailers, vic, community-help-co, trade-ad
-- ✅ `discover` 6d ago: Discover: screened 13 new ideas for US$0.29; 3 promoted to scoring: Wedding venue and caterer prices by US metro (3 free domains), Cruise li
-- ✅ `indexcheck` 11d ago: MovieTrailer.Channel: 34 of 34 pages inspected. Discovered – currently not indexed: 16 · URL is unknown to Google: 10 · Submitted and indexe
-- ✅ `towns` 19d ago: Towns: top 5 by searches: Melbourne CBD 97,200, Geelong 38,400, Southbank 36,880, Ballarat 32,800, Mornington Peninsula 23,800. | Looked up 
-- ✅ `travel` 29d ago: 36 searches, 9 calls, US$0.099. Top now: Sydney 36.5, Melbourne 34, Travel insurance 33.3, Brisbane 24.3, Perth 20.9.
-- ✅ `keywords` 45d ago: Victorian road trips and itineraries: day trips from melbourne 2900, great alpine road 1900, weekend getaways from melbourne 1900, romantic 
+- ✅ `enrich` 6h ago: Enrich: looked at 0, published 0. Queue: 5 waiting for OMDb, 15 need review.
+- ✅ `travel` 7h ago: 36 searches, 9 calls, US$0.099. Top now: Sydney 33.5, Travel insurance 33, Melbourne 31, Brisbane 21.8, Perth 19.
+- ✅ `stats` 8h ago: imn: 54 views, 4 CTA clicks, 0 Google clicks. | simon-says-travel: 20 views, 0 CTA clicks, 0 Google clicks. | paycalc: 91 views, 1 CTA click
+- ✅ `discover` 9h ago: Discover: screened 15 new ideas for US$0.35; 3 promoted to scoring: Pet-friendly RV and campground by park (4 free domains), Hiking boot and
+- ❌ `ratings` 33h ago: Too many subrequests by single Worker invocation. To configure this limit, refer to https://developers.cloudflare.com/workers/wrangler/confi
+- ✅ `collections` 2d ago: Collections: created 3: 90s Drama Movies (69 films, 890/mo) → /discover/90s-drama-movies; 90s Adventure Movies (36 films, 460/mo) → /discove
+- ❌ `collcheck` 3d ago: DataForSEO dataforseo_labs/google/bulk_traffic_estimation/live: Invalid Field: 'targets'.
+- ✅ `demand` 3d ago: Demand: 35 searches analysed; 0 film ideas, 0 new collection ideas. Saved to reports/trailers/demand-2026-11.md.
+- ✅ `catalogue` 4d ago: Catalogue: queued 30 film(s): Mamma Mia! (2008): 302000/mo, The Proposal (2009): 202000/mo, Lady and the Tramp (1955): 135320/mo, The Hand T
+- ✅ `recheck` 4d ago: Recheck: looked at 4, published 0. Queue: 4 waiting for OMDb, 14 need review.
+- ✅ `competition` 5d ago: Competition: checked 4; 9 still to check (run again). | Rail travel times between NSW stations: openness 0/100; big players none (US$0). | P
+- ✅ `niches` 6d ago: Niches: scored 0 of 0. | Calibrated from 565 page views, 1 affiliate clicks and 0 reported sales (trailers, vic, community-help-co, trade-ad
+- ✅ `indexcheck` 12d ago: MovieTrailer.Channel: 34 of 34 pages inspected. Discovered – currently not indexed: 16 · URL is unknown to Google: 10 · Submitted and indexe
+- ✅ `towns` 20d ago: Towns: top 5 by searches: Melbourne CBD 97,200, Geelong 38,400, Southbank 36,880, Ballarat 32,800, Mornington Peninsula 23,800. | Looked up 
+- ✅ `keywords` 46d ago: Victorian road trips and itineraries: day trips from melbourne 2900, great alpine road 1900, weekend getaways from melbourne 1900, romantic 
 
 ## Simon's list (open)
 
@@ -90,9 +90,11 @@ Portfolio A$0–0 · profit A$-23.90/month (12-month average) · IMN HQ → Valu
 - · [do, 3 min] Warrnambool central stays: add one line, then reply 'publish warrnambool-stay-central' (`opp-warrnambool-stay-central`)
 - · [do, 3 min] Things to do in Daylesford: add one line, then reply 'publish daylesford-things-to-do' (`opp-daylesford-things-to-do`)
 - · [do, 3 min] Things to do in Lorne: add one line, then reply 'publish lorne-things-to-do' (`opp-lorne-things-to-do`)
+- · [do, 3 min] DiscountMate codes inbox: in Cloudflare Email Routing for discountmate.com.au, add a custom address codes@discountmate.com.au with action "Send to a Worker" → imn-mail. (`discountmate-codes-inbox`)
 - · [do, 5 min] Share communityhelp.com.au/resume-builder with 3 job services, schools or community groups you know (`chc-share-resume`)
 - · [do, 5 min] Optional tidy-up: Cloudflare → Workers & Pages → each Worker (site-factory, victours, community-help-co, trade-admin, paycalc, simon-says-travel, imn, backyard-wild, imn-hq, imn-mail, trailer-pipeline, chc-checkin) → Settings → Build → Disconnect. GitHub now deploys everything, so this just stops 12 failed Workers Builds checks on every commit. (`cf-disconnect-workers-builds`)
 - · [do, 8 min] Apply to Amazon Associates Australia at https://affiliate-program.amazon.com.au (website: https://www.movietrailer.channel). Then paste the new tracking ID (ends in -22) into the Site Factory chat and Claude sends Australian visitors to amazon.com.au (`amazon-au-associates`)
+- · [do, 15 min] Sign codes@discountmate.com.au up to the newsletters of the 10 DiscountMate stores (sign-up box in each store's footer): Pet Circle, Adore Beauty, Showpo, THE ICONIC, Myer, rebel, Princess Polly, Domino's, Hungry Jack's, Red Rooster. (`discountmate-newsletters`)
 - · [do, 60 min] IMN company sitting (November, when cash allows): buy imnetwork.com.au, set up IMN email, then move GitHub, Cloudflare, domains and Google accounts into Independent Media Network Pty Ltd's name (`imn-setup-nov`)
 - · [decide, 1 min] Trailers: let Google index the 42 new actor pages (e.g. /actors/arnold-schwarzenegger)? Reply 'index actors' in the Site Factory chat. Suggest waiting until Google shows 65+ pages (`trailers-actor-pages-index`)
 - · [decide, 1 min] DiscountMate: apply to affiliate networks once there's traffic proof (Simon, 1 Dec: wait for traffic first). (`discountmate-affiliate-apply`)
@@ -113,8 +115,13 @@ Done in the last 7 days: DiscountMate: buy discountmate.com.au + discountmate.au
 
 ## Changes in the last 7 days
 
-100 commits (26 automated data updates). Hand-made changes:
+100 commits (27 automated data updates). Hand-made changes:
 
+- 2026-12-06 DiscountMate: Savings Stack (ways to save) on store pages + codes@ newsletter inbox
+- 2026-12-06 Leads: daily call list [skip ci]
+- 2026-12-06 Site check: nothing due today [skip ci]
+- 2026-12-05 HQ: outreach snapshot
+- 2026-12-05 HQ: morning-report run [skip ci]
 - 2026-12-05 Leads: daily call list [skip ci]
 - 2026-12-05 IMN forms: instant email alert to Simon's Outlook on every submission
 - 2026-12-05 Site check: nothing due today [skip ci]
@@ -135,11 +142,6 @@ Done in the last 7 days: DiscountMate: buy discountmate.com.au + discountmate.au
 - 2026-12-02 HQ: outreach snapshot
 - 2026-12-02 Ratchet: backtest report [skip ci]
 - 2026-12-02 Leads: daily call list [skip ci]
-- 2026-12-02 Site check: discountmate.com.au A 93 (first) · movietrailer.channel A 92 (-7) · tradeadmin.com.au A 93 (-7) [s
-- 2026-12-01 HQ: morning-report run [skip ci]
-- 2026-12-01 HQ: outreach snapshot
-- 2026-12-01 HQ: imn-radar run [skip ci]
-- 2026-12-01 HQ: discountmate-worker run [skip ci]
 
 ## Where things live
 
