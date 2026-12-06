@@ -473,6 +473,13 @@ async function ratingsJob(env: Env, repo: Repo, snap: Snap, now: Date, dryRun: b
       notes.push(`CHECK ${m.name}: OMDb says ${r}, we have ${m.imdbRating}; not changed`);
       continue;
     }
+    // A different director means OMDb matched another film with the same title and year (6 Dec 2026: a podcast episode
+    // called "The Evil Dead" and a 2002 "Hero" by another director): flag it and save nothing from it.
+    const dir = found && found.Director && found.Director !== 'N/A' ? found.Director : null;
+    if (found && dir && m.director && !dir.includes(m.director.split(',')[0].trim())) {
+      notes.push(`CHECK ${m.name} (${m.year}): director is ${m.director}, OMDb says ${dir}; nothing saved`);
+      continue;
+    }
     // Fill only empty facts, and only when OMDb has the same title and exact year (never overwrite what we hold).
     if (found && String(found.Year).slice(0, 4) === String(m.year) && sameFilmTitle(m.name, found.Title)) {
       const na = (v: string | undefined) => (!v || v === 'N/A' ? null : v);
@@ -480,8 +487,6 @@ async function ratingsJob(env: Env, repo: Repo, snap: Snap, now: Date, dryRun: b
       const cast = (na(found.Actors) ?? '').split(',').map((s) => s.trim()).filter(Boolean);
       const runtime = parseInt(found.Runtime, 10);
       if (!m.director && na(found.Director)) (m.director = na(found.Director)), got.push('director');
-      else if (m.director && na(found.Director) && !na(found.Director)!.includes(m.director.split(',')[0].trim()))
-        notes.push(`CHECK ${m.name} (${m.year}): director is ${m.director}, OMDb says ${found.Director}; not changed`);
       if (!m.cast.filter((c) => c !== 'N/A').length && cast.length) (m.cast = cast), got.push('cast');
       if (!m.runtimeMinutes && Number.isFinite(runtime) && runtime > 0) (m.runtimeMinutes = runtime), got.push('runtime');
       if ((!m.synopsis || m.synopsis === 'N/A') && na(found.Plot)) (m.synopsis = na(found.Plot)), got.push('plot');
