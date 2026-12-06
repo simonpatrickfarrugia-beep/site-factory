@@ -1128,6 +1128,28 @@
    "addedAt": "2026-12-01",
    "what": "DiscountMate: apply to affiliate networks once there's traffic proof (Simon, 1 Dec: wait for traffic first).",
    "why": "Networks approve code sites faster with 15+ stores live and some visits in GA4/Search Console. Raise this when data/discountmate/stats.json shows 100+ visits in 28 days or 15+ stores are live, whichever comes first; then Claude drafts the Commission Factory, CJ, Awin and Impact answers."
+  },
+  {
+   "id": "discountmate-codes-inbox",
+   "kind": "do",
+   "mins": 3,
+   "brand": "imn",
+   "done": false,
+   "addedAt": "2026-12-06",
+   "what": "DiscountMate codes inbox: in Cloudflare Email Routing for discountmate.com.au, add a custom address codes@discountmate.com.au with action \"Send to a Worker\" → imn-mail.",
+   "why": "Store newsletters sent to codes@ are saved for the DiscountMate worker to pull the codes from (never forwarded to your Outlook). The imn-mail Worker already accepts it; Claude can't change Email Routing rules.",
+   "link": "https://dash.cloudflare.com/bd71912d12f39531b15f3686dfc10512/discountmate.com.au/email/routing/routes",
+   "linkLabel": "Email Routing"
+  },
+  {
+   "id": "discountmate-newsletters",
+   "kind": "do",
+   "mins": 15,
+   "brand": "imn",
+   "done": false,
+   "addedAt": "2026-12-06",
+   "what": "Sign codes@discountmate.com.au up to the newsletters of the 10 DiscountMate stores (sign-up box in each store's footer): Pet Circle, Adore Beauty, Showpo, THE ICONIC, Myer, rebel, Princess Polly, Domino's, Hungry Jack's, Red Rooster.",
+   "why": "Newsletter-only codes are the 'hidden' codes shoppers want. Do it after the Email Routing step so nothing bounces; add new stores as the worker adds them (Claude never signs up to things itself)."
   }
  ],
  "notes": [

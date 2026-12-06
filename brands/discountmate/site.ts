@@ -10,8 +10,14 @@ import type { Pages, Store, Stores } from './model';
 
 const SITE = 'https://discountmate.com.au';
 const SUFFIX = ' | DiscountMate';
-/** A store page goes into Google only once it has this many offers on record (no thin pages). */
+/** A store page goes into Google only once it has this many offers on record (no thin pages)... */
 const MIN_OFFERS_TO_INDEX = 3;
+/** ...or at least one offer plus enough sourced ways to save (Savings Stack) that offers + ways reach this. */
+const MIN_WITH_WAYS_TO_INDEX = 4;
+export const waysOf = (s: Store) => s.facts.filter((f) => f.way);
+export function indexable(s: Store): boolean {
+  return s.offers.length >= MIN_OFFERS_TO_INDEX || (s.offers.length >= 1 && s.offers.length + waysOf(s).length >= MIN_WITH_WAYS_TO_INDEX);
+}
 
 const month = (iso: string) => new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-AU', { month: 'long', year: 'numeric', timeZone: 'UTC' });
 
@@ -19,7 +25,8 @@ const month = (iso: string) => new Date(`${iso}T00:00:00Z`).toLocaleDateString('
 export function headline(s: Store): string {
   const live = s.offers.filter((o) => o.status === 'live');
   const best = live.find((o) => o.kind === 'code') ?? live.find((o) => o.kind === 'signup') ?? live[0];
-  return best ? best.title : s.facts[0] ? `${s.facts[0].k}: ${s.facts[0].v.charAt(0).toLowerCase()}${s.facts[0].v.slice(1)}` : 'No live offers right now';
+  const ways = waysOf(s).length;
+  return best ? best.title : ways >= 2 ? `No code right now · ${ways} ways to save` : s.facts[0] ? `${s.facts[0].k}: ${s.facts[0].v.charAt(0).toLowerCase()}${s.facts[0].v.slice(1)}` : 'No live offers right now';
 }
 
 export function routes(): Route[] {
@@ -62,10 +69,12 @@ export function routes(): Route[] {
     const term = s.term ?? 'discount codes';
     const Term = term.replace(/(^|\s)\S/g, (c) => c.toUpperCase());
     const live = s.offers.filter((o) => o.status === 'live');
+    const ways = waysOf(s);
     const when = month(data.checked);
     const faq = [
-      { q: `Does ${s.name} have ${term === 'discount codes' ? 'a discount code' : term} right now?`, a: live.length ? `Yes: ${live.map((o) => o.title).join('; ')}. Each offer above shows where we saw it and when.` : `We haven't found a public code or offer for ${s.name} this week. The store facts below show the other ways to save.` },
-      ...s.facts.map((f) => ({ q: `What does ${s.name} say about ${f.k.toLowerCase()}?`, a: `${f.v} (from ${s.name}'s own website).` })),
+      { q: `Does ${s.name} have ${term === 'discount codes' ? 'a discount code' : term} right now?`, a: live.length ? `Yes: ${live.map((o) => o.title).join('; ')}. Each offer above shows where we saw it and when.` : ways.length ? `We haven't found a public code or offer for ${s.name} this week, but there are ${ways.length} other ways to save: ${ways.map((f) => f.k).join(', ')}.` : `We haven't found a public code or offer for ${s.name} this week. The store facts below show what else is worth knowing.` },
+      ...(ways.length >= 2 ? [{ q: `What are all the ways to save at ${s.name}?`, a: [...live.map((o) => o.title), ...ways.map((f) => `${f.k}: ${f.v}`)].join(' · ') + ` (all from ${s.name}'s own website).` }] : []),
+      ...s.facts.filter((f) => !f.way).map((f) => ({ q: `What does ${s.name} say about ${f.k.toLowerCase()}?`, a: `${f.v} (from ${s.name}'s own website).` })),
     ];
     out.push({
       path,
@@ -74,10 +83,10 @@ export function routes(): Route[] {
         title: `${s.name} ${Term}: Checked ${when}${SUFFIX}`,
         rawTitle: true,
         description: live.length
-          ? `${s.name}: ${live.length} offer${live.length === 1 ? '' : 's'} seen on the store's own site, including ${live[0].title.toLowerCase()}. See when each code last worked.`
-          : `${s.name} ${term}: none live this week. Store facts, the ways to save and the full code history, checked ${when}.`,
+          ? `${s.name}: ${live.length} offer${live.length === 1 ? '' : 's'} seen on the store's own site, including ${live[0].title.toLowerCase()}${ways.length ? `, plus ${ways.length} more way${ways.length === 1 ? '' : 's'} to save` : ''}. See when each code last worked.`
+          : `${s.name} ${term}: none live this week${ways.length ? `, but ${ways.length} other ways to save` : ''}. Store facts and the full code history, checked ${when}.`,
       },
-      noindex: s.offers.length < MIN_OFFERS_TO_INDEX,
+      noindex: !indexable(s),
       lastmod: data.checked,
       schema: [
         crumbs([{ name: 'Home', path: '' }, { name: 'Stores', path: 'stores' }, { name: s.name, path }]),

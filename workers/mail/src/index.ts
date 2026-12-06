@@ -2,6 +2,7 @@
 //
 // Email Routing on each hub domain sends hello@, simon@ and crm@ here.
 //  - hello@ / simon@  → log to D1 (direction "in"), then forward to Simon's Outlook.
+//  - codes@ (CODE_INBOXES brands only, e.g. DiscountMate) → store newsletters, saved to D1 `code_inbox`, never forwarded.
 //  - crm@             → BCC copies of emails Simon sent (direction "out") or Outlook-rule copies of
 //                       CHC outreach replies. Logged only, never forwarded.
 // The raw email is read once (for the text shown in IMN HQ), then forwarded. If reading fails the
@@ -17,6 +18,7 @@ interface Env {
   FORWARD_TO: string;    // verified destination address in Email Routing
   BRAND_DOMAINS: string; // JSON: { "victours.com.au": "vic", ... }
   INBOXES: string;       // comma list of local parts that forward: "hello,simon"
+  CODE_INBOXES?: string; // comma list of brands whose codes@ collects store newsletters: "discountmate"
 }
 
 const LATE_STAGES = new Set(['linked', 'won', 'no']);
@@ -49,6 +51,11 @@ export default {
       return;
     }
 
+    if (local === 'codes' && (env.CODE_INBOXES ?? '').split(',').map((s) => s.trim()).includes(brand)) {
+      await saveCodeMail(message, env, brand);
+      return;
+    }
+
     const isCrm = local === 'crm';
     if (!isCrm && !inboxes.includes(local)) {
       message.setReject('Unknown address');
@@ -67,6 +74,20 @@ export default {
     ctx.waitUntil(log(message, env, brand, isCrm, domains, body).catch((e) => console.error('log failed', e)));
   },
 };
+
+/** A store newsletter for the codes inbox: keep the text for the DiscountMate worker. Never forwarded, never in the CRM. */
+async function saveCodeMail(message: ForwardableEmailMessage, env: Env, brand: string): Promise<void> {
+  const h = message.headers;
+  let body = '';
+  try {
+    if (message.rawSize < 5_000_000) body = emailText(new Uint8Array(await new Response(message.raw).arrayBuffer()));
+  } catch (e) {
+    console.error('read failed', e);
+  }
+  await env.DB.prepare('INSERT OR IGNORE INTO code_inbox (brand, mail_from, subject, body, message_id) VALUES (?, ?, ?, ?, ?)')
+    .bind(brand, addr(h.get('from')) || message.from.toLowerCase(), (h.get('subject') ?? '').slice(0, 300), body.slice(0, 60_000) || null, h.get('message-id') ?? null)
+    .run();
+}
 
 async function log(
   message: ForwardableEmailMessage,

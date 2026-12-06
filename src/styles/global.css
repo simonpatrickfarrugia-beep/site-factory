@@ -1881,6 +1881,12 @@ button.dm-sticker { border: 0; cursor: pointer; }
 .dm-facts { display: grid; grid-template-columns: minmax(8rem, max-content) 1fr; gap: 0.5rem 1.2rem; margin: 0; }
 .dm-facts dt { font-weight: 700; }
 .dm-facts dd { margin: 0; }
+.dm-stack__list { list-style: none; padding: 0; margin: 0.8rem 0 0; display: grid; gap: 0.75rem; }
+@media (min-width: 48rem) { .dm-stack__list { grid-template-columns: 1fr 1fr; } }
+.dm-stack__item { background: var(--panel); border: 2px dashed var(--gum); border-radius: var(--radius); padding: 0.9rem 1rem; }
+.dm-stack__item p { margin: 0.3rem 0 0; }
+.dm-stack__tag { display: inline-block; background: var(--wattle); color: var(--paper); font-weight: 800; font-size: 0.78rem; letter-spacing: 0.04em; text-transform: uppercase; padding: 0.12rem 0.5rem; border-radius: 0.3rem; }
+.dm-stack__title { margin: 0.45rem 0 0; font-size: 1.1rem; }
 .dm-src { font-size: var(--step--1); color: var(--muted) !important; margin-left: 0.3rem; }
 .dm-history { list-style: none; padding: 0; margin: 0; border-left: 3px solid var(--line); }
 .dm-history li { position: relative; padding: 0 0 1rem 1.1rem; }

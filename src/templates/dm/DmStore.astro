@@ -1,6 +1,6 @@
 ---
 import DmSignup from './DmSignup.astro';
-import type { Store } from '../../../brands/discountmate/model';
+import type { Store, Way } from '../../../brands/discountmate/model';
 interface Props { store: Store; term?: string; faq: { q: string; a: string }[]; checked: string; others: { href: string; name: string; headline: string }[] }
 const { store: s, term = 'discount codes', faq, others } = Astro.props;
 const day = (iso: string) => new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-AU', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
@@ -10,11 +10,17 @@ const big = (o: Store['offers'][number]) => (!o.value ? 'Deal' : o.value.type ==
 const unit = (o: Store['offers'][number]) => (o.kind === 'sale' ? 'up to' : 'off');
 const action = (o: Store['offers'][number]) => (o.kind === 'code' ? `Copy code and open ${s.name}` : o.kind === 'signup' ? `Get it on ${s.name}’s site` : 'Shop the sale');
 const host = (u: string) => new URL(u).hostname.replace(/^www\./, '');
+const ways = s.facts.filter((f) => f.way);
+const good = s.facts.filter((f) => !f.way);
+const WAY_LABEL: Record<Way, string> = {
+  'price-match': 'Price match', loyalty: 'Free rewards', birthday: 'Birthday treat', student: 'Students', app: 'App only',
+  subscribe: 'Subscribe & save', refer: 'Refer a friend', sale: 'Sale', 'trade-in': 'Trade-in', 'gift-card': 'Gift cards',
+};
 ---
 <div class="dm-wrap dm-section" data-store={s.slug}>
   <p class="dm-crumb"><a href="/">Home</a> / <a href="/stores">Stores</a> / {s.name}</p>
   <h1 class="dm-h1">{s.name} {term}</h1>
-  <p class="dm-lede">{live.length ? `${live.length} offer${live.length === 1 ? '' : 's'} on ${s.name}’s own site right now. Each shows the page we saw it on and the date.` : `No public code for ${s.name} right now. Below: the ways to save that the store publishes, and every code we’ve seen before.`}</p>
+  <p class="dm-lede">{live.length ? `${live.length} offer${live.length === 1 ? '' : 's'} on ${s.name}’s own site right now. Each shows the page we saw it on and the date.` : `No public code for ${s.name} right now. Below: the other ways to save that the store publishes, and every code we’ve seen before.`}</p>
 
   {live.length > 0 && (
     <ol class="dm-tickets">
@@ -54,11 +60,28 @@ const host = (u: string) => new URL(u).hostname.replace(/^www\./, '');
     </ol>
   )}
 
-  {s.facts.length > 0 && (
+  {ways.length > 0 && (
+    <section class="dm-block dm-stack" id="ways-to-save">
+      <h2 class="dm-h2">{live.length ? `${ways.length} more way${ways.length === 1 ? '' : 's'} to save at ${s.name}` : `${ways.length} way${ways.length === 1 ? '' : 's'} to save at ${s.name}, no code needed`}</h2>
+      <p class="dm-muted">Every one is from {s.name}’s own website. Check each one’s terms before you combine it with a code.</p>
+      <ul class="dm-stack__list">
+        {ways.map((f) => (
+          <li class="dm-stack__item">
+            <span class="dm-stack__tag">{WAY_LABEL[f.way!]}</span>
+            <h3 class="dm-stack__title">{f.k}</h3>
+            <p>{f.v}</p>
+            <p class="dm-ticket__seen"><a class="dm-src" href={f.source} rel="nofollow noopener" target="_blank">{host(f.source)}</a>{f.checked ? ` · checked ${day(f.checked)}` : ''}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+  {good.length > 0 && (
     <section class="dm-block">
-      <h2 class="dm-h2">Other ways to save at {s.name}</h2>
+      <h2 class="dm-h2">Good to know before you buy</h2>
       <dl class="dm-facts">
-        {s.facts.map((f) => (<><dt>{f.k}</dt><dd>{f.v} <a class="dm-src" href={f.source} rel="nofollow noopener" target="_blank">source</a></dd></>))}
+        {good.map((f) => (<><dt>{f.k}</dt><dd>{f.v} <a class="dm-src" href={f.source} rel="nofollow noopener" target="_blank">source</a></dd></>))}
       </dl>
     </section>
   )}

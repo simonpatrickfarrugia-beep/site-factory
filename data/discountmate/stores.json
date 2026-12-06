@@ -8,7 +8,8 @@
       "url": "https://www.petcircle.com.au/",
       "category": "Pets",
       "facts": [
-        { "k": "Auto delivery", "v": "Up to 20% off your first 3 orders on participating brands", "source": "https://www.petcircle.com.au/collection/auto-delivery-offer" }
+        { "k": "Auto delivery", "v": "Up to 20% off your first 3 orders on participating brands", "source": "https://www.petcircle.com.au/collection/auto-delivery-offer", "way": "subscribe" },
+        { "k": "Price Beat Promise", "v": "Find the identical item cheaper at one of the retailers Pet Circle lists and it will beat that price by 5%. Claim with the online form while the other price is live, then buy within 12 hours of approval. Doesn't cover clearance, bundles, marketplace sellers or member-only prices.", "source": "https://www.petcircle.com.au/price-beat-promise", "way": "price-match", "checked": "2026-12-06" }
       ],
       "offers": [
         {
@@ -37,7 +38,9 @@
       "category": "Beauty",
       "facts": [
         { "k": "Free shipping", "v": "On orders of $75 or more", "source": "https://www.adorebeauty.com.au/new-customer-offer.html" },
-        { "k": "Free express shipping", "v": "On orders of $125 or more", "source": "https://www.adorebeauty.com.au/new-customer-offer.html" }
+        { "k": "Free express shipping", "v": "On orders of $125 or more", "source": "https://www.adorebeauty.com.au/new-customer-offer.html" },
+        { "k": "Adore Rewards", "v": "Free and automatic once you have an account. $20 Beauty Bank credit for every $250 you spend, and a free gift you choose up to 4 times a year.", "source": "https://support.adorebeauty.com.au/hc/en-us/articles/59311164973977-What-is-Adore-Rewards", "way": "loyalty", "checked": "2026-12-06" },
+        { "k": "Birthday reward", "v": "$10 at Level 1 (under $400 a year), $20 at Level 2 ($400 to $1,499) and $30 at Level 3 ($1,500+). No birthday on file? You get it on your join anniversary instead.", "source": "https://support.adorebeauty.com.au/hc/en-us/articles/59311164973977-What-is-Adore-Rewards", "way": "birthday", "checked": "2026-12-06" }
       ],
       "offers": [
         {
@@ -63,7 +66,10 @@
       "url": "https://www.showpo.com/au/",
       "category": "Fashion",
       "facts": [
-        { "k": "Free shipping", "v": "On Australian orders over $100", "source": "https://www.showpo.com/au/" }
+        { "k": "Free shipping", "v": "On Australian orders over $100", "source": "https://www.showpo.com/au/" },
+        { "k": "Student discount", "v": "Verify you're a student with UNiDAYS to unlock Showpo's student discount (Showpo's page doesn't state the amount).", "source": "https://www.showpo.com/discount-codes", "way": "student", "checked": "2026-12-06" },
+        { "k": "Showpo app", "v": "Showpo says its app has exclusive discounts (no amount listed).", "source": "https://www.showpo.com/discount-codes", "way": "app", "checked": "2026-12-06" },
+        { "k": "Sale and Outlet", "v": "Sale and Outlet sections with marked-down styles, updated weekly.", "source": "https://www.showpo.com/discount-codes", "way": "sale", "checked": "2026-12-06" }
       ],
       "offers": [
         {
@@ -89,7 +95,7 @@
       "url": "https://www.theiconic.com.au/",
       "category": "Fashion",
       "facts": [
-        { "k": "Loyalty program", "v": "THE ICONIC Front Row: new accounts join automatically", "source": "https://www.theiconic.com.au/new-customer20/" }
+        { "k": "Loyalty program", "v": "THE ICONIC Front Row: new accounts join automatically", "source": "https://www.theiconic.com.au/new-customer20/", "way": "loyalty" }
       ],
       "offers": [
         {
@@ -115,7 +121,7 @@
       "url": "https://www.myer.com.au/",
       "category": "Department store",
       "facts": [
-        { "k": "Loyalty program", "v": "MYER one (double points on selected Breville appliances right now)", "source": "https://www.myer.com.au/" }
+        { "k": "Loyalty program", "v": "MYER one is free to join: 2 points per $1, and every 1,000 points becomes a $10 reward. Members also get birthday and anniversary rewards, and Silver and above pick a double-points day.", "source": "https://www.myer.com.au/c/myer-one", "way": "loyalty", "checked": "2026-12-06" }
       ],
       "offers": [
         {
@@ -184,7 +190,7 @@
       "category": "Sport",
       "facts": [
         { "k": "Free delivery", "v": "On orders over $150", "source": "https://www.rebelsport.com.au/" },
-        { "k": "Loyalty program", "v": "rebel active: 100 points gives you $5 to spend", "source": "https://www.rebelsport.com.au/" }
+        { "k": "Loyalty program", "v": "rebel active: 100 points gives you $5 to spend", "source": "https://www.rebelsport.com.au/", "way": "loyalty" }
       ],
       "offers": [],
       "history": []
@@ -197,7 +203,9 @@
       "facts": [
         { "k": "Returns", "v": "30 days from delivery (refund less $6.95; free return for exchange or gift card). Orders placed 23 Nov to 15 Dec have until 15 Jan to book a return", "source": "https://www.princesspolly.com.au/pages/returns-exchanges/locale/" },
         { "k": "Exchanges", "v": "Free instant exchanges for Australian customers", "source": "https://support.princesspolly.com.au/en-US/articles/return-policy-41243" },
-        { "k": "Student discount", "v": "At least 15% off for students verified with UNiDAYS or Student Beans, plus at least 5% extra on sale items", "source": "https://www.princesspolly.com.au/pages/student-discounts" }
+        { "k": "Student discount", "v": "At least 15% off for students verified with UNiDAYS or Student Beans, plus at least 5% extra on sale items", "source": "https://www.princesspolly.com.au/pages/student-discounts", "way": "student" },
+        { "k": "Princess Polly Rewards", "v": "Free with an account: 1 point per $1 and 10 points for a photo or video review. Points unlock tiers with member offers and early sale access (they aren’t spent at checkout).", "source": "https://support.princesspolly.com.au/en-US/articles/rewards-41251", "way": "loyalty", "checked": "2026-12-06" },
+        { "k": "Birthday gift", "v": "Add your birthday to your profile and a gift is emailed 2 weeks before it.", "source": "https://support.princesspolly.com.au/en-US/articles/rewards-41251", "way": "birthday", "checked": "2026-12-06" }
       ],
       "offers": [
         {
@@ -241,8 +249,8 @@
       "path": "hungry-jacks-vouchers",
       "term": "vouchers",
       "facts": [
-        { "k": "App deals", "v": "Jack's App Deals and weekly reward vouchers are exclusive to the Hungry Jack's app", "source": "https://www.hungryjacks.com.au/vouchers" },
-        { "k": "Shake & Win", "v": "Two shakes a day in the app to win a prize", "source": "https://www.hungryjacks.com.au/vouchers" }
+        { "k": "App deals", "v": "Jack's App Deals and weekly reward vouchers are exclusive to the Hungry Jack's app", "source": "https://www.hungryjacks.com.au/vouchers", "way": "app" },
+        { "k": "Shake & Win", "v": "Two shakes a day in the app to win a prize", "source": "https://www.hungryjacks.com.au/vouchers", "way": "app" }
       ],
       "offers": [
         {
@@ -284,8 +292,8 @@
       "path": "red-rooster-deals",
       "term": "deals",
       "facts": [
-        { "k": "Loyalty program", "v": "Red Royalty: earn Reward Dollars on full-price items", "source": "https://www.redrooster.com.au/red-rooster-red-royalty-loyalty-program-terms-conditions/" },
-        { "k": "Birthday offer", "v": "Red Royalty members get $3 to $10 depending on tier, valid 30 days, photo ID required", "source": "https://www.redrooster.com.au/red-rooster-red-royalty-loyalty-program-terms-conditions/" }
+        { "k": "Loyalty program", "v": "Red Royalty: earn Reward Dollars on full-price items", "source": "https://www.redrooster.com.au/red-rooster-red-royalty-loyalty-program-terms-conditions/", "way": "loyalty" },
+        { "k": "Birthday offer", "v": "Red Royalty members get $3 to $10 depending on tier, valid 30 days, photo ID required", "source": "https://www.redrooster.com.au/red-rooster-red-royalty-loyalty-program-terms-conditions/", "way": "birthday" }
       ],
       "offers": [
         {
