@@ -58,3 +58,26 @@ No new fix-snippets: "tax on 300k" (9.4) and "tax on 25000" (10.5) were fixed 12
 
 **Re-checks:** none due yet. 12 Nov title fixes due 2026-12-10; Sorrento restaurants (published 16 Nov) due 2026-12-14.
 Junk-place filter: re-check /daylesford/do position for "things to do in daylesford" on 2026-12-22.
+
+## 2026-12-08 (scheduled run)
+
+Data: Search Console 6 Nov–3 Dec 2026 (Vic), 7 Nov–4 Dec 2026 (MyPayCalc). No DataForSEO spend (top searches already have volumes).
+No run on 1 Dec (missed schedule).
+
+**Fixed:** nothing. New template pattern found but held (see below). No page 1–2 searches without clicks on either site.
+
+**Drafted:** nothing. Simon's list has 14 open items, 6 of them opportunity drafts not yet published (tax brackets, HECS,
+Mornington Main Street, Warrnambool stay, Daylesford, Lorne). Publishing those is the bottleneck, not finding more.
+
+**Held, first in line for 15 Dec (after the 10 Dec re-check):**
+- Vic town hubs, template: 11 of the top 20 Vic searches are the bare town or "<town> victoria/vic" landing on the hub
+  ("mornington victoria" 3,600/mo, "bright victoria" 2,900, "lake entrance vic" 2,900, "beechworth" 1,900, "torquay" 1,900,
+  "lorne victoria" 1,600, "apollo bay" 1,600, "mansfield vic", "kyneton", "rye"), all at position 72–102. Proposed hub title:
+  "<Town>, Victoria: Things to Do, Stay & Eat" (keeps the 12 Nov words, adds the state). Not shipped now because the hub
+  template changed 12 Nov and its 4-week re-check is due 10 Dec.
+- Vic day trips hub ("day tours victoria", "melbourne day trips" 2,400/mo, position 79) and Phillip Island things to do (1,300/mo).
+
+**Skipped on judgement:** "pay calculator australia" (301,000/mo head term), "australian tax brackets" and all HECS variants
+(pages drafted 12 and 16 Nov, drafts still waiting), "daylesford" (drafted 24 Nov), "mildura tours" (no tour data in the repo).
+
+**Re-checks:** none due today. 12 Nov title fixes due 2026-12-10; Sorrento restaurants due 2026-12-14; Daylesford junk filter 2026-12-22.
