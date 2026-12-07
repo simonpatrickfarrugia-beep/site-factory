@@ -1,9 +1,10 @@
 # Competition check
 
-Updated 2026-11-30. Google top 10 for each niche's best keywords. A slot is **beatable** when a forum (Reddit, Quora, Fandom...) or a small site (under 30k est. search visits/month) holds it. **Openness** 0-100 weights the top 3 positions most. Rough guide: 40+ open, 20-40 possible with a strong angle, under 20 owned by big brands.
+Updated 2026-12-07. Google top 10 for each niche's best keywords. A slot is **beatable** when a forum (Reddit, Quora, Fandom...) or a small site (under 30k est. search visits/month) holds it. **Openness** 0-100 weights the top 3 positions most. Rough guide: 40+ open, 20-40 possible with a strong angle, under 20 owned by big brands.
 
 | Idea | Openness | Keywords checked | Biggest players |
 |---|---:|---:|---|
+| Pet insurance quotes by breed and state | **68** | 6 | pawlicy.com (493k), petinsurance.com (168k), pumpkin.care (66k), usnews.com (23.2M) |
 | AU suburb profiles: prices, rent and demographics | **64** | 6 | google.com (33.2M), domain.com.au (1.8M), realestate.com.au (8.6M), cotality.com (50k) |
 | Australian clothing brands directory (beason.com.au) | **59** | 6 | davidjones.com (1.2M), theurbanlist.com (903k), superprof.com.au (52k), glamcorner.com.au (39k) |
 | Freshwater fish species by state | **58** | 6 | ohiodnr.gov (835k), texas.gov (11.5M), utoledo.edu (170k), youtube.com (625.8M) |
@@ -16,6 +17,7 @@ Updated 2026-11-30. Google top 10 for each niche's best keywords. A slot is **be
 | Victoria: where to stay by town | **47** | 6 | instagram.com (61.7M), tripadvisor.com.au (19.3M), tripadvisor.com (2.0M), visitvictoria.com (598k) |
 | Australian loungewear and comfortwear brands | **45** | 6 | amazon.com.au (7.6M), lululemon.com.au (306k), uniqlo.com (740k), brasnthings.com (164k) |
 | Dog-friendly hotels by city | **45** | 6 | tripadvisor.com (100.8M), instagram.com (462.9M), yelp.com (304.6M), marriott.com (12.7M) |
+| Car rental cost by airport and car type | **45** | 6 | yelp.com (402.1M), thrifty.com (107k), claimspages.com (80k), travelocity.com (2.9M) |
 | AU pay and tax calculators (take-home pay by salary) | **43** | 6 | ato.gov.au (2.3M), moneysmart.gov.au (688k), paycalculator.com.au (358k), infochoice.com.au (73k) |
 | Hurricane history by coastal state | **40** | 3 | wikipedia.org (1937.8M), youtube.com (625.8M), weather.gov (54.0M), noaa.gov (11.7M) |
 | Book series in reading order | **37** | 6 | goodreads.com (10.5M), scholastic.com (657k), amazon.com (251.6M), nytimes.com (54.6M) |
@@ -36,6 +38,17 @@ Updated 2026-11-30. Google top 10 for each niche's best keywords. A slot is **be
 | US airport runway and elevation facts | **0** | 2 | google.com (566.1M) |
 | US public library branches by city | **0** | 6 | google.com (566.1M) |
 | Dog walking and boarding rates by city | **0** | 0 | — |
+
+## Pet insurance quotes by breed and state (openness 68)
+
+| Keyword | /mo | Openness | Beatable slots | Top 3 |
+|---|---:|---:|---|---|
+| cheap dog insurance for older dogs | 50 | 79 | #2 thelittlegirlatthebottomofthepicture.com, #3 insuranceopedia.com, #4 pawclaim.com, #5 mymillennialguide.com, #6 petinsurancefordog.com, #7 petinsurancewise.com, #8 insuremyfur.com, #9 bruteforceftc.com | petinsurance.com, thelittlegirlatthebottomofthepicture.com, insuranceopedia.com |
+| maine coon cat insurance | 20 | 58 | #1 unknown site, #4 unknown site, #5 sassykoonz.com, #6 newmerciesmainecoons.com, #8 luckimainecoons.com, #9 mainecoonconnection.com | unknown site, pawlicy.com, pumpkin.care |
+| how much is pet insurance for a labrador | 10 | 63 | #1 unknown site, #2 unknown site, #4 facebook.com (forum), #5 bingopetcostengine.com, #7 k9cover.com, #8 facebook.com (forum) | unknown site, unknown site, pumpkin.care |
+| cheapest senior dog insurance | 10 | 16 | #2 unknown site | aspcapetinsurance.com, unknown site, usnews.com |
+| cheap pet insurance for senior dogs | 10 | 74 | #2 mymillennialguide.com, #3 lifehacks.io, #4 marketreview.com, #5 knowmydog.com, #6 mypetjourney.com, #7 petcube.com, #8 insuremyfur.com | joingerald.com, mymillennialguide.com, lifehacks.io |
+| sphynx cat insurance | 10 | 84 | #1 facebook.com (forum), #2 unknown site, #3 clawmate.com, #4 facebook.com (forum), #5 nexuracover.life, #7 sphynxlair.com, #8 catlives.co.uk, #9 sphynxlair.com | facebook.com, unknown site, clawmate.com |
 
 ## AU suburb profiles: prices, rent and demographics (openness 64)
 
@@ -168,6 +181,17 @@ Updated 2026-11-30. Google top 10 for each niche's best keywords. A slot is **be
 | hotels in austin that allow dogs | 880 | 53 | #2 hotelviata.com, #3 beyondthedogtraining.com, #5 citydogaustin.com, #6 facebook.com (forum) | choicehotels.com, hotelviata.com, beyondthedogtraining.com |
 | hotel for dogs austin | 140 | 26 | #3 seejanewalkdogs.com, #6 hotelviata.com | marriott.com, bringfido.com, seejanewalkdogs.com |
 | bring fido austin | 40 | 37 | #4 animalfair.com, #6 petfriendlyaustin.com, #7 alexatxrealtor.com, #8 facebook.com (forum), #9 austindogkennel.com | lb-1.net.adoptapet.com, lb-1.net.adoptapet.com, yelp.com |
+
+## Car rental cost by airport and car type (openness 45)
+
+| Keyword | /mo | Openness | Beatable slots | Top 3 |
+|---|---:|---:|---|---|
+| rental cars denver airport | 40,500 | 58 | #3 cheaperthancars.com, #4 airportcarhire.com, #5 avis.ie, #6 carrentalworld.co.il, #7 facebook.com (forum), #8 blog.autoslash.com | renta.thrifty.com, yelp.com, cheaperthancars.com |
+| car hire denver airport | 40,500 | 53 | #1 rentalero.com, #3 cheaperthancars.com, #6 facebook.com (forum), #8 blog.autoslash.com, #9 cheaperthancars.com | rentalero.com, renta.thrifty.com, cheaperthancars.com |
+| rental vehicle denver airport | 40,500 | 42 | #1 cheapflightsfares.com, #2 rentalero.com, #5 facebook.com (forum) | cheapflightsfares.com, rentalero.com, yelp.com |
+| car rental places denver airport | 40,500 | 16 | #2 rentalero.com | travelocity.com, rentalero.com, renta.thrifty.com |
+| car rental agencies denver airport | 40,500 | 74 | #2 facebook.com (forum), #3 rentawreck.com, #4 sixt.com.sg, #5 facebook.com (forum), #6 discountusacarrental.com, #7 kemwel.com, #8 uscarhire.com | skyscanner.com, facebook.com, rentawreck.com |
+| car rental denver colorado | 27,100 | 16 | #3 cheaperthancars.com | aa.thrifty.com, correlate.thrifty.com, cheaperthancars.com |
 
 ## AU pay and tax calculators (take-home pay by salary) (openness 43)
 
