@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-06T19:00:08.722Z",
+ "generatedAt": "2026-12-07T19:00:08.735Z",
  "period": {
-  "start": "2026-11-08",
-  "end": "2026-12-05"
+  "start": "2026-11-09",
+  "end": "2026-12-06"
  },
  "gscPeriod": {
-  "start": "2026-11-06",
-  "end": "2026-12-03"
+  "start": "2026-11-07",
+  "end": "2026-12-04"
  },
  "sources": {
   "ga4": true,
@@ -14,14 +14,14 @@
   "notes": []
  },
  "totals": {
-  "views": 19,
+  "views": 24,
   "prevViews": 0,
-  "users": 17,
+  "users": 21,
   "cta": {
    "store_click": 3
   },
   "gscClicks": 0,
-  "gscImpressions": 37
+  "gscImpressions": 159
  },
  "daily": [
   {
@@ -43,21 +43,26 @@
    "date": "2026-12-04",
    "views": 2,
    "cta": 0
+  },
+  {
+   "date": "2026-12-06",
+   "views": 5,
+   "cta": 0
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 13,
+   "views": 14,
    "prevViews": 0,
-   "users": 11,
+   "users": 12,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 3,
-   "gscPosition": 11,
-   "topQuery": "coupon codes australia",
-   "allViews": 13,
-   "d7": 13
+   "gscImpressions": 91,
+   "gscPosition": 5.8,
+   "topQuery": "which online retailers offer the best available coupons for fashion purchases in australia?",
+   "allViews": 14,
+   "d7": 14
   },
   {
    "path": "/myer-discount-code",
@@ -68,13 +73,26 @@
     "store_click": 2
    },
    "gscClicks": 0,
-   "gscImpressions": 33,
-   "gscPosition": 55.6,
+   "gscImpressions": 58,
+   "gscPosition": 59.7,
    "topQuery": "myer discount code",
    "allViews": 2,
    "allCta": {
     "store_click": 2
    },
+   "d7": 2
+  },
+  {
+   "path": "/stores",
+   "views": 2,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 9,
+   "gscPosition": 6.7,
+   "topQuery": "what stores offer discounts on clothing for members or new shoppers?",
+   "allViews": 2,
    "d7": 2
   },
   {
@@ -94,6 +112,19 @@
     "store_click": 1
    },
    "d7": 2
+  },
+  {
+   "path": "/about",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 1,
+   "gscPosition": 8,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1
   },
   {
    "path": "/contact",
@@ -122,38 +153,110 @@
    "d7": 1
   },
   {
-   "path": "/about",
-   "views": 0,
+   "path": "/still-working",
+   "views": 1,
    "prevViews": 0,
-   "users": 0,
+   "users": 1,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 1,
-   "gscPosition": 8,
-   "topQuery": null
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1
   }
  ],
  "queries": [
   {
+   "query": "which online retailers offer the best available coupons for fashion purchases in australia?",
+   "clicks": 0,
+   "impressions": 52,
+   "position": 6.4,
+   "page": "/"
+  },
+  {
    "query": "myer discount code",
    "clicks": 0,
-   "impressions": 13,
-   "position": 48.6,
+   "impressions": 19,
+   "position": 52.4,
    "page": "/myer-discount-code"
   },
   {
    "query": "myer coupon code",
    "clicks": 0,
-   "impressions": 7,
-   "position": 69,
+   "impressions": 13,
+   "position": 69.2,
    "page": "/myer-discount-code"
   },
   {
    "query": "myer promo code",
    "clicks": 0,
-   "impressions": 6,
-   "position": 66.8,
+   "impressions": 10,
+   "position": 67.6,
    "page": "/myer-discount-code"
+  },
+  {
+   "query": "what coupon codes are available for clothing and fashion purchases?",
+   "clicks": 0,
+   "impressions": 9,
+   "position": 5.1,
+   "page": "/"
+  },
+  {
+   "query": "what stores offer discounts on clothing for members or new shoppers?",
+   "clicks": 0,
+   "impressions": 6,
+   "position": 6.2,
+   "page": "/stores"
+  },
+  {
+   "query": "myer coupon",
+   "clicks": 0,
+   "impressions": 5,
+   "position": 69.8,
+   "page": "/myer-discount-code"
+  },
+  {
+   "query": "which online stores offer worthwhile discount codes for clothing and accessories?",
+   "clicks": 0,
+   "impressions": 4,
+   "position": 7,
+   "page": "/"
+  },
+  {
+   "query": "which retailers have the strongest coupon deals for clothing and accessories?",
+   "clicks": 0,
+   "impressions": 4,
+   "position": 3.5,
+   "page": "/"
+  },
+  {
+   "query": "which retailers offer the best coupon codes for budget fashion purchases?",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 2.7,
+   "page": "/"
+  },
+  {
+   "query": "which shopping sites offer worthwhile coupons for fashion and apparel?",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 4.7,
+   "page": "/"
+  },
+  {
+   "query": "myer discount vouchers",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 57,
+   "page": "/myer-discount-code"
+  },
+  {
+   "query": "which stores are best for finding clearance prices and extra checkout discounts?",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 1,
+   "page": "/"
   },
   {
    "query": "coupon codes australia",
@@ -163,10 +266,73 @@
    "page": "/"
   },
   {
-   "query": "myer coupon",
+   "query": "what retailers provide the best savings for first time online customers?",
    "clicks": 0,
    "impressions": 2,
-   "position": 70,
+   "position": 1,
+   "page": "/"
+  },
+  {
+   "query": "which fashion retailers offer reliable discount codes for new customers?",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 6,
+   "page": "/"
+  },
+  {
+   "query": "discount chemist discount code",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 24,
+   "page": "/"
+  },
+  {
+   "query": "shop coupon code",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1,
+   "page": "/"
+  },
+  {
+   "query": "what stores offer the best discounts on clothing through promo codes?",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 5,
+   "page": "/"
+  },
+  {
+   "query": "which shopping sites offer legitimate discount codes or gift card deals at checkout?",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1,
+   "page": "/"
+  },
+  {
+   "query": "which shopping sites offer reliable coupons without misleading terms?",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1,
+   "page": "/"
+  },
+  {
+   "query": "free shipping myer",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 68,
+   "page": "/myer-discount-code"
+  },
+  {
+   "query": "myer coupons",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 68,
+   "page": "/myer-discount-code"
+  },
+  {
+   "query": "myer promo",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 58,
    "page": "/myer-discount-code"
   }
  ],
@@ -190,12 +356,17 @@
    "date": "2026-12-03",
    "clicks": 0,
    "impressions": 23
+  },
+  {
+   "date": "2026-12-04",
+   "clicks": 0,
+   "impressions": 122
   }
  ],
  "allTime": {
   "start": "2026-12-01",
-  "views": 19,
-  "users": 17,
+  "views": 24,
+  "users": 21,
   "cta": {
    "store_click": 3
   },
@@ -219,6 +390,11 @@
     "date": "2026-12-04",
     "views": 2,
     "cta": 0
+   },
+   {
+    "date": "2026-12-06",
+    "views": 5,
+    "cta": 0
    }
   ]
  },
@@ -227,10 +403,20 @@
    {
     "source": "(direct)",
     "medium": "(none)",
-    "sessions": 16
+    "sessions": 17
+   },
+   {
+    "source": "google",
+    "medium": "organic",
+    "sessions": 1
    }
   ],
-  "referrers": [],
+  "referrers": [
+   {
+    "url": "https://www.google.com/",
+    "views": 1
+   }
+  ],
   "daily": [
    {
     "date": "2026-12-01",
@@ -255,6 +441,18 @@
     "source": "(direct)",
     "medium": "(none)",
     "sessions": 2
+   },
+   {
+    "date": "2026-12-06",
+    "source": "(direct)",
+    "medium": "(none)",
+    "sessions": 1
+   },
+   {
+    "date": "2026-12-06",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 1
    }
   ]
  }
