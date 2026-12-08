@@ -264,6 +264,13 @@ export function routes(): Route[] {
           ...[...(bundlesByTown.get(t.slug) ?? [])].sort((a, b) => PLAN_ORDER.indexOf(a.audience) - PLAN_ORDER.indexOf(b.audience)).map((b) => ({ href: `/${b.path}`, kind: PLAN_KIND[b.audience], title: bundleLabel(b), line: planSummary(b), photo: planPhoto(b) })),
           ...(content.loops ?? []).filter((l) => !l.draft && l.days.some((d) => d.stops.includes(t.slug))).map((l) => ({ href: `/road-trips/${l.slug}`, kind: `Road trip · ${l.days.length} ${l.days.length === 1 ? 'day' : 'days'}`, title: l.name, line: '', photo: null })),
         ],
+        // "melbourne to <town>" searches (Search Console, Dec 2026): real nearest station from OpenStreetMap, within 3 km of the centre.
+        getThere: isNeighbourhood(t) || km < 15 || !t.centre ? null : (() => {
+          const R = Math.PI / 180;
+          const dist = (st: Station) => { const [la, lo] = t.centre!; const x = (st.lon - lo) * R * Math.cos(((st.lat + la) / 2) * R), y = (st.lat - la) * R; return Math.sqrt(x * x + y * y) * 6371; };
+          const near = stations.filter((st) => !st.tourist).map((st) => ({ st, d: dist(st) })).sort((a, b) => a.d - b.d)[0];
+          return near && near.d <= 3 ? { station: near.st.name, stationKm: Math.round(near.d * 10) / 10, metro: /metro/i.test(near.st.network) } : { station: null, stationKm: null, metro: false };
+        })(),
         tripBuilder: !isNeighbourhood(t) && km >= 20 && km <= 300 ? `/trip-builder${c.region ? `?region=${encodeURIComponent(c.region)}` : ''}` : null,
         collections: [
           ...content.collections.filter((col) => col.towns.includes(t.slug) && !(hasDayTripsEarly && col.slug === 'day-trips-from-melbourne')).map(({ slug, name }) => ({ href: `/collections/${slug}`, name })),
