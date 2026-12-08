@@ -24,10 +24,12 @@ interface Props {
   tripBuilder?: string | null;
   /** Town pages: nearest train station (OSM) for the "Getting to <town> from Melbourne" section. */
   /** Town pages: named family spots (playgrounds, pools, beaches, ice cream) from OpenStreetMap. */
+  /** Stay-demand machine: hotel button near the top when people search for accommodation here. */
+  stayFirst?: boolean;
   kids?: { name: string; kind: string; lat: number; lon: number }[] | null;
   getThere?: { station: string | null; stationKm: number | null; metro: boolean } | null;
 }
-const { town, sections, nearby, collections, affiliates = null, photo = null, placePhotos = {}, body = [], members = [], townNames = {}, isRegion = false, plans = [], tripBuilder = null, getThere = null, kids = null } = Astro.props;
+const { town, sections, nearby, collections, affiliates = null, photo = null, placePhotos = {}, body = [], members = [], townNames = {}, isRegion = false, plans = [], tripBuilder = null, getThere = null, kids = null, stayFirst = false } = Astro.props;
 ---
 <div class="wrap town">
   <p class="crumb"><a href="/towns">All towns</a></p>
@@ -38,6 +40,7 @@ const { town, sections, nearby, collections, affiliates = null, photo = null, pl
     {body.map((para) => <p class="town__body">{para}</p>)}
     {town.tips.map((tip) => <p class="tip"><strong>Local tip:</strong> {tip}</p>)}
   </div>
+  {stayFirst && <AffiliateLink aff={affiliates?.stay} place={town.name} kind="stay" />}
   {(plans.length > 0 || tripBuilder) && (
     <section class="plans" aria-labelledby="plans-h">
       <h2 id="plans-h">{plans.length ? `Ready-made plans for ${town.name}` : `Plan a trip to ${town.name}`}</h2>
@@ -96,7 +99,7 @@ const { town, sections, nearby, collections, affiliates = null, photo = null, pl
   {sections.map((s) => (
     <section class="town__section" id={s.group}>
       <h2 class={`section-head section-head--${s.group}`}>{GROUP_LABEL[s.group].title(town.name)}</h2>
-      {s.group === 'stay' && <AffiliateLink aff={affiliates?.stay} place={town.name} kind="stay" />}
+      {s.group === 'stay' && !stayFirst && <AffiliateLink aff={affiliates?.stay} place={town.name} kind="stay" />}
       {s.group === 'do' && <AffiliateLink aff={affiliates?.tours} place={town.name} kind="tours" />}
       {s.total === 0 ? (
         <p class="empty">No {GROUP_LABEL[s.group].noun} listed yet.</p>

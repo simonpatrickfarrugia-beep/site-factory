@@ -85,6 +85,13 @@ export function routes(): Route[] {
   const stations = optional<{ stations: Station[] }>('stations', { stations: [] }).stations;
   const extras = optional<{ towns: Record<string, TownExtras> }>('extras', { towns: {} }).towns;
   const demand = optional<{ volumes: Record<string, number> }>('bundle-demand', { volumes: {} }).volumes;
+  // Stay-demand machine (8 Dec 2026): a town gets the hotel (Booking.com) button near the top of its page when people
+  // search for places to stay there: 2,400+ monthly AU "accommodation" searches (towns.json volumes.stay), or any
+  // hotel-type query on its pages in Search Console (stats.json, refreshed daily). Rebuilds pick it up automatically.
+  const STAY_RE = /hotel|accommodation|motel|\bstay|caravan|cabin|airbnb|resort|b&b|bnb|lodge|cottage|camping|holiday park/i;
+  const gscStay = new Set(((optional<{ queries?: { query: string; page: string }[] }>('stats', { queries: [] }).queries) ?? [])
+    .filter((q) => STAY_RE.test(q.query)).map((q) => q.page.split('/')[1]));
+  const stayFirst = (t: Town) => (t.volumes?.stay ?? 0) >= 2400 || gscStay.has(t.slug);
   const bundleSets = stations.length ? vicBundleSets(towns, content, byTown, stations, extras, demand) : { published: [] as VicBundle[], all: [] as VicBundle[] };
   const bundles: VicBundle[] = bundleSets.published;
   const bundleLabel = (b: VicBundle) =>
@@ -294,6 +301,7 @@ export function routes(): Route[] {
           ...(content.loops ?? []).filter((l) => !l.draft && l.days.some((d) => d.stops.includes(t.slug))).map((l) => ({ href: `/road-trips/${l.slug}`, kind: `Road trip · ${l.days.length} ${l.days.length === 1 ? 'day' : 'days'}`, title: l.name, line: '', photo: null })),
         ],
         // "things to do in <town> with kids" searches (Search Console, Dec 2026): named spots only, from OpenStreetMap (extras + do places).
+        stayFirst: !isNeighbourhood(t) && stayFirst(t),
         kids: isNeighbourhood(t) ? null : ((k) => (k.length >= 3 ? k.slice(0, 10) : null))(kidsFor(t.slug)),
         // "melbourne to <town>" searches (Search Console, Dec 2026): real nearest station from OpenStreetMap, within 3 km of the centre.
         getThere: gt,
