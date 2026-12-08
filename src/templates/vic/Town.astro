@@ -65,7 +65,7 @@ const { town, sections, nearby, collections, affiliates = null, photo = null, pl
 
   {kids && (
     <section class="kids">
-      <h2>Things to do in {town.name} with kids</h2>
+      <h2>Things to do {isRegion ? (/road|peninsula/i.test(town.name) ? `on the ${town.name}` : /gippsland/i.test(town.name) ? `in ${town.name}` : `in the ${town.name}`) : `in ${town.name}`} with kids</h2>
       <p>Playgrounds, swimming spots and treats around {town.name}, from OpenStreetMap. Check opening hours and seasons before you go.</p>
       <ul class="kids__list">{kids.map((k) => <li><a href={`https://www.google.com/maps/search/?api=1&query=${k.lat},${k.lon}`} rel="noopener" target="_blank">{k.name}</a> <span class="kids__kind">{k.kind}</span></li>)}</ul>
     </section>
