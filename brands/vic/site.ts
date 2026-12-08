@@ -226,6 +226,12 @@ export function routes(): Route[] {
         sections: isNeighbourhood(o) ? [] : GROUPS.filter((g) => inGroup(o.slug, g).length > ON_HUB).map((g) => ({ href: `/${o.slug}/${g}`, label: GROUP_LABEL[g].title(o.name) })),
       }));
     const totals = Object.fromEntries(sections.map((s) => [s.group, s.total]));
+    const gt = isNeighbourhood(t) || km < 15 || !t.centre ? null : (() => {
+          const R = Math.PI / 180;
+          const dist = (st: Station) => { const [la, lo] = t.centre!; const x = (st.lon - lo) * R * Math.cos(((st.lat + la) / 2) * R), y = (st.lat - la) * R; return Math.sqrt(x * x + y * y) * 6371; };
+          const near = stations.filter((st) => !st.tourist).map((st) => ({ st, d: dist(st) })).sort((a, b) => a.d - b.d)[0];
+          return near && near.d <= 3 ? { station: near.st.name, stationKm: Math.round(near.d * 10) / 10, metro: /metro/i.test(near.st.network) } : { station: null, stationKm: null, metro: false };
+        })();
     out.push({
       path: t.slug,
       template: 'vicTown',
@@ -250,6 +256,16 @@ export function routes(): Route[] {
           geo: { '@type': 'GeoCoordinates', latitude: t.centre![0], longitude: t.centre![1] },
         },
         crumbs([{ name: 'Home', path: '' }, { name: 'Towns', path: 'towns' }, { name: t.name, path: t.slug }]),
+        // Questions answered visibly in the "Getting to <town> from Melbourne" section (same wording).
+        ...(gt ? [{
+          '@context': 'https://schema.org', '@type': 'FAQPage',
+          mainEntity: [
+            { '@type': 'Question', name: `How far is ${t.name} from Melbourne?`, acceptedAnswer: { '@type': 'Answer', text: `${t.name} is about ${km} km from Melbourne in a straight line, so the drive is a bit longer by road.` } },
+            { '@type': 'Question', name: `Can you get to ${t.name} by train?`, acceptedAnswer: { '@type': 'Answer', text: gt.station
+              ? `Yes. ${gt.station} station is ${gt.stationKm! < 0.5 ? 'right in town' : `about ${gt.stationKm} km from the centre of ${t.name}`}, on the ${gt.metro ? 'Metro' : 'V/Line'} network. Check times on the PTV journey planner before you go.`
+              : `There's no train station in ${t.name} itself, so most visitors drive or join a day tour.` } },
+          ],
+        }] : []),
       ],
       props: {
         town: { name: t.name, slug: t.slug, km, region: c.region, intro: c.intro, tips: c.tips ?? [], centre: t.centre ?? null },
@@ -276,12 +292,7 @@ export function routes(): Route[] {
           return items.length >= 3 ? items.slice(0, 10) : null;
         })(),
         // "melbourne to <town>" searches (Search Console, Dec 2026): real nearest station from OpenStreetMap, within 3 km of the centre.
-        getThere: isNeighbourhood(t) || km < 15 || !t.centre ? null : (() => {
-          const R = Math.PI / 180;
-          const dist = (st: Station) => { const [la, lo] = t.centre!; const x = (st.lon - lo) * R * Math.cos(((st.lat + la) / 2) * R), y = (st.lat - la) * R; return Math.sqrt(x * x + y * y) * 6371; };
-          const near = stations.filter((st) => !st.tourist).map((st) => ({ st, d: dist(st) })).sort((a, b) => a.d - b.d)[0];
-          return near && near.d <= 3 ? { station: near.st.name, stationKm: Math.round(near.d * 10) / 10, metro: /metro/i.test(near.st.network) } : { station: null, stationKm: null, metro: false };
-        })(),
+        getThere: gt,
         tripBuilder: !isNeighbourhood(t) && km >= 20 && km <= 300 ? `/trip-builder${c.region ? `?region=${encodeURIComponent(c.region)}` : ''}` : null,
         collections: [
           ...content.collections.filter((col) => col.towns.includes(t.slug) && !(hasDayTripsEarly && col.slug === 'day-trips-from-melbourne')).map(({ slug, name }) => ({ href: `/collections/${slug}`, name })),
