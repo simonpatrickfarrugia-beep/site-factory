@@ -143,6 +143,19 @@ export function routes(): Route[] {
   for (const b of bundles) (bundlesByTown.get(b.town.slug) ?? bundlesByTown.set(b.town.slug, []).get(b.town.slug)!).push(b);
   const byKm = [...towns].sort((a, b) => (a.kmFromMelbourne ?? 0) - (b.kmFromMelbourne ?? 0));
   const isNeighbourhood = (t: Town) => t.kind === 'suburb';
+  // Named family spots for a town (playgrounds, beaches, pools, ice cream, picnic spots, parks), OpenStreetMap.
+  const kidsFor = (slug: string): { name: string; kind: string; lat: number; lon: number }[] => {
+          const ex = (extras[slug] ?? {}) as Record<string, { name: string; named?: boolean; lat: number; lon: number }[]>;
+          const KIND: [string, string][] = [['playground', 'Playground'], ['beach', 'Beach'], ['pool', 'Swimming pool'], ['icecream', 'Ice cream'], ['picnic', 'Picnic spot']];
+          const seen = new Set<string>();
+          const items: { name: string; kind: string; lat: number; lon: number }[] = [];
+          const add = (name: string, kind: string, lat: number, lon: number) => { const k = name.toLowerCase().trim(); if (!seen.has(k)) { seen.add(k); items.push({ name, kind, lat, lon }); } };
+          for (const pl of byTown.get(slug) ?? []) if (['theme_park', 'water_park', 'zoo', 'aquarium'].includes(pl.type)) add(pl.name, ({ theme_park: 'Theme park', water_park: 'Water park', zoo: 'Zoo or wildlife park', aquarium: 'Aquarium' } as Record<string, string>)[pl.type], pl.lat, pl.lon);
+          for (const [key, label] of KIND) for (const x of (ex[key] ?? []).filter((x) => x.named).slice(0, key === 'playground' ? 4 : 2)) add(x.name, label, x.lat, x.lon);
+          // Named parks (best-documented first) fill out smaller towns: open space for kids to run around.
+          for (const pl of [...(byTown.get(slug) ?? [])].filter((x) => x.type === 'park').sort((a, b) => (b.score ?? 0) - (a.score ?? 0)).slice(0, 2)) add(pl.name, 'Park', pl.lat, pl.lon);
+          return items;
+        };
   /** "24 places to stay, 18 places to eat and drink and 10 things to do", leaving out any zero (no "0 places to stay"). */
   const countsLine = (c: { stay: number; eat: number; do: number }) => {
     const parts = [c.stay && `${c.stay} places to stay`, c.eat && `${c.eat} places to eat and drink`, c.do && `${c.do} things to do`].filter(Boolean) as string[];
@@ -281,18 +294,7 @@ export function routes(): Route[] {
           ...(content.loops ?? []).filter((l) => !l.draft && l.days.some((d) => d.stops.includes(t.slug))).map((l) => ({ href: `/road-trips/${l.slug}`, kind: `Road trip · ${l.days.length} ${l.days.length === 1 ? 'day' : 'days'}`, title: l.name, line: '', photo: null })),
         ],
         // "things to do in <town> with kids" searches (Search Console, Dec 2026): named spots only, from OpenStreetMap (extras + do places).
-        kids: isNeighbourhood(t) ? null : (() => {
-          const ex = (extras[t.slug] ?? {}) as Record<string, { name: string; named?: boolean; lat: number; lon: number }[]>;
-          const KIND: [string, string][] = [['playground', 'Playground'], ['beach', 'Beach'], ['pool', 'Swimming pool'], ['icecream', 'Ice cream'], ['picnic', 'Picnic spot']];
-          const seen = new Set<string>();
-          const items: { name: string; kind: string; lat: number; lon: number }[] = [];
-          const add = (name: string, kind: string, lat: number, lon: number) => { const k = name.toLowerCase().trim(); if (!seen.has(k)) { seen.add(k); items.push({ name, kind, lat, lon }); } };
-          for (const pl of byTown.get(t.slug) ?? []) if (['theme_park', 'water_park', 'zoo', 'aquarium'].includes(pl.type)) add(pl.name, ({ theme_park: 'Theme park', water_park: 'Water park', zoo: 'Zoo or wildlife park', aquarium: 'Aquarium' } as Record<string, string>)[pl.type], pl.lat, pl.lon);
-          for (const [key, label] of KIND) for (const x of (ex[key] ?? []).filter((x) => x.named).slice(0, key === 'playground' ? 4 : 2)) add(x.name, label, x.lat, x.lon);
-          // Named parks (best-documented first) fill out smaller towns: open space for kids to run around.
-          for (const pl of [...(byTown.get(t.slug) ?? [])].filter((x) => x.type === 'park').sort((a, b) => (b.score ?? 0) - (a.score ?? 0)).slice(0, 2)) add(pl.name, 'Park', pl.lat, pl.lon);
-          return items.length >= 3 ? items.slice(0, 10) : null;
-        })(),
+        kids: isNeighbourhood(t) ? null : ((k) => (k.length >= 3 ? k.slice(0, 10) : null))(kidsFor(t.slug)),
         // "melbourne to <town>" searches (Search Console, Dec 2026): real nearest station from OpenStreetMap, within 3 km of the centre.
         getThere: gt,
         tripBuilder: !isNeighbourhood(t) && km >= 20 && km <= 300 ? `/trip-builder${c.region ? `?region=${encodeURIComponent(c.region)}` : ''}` : null,
@@ -357,6 +359,8 @@ export function routes(): Route[] {
         members: r.towns.map(info),
         townNames,
         isRegion: true,
+        // "things to do <region> with kids": two named family spots per town across the region, labelled with the town.
+        kids: ((k) => (k.length >= 4 ? k.slice(0, 12) : null))(r.towns.flatMap((t) => kidsFor(t.slug).slice(0, 2).map((x) => ({ ...x, kind: `${x.kind} · ${t.name}` })))),
         affiliates: content.affiliates ?? null,
         photo: photos.towns[r.towns[0].slug] ?? null,
         placePhotos: Object.fromEntries(sections.flatMap((x) => x.places).filter((p) => photos.places[p.id]).map((p) => [p.id, photos.places[p.id]])),
