@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-07T19:00:08.735Z",
+ "generatedAt": "2026-12-08T19:00:08.840Z",
  "period": {
-  "start": "2026-11-09",
-  "end": "2026-12-06"
+  "start": "2026-11-10",
+  "end": "2026-12-07"
  },
  "gscPeriod": {
-  "start": "2026-11-07",
-  "end": "2026-12-04"
+  "start": "2026-11-08",
+  "end": "2026-12-05"
  },
  "sources": {
   "ga4": true,
@@ -14,12 +14,12 @@
   "notes": []
  },
  "totals": {
-  "views": 23,
+  "views": 26,
   "prevViews": 3,
-  "users": 22,
+  "users": 25,
   "cta": {},
   "gscClicks": 0,
-  "gscImpressions": 21
+  "gscImpressions": 22
  },
  "daily": [
   {
@@ -101,21 +101,26 @@
    "date": "2026-12-06",
    "views": 1,
    "cta": 0
+  },
+  {
+   "date": "2026-12-07",
+   "views": 3,
+   "cta": 0
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 23,
+   "views": 26,
    "prevViews": 3,
-   "users": 22,
+   "users": 25,
    "cta": {},
    "gscClicks": 0,
    "gscImpressions": 5,
    "gscPosition": 5.2,
    "topQuery": null,
-   "allViews": 26,
-   "d7": 7,
+   "allViews": 29,
+   "d7": 10,
    "prev7": 3
   },
   {
@@ -125,8 +130,8 @@
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 12,
-   "gscPosition": 26.3,
+   "gscImpressions": 13,
+   "gscPosition": 24.7,
    "topQuery": "flights to japan 2027"
   },
   {
@@ -182,6 +187,13 @@
    "page": "/destinations/japan"
   },
   {
+   "query": "flights to japan",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 5,
+   "page": "/destinations/japan"
+  },
+  {
    "query": "flights to japan 2026",
    "clicks": 0,
    "impressions": 1,
@@ -218,11 +230,6 @@
   }
  ],
  "gscDaily": [
-  {
-   "date": "2026-11-07",
-   "clicks": 0,
-   "impressions": 0
-  },
   {
    "date": "2026-11-08",
    "clicks": 0,
@@ -357,12 +364,17 @@
    "date": "2026-12-04",
    "clicks": 0,
    "impressions": 1
+  },
+  {
+   "date": "2026-12-05",
+   "clicks": 0,
+   "impressions": 1
   }
  ],
  "allTime": {
   "start": "2026-11-05",
-  "views": 26,
-  "users": 25,
+  "views": 29,
+  "users": 28,
   "cta": {},
   "daily": [
    {
@@ -449,6 +461,11 @@
     "date": "2026-12-06",
     "views": 1,
     "cta": 0
+   },
+   {
+    "date": "2026-12-07",
+    "views": 3,
+    "cta": 0
    }
   ]
  },
@@ -457,7 +474,7 @@
    {
     "source": "(direct)",
     "medium": "(none)",
-    "sessions": 22
+    "sessions": 25
    },
    {
     "source": "movietrailer.channel",
@@ -472,12 +489,6 @@
    }
   ],
   "daily": [
-   {
-    "date": "2026-11-23",
-    "source": "movietrailer.channel",
-    "medium": "referral",
-    "sessions": 1
-   },
    {
     "date": "2026-11-26",
     "source": "(direct)",
@@ -513,6 +524,12 @@
     "source": "(direct)",
     "medium": "(none)",
     "sessions": 1
+   },
+   {
+    "date": "2026-12-07",
+    "source": "(direct)",
+    "medium": "(none)",
+    "sessions": 3
    }
   ]
  }
