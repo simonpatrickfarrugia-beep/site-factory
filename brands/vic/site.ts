@@ -264,6 +264,17 @@ export function routes(): Route[] {
           ...[...(bundlesByTown.get(t.slug) ?? [])].sort((a, b) => PLAN_ORDER.indexOf(a.audience) - PLAN_ORDER.indexOf(b.audience)).map((b) => ({ href: `/${b.path}`, kind: PLAN_KIND[b.audience], title: bundleLabel(b), line: planSummary(b), photo: planPhoto(b) })),
           ...(content.loops ?? []).filter((l) => !l.draft && l.days.some((d) => d.stops.includes(t.slug))).map((l) => ({ href: `/road-trips/${l.slug}`, kind: `Road trip · ${l.days.length} ${l.days.length === 1 ? 'day' : 'days'}`, title: l.name, line: '', photo: null })),
         ],
+        // "things to do in <town> with kids" searches (Search Console, Dec 2026): named spots only, from OpenStreetMap (extras + do places).
+        kids: isNeighbourhood(t) ? null : (() => {
+          const ex = (extras[t.slug] ?? {}) as Record<string, { name: string; named?: boolean; lat: number; lon: number }[]>;
+          const KIND: [string, string][] = [['playground', 'Playground'], ['beach', 'Beach'], ['pool', 'Swimming pool'], ['icecream', 'Ice cream'], ['picnic', 'Picnic spot']];
+          const seen = new Set<string>();
+          const items: { name: string; kind: string; lat: number; lon: number }[] = [];
+          const add = (name: string, kind: string, lat: number, lon: number) => { const k = name.toLowerCase().trim(); if (!seen.has(k)) { seen.add(k); items.push({ name, kind, lat, lon }); } };
+          for (const pl of byTown.get(t.slug) ?? []) if (['theme_park', 'water_park', 'zoo', 'aquarium'].includes(pl.type)) add(pl.name, ({ theme_park: 'Theme park', water_park: 'Water park', zoo: 'Zoo or wildlife park', aquarium: 'Aquarium' } as Record<string, string>)[pl.type], pl.lat, pl.lon);
+          for (const [key, label] of KIND) for (const x of (ex[key] ?? []).filter((x) => x.named).slice(0, key === 'playground' ? 4 : 2)) add(x.name, label, x.lat, x.lon);
+          return items.length >= 3 ? items.slice(0, 10) : null;
+        })(),
         // "melbourne to <town>" searches (Search Console, Dec 2026): real nearest station from OpenStreetMap, within 3 km of the centre.
         getThere: isNeighbourhood(t) || km < 15 || !t.centre ? null : (() => {
           const R = Math.PI / 180;

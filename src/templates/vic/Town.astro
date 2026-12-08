@@ -23,9 +23,11 @@ interface Props {
   plans?: { href: string; kind: string; title: string; line: string; photo?: { url?: string; width?: number; height?: number } | null }[];
   tripBuilder?: string | null;
   /** Town pages: nearest train station (OSM) for the "Getting to <town> from Melbourne" section. */
+  /** Town pages: named family spots (playgrounds, pools, beaches, ice cream) from OpenStreetMap. */
+  kids?: { name: string; kind: string; lat: number; lon: number }[] | null;
   getThere?: { station: string | null; stationKm: number | null; metro: boolean } | null;
 }
-const { town, sections, nearby, collections, affiliates = null, photo = null, placePhotos = {}, body = [], members = [], townNames = {}, isRegion = false, plans = [], tripBuilder = null, getThere = null } = Astro.props;
+const { town, sections, nearby, collections, affiliates = null, photo = null, placePhotos = {}, body = [], members = [], townNames = {}, isRegion = false, plans = [], tripBuilder = null, getThere = null, kids = null } = Astro.props;
 ---
 <div class="wrap town">
   <p class="crumb"><a href="/towns">All towns</a></p>
@@ -60,6 +62,14 @@ const { town, sections, nearby, collections, affiliates = null, photo = null, pl
   )}
 
   {town.centre && town.km >= 15 && <MiniMap name={town.name} lat={town.centre[0]} lon={town.centre[1]} km={isRegion ? null : town.km} />}
+
+  {kids && (
+    <section class="kids">
+      <h2>Things to do in {town.name} with kids</h2>
+      <p>Playgrounds, swimming spots and treats around {town.name}, from OpenStreetMap. Check opening hours and seasons before you go.</p>
+      <ul class="kids__list">{kids.map((k) => <li><a href={`https://www.google.com/maps/search/?api=1&query=${k.lat},${k.lon}`} rel="noopener" target="_blank">{k.name}</a> <span class="kids__kind">{k.kind}</span></li>)}</ul>
+    </section>
+  )}
 
   {getThere && (
     <section class="getthere">
@@ -117,6 +127,9 @@ const { town, sections, nearby, collections, affiliates = null, photo = null, pl
 </div>
 
 <style>
+  .kids__list { list-style: none; padding: 0; display: grid; gap: 0.35rem; }
+  .kids__kind { font-size: 0.82rem; color: var(--muted); }
+
   .plans { margin-top: var(--space-5); }
   .plans h2 { margin-bottom: var(--space-3); }
   .plans__list { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.6rem; max-width: 40rem; }
