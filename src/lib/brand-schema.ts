@@ -37,6 +37,8 @@ export const brandSchema = z.object({
   footer: z.array(z.object({ label: z.string(), href: z.string() })).default([]),
   /** Small print shown in every footer, e.g. an affiliate disclosure. */
   footerNote: z.string().optional(),
+  /** Extra footer link groups on every page, e.g. Vic Tours' "Popular towns" (internal links to the main guide pages). */
+  footerGroups: z.array(z.object({ title: z.string(), links: z.array(z.object({ label: z.string(), href: z.string() })) })).default([]),
 
   data: z.object({
     /** Where snapshots come from. 'snapshot' = JSON committed in data/<slug>/. */

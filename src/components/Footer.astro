@@ -14,6 +14,12 @@ const badgeHref = `https://imnetwork.com.au/?ref=${encodeURIComponent(brand.doma
         {brand.footer.map((item) => <li><a href={item.href}>{item.label}</a></li>)}
       </ul>
     )}
+    {brand.footerGroups.map((g) => (
+      <nav class="site-footer__group" aria-label={g.title}>
+        <p class="site-footer__grouptitle">{g.title}</p>
+        <ul class="site-footer__links">{g.links.map((item) => <li><a href={item.href}>{item.label}</a></li>)}</ul>
+      </nav>
+    ))}
     {brand.footerNote && <p class="site-footer__fine">{brand.footerNote}</p>}
     <p class="site-footer__fine site-footer__publisher">
       {showBadge ? <>Published by <a href={IMN.url}>{IMN.legalName}</a></> : IMN.legalName} · ABN <a href={IMN.abnUrl} rel="noopener" target="_blank">{IMN.abn}</a> · Melbourne, Australia · <a href={`mailto:${IMN.email}`}>{IMN.email}</a>
@@ -22,3 +28,6 @@ const badgeHref = `https://imnetwork.com.au/?ref=${encodeURIComponent(brand.doma
     {showBadge && <p class="site-footer__fine site-footer__badge"><a href={badgeHref} data-cta="imn_badge">Website by IMN</a></p>}
   </div>
 </footer>
+<style>
+  .site-footer__grouptitle { font-weight: 700; margin: 0.8rem 0 0.2rem; }
+</style>

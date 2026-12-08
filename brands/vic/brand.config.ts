@@ -1,4 +1,13 @@
 import { defineBrand } from '../../src/lib/brand-schema';
+import townData from '../../data/vic/towns.json';
+
+// Footer "Popular towns" on every page: the 24 most-searched published towns (towns.json volume), so each
+// gets a sitewide internal link (most sat at position 80–95 in Search Console, Dec 2026).
+const TOWN_LIST = ((Array.isArray(townData) ? townData : (townData as any).towns) as any[]);
+const popularTowns = TOWN_LIST.filter((t) => t.published && t.kind !== 'suburb')
+  .sort((a, b) => (b.volume ?? 0) - (a.volume ?? 0)).slice(0, 24)
+  .sort((a, b) => a.name.localeCompare(b.name))
+  .map((t) => ({ label: t.name, href: `/${t.slug}` }));
 
 export default defineBrand({
   slug: 'vic',
@@ -28,6 +37,7 @@ export default defineBrand({
     { label: 'Privacy', href: '/privacy-policy' },
     { label: 'Affiliate disclosure', href: '/affiliate-disclosure' },
   ],
+  footerGroups: [{ title: 'Popular towns', links: popularTowns }],
   footerNote:
     'Place details come from OpenStreetMap (© OpenStreetMap contributors, ODbL) and can change. Check opening hours with the venue before you go.',
 
