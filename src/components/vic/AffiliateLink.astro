@@ -17,7 +17,9 @@ if (aff?.enabled && aff.template) {
   // Optional second partner (e.g. GetYourGuide next to Viator): a small text link, not a second big button.
   // alt.places (e.g. Agoda city pages): only towns listed there get the link, with {agoda} = that town's page slug.
   if (aff.alt?.template && (!aff.alt.places || aff.alt.places[place]))
-    altHref = aff.alt.template.replace('{q}', encodeURIComponent(`${place}, Victoria`)).replace('{c}', c).replace('{agoda}', aff.alt.places?.[place] ?? '');
+    altHref = aff.alt.template.replace('{q}', encodeURIComponent(`${place}, Victoria`)).replace('{c}', c).replace('{agoda}', aff.alt.places?.[place] ?? '')
+      // {qq} = search text encoded twice, for a target URL that sits inside another URL's query (Wotif landingPage).
+      .replace('{qq}', encodeURIComponent(encodeURIComponent(`${place}, Victoria, Australia`)));
 }
 ---
 {href && (
