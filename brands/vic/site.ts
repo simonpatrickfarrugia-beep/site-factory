@@ -91,6 +91,16 @@ export function routes(): Route[] {
   const STAY_RE = /hotel|accommodation|motel|\bstay|caravan|cabin|airbnb|resort|b&b|bnb|lodge|cottage|camping|holiday park/i;
   const gscStay = new Set(((optional<{ queries?: { query: string; page: string }[] }>('stats', { queries: [] }).queries) ?? [])
     .filter((q) => STAY_RE.test(q.query)).map((q) => q.page.split('/')[1]));
+  // Next Victorian long weekend within 8 weeks of the build (official dates, data/vic/long-weekends.json). Daily rebuilds keep it current.
+  const nextLongWeekend = (() => {
+    const lw = optional<{ weekends: { name: string; start: string; end: string }[] }>('long-weekends', { weekends: [] }).weekends;
+    const today = new Date().toISOString().slice(0, 10);
+    const soon = new Date(Date.now() + 56 * 864e5).toISOString().slice(0, 10);
+    const w = lw.filter((x) => x.end >= today && x.start <= soon).sort((a, b) => a.start.localeCompare(b.start))[0];
+    if (!w) return null;
+    const f = (d: string) => new Date(d + 'T00:00:00Z').toLocaleDateString('en-AU', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' });
+    return { name: w.name, dates: `${f(w.start)} – ${f(w.end)}` };
+  })();
   const stayFirst = (t: Town) => (t.volumes?.stay ?? 0) >= 2400 || gscStay.has(t.slug);
   const bundleSets = stations.length ? vicBundleSets(towns, content, byTown, stations, extras, demand) : { published: [] as VicBundle[], all: [] as VicBundle[] };
   const bundles: VicBundle[] = bundleSets.published;
@@ -302,6 +312,7 @@ export function routes(): Route[] {
         ],
         // "things to do in <town> with kids" searches (Search Console, Dec 2026): named spots only, from OpenStreetMap (extras + do places).
         stayFirst: !isNeighbourhood(t) && stayFirst(t),
+        longWeekend: nextLongWeekend,
         kids: isNeighbourhood(t) ? null : ((k) => (k.length >= 3 ? k.slice(0, 10) : null))(kidsFor(t.slug)),
         // "melbourne to <town>" searches (Search Console, Dec 2026): real nearest station from OpenStreetMap, within 3 km of the centre.
         getThere: gt,

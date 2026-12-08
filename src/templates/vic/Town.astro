@@ -26,10 +26,11 @@ interface Props {
   /** Town pages: named family spots (playgrounds, pools, beaches, ice cream) from OpenStreetMap. */
   /** Stay-demand machine: hotel button near the top when people search for accommodation here. */
   stayFirst?: boolean;
+  longWeekend?: { name: string; dates: string } | null;
   kids?: { name: string; kind: string; lat: number; lon: number }[] | null;
   getThere?: { station: string | null; stationKm: number | null; metro: boolean } | null;
 }
-const { town, sections, nearby, collections, affiliates = null, photo = null, placePhotos = {}, body = [], members = [], townNames = {}, isRegion = false, plans = [], tripBuilder = null, getThere = null, kids = null, stayFirst = false } = Astro.props;
+const { town, sections, nearby, collections, affiliates = null, photo = null, placePhotos = {}, body = [], members = [], townNames = {}, isRegion = false, plans = [], tripBuilder = null, getThere = null, kids = null, stayFirst = false, longWeekend = null } = Astro.props;
 ---
 <div class="wrap town">
   <p class="crumb"><a href="/towns">All towns</a></p>
@@ -40,6 +41,7 @@ const { town, sections, nearby, collections, affiliates = null, photo = null, pl
     {body.map((para) => <p class="town__body">{para}</p>)}
     {town.tips.map((tip) => <p class="tip"><strong>Local tip:</strong> {tip}</p>)}
   </div>
+  {stayFirst && longWeekend && <p class="lw"><strong>Coming up: the {longWeekend.name}</strong> ({longWeekend.dates}). Places to stay in {town.name} fill up early, so check prices now.</p>}
   {stayFirst && <AffiliateLink aff={affiliates?.stay} place={town.name} kind="stay" />}
   {(plans.length > 0 || tripBuilder) && (
     <section class="plans" aria-labelledby="plans-h">
@@ -130,6 +132,7 @@ const { town, sections, nearby, collections, affiliates = null, photo = null, pl
 </div>
 
 <style>
+  .lw { margin: var(--space-3) 0 0; padding: 0.6rem 0.8rem; border-left: 4px solid var(--sign-green); background: rgba(0,101,59,0.06); }
   .kids__list { list-style: none; padding: 0; display: grid; gap: 0.35rem; }
   .kids__kind { font-size: 0.82rem; color: var(--muted); }
 
