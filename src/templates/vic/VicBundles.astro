@@ -5,8 +5,8 @@ import Signup from '../../components/vic/Signup.astro';
 import { photoAttrs } from '../../lib/vic-photo';
 interface Card { href: string; town: string; km: number; summary: string; highlights: string[]; photo?: { url: string; width?: number; height?: number; artist: string; license: string; page: string } | null }
 interface Group { title: string; href?: string; intro?: string; cards: Card[] }
-interface Props { title: string; intro: string[]; groups: Group[]; others: { href: string; label: string }[]; crumb?: { href: string; label: string } | null }
-const { title, intro, groups, others, crumb = { href: '/weekends', label: 'Weekend plans' } } = Astro.props;
+interface Props { title: string; intro: string[]; groups: Group[]; others: { href: string; label: string }[]; crumb?: { href: string; label: string } | null; tours?: { title: string; url: string; from: number | null; hours: number | null; reviews: number | null }[]; toursChecked?: string | null }
+const { title, intro, groups, others, crumb = { href: '/weekends', label: 'Weekend plans' }, tours = [], toursChecked = null } = Astro.props;
 ---
 <div class="wrap town">
   {others.length > 0 && crumb && <p class="crumb"><a href={crumb.href}>{crumb.label}</a></p>}
@@ -29,12 +29,22 @@ const { title, intro, groups, others, crumb = { href: '/weekends', label: 'Weeke
       ))}
     </section>
   ))}
+  {tours.length > 0 && (
+    <section class="bundle-group daytours">
+      <h2 class="bundle-group__title">Guided day tours from Melbourne</h2>
+      <p>Rather not drive? These are the most-reviewed day tours from Melbourne on Viator{toursChecked ? `, checked ${new Date(toursChecked).toLocaleDateString('en-AU', { day: 'numeric', month: 'long', year: 'numeric' })}` : ''}. Prices change, so check on Viator before you book.</p>
+      <ul class="daytours__list">{tours.map((t) => <li><a href={t.url} rel="sponsored noopener" target="_blank" data-cta="book_tour">{t.title}</a> <span class="daytours__meta">{[t.from ? `from A$${t.from}` : '', t.hours ? `about ${t.hours} hours` : '', t.reviews ? `${t.reviews.toLocaleString('en-AU')} reviews` : ''].filter(Boolean).join(' · ')}</span></li>)}</ul>
+      <p class="daytours__note">We may earn a commission if you book, at no extra cost to you.</p>
+    </section>
+  )}
   <Signup />
   {others.length > 0 && (
     <p class="bundle-others">More plans: {others.map((o, i) => <>{i > 0 && ' · '}<a href={o.href}>{o.label}</a></>)}</p>
   )}
 </div>
 <style>
+  .daytours__list { list-style: none; padding: 0; display: grid; gap: 0.5rem; }
+  .daytours__meta, .daytours__note { font-size: 0.85rem; color: var(--muted); }
   .bundle-tb { font-family: var(--font-display); font-weight: 700; }
   .bundle-group { margin-top: var(--space-5); }
   .bcard::after { content: ''; display: block; clear: both; }

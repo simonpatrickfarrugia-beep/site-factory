@@ -289,6 +289,8 @@ export function routes(): Route[] {
           const add = (name: string, kind: string, lat: number, lon: number) => { const k = name.toLowerCase().trim(); if (!seen.has(k)) { seen.add(k); items.push({ name, kind, lat, lon }); } };
           for (const pl of byTown.get(t.slug) ?? []) if (['theme_park', 'water_park', 'zoo', 'aquarium'].includes(pl.type)) add(pl.name, ({ theme_park: 'Theme park', water_park: 'Water park', zoo: 'Zoo or wildlife park', aquarium: 'Aquarium' } as Record<string, string>)[pl.type], pl.lat, pl.lon);
           for (const [key, label] of KIND) for (const x of (ex[key] ?? []).filter((x) => x.named).slice(0, key === 'playground' ? 4 : 2)) add(x.name, label, x.lat, x.lon);
+          // Named parks (best-documented first) fill out smaller towns: open space for kids to run around.
+          for (const pl of [...(byTown.get(t.slug) ?? [])].filter((x) => x.type === 'park').sort((a, b) => (b.score ?? 0) - (a.score ?? 0)).slice(0, 2)) add(pl.name, 'Park', pl.lat, pl.lon);
           return items.length >= 3 ? items.slice(0, 10) : null;
         })(),
         // "melbourne to <town>" searches (Search Console, Dec 2026): real nearest station from OpenStreetMap, within 3 km of the centre.
@@ -697,12 +699,21 @@ export function routes(): Route[] {
       out.push({
         path: AUDIENCE[a].hubPath,
         template: 'vicBundles',
-        seo: { title: a === 'daytrip' ? 'Day Trips from Melbourne: Ready-Made Itineraries' + SUFFIX : AUDIENCE[a].hubTitle + SUFFIX, rawTitle: true, description: a === 'daytrip' ? `${list.length} ready-made day trips from Melbourne, planned hour by hour: a morning stop, lunch, an afternoon stop and a treat, with real places and maps.` : `${AUDIENCE[a].hubTitle}: ${list.length} ready-made weekend plans with where to stay, eat and what to do, day by day.`, image: photoUrl(...list.map((b) => b.town.slug)) },
+        seo: { title: a === 'daytrip' ? 'Day Trips from Melbourne: Itineraries & Day Tours' + SUFFIX : AUDIENCE[a].hubTitle + SUFFIX, rawTitle: true, description: a === 'daytrip' ? `${list.length} ready-made day trips from Melbourne, planned hour by hour with real places and maps, plus the most-reviewed guided day tours.` : `${AUDIENCE[a].hubTitle}: ${list.length} ready-made weekend plans with where to stay, eat and what to do, day by day.`, image: photoUrl(...list.map((b) => b.town.slug)) },
         schema: [crumbs(a === 'daytrip' ? [{ name: 'Home', path: '' }, { name: 'Day trips', path: 'day-trips' }] : [{ name: 'Home', path: '' }, { name: 'Weekend plans', path: 'weekends' }, { name: AUDIENCE[a].hubTitle, path: AUDIENCE[a].hubPath }])],
         props: {
           title: AUDIENCE[a].hubTitle, intro: HUB_INTRO[a], groups: [{ title: AUDIENCE[a].hubTitle, cards: list.map(card) }],
           others: [...(trainHub && (a === 'daytrip' || a === 'train') ? [trainHub] : []), ...auds.filter((o) => o !== a).map((o) => ({ href: `/${AUDIENCE[o].hubPath}`, label: AUDIENCE[o].hubTitle }))],
           crumb: a === 'daytrip' ? null : { href: '/weekends', label: 'Weekend plans' },
+          // "day tours victoria" searches (Search Console, Dec 2026): real Viator day tours from Melbourne (vic-viator workflow), most-reviewed first.
+          tours: a !== 'daytrip' ? [] : (() => {
+            const seen = new Set<string>();
+            return Object.values((viatorData.daytrips ?? {}) as Record<string, { code: string; title: string; url: string; from: number | null; mins: number | null; reviews?: number }[]>).flat()
+              .filter((x) => x.url && !seen.has(x.code) && seen.add(x.code))
+              .sort((x, y) => (y.reviews ?? 0) - (x.reviews ?? 0)).slice(0, 8)
+              .map((x) => ({ title: x.title, url: x.url.replace(/campaign=[^&]*/, 'campaign=victours-daytrips-hub'), from: x.from, hours: x.mins ? Math.round(x.mins / 30) / 2 : null, reviews: x.reviews ?? null }));
+          })(),
+          toursChecked: (viatorData as any).checkedAt ?? null,
         },
       });
     }
