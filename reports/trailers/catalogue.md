@@ -1,8 +1,8 @@
 # Trailer channel catalogue candidates
 
-Updated 2026-12-01. Monthly Google searches in United States for "<film> movie" + "<film> trailer". Any year; films still in cinemas wait until they can be rented or streamed.
+Updated 2026-12-08. Monthly Google searches in United States for "<film> movie" + "<film> trailer". Any year; films still in cinemas wait until they can be rented or streamed.
 
-56 waiting · 290 sent to the pipeline · 1 already on the site · 0 skipped.
+26 waiting · 320 sent to the pipeline · 1 already on the site · 0 skipped.
 
 Add films by chat: "add candidates: <theme or list>". The weekly run queues the most-searched ones.
 
@@ -33,36 +33,6 @@ Add films by chat: "add candidates: <theme or list>". The weekly run queues the 
 
 | Film | Searches/mo | Theme |
 |---|---:|---|
-| Bedknobs and Broomsticks (1971) | 27,580 | Family classics |
-| Step Brothers (2008) | 23,080 | 2000s crowd-pleasers |
-| Music and Lyrics (2007) | 22,370 | Romantic comedies |
-| Night at the Museum (2006) | 19,100 | 2000s crowd-pleasers |
-| Field of Dreams (1989) | 18,820 | Sports dramas |
-| Overboard (1987) | 18,580 | 80s comedy |
-| Stagecoach (1939) | 18,420 | Classic Hollywood |
-| Rambo III (1988) | 18,110 | 80s action |
-| Cobra (1986) | 15,190 | 80s action |
-| The Love Bug (1968) | 14,970 | Family classics |
-| Delta Force (1986) | 14,940 | 80s action |
-| Night Shift (1982) | 12,270 | 80s comedy |
-| Eight Men Out (1988) | 12,150 | Sports dramas |
-| The Fighter (2010) | 10,220 | Sports dramas |
-| Benji (1974) | 10,010 | Family classics |
-| Missing in Action (1984) | 9,950 | 80s action |
-| Top Hat (1935) | 8,490 | Classic Hollywood |
-| Sleeping Beauty (1959) | 8,420 | Family classics |
-| The Apartment (1960) | 8,240 | Classic Hollywood |
-| Hot Shots! (1991) | 7,800 | 90s comedy |
-| The Natural (1984) | 5,660 | Sports dramas |
-| Invasion U.S.A. (1985) | 5,470 | 80s action |
-| Multiplicity (1996) | 4,720 | 90s comedy |
-| Time Bandits (1981) | 4,190 | 80s sci-fi & fantasy |
-| Fright Night (1985) | 3,860 | 80s horror |
-| Dog Day Afternoon (1975) | 3,860 | 70s New Hollywood |
-| Re-Animator (1985) | 3,670 | 80s horror |
-| An American Werewolf in London (1981) | 3,650 | 80s horror |
-| The Castle (1997) | 3,650 | Australian classics |
-| Strictly Ballroom (1992) | 3,040 | Australian classics |
 | Once Upon a Time in China (1991) | 2,970 | Hong Kong action |
 | Breaker Morant (1980) | 2,430 | Australian classics |
 | Raising Arizona (1987) | 2,380 | 80s comedy |
