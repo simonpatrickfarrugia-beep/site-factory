@@ -3,16 +3,16 @@
  "name": "communityhelp.com.au",
  "url": "https://communityhelp.com.au",
  "owner": "imn",
- "scannedAt": "2026-12-01T09:02:53Z",
+ "scannedAt": "2026-12-08T06:31:07Z",
  "stage": "building",
  "stageWhy": "no revenue in the last 60 days",
  "cadenceDays": 7,
- "nextDue": "2026-12-08",
- "score": 95,
+ "nextDue": "2026-12-15",
+ "score": 93,
  "grade": "A",
  "areas": {
   "health": {
-   "score": 100,
+   "score": 92,
    "grade": "A",
    "label": "Broken pages & links"
   },
@@ -58,43 +58,71 @@
    "id": "rival-community-help",
    "area": "rivals",
    "severity": "medium",
-   "title": "\"community help\": we're not in the top 10 (Search Console avg 8); qld.gov.au leads",
+   "title": "\"community help\": we're not in the top 10 (Search Console avg 8); data.sa.gov.au leads",
    "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
    "pages": [
     "/"
    ],
    "count": 1,
-   "detail": "Top 5: 1. qld.gov.au, 2. directory.wayahead.org.au, 3. sacommunity.org, 4. unknown site, 5. clickability.com.au",
-   "impact": 6.4,
+   "detail": "Top 5: 1. data.sa.gov.au, 2. nsw.gov.au, 3. govolunteer.com.au, 4. enablecommunityservices.com.au, 5. youtube.com",
+   "impact": 6.0,
    "broken": false
   },
   {
-   "id": "rival-community-service-placement",
+   "id": "rival-community-services-placement",
    "area": "rivals",
    "severity": "medium",
-   "title": "\"community service placement\": we're not in the top 10 (Search Console avg 11); unknown site leads",
+   "title": "\"community services placement\": we're not in the top 10 (Search Console avg 8); au.indeed.com leads",
    "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
    "pages": [
     "/"
    ],
    "count": 1,
-   "detail": "Top 5: 1. unknown site, 2. au.indeed.com, 3. au.indeed.com, 4. au.indeed.com, 5. au.indeed.com",
-   "impact": 6.4,
+   "detail": "Top 5: 1. au.indeed.com, 2. unknown site, 3. au.indeed.com, 4. au.indeed.com, 5. au.indeed.com",
+   "impact": 6.0,
    "broken": false
   },
   {
    "id": "rival-local-community-support",
    "area": "rivals",
    "severity": "medium",
-   "title": "\"local community support\": we're not in the top 10 (Search Console avg 3); unitingsa.com.au leads",
+   "title": "\"local community support\": we're not in the top 10 (Search Console avg 4); app.etapestry.com leads",
    "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
    "pages": [
     "/"
    ],
    "count": 1,
-   "detail": "Top 5: 1. unitingsa.com.au, 2. collaborate.canadabay.nsw.gov.au, 3. mensshedswa.org.au, 4. vic.gov.au, 5. mycommunitydirectory.com.au",
-   "impact": 6.4,
+   "detail": "Top 5: 1. app.etapestry.com, 2. howqua.content.vic.gov.au, 3. dcj.nsw.gov.au, 4. dhs.sa.gov.au, 5. yourlocalexaminer.com.au",
+   "impact": 6.0,
    "broken": false
+  },
+  {
+   "id": "rival-simon-support",
+   "area": "rivals",
+   "severity": "medium",
+   "title": "\"simon support\": we're not in the top 10 (Search Console avg 7); simonschools.net leads",
+   "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+   "pages": [
+    "/contact"
+   ],
+   "count": 1,
+   "detail": "Top 5: 1. simonschools.net, 2. simonschools.net, 3. thinksimon.com.au, 4. simple-simon.com, 5. simoneverywhere.com",
+   "impact": 3.2,
+   "broken": false
+  },
+  {
+   "id": "broken-outside",
+   "area": "health",
+   "severity": "medium",
+   "title": "1 outside link(s) go to a missing page",
+   "fix": "Update or remove the links (often an official website that moved).",
+   "pages": [
+    "/community-services-placement"
+   ],
+   "count": 1,
+   "detail": "https://www.mackillop.org.au/careers/student-placements-at-mackillop (no answer)",
+   "impact": 2.6,
+   "broken": true
   },
   {
    "id": "rival-part-time-jobs-in-australia",
@@ -106,7 +134,7 @@
     "/job-finder"
    ],
    "count": 1,
-   "detail": "Top 5: 1. grabjobs.co, 2. au.gigexchange.com, 3. jobsearch.com.au, 4. ph.jobstreet.com, 5. jobsearch.com.au",
+   "detail": "Top 5: 1. grabjobs.co, 2. facebook.com, 3. au.jobted.com, 4. au.gigexchange.com, 5. jobsearch.com.au",
    "impact": 1.3,
    "broken": false
   },
@@ -123,94 +151,75 @@
    "detail": "",
    "impact": 1.1,
    "broken": false
-  },
-  {
-   "id": "rival-hr-support-ringwood",
-   "area": "rivals",
-   "severity": "low",
-   "title": "\"hr support ringwood\": we're not in the top 10 (Search Console avg 37); careerhub.com leads",
-   "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
-   "pages": [
-    "/find-staff"
-   ],
-   "count": 1,
-   "detail": "Top 5: 1. careerhub.com, 2. careerhub.com, 3. careerhub.com, 4. jobs.careers.vic.gov.au, 5. dlook.com.au",
-   "impact": 1.0,
-   "broken": false
   }
  ],
  "google": {
-  "impr7": 91,
-  "imprPrev7": 117,
-  "clicks7": 1,
-  "clicksPrev7": 3,
-  "impr28": 485,
-  "clicks28": 11,
-  "views28": 141,
-  "viewsPrev28": 9,
-  "recentViews": 4,
-  "lastGa4Day": "2026-11-29",
-  "gscTo": "2026-11-27"
+  "impr7": 85,
+  "imprPrev7": 91,
+  "clicks7": 4,
+  "clicksPrev7": 1,
+  "impr28": 467,
+  "clicks28": 14,
+  "views28": 120,
+  "viewsPrev28": 43,
+  "recentViews": 8,
+  "lastGa4Day": "2026-12-06",
+  "gscTo": "2026-12-04"
  },
  "queries": [
   {
    "query": "community help",
-   "position": 8.3,
-   "impressions": 36
-  },
-  {
-   "query": "community service placement",
-   "position": 11.1,
-   "impressions": 36
-  },
-  {
-   "query": "community services placement",
-   "position": 8.7,
+   "position": 8.5,
    "impressions": 35
   },
   {
-   "query": "local community support",
-   "position": 3.3,
+   "query": "community services placement",
+   "position": 7.8,
+   "impressions": 34
+  },
+  {
+   "query": "community service placement",
+   "position": 10.5,
    "impressions": 29
   },
   {
-   "query": "hr support ringwood",
-   "position": 37.2,
-   "impressions": 10
-  },
-  {
-   "query": "part time jobs in australia",
-   "position": 34.3,
-   "impressions": 7
-  },
-  {
-   "query": "simon farrugia",
-   "position": 7.8,
-   "impressions": 6
+   "query": "local community support",
+   "position": 3.5,
+   "impressions": 23
   },
   {
    "query": "simon support",
-   "position": 7.2,
+   "position": 7.4,
+   "impressions": 8
+  },
+  {
+   "query": "part time jobs in australia",
+   "position": 33.8,
+   "impressions": 8
+  },
+  {
+   "query": "hr support ringwood",
+   "position": 35.3,
    "impressions": 6
   },
   {
    "query": "community services work placement",
    "position": 13,
-   "impressions": 4
+   "impressions": 5
   },
   {
-   "query": "help community",
-   "position": 2,
+   "query": "simon farrugia",
+   "position": 7,
    "impressions": 4
   },
   {
    "query": "how to get part time jobs in australia",
-   "position": 27.3,
+   "position": 23,
    "impressions": 4
   },
   {
-   "query": "community support worker",
-   "position": 4,
+   "query": "support community",
+   "position": 50,
    "impressions": 3
   },
   {
@@ -219,13 +228,23 @@
    "impressions": 3
   },
   {
+   "query": "intentions and reflections a daily journal",
+   "position": 9,
+   "impressions": 3
+  },
+  {
    "query": "jobfinder",
    "position": 14.3,
    "impressions": 3
   },
   {
-   "query": "community co",
-   "position": 6.5,
+   "query": "community helping",
+   "position": 14,
+   "impressions": 2
+  },
+  {
+   "query": "community service job",
+   "position": 6,
    "impressions": 2
   },
   {
@@ -239,8 +258,8 @@
    "impressions": 2
   },
   {
-   "query": "intentions and reflections a daily journal",
-   "position": 8,
+   "query": "gratitude journal pdf free download",
+   "position": 20,
    "impressions": 2
   },
   {
@@ -249,9 +268,14 @@
    "impressions": 2
   },
   {
-   "query": "free resume",
-   "position": 71.5,
-   "impressions": 2
+   "query": "free download",
+   "position": 1,
+   "impressions": 1
+  },
+  {
+   "query": "community co",
+   "position": 5,
+   "impressions": 1
   },
   {
    "query": "community help near me",
@@ -259,28 +283,8 @@
    "impressions": 1
   },
   {
-   "query": "community help services",
-   "position": 6,
-   "impressions": 1
-  },
-  {
-   "query": "community helping",
-   "position": 12,
-   "impressions": 1
-  },
-  {
    "query": "community link support services",
    "position": 30,
-   "impressions": 1
-  },
-  {
-   "query": "community service job",
-   "position": 6,
-   "impressions": 1
-  },
-  {
-   "query": "community services jobs",
-   "position": 2,
    "impressions": 1
   },
   {
@@ -304,18 +308,13 @@
    "impressions": 1
   },
   {
-   "query": "jobs in hillside",
-   "position": 6,
-   "impressions": 1
-  },
-  {
    "query": "people who help with money",
    "position": 10,
    "impressions": 1
   },
   {
-   "query": "what jobs can you get with a cert 4 in community services",
-   "position": 10,
+   "query": "student placement community services near me",
+   "position": 2,
    "impressions": 1
   },
   {
@@ -339,6 +338,11 @@
    "impressions": 1
   },
   {
+   "query": "community advocacy",
+   "position": 72,
+   "impressions": 1
+  },
+  {
    "query": "comm help",
    "position": 11,
    "impressions": 1
@@ -354,8 +358,23 @@
    "impressions": 1
   },
   {
-   "query": "back to you journal pdf free download",
-   "position": 11,
+   "query": "ndis mentoring",
+   "position": 57,
+   "impressions": 1
+  },
+  {
+   "query": "free?",
+   "position": 1,
+   "impressions": 1
+  },
+  {
+   "query": "gratitude journal pdf",
+   "position": 28,
+   "impressions": 1
+  },
+  {
+   "query": "show me an example",
+   "position": 3,
    "impressions": 1
   },
   {
@@ -366,6 +385,11 @@
   {
    "query": "how to apply for part time",
    "position": 17,
+   "impressions": 1
+  },
+  {
+   "query": "job finder",
+   "position": 39,
    "impressions": 1
   },
   {
@@ -382,26 +406,6 @@
    "query": "part time job in australia",
    "position": 29,
    "impressions": 1
-  },
-  {
-   "query": "free resume builder australia",
-   "position": 25,
-   "impressions": 1
-  },
-  {
-   "query": "free resume writing services",
-   "position": 82,
-   "impressions": 1
-  },
-  {
-   "query": "help making a resume for free",
-   "position": 80,
-   "impressions": 1
-  },
-  {
-   "query": "make free resume",
-   "position": 30,
-   "impressions": 1
   }
  ],
  "live": {
@@ -411,112 +415,112 @@
     "top": [
      {
       "rank": 1,
-      "domain": "qld.gov.au",
-      "url": "https://google.com/goto?url=CAESiAEBxCJF15kQwYTSzfuiEamwFfhjlkEbakzGBrmg2rfXS9oix-A5AuVL0l0DBY1esBz6XMdPtXyDgEhrAFfhAubBhDpIGMZiaunskkoeNIHtU4FnnPEKeV3RjKkko1kkGKLdOp3WVsh4dsiDKJLbb5pK6Ailxd3q7ur25cJ8zx2T8qg2LK-BGZvo&gsessionid=7ntdTiHcVDYTSJp-j5g-k4aNsuvms3mdIJ_mQYr2oXPvk7ppSHv5iQ",
-      "title": "Community Support Contacts List - Gold Coast District"
+      "domain": "data.sa.gov.au",
+      "url": "https://google.com/goto?url=CAES_gEBxCJF189bNj-EJkoKOT8w5v1PCHfsFCxkqp3HY2KPdGNgo1OL9LLdrWFTYFKMnJDe3lb-kHZAcGtNEAb2Iu_KwW4hUjwv6eaPx-uMYm77pMmKtr20rkpIrGWQ4EFLQ7AvOOKVtIfHKLrnZ4tut-ED9g4vlVPcA7HPivo9EpXFe269_fe6Wg-yrtGPju900yfAelPbjX4J8EBKd4H4S-ZRNDDr2ykGhSFBhmooCAlwtdavso6cc7GLLBQuvsDGw3_ikfIr8UfinEcHcjYG0IwaDMpJruay7hSiWn5Dxp080BxlpifsxErtLJ19T1nVeaRYW6BRE9iABJ0--9e24w&gsessionid=ENsD9zApDso2jRP12B7DBxv5my1fcx1wqBpl22tkk6Y69YcAyYweGQ",
+      "title": "Show More Tags"
      },
      {
       "rank": 2,
-      "domain": "directory.wayahead.org.au",
-      "url": "https://google.com/goto?url=CAESawHEIkXX5LqgqBAKvGvuQ4OU5L9O3plfUiQ1KeU_3a7Hgg-4PtVHNUO7YjlHjJWz-kG_cKXC3murJ3ehJISphIXv-Yo1i1qP7RZ7QdZnIOTEtgxF9gmrxihiVO0LyfF3WHsYze1kBur6EC47&gsessionid=7ntdTiHcVDYTSJp-j5g-k4aNsuvms3mdIJ_mQYr2oXPvk7ppSHv5iQ",
-      "title": "Community Support Network Sydney & Greater Sydney"
+      "domain": "nsw.gov.au",
+      "url": "https://google.com/goto?url=CAESjQEBxCJF13qm9VUkI3eDCk0uVo4tNoi8dvWeu9k7U8h4MsdiEGUjOeuLT8Gy2JjP3gR4hDqcMjkgRFz-KcDGu0XpBqwmxoIP1Tfid3skdbc5oSPrEFE8wR0kBChTn-Pltt19qb0H5WgYXPkdHzzCBdav7FFdj9EWN4gjJU_S58DHOffEIq8YPVs-_VlvRFQ&gsessionid=ENsD9zApDso2jRP12B7DBxv5my1fcx1wqBpl22tkk6Y69YcAyYweGQ",
+      "title": "https://www.nsw.gov.au/news-and-events/news/new-18..."
      },
      {
       "rank": 3,
-      "domain": "sacommunity.org",
-      "url": "https://google.com/goto?url=CAESgwEBxCJF10fqE2ddYK6Phzpul-BAjZmdzI4M1-SwoYc60oBjdJ5q9f2SG_2ZUrIII3ts8uEOfmyWjfkpnqXlHyC5nhR9ZCNBtHRzScuwrtxiLo6z36B-0fDm8iXK7gha_fML-ij7ZhfriWVtd3lOWEiqHpap0x26Xg_JVtUeg-B_teXFMQ&gsessionid=7ntdTiHcVDYTSJp-j5g-k4aNsuvms3mdIJ_mQYr2oXPvk7ppSHv5iQ",
-      "title": "Community Groups & Services - Adelaide"
+      "domain": "govolunteer.com.au",
+      "url": "https://google.com/goto?url=CAESeAHEIkXX1MseLvN0VVjd69oAA4EM1_Jocy8wHIhwdPbx2Oq9lwPRpp2-ylxMlJy8SMK59tVSMAU_tzEvEfQw9JP5qOFLo4G0YTPhaomx73PrSD4UnoGRDvNhSNrRXAqsRuuAzb0iduCW57ddFfUSYdRCqxqZhlzj7g&gsessionid=ENsD9zApDso2jRP12B7DBxv5my1fcx1wqBpl22tkk6Y69YcAyYweGQ",
+      "title": "https://govolunteer.com.au/volunteering?organisati..."
      },
      {
       "rank": 4,
-      "domain": "unknown site",
-      "url": "https://google.com/goto?url=CAES0AEBxCJF18vHqsnAN2C2Qa8LdGkpWvbC4dteEEElnzVs646ZB1-GneaWtjrzZ2Ma2pZZhdSMKDFBtJzDV4QAnlNV2kK1A_JPJLxVNG8wH_YU0eOlYohZtQKnjM5E-Z9mM2CUFeluSnC7vLXnl-YoiSSk1H-lbsAFC6BY6Sxp8eCiHS3UKRGMlqraEzhfDFP7zBge0CXcE7-uxyRYWiNuA6qgrrb5j6u2-QKo3erDz2TrEb3iGFR9nwSdTKzlqfKB1HuUskW7Dkz0ubmqoQvDigjn&gsessionid=7ntdTiHcVDYTSJp-j5g-k4aNsuvms3mdIJ_mQYr2oXPvk7ppSHv5iQ",
-      "title": "Crisis support services in Canberra"
+      "domain": "enablecommunityservices.com.au",
+      "url": "https://google.com/goto?url=CAESbgHEIkXXPYIbreQK8Kt2M_n3mHiOM9_2swnX6V4XjWw--iejv6r4jbl3HyxTqWWOzuuUKCO-N0SCJQBCNeaGe8looEqi7EWAM0ekaLZFfngyleyFqRAlaChCiverMYL4_cz-fiDwjka2QnH3rRKU&gsessionid=ENsD9zApDso2jRP12B7DBxv5my1fcx1wqBpl22tkk6Y69YcAyYweGQ",
+      "title": "Contact Us"
      },
      {
       "rank": 5,
-      "domain": "clickability.com.au",
-      "url": "https://google.com/goto?url=CAESegHEIkXXRsfScjMUARF1ArwjkR3gdJ0wbBp5dIkcur1DvPPbuo7SehmvpjhGb4qu6vT6m86Nh3o1DWWm9bunPdczD_Q44EHNyNi5A__G2hL7BFI4ThShg5oONx6G3cUaZt0E-cV5rBm_lf3J-J-lnFBNP5-mPjpsi8vo&gsessionid=7ntdTiHcVDYTSJp-j5g-k4aNsuvms3mdIJ_mQYr2oXPvk7ppSHv5iQ",
-      "title": "Community Support Pty Ltd"
+      "domain": "youtube.com",
+      "url": "https://google.com/goto?url=CAEShAEBxCJF1xRdyJebcsnFwSJu1Wlw1yAmDkU0NyvOPsuDaeAJqJWp4dx4VtXOfA1PAk7pGFA-L08WDA1Sh0Ks8Zngcl2YIhBbELjO_xi3qszJMvK4omoajJ6XODSEDsEQ5y-WN5tSeu2qkunu6IvaFdkWP9bGJ9NGwWTAaoakofVNxl7hPl0&gsessionid=ENsD9zApDso2jRP12B7DBxv5my1fcx1wqBpl22tkk6Y69YcAyYweGQ",
+      "title": "How to Get Help | Canberra and the ACT"
      },
      {
       "rank": 6,
-      "domain": "steptogether.gov.au",
-      "url": "https://google.com/goto?url=CAESpQEBxCJF10InIS89CIIULUSh8DMakWV5T5lmG9n4kj33ia4AQ3GvJCa2iLCABccI41QfMSeP-eoJSYCQucl34XHVktOXu7GItecq3pD1E50VBUKN8lrwUK3mquWvonYf7RB8PGIKd7Z3JSdt_LFgSs0kIYoodX4nyDNU28JFTuO6r_gdU4dot2KeyrKAoM2XEXtPWSmm1Mmx0OWXCmyFfUECpkEIheo&gsessionid=7ntdTiHcVDYTSJp-j5g-k4aNsuvms3mdIJ_mQYr2oXPvk7ppSHv5iQ",
-      "title": "Support Services"
+      "domain": "localsearch.com.au",
+      "url": "https://google.com/goto?url=CAESfQHEIkXXC8ERsi6ZK1kAvVe-mWFx_MS6CrUURHpuTXAW-i6wkUw30E8OhNoyi7qgZcrSw3nr0lGVbV4M8BZgAmB9KX1AKfyFY79TqJDNFWMFN4YKHXVFQx10F4XNuYHvcvA-A-KG3ZF06IN9SZs6aEYTmsC6DrrhZRwtfAGG&gsessionid=ENsD9zApDso2jRP12B7DBxv5my1fcx1wqBpl22tkk6Y69YcAyYweGQ",
+      "title": "10 BEST Community Services in Sydney NSW | Localsearch"
      },
      {
       "rank": 7,
-      "domain": "services.dffh.vic.gov.au",
-      "url": "https://google.com/goto?url=CAESaQHEIkXXygvnK0pB5eUQAePDr3K1aW3ABAjPEok_MsxHwVMwQl1q7p39rjeNoVitNegP5k8A2WhN6NOtnmWoPQlLuywuyXp_kDrfJnOSmro5bL0O5RwnjpqHw5SUQdOrYurpYKW-7GFkHw&gsessionid=7ntdTiHcVDYTSJp-j5g-k4aNsuvms3mdIJ_mQYr2oXPvk7ppSHv5iQ",
-      "title": "Getting help - DFFH Services"
+      "domain": "communityassist.au",
+      "url": "https://google.com/goto?url=CAESVwHEIkXXimzGQu-LYu7U-c4-i5QGJ9uA45lzldcboPAnOIRE_DVIvIL1AzoPhOBEUaUQtS0e1wnZ6vKdpsNQ0ZoZDSdHPkHLT9WkhqKUU6vVBSSpsWL5WQ&gsessionid=ENsD9zApDso2jRP12B7DBxv5my1fcx1wqBpl22tkk6Y69YcAyYweGQ",
+      "title": "https://communityassist.au/"
      }
     ],
-    "impressions": 36,
-    "gscPosition": 8.3,
+    "impressions": 35,
+    "gscPosition": 8.5,
     "ourPage": "/",
     "ourRank": null
    },
    {
-    "keyword": "community service placement",
+    "keyword": "community services placement",
     "top": [
      {
       "rank": 1,
-      "domain": "unknown site",
-      "url": "https://google.com/goto?url=CAESgwEBxCJF19u3xrdZueZWtsBaoPQSxgZ8t8nvWIEEvK5_xPbwvzGxfpR3lvsIJtJAycjcbx_RpsczaqKfmPv-_G9aNJ6pPYdE8TBAhQwGuD8jtmp34duwtHdhJMnHU9INL8uYjaZ8LNoVoI2-sHWZWF3VlJqqsGyBgb5u2Gp2ZdyHRuhjaA&gsessionid=C_EGpyJbQdN8mKynjvXskD60AmEROwtYPpo6P7CDlV_295au0GnU8Q",
-      "title": "Seeking community service fieldwork placement in Adelaide"
+      "domain": "au.indeed.com",
+      "url": "https://google.com/goto?url=CAESkwEBxCJF18VtjmZOAFd-LM9sTmNppk9os1p8Wjw3byx8-W1gVmZYknjn5K4ndpIHK7dEi_FjDVR8oo4q71umnUu1E3ya8l2EgRlZ9v5f09R8_ngV5SWuTPxnhdkanBkU02xlecJgk60AzFyUYNx5enQEFq95r4TT5fCUt9hJsxhwBTkBp7H9EkiH8cthXqdkorGBFsc&gsessionid=l7ZDQ_LD9mI7ddT_PLtPH1y6VTM8QTo1ggeS8LlejvWrrB8sgpMFSg",
+      "title": "Student Placement, Community Services jobs in Frankston ..."
      },
      {
       "rank": 2,
-      "domain": "au.indeed.com",
-      "url": "https://google.com/goto?url=CAESkgEBxCJF1xu4x2C6yckvh_JvWjgK9QVim3tqTAKKubo1suBxeG4qniGnSVI1YG7ZgkNjDXDIyQ6ijuxrdiTZ-_4aD3ReqU4KpmOrag5BBkWSUVds_hgisVCgwa9TLH5Cl6dwqLBZgpXPyfy25jyPELrrEjYR0HCCucQljpKO90XVoWhIo2IUxlQWUdAEyalPZqgxKA&gsessionid=C_EGpyJbQdN8mKynjvXskD60AmEROwtYPpo6P7CDlV_295au0GnU8Q",
-      "title": "Student Placement, Community Services jobs in Canberra ..."
+      "domain": "unknown site",
+      "url": "https://google.com/goto?url=CAESgwEBxCJF15wfNgSLk0sJwQZNgLt3BgEIJFqqx8-9bIcChAe2YJh2uj5Rn_DKW3Clwm_fS5gjUw-jxd8O7JVtHd6-_CXqYG0PnN9BXGT0NskzYKURBwwhtIHbSroIXi1MJvb2XQn7yyN2gPIEztOA-GzE_vllT2-WEjPDOA8gCdin9pQvYg&gsessionid=l7ZDQ_LD9mI7ddT_PLtPH1y6VTM8QTo1ggeS8LlejvWrrB8sgpMFSg",
+      "title": "Where can I find a community services work placement in ..."
      },
      {
       "rank": 3,
       "domain": "au.indeed.com",
-      "url": "https://google.com/goto?url=CAESkgEBxCJF1_OL-iIghM2ZdkRgxc0GxVt-2h6F1n8qcAPyg9MOqZ1Nm6y632hcMtVMTnV2PbHqHcbiMapjF3mY0aiZxq_JtY7V73s9EEs8dfW2jc30fHc-5f2IH-jO50gRAKG6IWD8tZL0Ag124sQZbJqSdCCqbkbTEwglgqCOYzirIaPtB151Thyz5a0OsC6YAkQZww&gsessionid=C_EGpyJbQdN8mKynjvXskD60AmEROwtYPpo6P7CDlV_295au0GnU8Q",
-      "title": "Student placement, community services jobs in Richmond ..."
+      "url": "https://google.com/goto?url=CAESjwEBxCJF1xdIuTaVGj9rY4sJ--kvM04tXo5WrEisGt-sKpZfOTw85CDtapnCpmt54oRVr0Ovct0ONesR2SazdmXVdiDrDIbY7w16QfMSKidvWBmdq3Fpbn5vROb-vReBUl1MwIXcdfl6iGzlWHHTeSzNsdHjR3vHC-A2ADH8bWzPfXRkLwRGmHGwcsxt01-b_A&gsessionid=l7ZDQ_LD9mI7ddT_PLtPH1y6VTM8QTo1ggeS8LlejvWrrB8sgpMFSg",
+      "title": "Student placement, community services jobs in Morley WA"
      },
      {
       "rank": 4,
       "domain": "au.indeed.com",
-      "url": "https://google.com/goto?url=CAESlwEBxCJF149ouewWYHwvfpEm9JgELBd4ovaK6YKD5zzh5Y1BP6lA2RmGmS4r4iYqfPgCg12-eu7D4k7x0Vle9xSFIwdSjK6cUOuIqMCDSPY5n4fbnf1i5MZEhKKMeauMGE0AOGjyvRg_pHsFzoSFcnndw7mhuw6nd05yOiCnJfA5z_PzWrn4CG6Z_2w-2YfySACZmu4iOwy0&gsessionid=C_EGpyJbQdN8mKynjvXskD60AmEROwtYPpo6P7CDlV_295au0GnU8Q",
-      "title": "Student Placement, Community Services jobs in Western ..."
+      "url": "https://google.com/goto?url=CAESmwEBxCJF12HCTVF8f7YsTiphzxh8_9Fyr1M3Zg0RpvcIXLhxA-SW3hvoZB9tlOPcSYNV_m4SSSDVFSo0VaQxo6JRicn9kaW6yRR80gbfuUCbrwO89DenrdEVGnUI_upwbn9lxRSH_brNUxJqldgGxDutip7BmSRtpDvG5gDuopY7NpeQPTkQ4ntZyBuuhYvoZPnbBjoG5q6yJq4Szg&gsessionid=l7ZDQ_LD9mI7ddT_PLtPH1y6VTM8QTo1ggeS8LlejvWrrB8sgpMFSg",
+      "title": "Student placement, community services jobs in Henley ..."
      },
      {
       "rank": 5,
       "domain": "au.indeed.com",
-      "url": "https://google.com/goto?url=CAESkAEBxCJF1-109iU056wmaw3_l0oZfHeOF_5r25YFj3UE-NgLFjSpFp6rfIZaE1IfjwmG1QQeuIyuH6WajRiOVISasehnOKAIOjLzA0px8JaImaUrcje9xMOWKqzdmYf7gxhTrfdB_ZsyBpA9Vv7uZOdUxirucUWJCu-UnrjdkLpGPzZcyUZpH9PCmadn-vpgDPw&gsessionid=C_EGpyJbQdN8mKynjvXskD60AmEROwtYPpo6P7CDlV_295au0GnU8Q",
-      "title": "Student placement, community services jobs in Kilburn SA"
+      "url": "https://google.com/goto?url=CAESowEBxCJF1_rAbrFKLPeqED9VyjgRIjVeDLUJS8GK0mRBGbOcrdfF7rWTBQIH_h2g5d7Log03NdvqjxLIu_HugxBakxSr-WfRiLNoasaN2o8qyuAKOZOzYynuufWAOClV5GosKyWEv_jghgSUeL-ADKh6H_ULveHUAVvfy0dSue9x57ZFY3jnKsPSJkz9yDDCl7xNUCUtMTqKm9xvTLBRhToOxLvT&gsessionid=l7ZDQ_LD9mI7ddT_PLtPH1y6VTM8QTo1ggeS8LlejvWrrB8sgpMFSg",
+      "title": "Student placement, community services jobs in Brisbane ..."
      },
      {
       "rank": 6,
       "domain": "au.indeed.com",
-      "url": "https://google.com/goto?url=CAESnAEBxCJF109fzzqyjz3LMWcpS4hgm67AuA2x0vsZD2v2cRHUNX9yVE5gWAhSmDrxGaIVGBXSDiv6gXAGuiUP4W--_UDqzev2o8IWJrru_WKnVphGszfkmqJaOmVkknxhco7y687ntdm-1rRRJo4uCXu3ILvmhACUdUdpTNToTYP1Qc3nGs83sBEnXGgPHXKkXke21RhDd7oPa42_d5U&gsessionid=C_EGpyJbQdN8mKynjvXskD60AmEROwtYPpo6P7CDlV_295au0GnU8Q",
-      "title": "Student placement, community services jobs in Mount ..."
+      "url": "https://google.com/goto?url=CAESlAEBxCJF1zZGTI1ny5nOJEHNAs2ED__THFp7xlm1AwoK85BhXbLFhiLZ0MUwnrIEaxaYQ8j6t18cdtqOEDx72lRpKBrRTE65AzK844UhKEQmnSHIT4G9m7x2JRE2E80vUGxIlwBqAmzlNCEd-O_UfdtHP8etLJtLsblaoj0MxnBwmRFQZWRBRT6nHYwg6-RCC11i5VEm&gsessionid=l7ZDQ_LD9mI7ddT_PLtPH1y6VTM8QTo1ggeS8LlejvWrrB8sgpMFSg",
+      "title": "Student Placement, Community Services jobs in ..."
      },
      {
       "rank": 7,
-      "domain": "au.seek.com",
-      "url": "https://google.com/goto?url=CAESewHEIkXXeb8xxn2vmhyuP_2MmJdzWYGQ2jliT_qxsOFB6kb9HX46wQvMO6GIB3TkcAUfAsNJ32VOq6UmzWssXsMMyHlcHuLoMs4A6NlYjmUNV4BgGiw-i1O3wyEEkBY55mFD-ErdvF-vA9En_aEZiJlIfHU8wA03BLdkDg&gsessionid=C_EGpyJbQdN8mKynjvXskD60AmEROwtYPpo6P7CDlV_295au0GnU8Q",
-      "title": "Fieldwork Placement Community Services Jobs (with Salaries)"
+      "domain": "au.indeed.com",
+      "url": "https://google.com/goto?url=CAESkgEBxCJF10O2bri9aYAvKeh99q61ckgI_3hbcYMtpX0n8M_Jl_UNI5pxBeeYstfWPKcXBXZbFmN2tYgPHd-JGYOqxUjEVNT3ZuQVXhIHYaMs8NWPvpYk5UyRsGy_8wJxrn9xc3ZlJxBj0f608ZPkosfDZ4hrrYJRw8dVOpJILxyQ-cV76yptMaK4krtUCAIQN5ieyw&gsessionid=l7ZDQ_LD9mI7ddT_PLtPH1y6VTM8QTo1ggeS8LlejvWrrB8sgpMFSg",
+      "title": "Student placement, community services jobs in Concordia SA"
      },
      {
       "rank": 8,
       "domain": "au.indeed.com",
-      "url": "https://google.com/goto?url=CAESmQEBxCJF14XiyHiPxpcCvHQoliwbk2dUbGilA69xhRbB92t8UWF8w8GIgK3LSaOnAjYvigdurExv-5ODHaRsXX2nmDaLTvfAS6zkjHeYvV-qhIY9krUhkRpDo6DzWoVbdqQWnNNABWakbYkF80_XyjLM3HZDeWHBYF6rkGbawXTvtNoR4dKrhCHPbKUG0rJNfReqizI8LZSfdTc&gsessionid=C_EGpyJbQdN8mKynjvXskD60AmEROwtYPpo6P7CDlV_295au0GnU8Q",
-      "title": "25 Uniting Student Placement, Community Services Jobs ..."
+      "url": "https://google.com/goto?url=CAESmQEBxCJF10XKmW7vODMXd6dEI7bOq93y64uu9-Fkb1cdMv8uYXOE781CaYThNgl9xyL4rEWpb2h_MbllHhZ5KosfHTuQRG2Kn9j0Q70aXmHoub09botM9AE7y0vXg5uc33a5YSSxvr8STEVPmcLqwqwRZhTjoDGcAvCaxfuID9XsRIc5FbaOJ8mK2Yjz_985eKXWbUk2tKlXHQU&gsessionid=l7ZDQ_LD9mI7ddT_PLtPH1y6VTM8QTo1ggeS8LlejvWrrB8sgpMFSg",
+      "title": "Student placement, community services jobs in Palmerston ..."
      },
      {
       "rank": 9,
       "domain": "au.indeed.com",
-      "url": "https://google.com/goto?url=CAESlwEBxCJF188FZh3fqbnoNmt7bBgaxYRPzTWVlVX98yTEjWxQ-nSY0TybcZSnfuTkkhtTbTxssKD1i-lX4Jj5Rs8Yu2p2tNkEY-HQAtdnyh-lqOSny4RjOV8ahgnxfLB3583LWVnKByj7wsiR8n8g2o5sAX0nADJV6ayW8qpPpnG18ASpyqeR-yF7Dx77EjVYzdhMviVxxFKv&gsessionid=C_EGpyJbQdN8mKynjvXskD60AmEROwtYPpo6P7CDlV_295au0GnU8Q",
-      "title": "Student placement, community services jobs in Preston ..."
+      "url": "https://google.com/goto?url=CAESlwEBxCJF1ydkBfMYGiccBjZq2QkGdyUbpGdryiOjp9732hsTixFM7IcPAZscdzLYtqNuJKpPB3UuBiFwhTQuqISqvuD9JJfcoDMdDgthbEIAl3aPxs9DMm4Mah1WG0ZFdNnl6ZixisOu1gtvzy5FuP-ClxQTvLSuUXos0sgoklF7tQnqaWfe617aYkOwMUtyC7hbx-x6mORt&gsessionid=l7ZDQ_LD9mI7ddT_PLtPH1y6VTM8QTo1ggeS8LlejvWrrB8sgpMFSg",
+      "title": "Student placement, community services jobs in Kenmore ..."
      }
     ],
-    "impressions": 36,
-    "gscPosition": 11.1,
+    "impressions": 34,
+    "gscPosition": 7.8,
     "ourPage": "/",
     "ourRank": null
    },
@@ -525,119 +529,125 @@
     "top": [
      {
       "rank": 1,
-      "domain": "unitingsa.com.au",
-      "url": "https://google.com/goto?url=CAESXAHEIkXXBRGvFnlc5EgCitEwbdsYaix7fMAJDv7kUxGDhHvL_f4eY8CBL3etEINFjUQHu3b1DHzPzF9KxdZhguWfoqj2aP2fl1dk9f5oQGiaJNJ_7lv-rlPzS7aa&gsessionid=CZX9kLSw4ag1e1r0ZPCf-UExCHWMrvjlEfo3B473jrDH4LhAThsVmg",
-      "title": "Your donation supports South Australians in need"
+      "domain": "app.etapestry.com",
+      "url": "https://google.com/goto?url=CAESlgEBxCJF10YZh5QVIDpVSLVTd4fnFmQ7Y0GKIMWnMOMcE3zQ9LFUKX8ovTQnkILU5D3eKlL4vkjsoMi_IuOUITK4RJV0uHpcrM_uRNdN0wOCHFwO7hdN2ffaMJNrX7MmLRNB0CIgP4lUzxyp35HUEDZ7ojT9JEXfARFn4cF-07OAmjEX6E1cBgMNnktIqrpv-ZGPqP2t9sM&gsessionid=l0ryUWEzDQBp6a7rxr-WIa6UeIXDe1pRFDpdUREQIHVIyBmk9FRhGQ",
+      "title": "https://app.etapestry.com/onlineforms/TheFoundatio..."
      },
      {
       "rank": 2,
-      "domain": "collaborate.canadabay.nsw.gov.au",
-      "url": "https://google.com/goto?url=CAESdQHEIkXXOJNv2YRfVvqLWHqQk70hoMSasEc3Gp8pNnTRYr0KSdXif6Glaw64fqvp0bzTi82PDVNWcwYlZlj43xjtkKF4J39muG9EDyEjMyrodTm56abK9aFwFIcFVMWWIsc0R3y1C84fp5N6BlDxtAoVQVXIVA&gsessionid=CZX9kLSw4ag1e1r0ZPCf-UExCHWMrvjlEfo3B473jrDH4LhAThsVmg",
-      "title": "Community Support | Collaborate Canada Bay"
+      "domain": "howqua.content.vic.gov.au",
+      "url": "https://google.com/goto?url=CAESkAEBxCJF1wAKwT_IDL6uFxtebDul27NU8rYQY5x0LgWgPfpyseTlvm8VRd752INVAHMpiXTY0RhZqr59nA8H9z2iThw_KpH-CD7lkQ8j412UzxhaOT1T6nr4t0invLbsCWMTRorq3I-ALH2H90JymAilD19slhHVF_eWE8XRrxr_TQg5J9UOZsumbMCa1-6gYag&gsessionid=l0ryUWEzDQBp6a7rxr-WIa6UeIXDe1pRFDpdUREQIHVIyBmk9FRhGQ",
+      "title": "https://howqua.content.vic.gov.au/for-community/co..."
      },
      {
       "rank": 3,
-      "domain": "mensshedswa.org.au",
-      "url": "https://google.com/goto?url=CAESegHEIkXX2PcOdc_K7y3vFUD-60R6YNbeZcyp7RvdNivUHzya9UswOkva37VH3CA6IXzUbRdijstkVRMcliIADnKYD42BGCJvkENsYGS-W-p4bp4PhZou48OxDUlfRRgQC5k6mRGxv1Teu9iQwug7zVGlXqsFOQDtL4OC&gsessionid=CZX9kLSw4ag1e1r0ZPCf-UExCHWMrvjlEfo3B473jrDH4LhAThsVmg",
-      "title": "Grant Opportunities"
+      "domain": "dcj.nsw.gov.au",
+      "url": "https://google.com/goto?url=CAESowEBxCJF13O0qTVubE2qKHSrlrks4Lux0Y6AKX1FPOM0GkrgaDeIsEffdHg65G1TbDProohJmI8qEp5xN4C6fWdDpd10t-PIyVqy8CM-buGBUUrEObho0MLRVcJ9bicRrdVUONUudkd4UDwKGmBK9fEp6VzceiCRiffEjTXTBk5YqdWtEnJqGTnL3pe5TKhKpkHeK8lDEHUbYluiqpcJBqpECeTM&gsessionid=l0ryUWEzDQBp6a7rxr-WIa6UeIXDe1pRFDpdUREQIHVIyBmk9FRhGQ",
+      "title": "https://dcj.nsw.gov.au/content/dcj/dcj-website/dcj..."
      },
      {
       "rank": 4,
-      "domain": "vic.gov.au",
-      "url": "https://google.com/goto?url=CAESeAHEIkXXEiZPSuP0rJtQ2Agf1rYkr8QAz-DiQJtdZrwPCw_v_irsqnlDwTj2xCRO1Enxuj4Mft3RaVe30sY5igZbd-_s_rUoyLmb4u9Ty4wNzqF1pWn-2tJp00Kn_SMMADUnNMaisOJMkcVvrN31lhw-xa5AlNqy6g&gsessionid=CZX9kLSw4ag1e1r0ZPCf-UExCHWMrvjlEfo3B473jrDH4LhAThsVmg",
-      "title": "Community-led Recovery Support Grants"
+      "domain": "dhs.sa.gov.au",
+      "url": "https://google.com/goto?url=CAESoQEBxCJF1216UhRCHF5anPBJEvjy7DEqdJVB4ntnhFqsPNaN2ehzy8mJLMzkCS5PWetLXQnwl_FHOkyZBc-XlrZj6ce6bQnpMlxvCq9G5k33G-bBOC6Q9n1L3UFGvq4z1xVAqbwwvEdq4Xl4b-ohCgHX4dsamKqcSRRcP1ZV_sKsN-5Re4Dg_316p_YJnZYedlqLA7iKlnf5U3_05XNEzGy4rA&gsessionid=l0ryUWEzDQBp6a7rxr-WIa6UeIXDe1pRFDpdUREQIHVIyBmk9FRhGQ",
+      "title": "https://dhs.sa.gov.au/news/article-archives/2019/c..."
      },
      {
       "rank": 5,
-      "domain": "mycommunitydirectory.com.au",
-      "url": "https://google.com/goto?url=CAESoAEBxCJF13AD_IsZoqY7POUraLwSCCw1LBJSAYLJaVhr6KfLw5XwXJtXjxvSq1MwXu9ZJsz7relxY9ehK4FJpImBxVVMsKC9uHYfOdO_pMNJSqUMhvIxr1bjcm8lIP3_vN8YigtaBT2ei3z6T5G2jofDYNkkynJGgiC2kD1BWCc7UU86zQGPb2pbgOQGGs_BaZqVC5GLRbnWbPmMUYvRPaip&gsessionid=CZX9kLSw4ag1e1r0ZPCf-UExCHWMrvjlEfo3B473jrDH4LhAThsVmg",
-      "title": "Community Information Support Services - Perth"
+      "domain": "yourlocalexaminer.com.au",
+      "url": "https://google.com/goto?url=CAESlQEBxCJF11dqhWvH_k466AI6m4XX81_kxyBXzASzZgDONz5ZfvaXgk97w9sZoDZs4K-X3pg1vfrLF8L-V_o7AJmnUkgIG2Jrswxr9frmpYGpjawc6uMmU-gSUk2xQUjnjVu7Nu75gDoMyJxQdx7_Y6lAN4FKTPQ5kvdfQSGfm_pwB60UnpDdoAUP7tuR1iKl0Vn7uTHaLQ&gsessionid=l0ryUWEzDQBp6a7rxr-WIa6UeIXDe1pRFDpdUREQIHVIyBmk9FRhGQ",
+      "title": "Community to give thanks to hard-working volunteers"
      },
      {
       "rank": 6,
-      "domain": "ahc.sa.gov.au",
-      "url": "https://google.com/goto?url=CAEScAHEIkXXCdCjiAfefzbzzAfoZdZkOl7Pck6BayDLCwT2lg6irZeA4NiwoDnrbrMzhWaR63V3Jbmr-TWlyllNP2YfjjIu1atwxYPAVaYVeD8jsz_QgCRa42B7z7drQm_oEzOKAvwp2iwuEFFL5JXGyeQ&gsessionid=CZX9kLSw4ag1e1r0ZPCf-UExCHWMrvjlEfo3B473jrDH4LhAThsVmg",
-      "title": "Support Services"
+      "domain": "app.becollective.com",
+      "url": "https://google.com/goto?url=CAESeAHEIkXXL9V71Kc8wqQDoTR6kOP2GIhq24wYnejG86J6Op05RDi_kIJTw-ZavosGepsQUaL1f51FWBsxZ32RLfYCsdpxp4VZ9Hb0hOCpdCFZcghlYmy7eipBrF6dgO8eW84vaK19G14gsJGXbEQd0NxVXpVGltmwKw&gsessionid=l0ryUWEzDQBp6a7rxr-WIa6UeIXDe1pRFDpdUREQIHVIyBmk9FRhGQ",
+      "title": "Neighbourhood Connect WA"
      },
      {
       "rank": 7,
-      "domain": "mindmap.act.gov.au",
-      "url": "https://google.com/goto?url=CAESeAHEIkXXM3MbTwB0Hv_bvEPVE0Jixctbo-L6VXwTbnSmlVY4TTU-5Yi7Sjs64rXcaaBdKXw08_9iK6kkJb7axemtgyWJsybQXbELQXR7muThwyTRRRsAzjGiECxusK8Y_RNuqBeRr2bYjABaOb7wGg0_juPykIlYDQ&gsessionid=CZX9kLSw4ag1e1r0ZPCf-UExCHWMrvjlEfo3B473jrDH4LhAThsVmg",
-      "title": "Communities at Work Support Services"
+      "domain": "content.premier.vic.gov.au",
+      "url": "https://google.com/goto?url=CAESiwEBxCJF1xMeXeM6oxSAgQYZgH4plcyVZpEYoQ87TCdu8TsJhJ1MbAw9Pc1Xr4MtPFcMnWE5IonskkaEcWU6BWDRgTlM9oHEPgABUfjvcjH5l5dcpYeAK9QMMLiE6lA_lMhGFLQ5fZEaMTRFw4oeGVN22NAy7XiQZRZGi082Y5JxVkLBPRie80LQDsKL&gsessionid=l0ryUWEzDQBp6a7rxr-WIa6UeIXDe1pRFDpdUREQIHVIyBmk9FRhGQ",
+      "title": "https://content.premier.vic.gov.au/community-group..."
      },
      {
       "rank": 8,
-      "domain": "localsearch.com.au",
-      "url": "https://google.com/goto?url=CAESfQHEIkXXo_-yguSUaCJ2DxNHqELEneHxZEzyoXpItfFVX4_ftgp4_E_VL7a4nnyZZ0ZwqUxjsxj4oSCmhvvweSD0gM6n-ZZzaEJ2wTmXR8Bliwh9rGiMC-Xm5z-6ZFVf6pC6j6333OlW9Q6x-OJ7rbmRHodL1zXk13Iey3cZ&gsessionid=CZX9kLSw4ag1e1r0ZPCf-UExCHWMrvjlEfo3B473jrDH4LhAThsVmg",
-      "title": "10 BEST Community Services in Sydney NSW | Localsearch"
+      "domain": "m.yelp.com",
+      "url": "https://google.com/goto?url=CAESkAEBxCJF16g-4lJ8HklPvfXCclYdxP4nOGJrbqy2Ne94VBJ1brWVWnrbMeKqfd8f-JzIYWu0212dDHqLy53G3Lxx6JHMCWPJZ9maIa2QAiqkjssgxJYYBqhUIoF4m_kCE-I8g9GQV6wpEIdH064ld5YbL6m8QhIMdAftRkqj6ndEGawLHKKdRnp473BxefWWQO0&gsessionid=l0ryUWEzDQBp6a7rxr-WIa6UeIXDe1pRFDpdUREQIHVIyBmk9FRhGQ",
+      "title": "THE BEST 10 COMMUNITY SERVICE/NON-PROFIT ..."
      }
     ],
-    "impressions": 29,
-    "gscPosition": 3.3,
+    "impressions": 23,
+    "gscPosition": 3.5,
     "ourPage": "/",
     "ourRank": null
    },
    {
-    "keyword": "hr support ringwood",
+    "keyword": "simon support",
     "top": [
      {
       "rank": 1,
-      "domain": "careerhub.com",
-      "url": "https://google.com/goto?url=CAEScQHEIkXXQ8ns5Chf5bof4X2kybmfymJJCPX8bOwBf2H4rTMRqJ83sABbhyPV8kD45b2UivHwFH6Ya26JzEtvi5wpyepSQwn8PI9rfvNEeeo1tSZlMjZ280XX0q_EFftW8wfCz4saxHFIHJIwtKcFls_S&gsessionid=Imm7WOTkGyZ10VExBPsoH8SlwaFD9MUgnWuUfn4zwoGLH8pfl0o2ZA",
-      "title": "CareerHub"
+      "domain": "simonschools.net",
+      "url": "https://google.com/goto?url=CAEScQHEIkXXxlFZxU9HdH2xQAVyhfM76U7xf2k6MOpTSgtI-yrD7G4JCqZjG0bK0_rM78m_bBHNpqd681_-SOKNivz8x0WFBuRXkEpAsnPu-eiNotSCYEqxa42t1NAfvXamU8NuY9-etyR3IAKrGOOCjcMb&gsessionid=KLUGcrHRmp3ruhJ4kJxn3wwyqwzn5I5y9jhQutRl3ib7VXKdpsh5lw",
+      "title": "Contact Us"
      },
      {
       "rank": 2,
-      "domain": "careerhub.com",
-      "url": "https://google.com/goto?url=CAESbwHEIkXXACN1Yw-xJnqV4vU2eNGWQoeJpLRBFULcwBxaBWjAk5a6lovOFSEHa5kv1lEp5HXXur17dDtOuwexXo4-9a-qX1nXGUYLePEfcFQBijpiwR-qLgQtQUDcJ_Oh44IP-Fza6AfcZgShUULiWA&gsessionid=Imm7WOTkGyZ10VExBPsoH8SlwaFD9MUgnWuUfn4zwoGLH8pfl0o2ZA",
-      "title": "Aveo - CareerHub"
+      "domain": "simonschools.net",
+      "url": "https://google.com/goto?url=CAESaAHEIkXXnr8J1yZkBSn8pRXd_RyMhzLCPrgVIZo_JYSBBDTJF6W1-Plbv0ScDBM1ZyQjXi9uhQRbSiWJ_dJZUAvJjD2ouhEg7RyPvizH59vQaCEywRiEPgrpMvsygFQgRXAXAWw9_n_N&gsessionid=KLUGcrHRmp3ruhJ4kJxn3wwyqwzn5I5y9jhQutRl3ib7VXKdpsh5lw",
+      "title": "SIMON Support"
      },
      {
       "rank": 3,
-      "domain": "careerhub.com",
-      "url": "https://google.com/goto?url=CAEScgHEIkXXuSavFP1TNtOVN-LyoA-A7RcM0JJL6qTBXuePqBcz-gbDx0Xgs1VK7kqXgW-9-h2twLp0ODMd24KGD49DHyG8mttWPnM8Qswxqx62p2fKcf-McsBYJZ5nD2zLMlEF26j02sK8lJY_d-xoENlzOg&gsessionid=Imm7WOTkGyZ10VExBPsoH8SlwaFD9MUgnWuUfn4zwoGLH8pfl0o2ZA",
-      "title": "EmployHealth - CareerHub"
+      "domain": "thinksimon.com.au",
+      "url": "https://google.com/goto?url=CAESWwHEIkXXtQTigtsc64DjWYjNEqe6jk0r8I-lUaCo_t2rIhuZlCpO2L4mViTy5Gl-rtoQWxRpsiARMFbratYVK6LnFWZWfmeRHVbyQE2SSapZeUR1Y8V8IwlCrgs&gsessionid=KLUGcrHRmp3ruhJ4kJxn3wwyqwzn5I5y9jhQutRl3ib7VXKdpsh5lw",
+      "title": "Simon is always here to help"
      },
      {
       "rank": 4,
-      "domain": "jobs.careers.vic.gov.au",
-      "url": "https://google.com/goto?url=CAES_QEBxCJF13WEYpQ2l0VasmvH17j0W53cB2x1WwIM4Hm-q5WU135QAoCc4Y-X8-hmQyurnIEZStRF3t_X-2_ZXSIPjAcXzLV2qBeJPBnKM6P7dj7j7DgFAWKnO7NZ9UzCeuIXHJYYAtRa24TWtREWkPjM9Qi7CKhVyEI7KQ-BOy1fhM2Sq5xwck3Qu_Qz2G-M9q1FhF1LXIRA_3xi55Zeg-ukTinkCvZETXl5I0i8WUJh3CJ1C89J6YNeXhBUNunv7U1Hu4qMvvRk5o3bp27yjQcruBN8B_rkuRZ-uZSCaHBdN_rDcOA_cRfdXHAv8jhLfl89moRkkqqYBOtlQEd5&gsessionid=Imm7WOTkGyZ10VExBPsoH8SlwaFD9MUgnWuUfn4zwoGLH8pfl0o2ZA",
-      "title": "https://jobs.careers.vic.gov.au/jobtools/b_fileupl..."
+      "domain": "simple-simon.com",
+      "url": "https://google.com/goto?url=CAESYAHEIkXXmUB_l2km_Y3T2bK6n916plwaZVO2BDjC55JXxjUDnTpt0jsxE4rjZJp8_FvOHlfgrSSUdRZDeGpmhPUlj-85gka8cwOWvOGDNn3Ekx5GpeOAW7puhpLJJ7vetQ&gsessionid=KLUGcrHRmp3ruhJ4kJxn3wwyqwzn5I5y9jhQutRl3ib7VXKdpsh5lw",
+      "title": "Support Nederland | Simple-Simon"
      },
      {
       "rank": 5,
-      "domain": "dlook.com.au",
-      "url": "https://google.com/goto?url=CAESgQEBxCJF13XnD4XrmYk0SUBlQVXQTr0eWGDG8AtiJNN0N6utwkygblOa6F0frruHBg7nlVza3mENhpar_fsitPdF41GW4sYFKbDMJbh-KHlphVojQXx8nv8WglJUIwBIPpH0VRLXswYWFZvU46a1-BREALuX9vGX9ApCuYlIYC1QGBk&gsessionid=Imm7WOTkGyZ10VExBPsoH8SlwaFD9MUgnWuUfn4zwoGLH8pfl0o2ZA",
-      "title": "Ringwood's Best Employment Agencies [2026]"
+      "domain": "simoneverywhere.com",
+      "url": "https://google.com/goto?url=CAESWAHEIkXX8v_kqE-8Wo2cTTcEMARmWGqD8FLkq_7mlTeJlijbL3jc3a4_QHQDZ_98xwOgxGZltQ_ZI65IsUdUvGiCmlPzwD_YzNvDOnrvq-yJVKd6P03ZXfo&gsessionid=KLUGcrHRmp3ruhJ4kJxn3wwyqwzn5I5y9jhQutRl3ib7VXKdpsh5lw",
+      "title": "SIMON Everywhere - mobile app for schools"
      },
      {
       "rank": 6,
-      "domain": "premier.vic.gov.au",
-      "url": "https://google.com/goto?url=CAESrwEBxCJF11JFbtEi5FAmXS-w5gzfwY2XGa1f55lx6NRfnAiAaWKre2JCWqGPuHcDIZZ8xPq68Qav1HZ-T4dJVMSMWEc7_LVAKjnPXUd7-4FvRpyluEK7nKEExXTt_Ok6TKiPYvVgYsopi77AytWezV6yP_E3SJhoO-FoE3QyPP9yVLSvrT88urH7m4g5rXBCbIg0WfMbMC621B0r8Xy_zQebrernaGLyH9IDqe0hKagE&gsessionid=Imm7WOTkGyZ10VExBPsoH8SlwaFD9MUgnWuUfn4zwoGLH8pfl0o2ZA",
-      "title": "260421-New-Employment-Hub-Helping-Seymour-To- ..."
+      "domain": "hordernit.com.au",
+      "url": "https://google.com/goto?url=CAEScAHEIkXXhXMMuBU2pFvIyC6MWd2jzw6BL_t9u-lIkexS8w1lbEWHTRAL-hWXNvc3SBaVJGnPxXF8jSTlH1rYS6LHjnX0EI61OCJZ2NFYHHB3rUPUyixBHfVcLW1AvRmxacNBDvQqzX4OofdCw4tj6Ng&gsessionid=KLUGcrHRmp3ruhJ4kJxn3wwyqwzn5I5y9jhQutRl3ib7VXKdpsh5lw",
+      "title": "SIMON SCHOOLS"
      },
      {
       "rank": 7,
-      "domain": "dlook.com.au",
-      "url": "https://google.com/goto?url=CAESkQEBxCJF1-lhR91q18hJnZ2IrYAnaMrxKWbBlul7g3H5wt0o0x8bxNeJYXxfSQRgSGxqI1Amr76ogQdB3mYSAzmSNU1iW-DSDO0WRO91rx5EQHDw7x26c8kQx_8FVCXmXNKVq0ce43U3n2HTRdNr62Xs-tfHxqPNOVv5zim945xBeaTHU34qJH90HvJ1OSkaSfgt&gsessionid=Imm7WOTkGyZ10VExBPsoH8SlwaFD9MUgnWuUfn4zwoGLH8pfl0o2ZA",
-      "title": "Ringwood North's Best Community services organisations ..."
+      "domain": "eisau.com.au",
+      "url": "https://google.com/goto?url=CAESgwEBxCJF12lpY9KIlIYQkA7nFw3iWb0t8dliqHP67wj-oG9MYyPRC_FO2E8x_Yy6XptJwdWwNxQF1IoZZ9yz-xi1Iqf-PvKgJTXTVwku1-GjP5rPsL_yq9OKz-Og4q6Um7-aQk_K36oud7PJQNEfNkjwsxT74kX04vQ9rxts1FZT873sxQ&gsessionid=KLUGcrHRmp3ruhJ4kJxn3wwyqwzn5I5y9jhQutRl3ib7VXKdpsh5lw",
+      "title": "SIMON - Web based solutions for schools"
      },
      {
       "rank": 8,
-      "domain": "mapquest.com",
-      "url": "https://google.com/goto?url=CAESiwEBxCJF1_MrjF7wQd8iFyQ6mW0BDXVqo0sAlTylD2rNv4CYHoEuLvaY9uWB2ajtBsBSMvvCr4FTnO_LUoYbkwhEB8Aw7MKJRYqTfO36jJneC1tIW-Xpb-YhZI0evUyzMcrv2FVcp8k1P_JPPEh54eKgmr2Pd61dnbaoZkbIP6Prdslx7xwCj4jghoXP&gsessionid=Imm7WOTkGyZ10VExBPsoH8SlwaFD9MUgnWuUfn4zwoGLH8pfl0o2ZA",
-      "title": "Mission Australia - DMS Employment, 41-43 Ringwood St ..."
+      "domain": "asca.com.au",
+      "url": "https://google.com/goto?url=CAESeQHEIkXXBkxZVw2kzv1Bfpi-rR0ejlvnt-CuijwlzYIMdylY4UOqFoy7wIqHTQR0NtxjQHZgVnLwHMOtHPBtY-k0heVCOt9K8zsSTSZBBG7ejTckhsbAa_f6mKBOzeSieovpegKKiJnK8li_bxKo-jqcm56zC7emoRg&gsessionid=KLUGcrHRmp3ruhJ4kJxn3wwyqwzn5I5y9jhQutRl3ib7VXKdpsh5lw",
+      "title": "Simon - School Suppliers"
      },
      {
       "rank": 9,
-      "domain": "mapquest.com",
-      "url": "https://google.com/goto?url=CAESfwHEIkXXGafYOpWkNf_Lwf91LAWSQNdPpYi6DH_Uym5h-u6hnzyT1fsC1D5vciZQODpWDCZ04-zQxRtEYkv_48zM6LSolBjUq41wVAij-dEQPgZTpg17KLzRVr15SiQLC_h1Y1tn6eP1ezHMCPFE4uNryDBMhUvsMViaIai565I&gsessionid=Imm7WOTkGyZ10VExBPsoH8SlwaFD9MUgnWuUfn4zwoGLH8pfl0o2ZA",
-      "title": "Shamrock Recruitment"
+      "domain": "arc.educationapps.vic.gov.au",
+      "url": "https://google.com/goto?url=CAESbwHEIkXXQTn5PtSN8gFpQATUZEiVtZGS4OVejH3p44iVCOrehcuCFk0MEeq4EN80FtGKhKU6hvicznnyLjkL8JMVlN18o2l23pWsU0BICfpDCKa8lOLm74csc5HXy43sWiFoKvn6UUutHO-LZG7OVA&gsessionid=KLUGcrHRmp3ruhJ4kJxn3wwyqwzn5I5y9jhQutRl3ib7VXKdpsh5lw",
+      "title": "SIMON | Software - Arc"
+     },
+     {
+      "rank": 10,
+      "domain": "unknown site",
+      "url": "https://google.com/goto?url=CAESYwHEIkXXlQA70qzja3NZH5u767Nc-cuB9ORZl-jteqjSqcZ06hBVW5OOL8Xo6gBNtWUU3zliUQUltxigalYK6DxedqSZJwXNDZuApiPpPU8hGYD8dBou-YI_QgNGpTWz2Q5n7A&gsessionid=KLUGcrHRmp3ruhJ4kJxn3wwyqwzn5I5y9jhQutRl3ib7VXKdpsh5lw",
+      "title": "simon"
      }
     ],
-    "impressions": 10,
-    "gscPosition": 37.2,
-    "ourPage": "/find-staff",
+    "impressions": 8,
+    "gscPosition": 7.4,
+    "ourPage": "/contact",
     "ourRank": null
    },
    {
@@ -646,60 +656,60 @@
      {
       "rank": 1,
       "domain": "grabjobs.co",
-      "url": "https://google.com/goto?url=CAESoAEBxCJF1xafBIKc08IdR3CQA1ldbF3D40UZ6_5e4uWFOJRnEj25QOEnUr6y3NVz-JtxveAOH1CdsZcGIzYJlanbNh2OtE_RPoOFjExCVHxXuwcFxgUZosD6Ut4gwq63upytBzWOcKXU1X1sOyzRZ0k5ZM7DUQMtTQ_sRbrWqK5dhaijGOSlDjMU2VGRasHkdPIJrH6molA2lUh61TC8pM3S&gsessionid=b3uC42bW-9euI-NfO4exigCqf8tjKk6bZ88Qtk0wc__siY9kCJ8coA",
+      "url": "https://google.com/goto?url=CAESoAEBxCJF16nN_T6ppxJ5F1g2-8RguAJ72kJAtb61-8geTXBVwp0P1IzuAwjulMGjRioW1Yf0nMkfN_biyjhxFn_t0oJUaOwKj8sz_tFk3u4gZaqTMdrw496VNxRH3HUUJ-zSIDWgHL603bkukss9onh8KREBItniXPxAGZq4Z7BWseXh_KkkPAb94iNaxFlTUojbwiWD6FH_cCQwuWwbrYCj&gsessionid=VlA28wgbR1GzzqtL3rsJMOjPKB3oToCePNcVTTDR3bfc5LvXkzZyDg",
       "title": "How to Find High-Paying Part-Time Jobs in Australia"
      },
      {
       "rank": 2,
-      "domain": "au.gigexchange.com",
-      "url": "https://google.com/goto?url=CAESgQEBxCJF17HCuU6iTQcOR3Gdc04DzHoNslnktBMQ7hkSGZIn2F92jUrgPvSqT01wzsEsdFkAP9dGASUBwlO9e0trpyI9wrOso0zes8F9g7NaztJRKtXrsiN0wIH3WpBkYT4uo6xNlWzu41f9RGIhVFLua7NIxOFZbXLiFRfnJgfNuho&gsessionid=b3uC42bW-9euI-NfO4exigCqf8tjKk6bZ88Qtk0wc__siY9kCJ8coA",
-      "title": "Part Time Jobs in Australia November 2026"
+      "domain": "facebook.com",
+      "url": "https://google.com/goto?url=CAESbAHEIkXXTXBbKFn-uqCDCxiZpbYTmKyGSKPbMzjlHVrA7jtxkVM7eoFK1bl7o6t79uNt2PH4ja6N1sqKxdZdqzaqW6Zww_1QHCpFFBB2Rbn0jvaxvIsy_hKA245mv38HetJk25RdGHCLbwBrqA&gsessionid=VlA28wgbR1GzzqtL3rsJMOjPKB3oToCePNcVTTDR3bfc5LvXkzZyDg",
+      "title": "Part-time/ Jobs In Sydney NSW"
      },
      {
       "rank": 3,
-      "domain": "jobsearch.com.au",
-      "url": "https://google.com/goto?url=CAESeAHEIkXX9GrEwNcO8pJzkI7KdilU_jFbaH9oP4R9MufjA1-K-byFq1sfJ9SS7fNPq_DfN0GFXk9iOYBBZAu3UseRTrdoaXjQb2eJj-PLEQnYPoPhYnic9FRsfruZXyY8_WkzwaFwRZv1azQEdqZ6Otj0fAGCx9xokw&gsessionid=b3uC42bW-9euI-NfO4exigCqf8tjKk6bZ88Qtk0wc__siY9kCJ8coA",
-      "title": "343 Part Time Jobs in Melbourne VIC | JobSearch"
+      "domain": "au.jobted.com",
+      "url": "https://google.com/goto?url=CAESaAHEIkXXR5BJVvLtL0d1OHlqXoV9AImTrwxnwoo4cjC0RnMqBnFm9dDbM0bUiVKxcTK-FnojtgZzc9OdamRqoYHltV-aMm_jXzjZ6WuVxC4amSNNs63mMJvf6_u7kLJ_nMTSoeKmxtAN&gsessionid=VlA28wgbR1GzzqtL3rsJMOjPKB3oToCePNcVTTDR3bfc5LvXkzZyDg",
+      "title": "Part Time Weekend jobs"
      },
      {
       "rank": 4,
-      "domain": "ph.jobstreet.com",
-      "url": "https://google.com/goto?url=CAEShAEBxCJF1-2B___aE_0Xh80XrfIum0s4O9BilBOVv59s1gI2A_E-uS0E0oPFgmRYUn0Lgl8rxfMvrsK_xdtpwJxfp2GiAVxarsOal1K8mY6jGJOI7jBtU8h-7cRvk83o1hGh8KDoRpWQGEnMOkaNib4Li-0mMboxy-3qZyXei7OxNadvN5w&gsessionid=b3uC42bW-9euI-NfO4exigCqf8tjKk6bZ88Qtk0wc__siY9kCJ8coA",
-      "title": "Urgently Hiring Part Time Jobs in All Australia - Nov 2026"
+      "domain": "au.gigexchange.com",
+      "url": "https://google.com/goto?url=CAESgQEBxCJF153jOw23YAzWef7alnFxoWtunKf4pkdOdbgdj78XSzYL6RIHMEaCHXkfgJUXrVs8ou322TTj6AbUoReQyJtyna34M_c53oED7EkIEI0VhzzFAzj3sRD33LxaMM50MLTg1y1oRpJkYkPowcHvWDfzS-h-SXzz9_yapilxrwI&gsessionid=VlA28wgbR1GzzqtL3rsJMOjPKB3oToCePNcVTTDR3bfc5LvXkzZyDg",
+      "title": "Part Time Jobs in Australia December 2026"
      },
      {
       "rank": 5,
       "domain": "jobsearch.com.au",
-      "url": "https://google.com/goto?url=CAESeQHEIkXXo9yapoTg0WwIgJ7bJaumcjbU0Rdw-Q_txz6iiDp9iVerKD81DHBJizEEeZuBnn70657Y5BvbOiC5vCfzFw7C0c5VMiRBfRDJGby1r0P_UAC6vChawLdaYSrDTk7NpXlMAhWE9j3-WWTQ7bne_9-1QqAyrUM&gsessionid=b3uC42bW-9euI-NfO4exigCqf8tjKk6bZ88Qtk0wc__siY9kCJ8coA",
-      "title": "Part Time Jobs in Sydney Cbd NSW"
+      "url": "https://google.com/goto?url=CAESeAHEIkXX99mdbDW0t93yxQAc3lxq5V5hls-vMM4d_Cc3m-eZO7nxLo18Mr_a7F3sLmTIkXjWQT4OFNPFk8Ax2KZp0dRL1IoqHZYNVs1AQX-JuNkR5FdXwQ9RyBRAepv9t0L0H83eBHSHrhrqPp0AcWY1GsrrHkYJMA&gsessionid=VlA28wgbR1GzzqtL3rsJMOjPKB3oToCePNcVTTDR3bfc5LvXkzZyDg",
+      "title": "Part Time Jobs in Melbourne VIC"
      },
      {
       "rank": 6,
-      "domain": "au.jooble.org",
-      "url": "https://google.com/goto?url=CAESdQHEIkXXCdspbjdT-TcbO3D5BtZc4zPBCXU5TW4HRgqBQ3zXTzbWCJUhJBCW9mat1XOSV6L1fgSRZewIUVBGalS2QGA_howpYAGCQLlelegxEIuaxhJ_j2RufxhQ4avGqkz_AIxRWcjs0EI_maOLtUmwCefSpA&gsessionid=b3uC42bW-9euI-NfO4exigCqf8tjKk6bZ88Qtk0wc__siY9kCJ8coA",
-      "title": "Urgent! Part time jobs jobs in South Australia - October 2026"
+      "domain": "facebook.com",
+      "url": "https://google.com/goto?url=CAESggEBxCJF14H7A0OMCd3qTnlRhdIzGNPuiWbaWQOL4vxpU2kHBNOVm90ITtw9NXLndSuYlEpfTW2pVyOUnmYLqhyVpxSufwZHYBJuXHNHRSwwGxATEJ4G1qrj7weEE0HCC941C46wb849CIoC6Jhz8Wbk280Inn31C1_RQ1RZ93mENN4y&gsessionid=VlA28wgbR1GzzqtL3rsJMOjPKB3oToCePNcVTTDR3bfc5LvXkzZyDg",
+      "title": "Australian Part Time Job Listings"
      },
      {
       "rank": 7,
-      "domain": "glassdoor.co.in",
-      "url": "https://google.com/goto?url=CAESuAEBxCJF14kT5Qexzsp_mmhHCWWtT0GiBFHy_vWqrUxCPuxU2jNMchCXBumDer3rQJG-J_3IKHcIIZF5XSV02Kcz0OfpIn5kGK8zI3XOUuHyYPUq8ty3LDs7uNytuisJl7IliSHik6cvvtOqVJuisK8dHLAYhZtlExIiTdFUEOAd8Xyc6Q6Jx5FZ9sFdYSG8_n2OiY9jQTMaZa8_ZJjoqXe9Mk3SgqujsJcy_0QjJ5JbEWuyPFkwJ0A-&gsessionid=b3uC42bW-9euI-NfO4exigCqf8tjKk6bZ88Qtk0wc__siY9kCJ8coA",
-      "title": "6,762 part time jobs in Queensland, October 2026 | Glassdoor"
+      "domain": "parttimeandcasualjobs.com.au",
+      "url": "https://google.com/goto?url=CAESYQHEIkXXdKOpOJjwBiEAtRXf-xUAW13zMsqQmC3lR0CJE-7nPqj0eboyx5el7yjxMw5m6g3T4HYDh_bVB7XwPdmQc2-6wZS1tbeYPs2XWWfrbIoj3ZzdbAjRiotBzKm7JCg&gsessionid=VlA28wgbR1GzzqtL3rsJMOjPKB3oToCePNcVTTDR3bfc5LvXkzZyDg",
+      "title": "parttimeandcasualjobs.com.au - This website is for sale ..."
      },
      {
       "rank": 8,
-      "domain": "parttimeandcasualjobs.com.au",
-      "url": "https://google.com/goto?url=CAESYQHEIkXX3hHZ2EHa_NjCSjV_qp0p0WoMO5VKI53aGhm-hQyN4q6Oq6sVgcjwhCaE_vfm9S9Lizu13dhPYX1k_rqQsooadXon4xH-nZ0TSEL5zh_sfM7dtyOhKqm24JIHUdA&gsessionid=b3uC42bW-9euI-NfO4exigCqf8tjKk6bZ88Qtk0wc__siY9kCJ8coA",
-      "title": "parttimeandcasualjobs.com.au - This website is for sale ..."
+      "domain": "au.jooble.org",
+      "url": "https://google.com/goto?url=CAESbgHEIkXXudnZpEOSHVTkEqKk1v-XwRXiMcmrCamT6qmLiEG5EO_TUwYenIW95qU1AGrveDQv4DfcRNOvw-UcwW-eYcySZqgaLQvjQ__PFl8wZolI2cQkYjVN084E6ihmYzksmY6FVUs_rY2DRSAn&gsessionid=VlA28wgbR1GzzqtL3rsJMOjPKB3oToCePNcVTTDR3bfc5LvXkzZyDg",
+      "title": "Urgent! Part time jobs jobs in Brisbane - December 2026"
      },
      {
       "rank": 9,
       "domain": "au.jooble.org",
-      "url": "https://google.com/goto?url=CAESbAHEIkXXSjmzggFn-n3k30dCk3Vt06Q-07CV66L4Es9juG9du8bQ7YpBlO1YMo9IqJ3WF_YMQ5ukA6eqGHwHlqeo0Kc9unLkNFa9EQKrTbIvRDf6QrIX33Tik8qp1SBsrd0egwVdBK8NMwJdZw&gsessionid=b3uC42bW-9euI-NfO4exigCqf8tjKk6bZ88Qtk0wc__siY9kCJ8coA",
-      "title": "Urgent! Part time jobs jobs in Sydney - November 2026"
+      "url": "https://google.com/goto?url=CAESbAHEIkXXHZakqePJi0THrwxp4Ituquraqyxkl7iXi0_6BRQvvslybkVN9aYKrQYBvapUfDw-QwZUrOpwFHJbIpGNRUsucM7NJqFvErLZr1k11fF6Gr1CpI1jUHHhXRvWvhGYuuKvhfFkXR3m9g&gsessionid=VlA28wgbR1GzzqtL3rsJMOjPKB3oToCePNcVTTDR3bfc5LvXkzZyDg",
+      "title": "Urgent! Part time jobs jobs in Sydney - December 2026"
      }
     ],
-    "impressions": 7,
-    "gscPosition": 34.3,
+    "impressions": 8,
+    "gscPosition": 33.8,
     "ourPage": "/job-finder",
     "ourRank": null
    }
@@ -709,7 +719,7 @@
     "url": "https://communityhelp.com.au/",
     "verdict": "PASS",
     "coverage": "Submitted and indexed",
-    "lastCrawl": "2026-11-23T01:32:50Z",
+    "lastCrawl": "2026-12-03T17:14:37Z",
     "googleCanonical": "https://communityhelp.com.au/",
     "robots": "ALLOWED",
     "fetch": "SUCCESSFUL"
@@ -718,7 +728,7 @@
     "url": "https://communityhelp.com.au/free-daily-journal",
     "verdict": "PASS",
     "coverage": "Submitted and indexed",
-    "lastCrawl": "2026-11-23T10:17:50Z",
+    "lastCrawl": "2026-12-04T04:29:35Z",
     "googleCanonical": "https://communityhelp.com.au/free-daily-journal",
     "robots": "ALLOWED",
     "fetch": "SUCCESSFUL"
@@ -736,7 +746,7 @@
     "url": "https://communityhelp.com.au/job-finder",
     "verdict": "PASS",
     "coverage": "Submitted and indexed",
-    "lastCrawl": "2026-11-23T02:47:59Z",
+    "lastCrawl": "2026-12-04T06:59:35Z",
     "googleCanonical": "https://communityhelp.com.au/job-finder",
     "robots": "ALLOWED",
     "fetch": "SUCCESSFUL"
@@ -763,17 +773,17 @@
     "url": "https://communityhelp.com.au/life-goals-mentoring",
     "verdict": "PASS",
     "coverage": "Submitted and indexed",
-    "lastCrawl": "2026-11-23T07:47:57Z",
+    "lastCrawl": "2026-12-04T09:29:35Z",
     "googleCanonical": "https://communityhelp.com.au/life-goals-mentoring",
     "robots": "ALLOWED",
     "fetch": "SUCCESSFUL"
    },
    {
-    "url": "https://communityhelp.com.au/about",
+    "url": "https://communityhelp.com.au/job-catalyst",
     "verdict": "PASS",
     "coverage": "Submitted and indexed",
-    "lastCrawl": "2026-10-22T07:47:00Z",
-    "googleCanonical": "https://communityhelp.com.au/about",
+    "lastCrawl": "2026-10-22T07:17:21Z",
+    "googleCanonical": "https://communityhelp.com.au/job-catalyst",
     "robots": "ALLOWED",
     "fetch": "SUCCESSFUL"
    }
@@ -785,8 +795,8 @@
   {
    "url": "https://communityhelp.com.au/",
    "lite": true,
-   "serverSecs": 0.12,
-   "htmlKb": 17,
+   "serverSecs": 0.05,
+   "htmlKb": 18,
    "blocking": 1,
    "images": 2,
    "noDims": 0,
@@ -796,8 +806,8 @@
   {
    "url": "https://communityhelp.com.au/free-daily-journal",
    "lite": true,
-   "serverSecs": 0.11,
-   "htmlKb": 14,
+   "serverSecs": 0.05,
+   "htmlKb": 15,
    "blocking": 1,
    "images": 2,
    "noDims": 0,
@@ -806,57 +816,88 @@
   }
  ],
  "quality": {
-  "summary": "16 indexable pages · average 424 words of their own per page · 0 thin · 0 near-duplicate pairs · 0 hard fails",
+  "summary": "16 indexable pages · average 426 words of their own per page · 0 thin · 0 near-duplicate pairs · 0 hard fails",
   "thin": 0,
   "near": 0
  },
  "links": {
   "internal": 18,
-  "outside": 11,
-  "checkedOutside": 11,
+  "outside": 12,
+  "checkedOutside": 12,
   "unsureOutside": 2
  },
  "affiliateOk": 0,
- "secs": 197,
+ "secs": 206,
  "change": {
   "first": false,
-  "since": "2026-11-24T23:58:54Z",
-  "score": -3,
+  "since": "2026-12-01T09:02:53Z",
+  "score": -2,
   "newIssues": [
-   "\"community help\": we're not in the top 10 (Search Console avg 8); qld.gov.au leads",
-   "\"community service placement\": we're not in the top 10 (Search Console avg 11); unknown site leads",
-   "\"local community support\": we're not in the top 10 (Search Console avg 3); unitingsa.com.au leads",
-   "\"part time jobs in australia\": we're not in the top 10 (Search Console avg 34); grabjobs.co leads",
-   "\"hr support ringwood\": we're not in the top 10 (Search Console avg 37); careerhub.com leads"
+   "\"community services placement\": we're not in the top 10 (Search Console avg 8); au.indeed.com leads",
+   "\"simon support\": we're not in the top 10 (Search Console avg 7); simonschools.net leads",
+   "1 outside link(s) go to a missing page"
   ],
   "fixed": [
-   "1 title outside 30–65 characters",
-   "1 description outside 70–160 characters"
+   "\"community service placement\": we're not in the top 10 (Search Console avg 11); unknown site leads",
+   "\"hr support ringwood\": we're not in the top 10 (Search Console avg 37); careerhub.com leads"
   ],
-  "impr28": -109,
-  "clicks28": -3,
-  "views28": -2,
-  "rivals": [],
+  "impr28": -18,
+  "clicks28": 3,
+  "views28": -21,
+  "rivals": [
+   {
+    "keyword": "community help",
+    "new": [
+     "data.sa.gov.au",
+     "nsw.gov.au",
+     "govolunteer.com.au",
+     "enablecommunityservices.com.au",
+     "youtube.com"
+    ],
+    "dropped": [
+     "qld.gov.au",
+     "directory.wayahead.org.au",
+     "sacommunity.org",
+     "unknown site",
+     "clickability.com.au"
+    ],
+    "ours": null
+   },
+   {
+    "keyword": "local community support",
+    "new": [
+     "app.etapestry.com",
+     "howqua.content.vic.gov.au",
+     "dcj.nsw.gov.au",
+     "dhs.sa.gov.au",
+     "yourlocalexaminer.com.au"
+    ],
+    "dropped": [
+     "unitingsa.com.au",
+     "collaborate.canadabay.nsw.gov.au",
+     "mensshedswa.org.au",
+     "vic.gov.au",
+     "mycommunitydirectory.com.au"
+    ],
+    "ours": null
+   },
+   {
+    "keyword": "part time jobs in australia",
+    "new": [
+     "facebook.com",
+     "au.jobted.com"
+    ],
+    "dropped": [
+     "ph.jobstreet.com"
+    ],
+    "ours": null
+   }
+  ],
   "positions": [
    {
-    "query": "help community",
-    "was": 17,
-    "now": 2
-   },
-   {
-    "query": "community help",
-    "was": 12.2,
-    "now": 8.3
-   },
-   {
-    "query": "back to you journal pdf free download",
-    "was": 6,
-    "now": 11
-   },
-   {
-    "query": "help support",
-    "was": 16,
-    "now": 21.3
+    "query": "how to get part time jobs in australia",
+    "was": 27.3,
+    "now": 23
    }
   ]
  },
@@ -902,7 +943,14 @@
    "grade": "A",
    "impr28": 594,
    "clicks28": 14
+  },
+  {
+   "at": "2026-12-01T09:02:53Z",
+   "score": 95,
+   "grade": "A",
+   "impr28": 485,
+   "clicks28": 11
   }
  ],
- "issue": null
+ "issue": "open"
 }

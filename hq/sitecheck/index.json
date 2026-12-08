@@ -4,78 +4,81 @@
    "name": "victours.com.au",
    "url": "https://victours.com.au",
    "owner": "imn",
-   "scannedAt": "2026-12-01T09:02:53Z",
-   "score": 95,
+   "scannedAt": "2026-12-08T06:31:07Z",
+   "score": 93,
    "grade": "A",
-   "change": 0,
+   "change": -2,
    "first": false,
    "stage": "building",
    "cadenceDays": 7,
-   "nextDue": "2026-12-08",
-   "topFix": "\"beechworth\": we're not in the top 10 (Search Console avg 96); explorebeechworth.com.au leads",
-   "broken": 0,
-   "newIssues": 5,
-   "fixed": 5,
+   "nextDue": "2026-12-15",
+   "topFix": "6 outside link(s) go to a missing page",
+   "broken": 1,
+   "newIssues": 2,
+   "fixed": 1,
    "costUsd": 0.01,
    "top": [
     {
-     "id": "rival-beechworth",
-     "title": "\"beechworth\": we're not in the top 10 (Search Console avg 96); explorebeechworth.com.au leads",
-     "severity": "low",
-     "area": "rivals",
-     "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+     "id": "broken-outside",
+     "title": "6 outside link(s) go to a missing page",
+     "severity": "medium",
+     "area": "health",
+     "fix": "Update or remove the links (often an official website that moved).",
      "pages": [
-      "/beechworth"
+      "/frankston",
+      "/gippsland/eat",
+      "/great-ocean-road/eat",
+      "/high-country"
      ],
-     "detail": "Top 5: 1. explorebeechworth.com.au, 2. visitmelbourne.com, 3. en.wikipedia.org, 4. caravanparkbeechworth.com.au, 5. beechworth.com",
-     "broken": false
+     "detail": "https://laporchetta.com.au/ (no answer); https://www.seanchai.com.au (no answer); https://australiannationalsurfingmuseum.com.au/ (no answer); https://allsmiles.com.au/ (no answer); https://www.brookl",
+     "broken": true
     },
     {
      "id": "rival-kyneton",
-     "title": "\"kyneton\": we're not in the top 10 (Search Console avg 95); evendo.com leads",
+     "title": "\"kyneton\": we're not in the top 10 (Search Console avg 92); evendo.com leads",
      "severity": "low",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
       "/kyneton"
      ],
-     "detail": "Top 5: 1. evendo.com, 2. australiaexploring.com, 3. instagram.com, 4. worldmap.cc, 5. whereis.com",
+     "detail": "Top 5: 1. evendo.com, 2. australiaexploring.com, 3. instagram.com, 4. geocountries.com, 5. tripadvisor.com.au",
      "broken": false
     },
     {
-     "id": "rival-port-campbell",
-     "title": "\"port campbell\": we're not in the top 10 (Search Console avg 93); unknown site leads",
+     "id": "rival-beechworth",
+     "title": "\"beechworth\": we're not in the top 10 (Search Console avg 96); unknown site leads",
      "severity": "low",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
-      "/port-campbell"
+      "/beechworth"
      ],
-     "detail": "Top 5: 1. unknown site, 2. australiacityguide.com.au, 3. sg.trip.com, 4. coastandcountry.com.au, 5. facebook.com",
+     "detail": "Top 5: 1. unknown site, 2. unknown site, 3. smh.com.au, 4. klook.com, 5. shovelandgumby.com",
      "broken": false
     },
     {
      "id": "rival-omeo",
-     "title": "\"omeo\": we're not in the top 10 (Search Console avg 91); en.wikipedia.org leads",
+     "title": "\"omeo\": we're not in the top 10 (Search Console avg 91); getoutofthehouse.com.au leads",
      "severity": "low",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
       "/omeo"
      ],
-     "detail": "Top 5: 1. en.wikipedia.org, 2. visitvictoria.com, 3. visitomeo.com.au, 4. visitgippsland.com.au, 5. roamingdownunder.com",
+     "detail": "Top 5: 1. getoutofthehouse.com.au, 2. facebook.com, 3. tripadvisor.ru, 4. tripadvisor.com, 5. nb-no.facebook.com",
      "broken": false
     },
     {
-     "id": "rival-myrtleford",
-     "title": "\"myrtleford\": we're not in the top 10 (Search Console avg 78); tripadvisor.com.au leads",
+     "id": "rival-dromana",
+     "title": "\"dromana\": we're not in the top 10 (Search Console avg 94); attractions.net.au leads",
      "severity": "low",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
-      "/myrtleford"
+      "/dromana"
      ],
-     "detail": "Top 5: 1. tripadvisor.com.au, 2. expedia.co.th, 3. travelvictoria.com.au, 4. facebook.com, 5. travelvictoria.com.au",
+     "detail": "Top 5: 1. attractions.net.au, 2. alamy.com, 3. dromana.vic.guide, 4. tripadvisor.nl, 5. unknown site",
      "broken": false
     }
    ]
@@ -165,79 +168,79 @@
    "name": "communityhelp.com.au",
    "url": "https://communityhelp.com.au",
    "owner": "imn",
-   "scannedAt": "2026-12-01T09:02:53Z",
-   "score": 95,
+   "scannedAt": "2026-12-08T06:31:07Z",
+   "score": 93,
    "grade": "A",
-   "change": -3,
+   "change": -2,
    "first": false,
    "stage": "building",
    "cadenceDays": 7,
-   "nextDue": "2026-12-08",
-   "topFix": "\"community help\": we're not in the top 10 (Search Console avg 8); qld.gov.au leads",
-   "broken": 0,
-   "newIssues": 5,
+   "nextDue": "2026-12-15",
+   "topFix": "\"community help\": we're not in the top 10 (Search Console avg 8); data.sa.gov.au leads",
+   "broken": 1,
+   "newIssues": 3,
    "fixed": 2,
    "costUsd": 0.01,
    "top": [
     {
      "id": "rival-community-help",
-     "title": "\"community help\": we're not in the top 10 (Search Console avg 8); qld.gov.au leads",
+     "title": "\"community help\": we're not in the top 10 (Search Console avg 8); data.sa.gov.au leads",
      "severity": "medium",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
       "/"
      ],
-     "detail": "Top 5: 1. qld.gov.au, 2. directory.wayahead.org.au, 3. sacommunity.org, 4. unknown site, 5. clickability.com.au",
+     "detail": "Top 5: 1. data.sa.gov.au, 2. nsw.gov.au, 3. govolunteer.com.au, 4. enablecommunityservices.com.au, 5. youtube.com",
      "broken": false
     },
     {
-     "id": "rival-community-service-placement",
-     "title": "\"community service placement\": we're not in the top 10 (Search Console avg 11); unknown site leads",
+     "id": "rival-community-services-placement",
+     "title": "\"community services placement\": we're not in the top 10 (Search Console avg 8); au.indeed.com leads",
      "severity": "medium",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
       "/"
      ],
-     "detail": "Top 5: 1. unknown site, 2. au.indeed.com, 3. au.indeed.com, 4. au.indeed.com, 5. au.indeed.com",
+     "detail": "Top 5: 1. au.indeed.com, 2. unknown site, 3. au.indeed.com, 4. au.indeed.com, 5. au.indeed.com",
      "broken": false
     },
     {
      "id": "rival-local-community-support",
-     "title": "\"local community support\": we're not in the top 10 (Search Console avg 3); unitingsa.com.au leads",
+     "title": "\"local community support\": we're not in the top 10 (Search Console avg 4); app.etapestry.com leads",
      "severity": "medium",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
       "/"
      ],
-     "detail": "Top 5: 1. unitingsa.com.au, 2. collaborate.canadabay.nsw.gov.au, 3. mensshedswa.org.au, 4. vic.gov.au, 5. mycommunitydirectory.com.au",
+     "detail": "Top 5: 1. app.etapestry.com, 2. howqua.content.vic.gov.au, 3. dcj.nsw.gov.au, 4. dhs.sa.gov.au, 5. yourlocalexaminer.com.au",
      "broken": false
     },
     {
-     "id": "rival-part-time-jobs-in-australia",
-     "title": "\"part time jobs in australia\": we're not in the top 10 (Search Console avg 34); grabjobs.co leads",
-     "severity": "low",
+     "id": "rival-simon-support",
+     "title": "\"simon support\": we're not in the top 10 (Search Console avg 7); simonschools.net leads",
+     "severity": "medium",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
-      "/job-finder"
+      "/contact"
      ],
-     "detail": "Top 5: 1. grabjobs.co, 2. au.gigexchange.com, 3. jobsearch.com.au, 4. ph.jobstreet.com, 5. jobsearch.com.au",
+     "detail": "Top 5: 1. simonschools.net, 2. simonschools.net, 3. thinksimon.com.au, 4. simple-simon.com, 5. simoneverywhere.com",
      "broken": false
     },
     {
-     "id": "seo-words",
-     "title": "1 page(s) under 250 words",
-     "severity": "low",
-     "area": "seo",
-     "fix": "Fine for tools; for guides add the answer people search for.",
+     "id": "broken-outside",
+     "title": "1 outside link(s) go to a missing page",
+     "severity": "medium",
+     "area": "health",
+     "fix": "Update or remove the links (often an official website that moved).",
      "pages": [
-      "/about"
+      "/community-services-placement"
      ],
-     "detail": "",
-     "broken": false
+     "detail": "https://www.mackillop.org.au/careers/student-placements-at-mackillop (no answer)",
+     "broken": true
     }
    ]
   },
@@ -596,9 +599,12 @@
    ]
   }
  },
- "updated": "2026-12-07T01:25:27Z",
+ "updated": "2026-12-08T06:31:07Z",
  "lastRun": {
-  "at": "2026-12-07T01:25:27Z",
-  "scanned": []
+  "at": "2026-12-08T06:31:07Z",
+  "scanned": [
+   "vic",
+   "community-help-co"
+  ]
  }
 }
