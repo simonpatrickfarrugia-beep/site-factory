@@ -1,6 +1,6 @@
 {
  "_note": "Outreach funnel snapshot from D1 (orgs + touches + messages), counts only, no names. Refreshed each morning by the morning-report skill (SQL in .claude/skills/morning-report/SKILL.md). Stage counts are 'ever reached': an org that was sent and then replied counts in both.",
- "asOf": "2026-12-08T21:58:00Z",
+ "asOf": "2026-12-09T21:56:54Z",
  "brands": {
   "vic": {
    "found": 12,
@@ -12,7 +12,7 @@
    "dropped": 1,
    "oldestWaiting": null,
    "lastSent": "2026-11-12T11:26:53Z",
-   "mailIn": 8,
+   "mailIn": 9,
    "mailOut": 6,
    "sent7": 0
   },
@@ -82,7 +82,7 @@
    "dropped": 3,
    "oldestWaiting": null,
    "lastSent": "2026-11-17T22:33:25Z",
-   "mailIn": 49,
+   "mailIn": 50,
    "mailOut": 3,
    "sent7": 0
   }
@@ -95,11 +95,6 @@
   "won": 0
  },
  "_previewsNote": "imnPreviews: IMN website previews from D1 previews (made, sent = status sent/free/won/lost, viewed = views > 0, free, won). Refreshed with the funnel by the morning-report skill.",
- "imnDays": [
-  {
-   "d": "2026-11-18",
-   "n": 2
-  }
- ],
+ "imnDays": [],
  "_daysNote": "imnDays: IMN emails sent per Melbourne day, last 21 days (days with 0 omitted). Feeds the send streak (weekdays with 5+ IMN sends in a row) on the wallpaper and in the morning report."
 }
