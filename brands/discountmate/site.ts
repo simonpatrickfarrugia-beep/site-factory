@@ -134,8 +134,15 @@ export function routes(): Route[] {
         // Keep titles within 65 characters: long store names drop the brand suffix
         title: (() => { const t = `${s.name} ${Term}: Checked ${when}`; return t.length + SUFFIX.length <= 65 ? t + SUFFIX : t; })(),
         rawTitle: true,
+        // Keep descriptions within 160 characters: drop the closing line first, then the example offer
         description: live.length
-          ? `${s.name}: ${live.length} offer${live.length === 1 ? '' : 's'} seen on the store's own site, including ${live[0].title.toLowerCase()}${ways.length ? `, plus ${ways.length} more way${ways.length === 1 ? '' : 's'} to save` : ''}. See when each code last worked.`
+          ? (() => {
+              const n = `${s.name}: ${live.length} offer${live.length === 1 ? '' : 's'} seen on the store's own site`;
+              const plus = ways.length ? `, plus ${ways.length} more way${ways.length === 1 ? '' : 's'} to save` : '';
+              const first = live[0].title.charAt(0).toLowerCase() + live[0].title.slice(1);
+              const full = `${n}, including ${first}${plus}.`;
+              return [`${full} See when each code last worked.`, full, `${n}${plus}. See when each code last worked.`].find((d) => d.length <= 160) ?? `${n}${plus}.`;
+            })()
           : `${s.name} ${term}: none live this week${ways.length ? `, but ${ways.length} other ways to save` : ''}. Store facts and the full code history, checked ${when}.`,
       },
       noindex: !indexable(s),
