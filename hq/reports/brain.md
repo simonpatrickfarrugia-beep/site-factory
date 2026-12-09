@@ -1,8 +1,8 @@
 # IMN brain
 
-Updated 2026-12-09. Every site check fix is recorded, then measured 35 days later against a control (rest of the site, or rest of the portfolio for site-wide fixes). Proven fix types climb the top-5 on every other site.
+Updated 2026-12-10. Every site check fix is recorded, then measured 35 days later against a control (rest of the site, or rest of the portfolio for site-wide fixes). Proven fix types climb the top-5 on every other site.
 
-**7 fixes recorded** · 7 measuring · 0 wins · 0 flat · 0 worse · 0 too little data
+**8 fixes recorded** · 8 measuring · 0 wins · 0 flat · 0 worse · 0 too little data
 
 ## Playbook
 
@@ -12,10 +12,11 @@ Updated 2026-12-09. Every site check fix is recorded, then measured 35 days late
 | not-indexed | indexing | 0 | 0 | 0 | 3 | — |  |
 | seo-desc | seo | 0 | 0 | 0 | 1 | — |  |
 | seo-og | seo | 0 | 0 | 0 | 1 | — |  |
-| seo-title | seo | 0 | 0 | 0 | 1 | — |  |
+| seo-title | seo | 0 | 0 | 0 | 2 | — |  |
 
 ## Latest fixes (IMN sites)
 
+- 2026-12-09 · discountmate.com.au: 1 title outside 30–65 characters → measuring from 2027-01-14
 - 2026-12-02 · discountmate.com.au: 1 of your top 8 pages aren't in Google's index → measuring from 2027-01-07
 - 2026-12-02 · discountmate.com.au: 9 page(s) without a share image → measuring from 2027-01-07
 - 2026-12-01 · communityhelp.com.au: 1 title outside 30–65 characters → measuring from 2027-01-05
