@@ -131,7 +131,8 @@ export function routes(): Route[] {
       path,
       template: 'dmStore',
       seo: {
-        title: `${s.name} ${Term}: Checked ${when}${SUFFIX}`,
+        // Keep titles within 65 characters: long store names drop the brand suffix
+        title: (() => { const t = `${s.name} ${Term}: Checked ${when}`; return t.length + SUFFIX.length <= 65 ? t + SUFFIX : t; })(),
         rawTitle: true,
         description: live.length
           ? `${s.name}: ${live.length} offer${live.length === 1 ? '' : 's'} seen on the store's own site, including ${live[0].title.toLowerCase()}${ways.length ? `, plus ${ways.length} more way${ways.length === 1 ? '' : 's'} to save` : ''}. See when each code last worked.`
