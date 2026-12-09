@@ -3,11 +3,11 @@
  "name": "movietrailer.channel",
  "url": "https://www.movietrailer.channel",
  "owner": "imn",
- "scannedAt": "2026-12-02T15:44:35Z",
+ "scannedAt": "2026-12-09T04:16:08Z",
  "stage": "building",
  "stageWhy": "no revenue in the last 60 days",
  "cadenceDays": 7,
- "nextDue": "2026-12-10",
+ "nextDue": "2026-12-16",
  "score": 92,
  "grade": "A",
  "areas": {
@@ -22,7 +22,7 @@
    "label": "Tracking & money links"
   },
   "indexing": {
-   "score": 81,
+   "score": 82,
    "grade": "B",
    "label": "Sitemap & indexing"
   },
@@ -37,7 +37,7 @@
    "label": "Thin & duplicate pages"
   },
   "speed": {
-   "score": 100,
+   "score": 92,
    "grade": "A",
    "label": "Speed"
   },
@@ -52,31 +52,43 @@
    "label": "Competitors"
   }
  },
- "pages": 557,
+ "pages": 600,
  "findings": [
   {
    "id": "not-indexed",
    "area": "indexing",
    "severity": "high",
-   "title": "4 of your top 8 pages aren't in Google's index",
+   "title": "2 of your top 8 pages aren't in Google's index",
    "fix": "Make the page more useful than what ranks, link to it from the home page, then request indexing in Search Console.",
    "pages": [
-    "/original-films",
-    "/movies/the-imitation-game-2014",
-    "/movies/weird-science-1985",
-    "/movies/the-rocky-horror-picture-show-1975"
+    "/free-classic-movies",
+    "/original-films"
    ],
-   "count": 4,
-   "detail": "/original-films: Crawled - currently not indexed; /movies/the-imitation-game-2014: Crawled - currently not indexed; /movies/weird-science-1985: Discovered – currently not indexed; /movies/the-rocky-horror-picture-show-1975: URL is unknown to Google",
-   "impact": 6.9,
+   "count": 2,
+   "detail": "/free-classic-movies: Discovered – currently not indexed; /original-films: Crawled - currently not indexed",
+   "impact": 6.5,
+   "broken": false
+  },
+  {
+   "id": "speed-html-browse",
+   "area": "speed",
+   "severity": "medium",
+   "title": "/browse: 261 KB of HTML",
+   "fix": "Move long inlined data out of the page or load it on demand.",
+   "pages": [
+    "/browse"
+   ],
+   "count": 1,
+   "detail": "",
+   "impact": 6.1,
    "broken": false
   },
   {
    "id": "few-pages-in-google",
    "area": "indexing",
    "severity": "low",
-   "title": "Google shows only 12 of 557 pages (site is 47 days old)",
-   "fix": "Nothing to do yet: new sites take about 2 months to show in Google. If it is still under 83 pages on 16 Dec 2026, cut or merge weak pages and earn a few links.",
+   "title": "Google shows only 15 of 600 pages (site is 53 days old)",
+   "fix": "Nothing to do yet: new sites take about 2 months to show in Google. If it is still under 90 pages on 16 Dec 2026, cut or merge weak pages and earn a few links.",
    "pages": [],
    "count": 1,
    "detail": "",
@@ -84,44 +96,16 @@
    "broken": false
   },
   {
-   "id": "rival-free-trailer",
-   "area": "rivals",
-   "severity": "low",
-   "title": "\"free trailer\": we're not in the top 10 (Search Console avg 72); unknown site leads",
-   "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
-   "pages": [
-    "/browse"
-   ],
-   "count": 1,
-   "detail": "Top 5: 1. unknown site, 2. play.google.com, 3. unknown site, 4. facebook.com, 5. unknown site",
-   "impact": 2.8,
-   "broken": false
-  },
-  {
    "id": "rival-the-prestige-trailer",
    "area": "rivals",
    "severity": "low",
-   "title": "\"the prestige trailer\": we're not in the top 10 (Search Console avg 63); ebay.co.uk leads",
+   "title": "\"the prestige trailer\": we're not in the top 10 (Search Console avg 63); unknown site leads",
    "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
    "pages": [
     "/movies/the-prestige-2006"
    ],
    "count": 1,
-   "detail": "Top 5: 1. ebay.co.uk, 2. imdb.com, 3. unknown site, 4. comingsoon.it, 5. unknown site",
-   "impact": 1.1,
-   "broken": false
-  },
-  {
-   "id": "rival-number-1-movie-in-1999",
-   "area": "rivals",
-   "severity": "low",
-   "title": "\"number 1 movie in 1999\": we're not in the top 10 (Search Console avg 90); en.wikipedia.org leads",
-   "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
-   "pages": [
-    "/discover/1999-box-office-highlights"
-   ],
-   "count": 1,
-   "detail": "Top 5: 1. en.wikipedia.org, 2. boxofficemojo.com, 3. imdb.com, 4. the-numbers.com, 5. en.wikipedia.org",
+   "detail": "Top 5: 1. unknown site, 2. imdb.com, 3. unknown site, 4. tv.apple.com, 5. unknown site",
    "impact": 1.1,
    "broken": false
   },
@@ -129,14 +113,29 @@
    "id": "seo-words",
    "area": "seo",
    "severity": "low",
-   "title": "2 page(s) under 250 words",
+   "title": "3 page(s) under 250 words",
    "fix": "Fine for tools; for guides add the answer people search for.",
    "pages": [
     "/movies/mr-irrelevant",
-    "/movies/whalefall-2026"
+    "/movies/whalefall-2026",
+    "/movies/winnie-the-pooh-blood-and-honey-3-2025"
    ],
-   "count": 2,
+   "count": 3,
    "detail": "",
+   "impact": 1.0,
+   "broken": false
+  },
+  {
+   "id": "rival-batman-begins-movie-trailer",
+   "area": "rivals",
+   "severity": "low",
+   "title": "\"batman begins movie trailer\": we're not in the top 10 (Search Console avg 60); dailymotion.com leads",
+   "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+   "pages": [
+    "/movies/batman-begins-2005"
+   ],
+   "count": 1,
+   "detail": "Top 5: 1. dailymotion.com, 2. cinema.com, 3. aparat.com, 4. unknown site, 5. unknown site",
    "impact": 1.0,
    "broken": false
   },
@@ -144,49 +143,68 @@
    "id": "rival-insomnia-film-trailer",
    "area": "rivals",
    "severity": "low",
-   "title": "\"insomnia film trailer\": we're not in the top 10 (Search Console avg 73); unknown site leads",
+   "title": "\"insomnia film trailer\": we're not in the top 10 (Search Console avg 73); aparat.com leads",
    "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
    "pages": [
     "/movies/insomnia-2002"
    ],
    "count": 1,
-   "detail": "Top 5: 1. unknown site, 2. screenrant.com, 3. tv.apple.com, 4. unknown site, 5. uk.news.yahoo.com",
+   "detail": "Top 5: 1. aparat.com, 2. themoviedb.org, 3. filmaffinity.com, 4. allocine.fr, 5. pinterest.com",
    "impact": 1.0,
    "broken": false
   },
   {
-   "id": "rival-jurassic-park-film-trailer",
+   "id": "rival-wes-anderson-movies",
    "area": "rivals",
    "severity": "low",
-   "title": "\"jurassic park film trailer\": we're not in the top 10 (Search Console avg 77); unknown site leads",
+   "title": "\"wes anderson movies\": we're not in the top 10 (Search Console avg 92); imdb.com leads",
    "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
    "pages": [
-    "/movies/jurassic-park-1993"
+    "/discover/wes-anderson-feature-films"
    ],
    "count": 1,
-   "detail": "Top 5: 1. unknown site, 2. unknown site, 3. unknown site, 4. unknown site, 5. unknown site",
+   "detail": "Top 5: 1. imdb.com, 2. letterboxd.com, 3. en.wikipedia.org, 4. editorial.rottentomatoes.com, 5. unknown site",
+   "impact": 1.0,
+   "broken": false
+  },
+  {
+   "id": "rival-batman-2005-trailer",
+   "area": "rivals",
+   "severity": "low",
+   "title": "\"batman 2005 trailer\": we're not in the top 10 (Search Console avg 51); unknown site leads",
+   "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+   "pages": [
+    "/movies/batman-begins-2005"
+   ],
+   "count": 1,
+   "detail": "Top 5: 1. unknown site, 2. dailymotion.com, 3. unknown site, 4. unknown site, 5. aparat.com",
    "impact": 1.0,
    "broken": false
   }
  ],
  "google": {
-  "impr7": 45,
-  "imprPrev7": 35,
+  "impr7": 39,
+  "imprPrev7": 45,
   "clicks7": 0,
   "clicksPrev7": 0,
-  "impr28": 98,
+  "impr28": 127,
   "clicks28": 0,
-  "views28": 58,
-  "viewsPrev28": 194,
-  "recentViews": 4,
-  "lastGa4Day": "2026-11-27",
-  "gscTo": "2026-11-28"
+  "views28": 76,
+  "viewsPrev28": 159,
+  "recentViews": 17,
+  "lastGa4Day": "2026-12-07",
+  "gscTo": "2026-12-05"
  },
  "queries": [
   {
    "query": "the prestige trailer",
-   "position": 63.1,
-   "impressions": 16
+   "position": 62.8,
+   "impressions": 21
+  },
+  {
+   "query": "the prestige movie trailer",
+   "position": 62.4,
+   "impressions": 8
   },
   {
    "query": "the prestige film trailer",
@@ -194,24 +212,39 @@
    "impressions": 6
   },
   {
+   "query": "batman begins movie trailer",
+   "position": 60.2,
+   "impressions": 5
+  },
+  {
    "query": "insomnia film trailer",
    "position": 72.8,
    "impressions": 5
   },
   {
-   "query": "jurassic park film trailer",
-   "position": 76.8,
-   "impressions": 5
-  },
-  {
-   "query": "the prestige movie trailer",
-   "position": 62.4,
-   "impressions": 5
+   "query": "wes anderson movies",
+   "position": 92,
+   "impressions": 4
   },
   {
    "query": "prestige trailer",
    "position": 62.8,
    "impressions": 4
+  },
+  {
+   "query": "trailer for the prestige",
+   "position": 63.8,
+   "impressions": 4
+  },
+  {
+   "query": "batman 2005 trailer",
+   "position": 51.3,
+   "impressions": 3
+  },
+  {
+   "query": "batman begins trailer",
+   "position": 51.7,
+   "impressions": 3
   },
   {
    "query": "free trailer",
@@ -249,11 +282,6 @@
    "impressions": 2
   },
   {
-   "query": "jurassic park trailer",
-   "position": 71.5,
-   "impressions": 2
-  },
-  {
    "query": "martin luther king film 2014",
    "position": 78,
    "impressions": 2
@@ -269,18 +297,23 @@
    "impressions": 2
   },
   {
-   "query": "trailer for the prestige",
-   "position": 64,
-   "impressions": 2
-  },
-  {
    "query": "trailer prestige",
    "position": 70.5,
    "impressions": 2
   },
   {
+   "query": "trailer batman begins",
+   "position": 65,
+   "impressions": 1
+  },
+  {
    "query": "insomnia trailer",
    "position": 69,
+   "impressions": 1
+  },
+  {
+   "query": "the last jedi trailer",
+   "position": 98,
    "impressions": 1
   },
   {
@@ -329,6 +362,26 @@
    "impressions": 1
   },
   {
+   "query": "quentin tarantino tv shows",
+   "position": 79,
+   "impressions": 1
+  },
+  {
+   "query": "films of wes anderson",
+   "position": 93,
+   "impressions": 1
+  },
+  {
+   "query": "wes anderson movie",
+   "position": 86,
+   "impressions": 1
+  },
+  {
+   "query": "wes anderson movies streaming now",
+   "position": 93,
+   "impressions": 1
+  },
+  {
    "query": "captain america the winter soldier 2014 trailer",
    "position": 94,
    "impressions": 1
@@ -366,56 +419,119 @@
     "top": [
      {
       "rank": 1,
-      "domain": "ebay.co.uk",
-      "url": "https://google.com/goto?url=CAESvgIBxCJF1ySezWQIfgirTbOUlgGyUEkLGH31nzqxwPjwT7ZX6lq5ore9UCippEP5HL0uwy5CHa7Y0Jf1t_WuZO5K9OY9eV8onXJJKiKGGrPIM1JEQNEGbZ3BRaviDZjOkghRP998QRGh0He0Ac71FLGSijF4eAd6-HBvSv0B86Zfni7maNPY_CBhcG7DDYcuZJf4MF-lhoqxJPvkxTkGilLd9SgxnnQxS5R8r8zB0v0mDX9AKzGm9cSiaAAGt5IKZr1jBvZRcSlSFVsYsC5UTtFGcencsldfiQ_4ENn63i5gFbyxoEtc6PTm2vYDLynZrfc3jraNYE-LvPMnjiPYJ3oZzzFyZeIwquTqGsrvTvWXuINlCqZZDN2s9aDTTxftjzsyhGB2HkfALVfCSlmkKyvoincPiDdtP558vOXCWsY&gsessionid=aOI8t_OaYNOL73aZzuJbWz4gHF1q-RnDh9NKRkPwc0tcwhUhcZsB5Q",
-      "title": "https://www.ebay.co.uk/mye/myebay/ajax/watch/unwat..."
+      "domain": "unknown site",
+      "url": "https://google.com/goto?url=CAESZwHEIkXXhGv3PYbHgLJuTuh3Jb-e7CfZyVNbCbWS3kE6Y-lSdZZ2tZAvLs77hy2exSFFd78yv06NVm0OeM__a7pu9njQQ3ag4N9BgGtgF9h0cFGYri-3nyBqSwbC-uGBhjYpYKlkG_U&gsessionid=ZxTw0VKHI8VMeTRtxjThiM3jBs7iPPlfH4oEsconiBPlpw3sboHLRg",
+      "title": "The Prestige (2006) / Trailer"
      },
      {
       "rank": 2,
       "domain": "imdb.com",
-      "url": "https://google.com/goto?url=CAESZAHEIkXXVCkTU63f768Ws4EYjjBck1oiOZFc3O7FuaJn6xDJrfYmS68lf0WGJ7Bqfu2KBzTpJ1mCF9gpZzpIFebbahXd10oYu0l5vcF1hva9kiDXBsnDzgw8zGTJ-ofOn20FjVM&gsessionid=aOI8t_OaYNOL73aZzuJbWz4gHF1q-RnDh9NKRkPwc0tcwhUhcZsB5Q",
+      "url": "https://google.com/goto?url=CAESZAHEIkXXU4T7m5OV-VnXoXXvS6fchx8_sFGPi0hvLpQDVyRNpFviYPXgqeCJC4E19csvSiIypcz2Ue3V4qqXS_mCSqg6IZCxDac-Ps2qEOuHFZY-3cdGjDg9LBCLFRTFYuRCUCc&gsessionid=ZxTw0VKHI8VMeTRtxjThiM3jBs7iPPlfH4oEsconiBPlpw3sboHLRg",
       "title": "The Prestige"
      },
      {
       "rank": 3,
       "domain": "unknown site",
-      "url": "https://google.com/goto?url=CAESZwHEIkXXWf-sw0NyGtjdmzH00jI2zoCqHyhRKm7kpGDJIiXOWYDIR5pjpG-fI1UUKWNobt3bsUTXO5Yj0KzT49pnRxsUMI0q7xrwU0K9ULA8AAbcQ5X3E1n-mZ4ys5oaMPgSQpRRqck&gsessionid=aOI8t_OaYNOL73aZzuJbWz4gHF1q-RnDh9NKRkPwc0tcwhUhcZsB5Q",
-      "title": "Престиж The Prestige трейлер, 2006"
+      "url": "https://google.com/goto?url=CAESZwHEIkXXI6JIGvcG0AwKgxiqWRbc9SqMZocZtG2ek-2b6qTXzoFnXuVD-o_XbUhFPHSb59sUkCsDJt33nFK0OHDGhhfEdKHrPVH4sib5VXMnMXzFJxZPZS1qOLtJhozwGarR2fpLjGM&gsessionid=ZxTw0VKHI8VMeTRtxjThiM3jBs7iPPlfH4oEsconiBPlpw3sboHLRg",
+      "title": "The Prestige: Modern Trailer"
      },
      {
       "rank": 4,
-      "domain": "comingsoon.it",
-      "url": "https://google.com/goto?url=CAESegHEIkXXBE-GjOW0e4OBrBt4CQpdQKLdvH0XfkNWfGj0yGA1ilpyYlETpWf5j3MMV8GGHu_y6l66k28f0ZD9u4p-Lavp7jPsZZhqXP9wm-tfwqEsA4jJ4w7h2IiFgZyGNPHz8_wM1Feyw5cfaW7p27S669Cnw7GmTuG1&gsessionid=aOI8t_OaYNOL73aZzuJbWz4gHF1q-RnDh9NKRkPwc0tcwhUhcZsB5Q",
-      "title": "The Prestige, Il Trailer Italiano Ufficiale del Film - Film (2006)"
+      "domain": "tv.apple.com",
+      "url": "https://google.com/goto?url=CAESwwEBxCJF138xXUQLF24kPv-XZI7XopEMwSdTnVDHt6FXpKAAlb3rmwjnZdD7pXGm0MV2TIzfKWgiqrFwQqG-ghuUUbe8r3aOIGQMY7ciGCp74gaERg97MuUiqdwVuVUqKdQg0TBfOIJUek5kFSFv6tLgdw3tdj68cLfvVhBEOEqy7LXAXuhauFGVZ8pMkTuBiLJnHvvkX2EgfqPJHyaYXU_PmFdrgrJ24mWOMsRAPKZCXmfV0yGqzHwBtQr4BoDEPzbCaEg&gsessionid=ZxTw0VKHI8VMeTRtxjThiM3jBs7iPPlfH4oEsconiBPlpw3sboHLRg",
+      "title": "The Prestige - Official Trailer"
      },
      {
       "rank": 5,
       "domain": "unknown site",
-      "url": "https://google.com/goto?url=CAESZwHEIkXXqWEJJyXE2g8Xw6zB09SrEJOfR1FlcLGYcL6c7EAteM9pqpitvW7X4eF4Dg6xb8edESKg7vWzI1UbbRQoiEKV0rsKC_iISNKC_GPbZI_UEsQRcakK9tuWFZgOku4YX7XyBwo&gsessionid=aOI8t_OaYNOL73aZzuJbWz4gHF1q-RnDh9NKRkPwc0tcwhUhcZsB5Q",
-      "title": "Трейлер Фильма Престиж The Prestige 2006"
+      "url": "https://google.com/goto?url=CAESZwHEIkXXnL4ythIQFXr-Ja2RLa8D9bS4q8byWrTZbYyn3bIJbYFagJ5yof4HYmbMWt7Dog_MEEXldAxDjqlCyPDW4XAMKGK8A-yc925n9Xqm7FhclebRg85xgpzCXqI_yiCxlKKkc8o&gsessionid=ZxTw0VKHI8VMeTRtxjThiM3jBs7iPPlfH4oEsconiBPlpw3sboHLRg",
+      "title": "Italian trailer for Christopher Nolan's film starring Christian Bale"
      },
      {
       "rank": 6,
       "domain": "unknown site",
-      "url": "https://google.com/goto?url=CAESowEBxCJF11jV7rRtTxUG1ZERb9qIqj75rvLTNou_A3V1zZu_wdSS6bfzwhunQtHWbFbMTXo58LYVN0P-gdoEIf3PcKlCioY0SuetNFOvQnwpXvwdUCKqtioaPZIZ_QNRixZFleSHSyE3ZXYc1X30XWNT6Q8g3-uyc5EpLXcdF2TDnHZIBFP95yz-Ojo769mr8HidQ0AaPlKUFO7bCHKQXAviCx3c&gsessionid=aOI8t_OaYNOL73aZzuJbWz4gHF1q-RnDh9NKRkPwc0tcwhUhcZsB5Q",
+      "url": "https://google.com/goto?url=CAESowEBxCJF19bS8jhh366y3PqWIlWTzTYwkBzfR9Kqs4Z12CVx50WMeC2yZDBX0YXeHW30-mxnUzfVo6PmKuZP1r_9KfWoCi4tGJiTCzlXhdTp_6qkoj0HMUgM8qesgpUUBWK3Sv7GzbjMsiD_iBQIPTTeh9nWVmFknVdrntAOzGSuXvvRZ8GdYYWhJMu6P0WkC3C6PA4cfeXH0m-wBc2au6wf1Mp9&gsessionid=ZxTw0VKHI8VMeTRtxjThiM3jBs7iPPlfH4oEsconiBPlpw3sboHLRg",
       "title": "The Prestige (2006) All Trailers and TV Spots"
      },
      {
       "rank": 7,
-      "domain": "imdb.com",
-      "url": "https://google.com/goto?url=CAESZAHEIkXX6b2SXB644-q2oEMu_gJi0scglBfdPK2a40I4kwvWB2irhjSbugpBF55zmmPOtjnN0Pj4AGT3mE6ehdMb5wbrEpAvVM7fYJGcAj3EG4cXX7LIfB_6yLBQ1tpiiXz4hG0&gsessionid=aOI8t_OaYNOL73aZzuJbWz4gHF1q-RnDh9NKRkPwc0tcwhUhcZsB5Q",
-      "title": "The Prestige"
+      "domain": "ign.com",
+      "url": "https://google.com/goto?url=CAESbAHEIkXXco7KfTyzk0gTxfW0KUAabCxyNvJfZqeQj4ToTWuoPOfKeJl3AVvFw79lAqWOV_Z8OH4ULXAtv6NsVP2BhJ5Cmy5fY0MO1ihAlA16ZwFxJAU04VOKmiBWzp1ZPzbtipEh2wVbz57XEA&gsessionid=ZxTw0VKHI8VMeTRtxjThiM3jBs7iPPlfH4oEsconiBPlpw3sboHLRg",
+      "title": "The Prestige [Trailers]"
      },
      {
       "rank": 8,
-      "domain": "themoviedb.org",
-      "url": "https://google.com/goto?url=CAESnQEBxCJF1xL1BShcC5JMkkXt0k0CZnXD7V6xt2uXP7EBxempycVB7yvULkynqObxEG7h4tI1PtVb5UHIMTRHYBjuJ7uslURKBSQBuaqTabyPo9lAFLmFGdOpzgQYM2tY16wL1SMernT25oROmSe_jnHTLm4pg9j99TkLxY8xTfAYMFkXI86IH8OYcfSNDV_bTgVlCjLKWnWeCqDA7aoW&gsessionid=aOI8t_OaYNOL73aZzuJbWz4gHF1q-RnDh9NKRkPwc0tcwhUhcZsB5Q",
-      "title": "The Prestige (2006) - Trailers - The Movie Database"
+      "domain": "unknown site",
+      "url": "https://google.com/goto?url=CAESZwHEIkXXDIjMhcUJRFKK_QKkkGtOToqruRk4Ox3TTzfCcan4H8G3LgWUiH1BaK4BRpgoqA35vAZYodXRMt14_2E0unY6ssNHDkNpjMWC5Xgc4gu4oBYzzkVyeqzAH1TqFlpn-0nxBIQ&gsessionid=ZxTw0VKHI8VMeTRtxjThiM3jBs7iPPlfH4oEsconiBPlpw3sboHLRg",
+      "title": "Trailer The Prestige subtitulos español"
+     },
+     {
+      "rank": 9,
+      "domain": "imdb.com",
+      "url": "https://google.com/goto?url=CAESZAHEIkXXAR_SxqMdSC3zvnjXftc-J0rSvIrKXdT4qWKdPkK0LRsflb9yB7b0GkdwOuGHW2Tmn1-Oqegy91m_LyTb6LVvYCFejKc4o2xWq32dWaUynllrN1bJqhQ74JMKOHOPwEE&gsessionid=ZxTw0VKHI8VMeTRtxjThiM3jBs7iPPlfH4oEsconiBPlpw3sboHLRg",
+      "title": "The Prestige"
      }
     ],
-    "impressions": 16,
-    "gscPosition": 63.1,
+    "impressions": 21,
+    "gscPosition": 62.8,
     "ourPage": "/movies/the-prestige-2006",
+    "ourRank": null
+   },
+   {
+    "keyword": "batman begins movie trailer",
+    "top": [
+     {
+      "rank": 1,
+      "domain": "dailymotion.com",
+      "url": "https://google.com/goto?url=CAESZQHEIkXXBfPz6tTDdBtp-XjvnKuY0b6tr8DiKD64hIttwU4MnibflKuFdP1ZRFqq2SbyOTDTrU58No4AY7wL97o1lHo3v9YFageNQGYCVX9_VcYDxZUohDpj_Suw8yWEFx6ERBVW&gsessionid=XwBwP2XrKoaQjUYIUuRk5hv-Gr77ZylHyoF806rgzu7FwdGLfV0jgQ",
+      "title": "[60fps] Batman Begins (2005) Christopher Nolan HD - video ..."
+     },
+     {
+      "rank": 2,
+      "domain": "cinema.com",
+      "url": "https://google.com/goto?url=CAESdQHEIkXXOpxA4iCw6gaeo1Nz_AILRQHcIEazZUBkYanu53MAwHQiQETtSvccD92a4ueOWTu21B6riB-UAzlafHyO5zGlME6OvOuhLIUP0h-xjFFkt3V8M_Fn2trqcqyu8omuRvOHK3ukGLp2vmFh_w3avTl4uA&gsessionid=XwBwP2XrKoaQjUYIUuRk5hv-Gr77ZylHyoF806rgzu7FwdGLfV0jgQ",
+      "title": "Batman Begins (2005) Trailers"
+     },
+     {
+      "rank": 3,
+      "domain": "aparat.com",
+      "url": "https://google.com/goto?url=CAESXAHEIkXXCBSNi2G3VzlxXHxpgOHcbtzbIDI8kQItgPFOi-22jrizxf9pMVQHtsu0q_vazUN61H-myi_uB8lJ4Un4XP7QO4V1ekkXAHcppfDznE1VwEriYY8CSeSx&gsessionid=XwBwP2XrKoaQjUYIUuRk5hv-Gr77ZylHyoF806rgzu7FwdGLfV0jgQ",
+      "title": "Batman Begins (2005) Official Trailer #1 - آپارات"
+     },
+     {
+      "rank": 4,
+      "domain": "unknown site",
+      "url": "https://google.com/goto?url=CAESdAHEIkXXCDLLaDPNnCDNAcjYZs2q7KOoWqFfpUVTH35aT3UuXNVMY1IPijdWBsyMnNWO88MuwKDtac60bTnEyEvgOkjojgnsg_pCBWKSosCMCepf015eeQFKgNr93XN9w8cCdr5KHUsLePgAKJAEv2vFPxYM&gsessionid=XwBwP2XrKoaQjUYIUuRk5hv-Gr77ZylHyoF806rgzu7FwdGLfV0jgQ",
+      "title": "Batman Begins (2005) - Movie"
+     },
+     {
+      "rank": 5,
+      "domain": "unknown site",
+      "url": "https://google.com/goto?url=CAESnAEBxCJF12dZK2qzAb3GXkfmepIbf0HdsbMcxozb_37VB8QebTBDGohfSa7mMBVJL88s5GGsArV3Tgtp3bCBiszgEwXPMDgFQZzZCwzDdfavSdJkMCFyMV5SFma75HmICmE32onC6LUPxIZPh_RbZmk1yjAIOCUKzEU291nq4LjvXeNgTyXo8XiEVOsBlo9VW043VkoSDPCeiYg9AFg&gsessionid=XwBwP2XrKoaQjUYIUuRk5hv-Gr77ZylHyoF806rgzu7FwdGLfV0jgQ",
+      "title": "Batman Begins (2005) Trailers & TV Spots : r/ChristopherNolan"
+     },
+     {
+      "rank": 6,
+      "domain": "unknown site",
+      "url": "https://google.com/goto?url=CAESZwHEIkXXmxDguAp9hhLf4GRdJ14Ef9VZDCZbxftmplzcLJuTDixjr_L3-ImhnCyfMzTA8EqtZGJ5CbfCw40oiznnm0aCOZ10clnDbHGN6Q23Uxyurq1knkPPFFmMlJ6qm4nQCZ3_LuE&gsessionid=XwBwP2XrKoaQjUYIUuRk5hv-Gr77ZylHyoF806rgzu7FwdGLfV0jgQ",
+      "title": "Batman Begins | Trailer HD | 2005"
+     },
+     {
+      "rank": 7,
+      "domain": "hd-trailers.net",
+      "url": "https://google.com/goto?url=CAESbAHEIkXXHdhI9Ej-SLve4m2fjQGiXdTjC5Jwm1O1l8e4WnYIVxDdbR7yyzxOHDFt9AeQQEkc71MW9CW-buT-vFWQWsudzvKRALgQUPNsucnW0B3ZfMvDgpP5z_-ZU38hVQrnidUFlmkWNweZiA&gsessionid=XwBwP2XrKoaQjUYIUuRk5hv-Gr77ZylHyoF806rgzu7FwdGLfV0jgQ",
+      "title": "Batman Begins"
+     },
+     {
+      "rank": 8,
+      "domain": "geektyrant.com",
+      "url": "https://google.com/goto?url=CAESkQEBxCJF141jEZoLT9m2opYmsEMW8uYv6-WKDj5l660Pcg8P92IP-VPG6CWYdMil8wEKON4T57MRHdrnbkZIM1I-Nbl739oWVdRhoZE7OImOALi-tVisTtH_1yL1sqzhRoLdJsZfCOFnzwk7PSU4k8SDtseyzox5eIGC9cC1d_xHBX4HxliUjb4SzGCvT_TTxJRw&gsessionid=XwBwP2XrKoaQjUYIUuRk5hv-Gr77ZylHyoF806rgzu7FwdGLfV0jgQ",
+      "title": "Honest Trailer for Christopher Nolan's BATMAN BEGINS"
+     }
+    ],
+    "impressions": 5,
+    "gscPosition": 60.2,
+    "ourPage": "/movies/batman-begins-2005",
     "ourRank": null
    },
    {
@@ -423,51 +539,45 @@
     "top": [
      {
       "rank": 1,
-      "domain": "unknown site",
-      "url": "https://google.com/goto?url=CAESZwHEIkXX_39OeFcwtaftAJCCHmCXLBi2MFOlk0ZoesCgVuTdxWlNobqSG2O4DpumwakqXzb2xVxD6Mep_tZdrp08oqnKifYIKHi5SsEmuYzHi-BtYC9BiQyrVYrZz6FtbYS-zR1vCn8&gsessionid=O_Cctn8LhV1I3CIFKLllvu51DmXR8tN-tq4XKPAyoWS9SOr0YSJHEQ",
-      "title": "Christopher Nolan's trailers: PART 2"
+      "domain": "aparat.com",
+      "url": "https://google.com/goto?url=CAESWgHEIkXX7dSEqiU-x8Ru4cn4JoKguZMsFe6yoN4yiBtVME2pvcAiB690LqGRKMRM7W1rkcDZnrOfLaDjRE4FB1ChUWM7_E1O_1WuMYACUSekW_aq-kzbxr7Jfw&gsessionid=ybTKSxLZX47p_uCGaMiqdhXooTbDgU4hzlJU6RTmAQkxgwbcqxSpjQ",
+      "title": "تریلر فیلم سینمایی بی خوابی (Insomnia) ـ ۲۰۰۲"
      },
      {
       "rank": 2,
-      "domain": "screenrant.com",
-      "url": "https://google.com/goto?url=CAESZQHEIkXXzxd7uiiGsG7XBKmTXFosPPGH0epeH1AMor4DadZnZKMvqhoQtlaQEohPWJjPkRLEy5q7Dehqj5Du1am5_BvjwIknzhgGmO1JCL3lcQhF64x7uhtL3Soq0awe4zK3XcEJ&gsessionid=O_Cctn8LhV1I3CIFKLllvu51DmXR8tN-tq4XKPAyoWS9SOr0YSJHEQ",
-      "title": "Insomnia Summary, Trailer, Cast, Where to Watch and More"
+      "domain": "themoviedb.org",
+      "url": "https://google.com/goto?url=CAESfwHEIkXXTFnXYbFTVt5MNAEaSW39XwxoX41pCLFxXV_AP3NW2Ruf1n5JsVuYuRTc2QS5qtJ2YSUP6mVALiWzDiawBOzWnhxTwv8VNHIL23Vs2oYc7a1frV-h-F2LzPnS2uErzHLmMe-fT7BglCvrD4i88iHf03HaiRCOvbAhFDg&gsessionid=ybTKSxLZX47p_uCGaMiqdhXooTbDgU4hzlJU6RTmAQkxgwbcqxSpjQ",
+      "title": "Insomnia (2002) - Trailers"
      },
      {
       "rank": 3,
-      "domain": "tv.apple.com",
-      "url": "https://google.com/goto?url=CAESwAEBxCJF10YQbFtqdXck0ucnoj3NjIvZ6AsHVnxX3bRUvsz3bo33eYSactCBQ4V_iW-Svj_9ZQ-9ggmcuxgn4KQ8RfSgI8SqSUzDKPn00-uRnRzQA9DyptoaFpk74YLI71EEji6g1oVYBlqtnwgQKIYry2KvG12u6ung86xUFYqBRNdLAmhPi4IhLzXiCCa3pndPPtr1nQWsOQJbFpWuipqJkyW5xWdQz_l0OnMkQXn82-wpgv7yAYPoBOwG4lMRFW0&gsessionid=O_Cctn8LhV1I3CIFKLllvu51DmXR8tN-tq4XKPAyoWS9SOr0YSJHEQ",
-      "title": "Insomnia – Official Trailer"
+      "domain": "filmaffinity.com",
+      "url": "https://google.com/goto?url=CAESdwHEIkXX4LylKIHMGqIZh7q5H5YP7agt8w4Q0S2G1oH7L9isyeeBU5c41lJLwNFTofcalLw4QIWpqp9WSuWxGWdiWZm1_fjk5x_6rAfT3iEOUlZs_MkIS3evyAtqjg5U2_HLSPBApFMlOoeIb69iN6Ncl91ac9gj&gsessionid=ybTKSxLZX47p_uCGaMiqdhXooTbDgU4hzlJU6RTmAQkxgwbcqxSpjQ",
+      "title": "\"Insomnio \" (2002) - Trailer | vídeos"
      },
      {
       "rank": 4,
-      "domain": "unknown site",
-      "url": "https://google.com/goto?url=CAESZwHEIkXXzhb__V5cYomyL0E-k1vVrkud-6zT8FLwiAsV2tDKyAP12gAEFyQ2tfKpZiGVPrt3nWVahca_rImfIQFX2bIL4RWjqQ3lXKot4raY8nY3SMR-QY7cz4Zv7k8_n-tXLWMU7wM&gsessionid=O_Cctn8LhV1I3CIFKLllvu51DmXR8tN-tq4XKPAyoWS9SOr0YSJHEQ",
-      "title": "Insomnia [Trailer] 1997, Norway"
+      "domain": "allocine.fr",
+      "url": "https://google.com/goto?url=CAEScgHEIkXXIndX7iXDxKqIA3s-QEDstaRko64S2X1U0hOMrs7Kdufql-3PpLdNbSOp2CUtec7R3WUGtoKYGrCh7V_OBAqoGdAwHJOdSR6v1H-48bBcXzWBTxzOFZmNotEop0HrSEDXwpXpDxuui6ZYaQqPcA&gsessionid=ybTKSxLZX47p_uCGaMiqdhXooTbDgU4hzlJU6RTmAQkxgwbcqxSpjQ",
+      "title": "Vidéos Insomnia : bande-annonce, extrait vidéo, making of"
      },
      {
       "rank": 5,
-      "domain": "uk.news.yahoo.com",
-      "url": "https://google.com/goto?url=CAESjQEBxCJF15FprYoHu5kRNEhN1PM0eLGLqDdeVZ5cMaCOxjbxUY54m9Bo0N92G1ffcUxXar9PdSUFGSD9u7JkEi4PjCTOd6qZ95-45cXMJU7_sEqfYmKcw5_VeQwuFFP7unHHVsJh0EFztWbJzSi1MjN9JkWqltZWRwORrgZpaKJ2SD88hqlDiv_uhNXkS7w&gsessionid=O_Cctn8LhV1I3CIFKLllvu51DmXR8tN-tq4XKPAyoWS9SOr0YSJHEQ",
-      "title": "Insomnia official trailer starring Vicky McClure"
+      "domain": "pinterest.com",
+      "url": "https://google.com/goto?url=CAESfAHEIkXXKEGXCl-cz1naU56_NKqHeaT3Uy4JGcpKSFG-5xk1uUKHy3MYKjqBwCVEdTSwQT-Qgtj1Pi9x_KPgFR4eZe514C5LoTWMo38pI_5nrR3OG7wFUsYNjHPmhaBxJ0oFfd_zVcvp1huTtE2QCyJp5E-aox_SnulnnNs&gsessionid=ybTKSxLZX47p_uCGaMiqdhXooTbDgU4hzlJU6RTmAQkxgwbcqxSpjQ",
+      "title": "Insomnia 2002"
      },
      {
       "rank": 6,
-      "domain": "cineamo.com",
-      "url": "https://google.com/goto?url=CAESaQHEIkXXejwhccmMbFQ3enN3umzzXjvcRi8p1chmwzxFZyBcxoqE60muyHO0e5xqi0fqTbPQjbdTNu0hFUaBcD9_xkFY9D_eWAFm46sz_U2f3Qawl37fEoGN_kqgKv8K4xSGNEMU6JLxyA&gsessionid=O_Cctn8LhV1I3CIFKLllvu51DmXR8tN-tq4XKPAyoWS9SOr0YSJHEQ",
-      "title": "Insomnia (2002) – Movie, Trailer & Showtimes"
+      "domain": "subs.ro",
+      "url": "https://google.com/goto?url=CAESZgHEIkXX6QSqNZA2f_a3bG04bv4zk0hwYsiNQ2yq3ZPLMS_uXBwS6xdPSDpd2WX46b1IrMVExy_egsnIwqopZ0rEaUN7M33sT-xszCl3LvUFV2TULmbYv4qIXe4g3l0fCVQuQiwP0Q&gsessionid=ybTKSxLZX47p_uCGaMiqdhXooTbDgU4hzlJU6RTmAQkxgwbcqxSpjQ",
+      "title": "Trailer Insomnia (2002)"
      },
      {
       "rank": 7,
-      "domain": "imdb.com",
-      "url": "https://google.com/goto?url=CAESbQHEIkXXbS2XbKzfrg4F2yVOHWq8hy1HulwfV1DxVbUD29pdEwFaPiX-_EQssDtS8f1U-gP45IkFV4tDz6k1_doxcy8QBUl4q55OJkl1ja_n3sp-nN019DE-Qpe4MXHzkUlhCvpZmyfaz14N-BQ&gsessionid=O_Cctn8LhV1I3CIFKLllvu51DmXR8tN-tq4XKPAyoWS9SOr0YSJHEQ",
-      "title": "INSOMNIA TRAILER"
-     },
-     {
-      "rank": 8,
-      "domain": "unknown site",
-      "url": "https://google.com/goto?url=CAESZwHEIkXXr4WFrx7phqHGkTTO82_dkfKtiPqx2oDJUXAwKq9H-zTQXR0bIb8z6QTpc8R3d6H8LhbsppkT8lZBm3hGMMF2Gxgl8T1ukPXqXjwfaYiTfg286jlPZ8eDjXGMqSF3bXkuz08&gsessionid=O_Cctn8LhV1I3CIFKLllvu51DmXR8tN-tq4XKPAyoWS9SOr0YSJHEQ",
-      "title": "Insomnia magyar trailer"
+      "domain": "csfd.cz",
+      "url": "https://google.com/goto?url=CAESaQHEIkXX-EpLbihXOjhMHuR_9TSqf5VNwah90CHqWFV7LHdxFFr5LU8QUb7dwsSeyCHy1LxhGA0cvN9Bcpe47msZJw_Bbt8E8PONLpna5uxTZmYbe-5Cf1GAoxR70u458rYinmz_RbXGTg&gsessionid=ybTKSxLZX47p_uCGaMiqdhXooTbDgU4hzlJU6RTmAQkxgwbcqxSpjQ",
+      "title": "Insomnie (2002) | Videa - Trailer"
      }
     ],
     "impressions": 5,
@@ -476,186 +586,123 @@
     "ourRank": null
    },
    {
-    "keyword": "jurassic park film trailer",
+    "keyword": "wes anderson movies",
     "top": [
      {
       "rank": 1,
-      "domain": "unknown site",
-      "url": "https://google.com/goto?url=CAESZwHEIkXXzjVdDRehNI40QXL-GuVZl8Kaym2YeA0stsmuX1K6qFRtoedggKJVIBIkZxGa4UJse3ZeJkd8SIMQMFK-th9DgYTNHs9weckeLtfUDRiki92Jvt_u6YHhRjj5jmvkgFLpRpE&gsessionid=oSQdFak-qiWjjf9lZvWlP88TpbtOPJgbXLv1f60pTMSkEL6VZZRwpQ",
-      "title": "JURASSIC PARK (1993) | Theatrical Trailer | Amblin"
-     },
-     {
-      "rank": 2,
-      "domain": "unknown site",
-      "url": "https://google.com/goto?url=CAESnQEBxCJF119i19e8X6j3kUuZCHQ6JRHjQM3q_KKomRbsvOiWE7AOiwxzvpDD1Pg6CUBtiBq4hzcySw7td14tWbooPIbgGiXQchubMOZSFN-ye6wI6GCWBbLdHZ8VZU41GhIE381DDBCmQqA0R8NY3zN-L45zG_bdcbXHaVTkm_h-Q69Wf-oU5Zh312GcCtAJBNXe0VcrWL73ENTIx5kS&gsessionid=oSQdFak-qiWjjf9lZvWlP88TpbtOPJgbXLv1f60pTMSkEL6VZZRwpQ",
-      "title": "Jurassic Park Original Theatrical Trailer : r/JurassicPark"
-     },
-     {
-      "rank": 3,
-      "domain": "unknown site",
-      "url": "https://google.com/goto?url=CAESZwHEIkXXGrLPtwqm6gdIICkvN1v_0vToAnRzIvvGI7lpde1rg6CBneUfVMHr1ZgOWY1GxqPlpjWN8vfX-_WU6Aa_m-P63c0gz7-32uLx1wvhKgvC3mmjoEDHpccuq7rpawPu_U3bJw8&gsessionid=oSQdFak-qiWjjf9lZvWlP88TpbtOPJgbXLv1f60pTMSkEL6VZZRwpQ",
-      "title": "Jurassic Park: 30th Anniversary | Official Trailer | Park Circus"
-     },
-     {
-      "rank": 4,
-      "domain": "unknown site",
-      "url": "https://google.com/goto?url=CAEShAEBxCJF10SjsGIaDLmIFtYNyWVtGig6l5PNmOMKZHzOF_wlcdeKKkSJ3hfsR8fPkfK5NXYZhBZHXiQ4DCaC75vOpkLynSS-KgbAnR43I_q3wnR0FD1upU-GJgZ5QyxZUXV8nkcsZtpss-cxsh8OrCso2tC5tY8Cr7OJj-N91jwHubSs4cA&gsessionid=oSQdFak-qiWjjf9lZvWlP88TpbtOPJgbXLv1f60pTMSkEL6VZZRwpQ",
-      "title": "Jurassic Park Archives: Movie Trailers"
-     },
-     {
-      "rank": 5,
-      "domain": "unknown site",
-      "url": "https://google.com/goto?url=CAESZwHEIkXXT3cAQ4EsZ-AgDuqH181Ssij42JA6c5EWlVCg52D52ZqXHZJzBBUotQB3wzsN_bSm3-XdvaNppp5JgbJQ8pUEMKGYrOUra12pUKu8YM6MgycJE4NHHB3q-VOJ16T4oVCsUx8&gsessionid=oSQdFak-qiWjjf9lZvWlP88TpbtOPJgbXLv1f60pTMSkEL6VZZRwpQ",
-      "title": "Jurassic Park (1993) Theatrical Trailer #1 [5.1[ [4K] [FTD-1270]"
-     },
-     {
-      "rank": 6,
-      "domain": "unknown site",
-      "url": "https://google.com/goto?url=CAESzAEBxCJF12lw6H_DZ7sHPVR_GTFbZgYw5I7sSZZ562znOvFmuJOquImKmVk-998M5xM0ALIOT3npOmnuNQGSDDbgwSBWPukYOCagQNP-Bqd_pC3JJ7j7K82jD5YX4ar1ynENg-nMOSVN5y9rMAn74O0iQSzO1JwT1zJUAlrmVtHvBBkP5kmxzriIDKfTb7j8f9bfDmC5iCLk5v1X-pcm1PoibLrTS-fCHH6Osh3US8cQciNcCT28KyNVer_ofebtHrgaXNM51TK9aYfJ6CU&gsessionid=oSQdFak-qiWjjf9lZvWlP88TpbtOPJgbXLv1f60pTMSkEL6VZZRwpQ",
-      "title": "Jurassic Park (1993) Original Trailer: 30 Years Later"
-     },
-     {
-      "rank": 7,
-      "domain": "landmarkcinemas.com",
-      "url": "https://google.com/goto?url=CAESgAEBxCJF11hD1WxKTsdNmFYG1NPskKWw0OT6Y43yxKYxylUfkW0S2P7qZAbGxvUtFXbMvY_eqP3EdojWiRJcVHvZqS6VKDcp-iBYEyzPVFWKWa4LpJdDpHC0bX9TZ9Fl993AqBqXtnJjIQCoH4q7w_bfG4vUr-VtzPEs-j9IcXAcqQ&gsessionid=oSQdFak-qiWjjf9lZvWlP88TpbtOPJgbXLv1f60pTMSkEL6VZZRwpQ",
-      "title": "Jurassic Park Trailer"
-     },
-     {
-      "rank": 8,
-      "domain": "unknown site",
-      "url": "https://google.com/goto?url=CAESZwHEIkXXkjfjMtlq50sP0dkjOnTTS5botx4kfz4Cq39hQEI4s1151X0SvPboFV3nufJqQyu0PpjAa8yZMFXC_uBckIiGLiNFqVMF37kzElTJmqeZ74PEKuS_P0X8nIsVcCJu7zUcuG8&gsessionid=oSQdFak-qiWjjf9lZvWlP88TpbtOPJgbXLv1f60pTMSkEL6VZZRwpQ",
-      "title": "Jurassic World - Official Trailer (HD)"
-     },
-     {
-      "rank": 9,
-      "domain": "rottentomatoes.com",
-      "url": "https://google.com/goto?url=CAESfgHEIkXXkFY5mVB46YyftE_RWGC9rByg6l93M2sadqesHhenjKRkGAXZDm30dQSkwN5CffgC-25EI6q-3vfZbfBCmqP-8OLHpfn9gnUoCGdranu-ZtlJ26ikH7RtKRuTiJ_BXHhn7T4l3EpV_hvKj3V4usjN7klnR53Rgv8ihQ&gsessionid=oSQdFak-qiWjjf9lZvWlP88TpbtOPJgbXLv1f60pTMSkEL6VZZRwpQ",
-      "title": "Jurassic Park - Trailers & Videos"
-     }
-    ],
-    "impressions": 5,
-    "gscPosition": 76.8,
-    "ourPage": "/movies/jurassic-park-1993",
-    "ourRank": null
-   },
-   {
-    "keyword": "free trailer",
-    "top": [
-     {
-      "rank": 1,
-      "domain": "unknown site",
-      "url": "https://google.com/goto?url=CAESgwEBxCJF126UQV92a8_qRiARfz3yPvtUI0gnWL6mUmmLTL77H3mW04rhhq26bkxzkBRq7wBXtfsrg0oPEXJVPk_ZjwV8xfBtIP_PAskvCkDkqeUttzJEmHSnmP-uCyrIwAGNtaUva4fCenJEXBHDnton_X8U1gxyPqSBuKoOW1vF5Fu90w&gsessionid=pR8Uy7xM0hyHqle2_4jdlBV3gSjfldMx20ssp2UWUxm7b0QC0stl3w",
-      "title": "free trailer!! need moved asap!! please do not show up ..."
-     },
-     {
-      "rank": 2,
-      "domain": "play.google.com",
-      "url": "https://play.google.com/store/apps/details?id=com.freetrailer&hl=ln",
-      "title": "Freetrailer – Applications sur Google Play"
-     },
-     {
-      "rank": 3,
-      "domain": "unknown site",
-      "url": "https://google.com/goto?url=CAEShAEBxCJF10MXfFhwF9t-AZUrgcnjHFiDqh4NtBXNUDY-MYDkxjpmVfWfbzY7-B7Ic6B22n9WBPyAP_WyPAaRDQ7NJlx-HTCEJq36NfmH-soVBFWz-wypJwyDgj2pmcd80vbogL0zPEQwbouD6-094mwlcV-r-ii2-04XAInx-11fohKtMNk&gsessionid=pR8Uy7xM0hyHqle2_4jdlBV3gSjfldMx20ssp2UWUxm7b0QC0stl3w",
-      "title": "Trailers - by Film&Clips Free Movies"
-     },
-     {
-      "rank": 4,
-      "domain": "facebook.com",
-      "url": "https://google.com/goto?url=CAESgwEBxCJF13nDe9gwM-UMaW0_Ci7qLvJjDMKtsg84jdcOrBZ86562ZUSjxbLjRaipgZ7ZkUIOmC5TxhSlKilDoNKS8ktDwMBvd9_9h3UwRFLuaTOzgDtnj3Vd-QR7NYurbHJ4ssNqPH4bMeY0P9L8D_Npq2PSoluxjTV0I5eiMmHo1xnP5g&gsessionid=pR8Uy7xM0hyHqle2_4jdlBV3gSjfldMx20ssp2UWUxm7b0QC0stl3w",
-      "title": "New and used Free Trailer for sale"
-     },
-     {
-      "rank": 5,
-      "domain": "unknown site",
-      "url": "https://google.com/goto?url=CAESfwHEIkXXGskrmnWDR00zgre_ZwYnvwbpbQIqEVDUkgbvWa5QPahmkbN68fu1WVUk7G4uag6oYJ294CdJbEtzuFFp0OQU3Gw-aL1h89RHMUY5X-WGKbS7U0iXlcV-QiGV19lWnaJwv9FS-liBXcu2ICuurEuf6w93Ab81kGvYpKE&gsessionid=pR8Uy7xM0hyHqle2_4jdlBV3gSjfldMx20ssp2UWUxm7b0QC0stl3w",
-      "title": "Free trailer giveaway with essentials"
-     },
-     {
-      "rank": 6,
-      "domain": "traileraddict.com",
-      "url": "https://google.com/goto?url=CAESXwHEIkXXnSDXTX6mtnI3WHyXNqvXcetHRT-hTSLkYV6PZJT74EozLttOvMOAmzG3-nSsAorpvD2mNRTGQd0cN_VlBMld5dUd7rVNsajF-e-D2jkpO4jQH4mnPxgZW5Nn&gsessionid=pR8Uy7xM0hyHqle2_4jdlBV3gSjfldMx20ssp2UWUxm7b0QC0stl3w",
-      "title": "Free Ride (2014) - TrailerAddict"
-     },
-     {
-      "rank": 7,
-      "domain": "yahoo.com",
-      "url": "https://google.com/goto?url=CAESgAEBxCJF12gKlUZctmSfUi3lUfOJjKLafOHH2AIppWeWLRPzW60SVDJ3CsARjLEU2AkUmfEMeDMVunDC6_QwWi2oN-ZB26uARvA4u34MSxjyMp_qrs78sXm4SJ9MnwHiN-CIEXCCIWeyFjr8AJkxb3KpyUjcUXoPOydB_-3vgQDtCQ&gsessionid=pR8Uy7xM0hyHqle2_4jdlBV3gSjfldMx20ssp2UWUxm7b0QC0stl3w",
-      "title": "'Free Ride' Trailer"
-     },
-     {
-      "rank": 8,
-      "domain": "unknown site",
-      "url": "https://google.com/goto?url=CAESZwHEIkXX87cE6lVRcBSEyuzaZ8hYXpYORENWWHCWVXKDUFsxHS29bqiAx3kKgtmpSnGsz898LdLFqtXGdIHE6jZqzSuSvpMgNwGUyES3kV1dCRbFvcNhhyfbpElcAsjLg4o-EFJWnmw&gsessionid=pR8Uy7xM0hyHqle2_4jdlBV3gSjfldMx20ssp2UWUxm7b0QC0stl3w",
-      "title": "Types of Movie Trailers (PART 2)"
-     }
-    ],
-    "impressions": 3,
-    "gscPosition": 72.3,
-    "ourPage": "/browse",
-    "ourRank": null
-   },
-   {
-    "keyword": "number 1 movie in 1999",
-    "top": [
-     {
-      "rank": 1,
-      "domain": "en.wikipedia.org",
-      "url": "https://google.com/goto?url=CAESlwEBxCJF1yjbzxKbOSb8XAILnlE9U5SUDL5cl05Vlg3j635WsAsI07ERH6zW8IkONQtT5sNr_oTgYtOgmTH4WPI1rq-rjvBjWgD9KHpimBBzWc_ZF4CE2rZMJfi_tUBs7l8baRT6aCSNMpzAxMW1BmPhnk7wIcc9l-P3xftiLZas4Cs9X0E5iW4DGbIeX9Vch8KyVC33N4wJ&gsessionid=GCOmaQvS1F6bLtLKh0qs4Qg6-N3BGnAq35gSXucNC9G78tLuvd9TBw",
-      "title": "List of 1999 box office number-one films in the United States"
-     },
-     {
-      "rank": 2,
-      "domain": "boxofficemojo.com",
-      "url": "https://google.com/goto?url=CAESZAHEIkXX8bTmX3ubKujfO6lE1Z-DQhfD_x_mKUFmz7BRpOnYhHyFpIic0EwpZZNqKowcDoi1frt5HnxUP4S5E5cvgot__qn72bjH4nzVPvz1r2dLVH0XxB4ViZhQdqBNAZdOez8&gsessionid=GCOmaQvS1F6bLtLKh0qs4Qg6-N3BGnAq35gSXucNC9G78tLuvd9TBw",
-      "title": "Domestic Box Office For 1999"
-     },
-     {
-      "rank": 3,
       "domain": "imdb.com",
-      "url": "https://google.com/goto?url=CAESYgHEIkXXS6isFnpSqMrS2T9Juu2KK34hQGSYeEaMbOJZCJmqjydUOzM-KOqxSqkaMHvkYcKjN_hDvNDr73HIuwuWvSTLww9iUpH6JKhPlLnG4V3pQL-pXmKY-HAyDkoukOn4&gsessionid=GCOmaQvS1F6bLtLKh0qs4Qg6-N3BGnAq35gSXucNC9G78tLuvd9TBw",
-      "title": "1999 box office number one films"
+      "url": "https://google.com/goto?url=CAESYAHEIkXX8uLv5S0KDKflXqe6eBDZZAlSio9-LnaljBgDaczmi_wGyV2o9h3EbByrMpYa0JeLELPKyz1wSEBjz9AeU8eLWNKVIUApjgouPuGAIcblNN4vHgX6zZ0cprBrEQ&gsessionid=sUsnBG5iDMBSHQ_3W72QfPiw-RSg9rSXe0xCBGtudQ6p_B6xt_cb9Q",
+      "title": "Wes Anderson"
+     },
+     {
+      "rank": 2,
+      "domain": "letterboxd.com",
+      "url": "https://google.com/goto?url=CAESaQHEIkXXITqnDM9OhWoWnOiVw4TYeol6FzNKaRPcfWq5cXw09Vlf4xi6PvC_IVR8tHBQQNv7DuR_cQxlgGLb1JqKORMWBMBcRYRTZJcpWcR419x7GXBB1sN9Kvup_gNXKz0nvtztB8qZOw&gsessionid=sUsnBG5iDMBSHQ_3W72QfPiw-RSg9rSXe0xCBGtudQ6p_B6xt_cb9Q",
+      "title": "Films directed by Wes Anderson"
+     },
+     {
+      "rank": 3,
+      "domain": "en.wikipedia.org",
+      "url": "https://google.com/goto?url=CAEScgHEIkXXgHPoQftgQTn8hugZ7ziXzdWVa9riIebd7p4wGkbteZb-eqeW76gA7-WzlSnJkibPyuw0rnWiq3SAXNGWpDpFENTbYcFqjEvXnA7nSp8PVP8RfWnTZsx4iX6m4cpN-WLSeH_CwCrWRKkk6BsNlw&gsessionid=sUsnBG5iDMBSHQ_3W72QfPiw-RSg9rSXe0xCBGtudQ6p_B6xt_cb9Q",
+      "title": "Wes Anderson filmography"
      },
      {
       "rank": 4,
-      "domain": "the-numbers.com",
-      "url": "https://google.com/goto?url=CAESdwHEIkXXrRBUaR_-b50w3gk_3lVIfKyqCVKyGTh83bK7FTDph9Jv1kydMsJeBTmZjHsY3U5aqaVk2xnfTMObT14SjcQOShMRf3w0SR0Hqd_ZKL99fw0ZXZCLkJ5zXtkvagOnLqOYeBieOnby3uBspeUELXhvYuWz&gsessionid=GCOmaQvS1F6bLtLKh0qs4Qg6-N3BGnAq35gSXucNC9G78tLuvd9TBw",
-      "title": "1999 Top-Grossing Movies"
+      "domain": "editorial.rottentomatoes.com",
+      "url": "https://google.com/goto?url=CAEShgEBxCJF1zOhptWbxnXYyeR5tYbllpyDvp-yBg2tW2ozm4BPZIkSZDMPOSnxVDtwcT8qNqV7H7iJnrpUNEeNapv3MpBqmQvoJLXdNkEXPuA48UBcxu1vCmqjAQBbQ_5Ojlf-4g2JSv3ipTs1LtBCv7NosoiRgmYNHu_QGkyhWYYWm83iGjsL3w&gsessionid=sUsnBG5iDMBSHQ_3W72QfPiw-RSg9rSXe0xCBGtudQ6p_B6xt_cb9Q",
+      "title": "16 Wes Anderson Movies (The Phoenician Scheme), ..."
      },
      {
       "rank": 5,
-      "domain": "en.wikipedia.org",
-      "url": "https://google.com/goto?url=CAESZgHEIkXXtqN195v5hPtlWsKEKeDpG5hflJ_e9bBOogcZnnMPd_f5PeUfBX6Avevj0fgvnYmSkCodKQFbGNDLlifCIwkXSLCmxGAuJsADVqs95jNYU_w_2fz_t9vYX11RMHcBwENKJA&gsessionid=GCOmaQvS1F6bLtLKh0qs4Qg6-N3BGnAq35gSXucNC9G78tLuvd9TBw",
-      "title": "1999 in film"
+      "domain": "unknown site",
+      "url": "https://google.com/goto?url=CAESiwEBxCJF1yac-8HQq2pOTidBUCcWLdX0mG9XwqLB5jHjIHPWWD-aaQaIih8-7wVkW41bI3dcs8tluxp1C-2XN7p7S8Xx1u-XxASAwNmqQeJaESuYGFtGCY_k74qcf2FB16Mfwb-n4nE1DL6t98KrxYBEL7r9jTVJbT3C8y-cOmRau9R0VQX5zwQDWqaZ&gsessionid=sUsnBG5iDMBSHQ_3W72QfPiw-RSg9rSXe0xCBGtudQ6p_B6xt_cb9Q",
+      "title": "The Films of Wes Anderson - Medium"
      },
      {
       "rank": 6,
-      "domain": "boxofficemojo.com",
-      "url": "https://google.com/goto?url=CAESaQHEIkXXSyq7AS3-LpDfxiFBGMwAU-DdQ1VKccS-UKpxFW_cIXteqhmzpXgDs0Eu-i59AMv_ugnjM8WCS4b49aaZEtcvlDQi-Zwfur2dTSmyu0fIn44JNx9XjdX58CKqN9S7mEXOoMaO1Q&gsessionid=GCOmaQvS1F6bLtLKh0qs4Qg6-N3BGnAq35gSXucNC9G78tLuvd9TBw",
-      "title": "Domestic Box Office For May 1999"
+      "domain": "en.wikipedia.org",
+      "url": "https://google.com/goto?url=CAESZgHEIkXX3aYdL8aOslCpGRUzsrfMyjX1wSvXNCbVObMUD_ZGqeZ2_kQGPcfTsatG33hRhU-yusiBaciaNPySBu1SkirvPhyTQuQf5LXIO-dgALlCVcjP2Lkb-2eGXeHH8nU3P7pB2g&gsessionid=sUsnBG5iDMBSHQ_3W72QfPiw-RSg9rSXe0xCBGtudQ6p_B6xt_cb9Q",
+      "title": "Wes Anderson"
      },
      {
       "rank": 7,
-      "domain": "editorial.rottentomatoes.com",
-      "url": "https://google.com/goto?url=CAESeAHEIkXXJjC-lZ8JFk5a7FZVoxCBiuwrAHK0cpSueR79dHbFDKunI2xh4LzP_MvaxNiS41pBFRGELUSJdmPWpyjlMVUkDxWdba8rS9P9ntLNlGUghoRAoOCL9a7h4nvAUOMEudfYvzLXxWzmUh1fLMer9e107TtAGA&gsessionid=GCOmaQvS1F6bLtLKh0qs4Qg6-N3BGnAq35gSXucNC9G78tLuvd9TBw",
-      "title": "The 100 Best Movies of 1999"
+      "domain": "hulu.com",
+      "url": "https://google.com/goto?url=CAEScgHEIkXXYfZSrtlSo8FNwhKhUnqcaDozeJe1vVh4tB9K9O8lHBsaHwMx_BehbhV36z0tZiKBW--I0q69hxic9_Le_jKxLAxaf1pk-yq-9u8be-MoG0xiNv_2RdTPrIcpm5KG_-tjpZ0i474dWJgteEgJSA&gsessionid=sUsnBG5iDMBSHQ_3W72QfPiw-RSg9rSXe0xCBGtudQ6p_B6xt_cb9Q",
+      "title": "All 12 Wes Anderson Movies Ranked"
      },
      {
       "rank": 8,
       "domain": "unknown site",
-      "url": "https://google.com/goto?url=CAESxgEBxCJF19JfkihP5Qki227SJQsqKrbDp9zYDq05Ibjk54-061lT6QTcntH8nR_2zlvYZSQorbfOxSSa3AikJps4MvwrmCpL3uMVhZMpLA-gbBc6ScUHGso-YNoJNgJNR0J3h5ispcFiKW_4bABsUlORvOMzDSvy9PPKwxOHLDWZXQcbENS5ikDx8R36vDclxfCAba0q6tBqbKJd7MQPKw2Y-SZmZ4R7_VNMGTVOBu1JfVVhXlY2t8mtMwuo5p8xpn0tUXhzwm4&gsessionid=GCOmaQvS1F6bLtLKh0qs4Qg6-N3BGnAq35gSXucNC9G78tLuvd9TBw",
-      "title": "What is the best movie of 1999?"
+      "url": "https://google.com/goto?url=CAESZwHEIkXXMo2h7I48lmUGRXgBrQ0x_-8A-wfGRuamQAjFRNmSGVWjJZ9luKCL1HSh6wFeMqHNI75lBdtkBTlI4zMzK2pDgyl5zz-s5PgQDSPVMe4UpvQMC5VxbUY2_P6oABIe-kLm9Hg&gsessionid=sUsnBG5iDMBSHQ_3W72QfPiw-RSg9rSXe0xCBGtudQ6p_B6xt_cb9Q",
+      "title": "All 12 Wes Anderson Movies RANKED!"
      },
      {
       "rank": 9,
-      "domain": "faroutmagazine.co.uk",
-      "url": "https://google.com/goto?url=CAESfwHEIkXXnjJ6vXAeyIb7La7UCSxTswb_arOj5suALE2X8_eu8RlKLDeqaegD8Fzi2QEguU5Ev54eYlou8V8vhqnHrT4KKZLnsbAuKSpm5jHs8IpaJwjYr48HtDzfG4pSZ0qS3iCoqZA6cfutfI5Wr88wdfxk7duWQDIZU_KmXOs&gsessionid=GCOmaQvS1F6bLtLKh0qs4Qg6-N3BGnAq35gSXucNC9G78tLuvd9TBw",
-      "title": "What was the number one movie of 1999?"
+      "domain": "esquire.com",
+      "url": "https://google.com/goto?url=CAESkgEBxCJF106vpLYDjoFlfdf6fwOiduDW2IVo4y-wgoCME09ABrcAXMSTC8_nw9YB1SzBB6Wv24wbulShBGQ8wLshHtD_MGtS8uC8ZP5d6IA467JjvjG9QUU97yT6WbPEwPdT-gtdrdp4zrEzL4Y15H5GGqT6apxCsDEU5_etNoM8CKkPtD5zponCgEymsSDpIPZwMw&gsessionid=sUsnBG5iDMBSHQ_3W72QfPiw-RSg9rSXe0xCBGtudQ6p_B6xt_cb9Q",
+      "title": "Every Wes Anderson Movie, Ranked From Worst to Best"
+     }
+    ],
+    "impressions": 4,
+    "gscPosition": 92,
+    "ourPage": "/discover/wes-anderson-feature-films",
+    "ourRank": null
+   },
+   {
+    "keyword": "batman 2005 trailer",
+    "top": [
+     {
+      "rank": 1,
+      "domain": "unknown site",
+      "url": "https://google.com/goto?url=CAESZgHEIkXXZ0U5utq_x5IZbUD9pkhMsVAKd02Vx155AzCCvxdCX6cQhfV7GqcgNotLc5tQPVbym9PDDGiCG85p1DhjXVEK5GA1DqPvHT11wSlOns3AOJ21d_yE2Z5fC19DlQfR_oBI5Q&gsessionid=HsS8711M90_esAqnWevr-hS7Kku8ZVXrkyrWhFcRKH-TDR41m-B1Sg",
+      "title": "Batman Begins (2005) - Paramount Network Intro"
+     },
+     {
+      "rank": 2,
+      "domain": "dailymotion.com",
+      "url": "https://google.com/goto?url=CAESZQHEIkXXNHre4zlVfZCJuv2nHKC4WxYPJBimZfFJmGyaa5jIAhs_nTcCArwE6x3bVS3-IkFhZea3hXFAgiQUZO5ISe7pKoSVGYC54nPTv5-A3Hbk8wGcFbPzmTrajmy1TKrK1B_2&gsessionid=HsS8711M90_esAqnWevr-hS7Kku8ZVXrkyrWhFcRKH-TDR41m-B1Sg",
+      "title": "[60fps] Batman Begins (2005) Christopher Nolan HD - video ..."
+     },
+     {
+      "rank": 3,
+      "domain": "unknown site",
+      "url": "https://google.com/goto?url=CAESdAHEIkXXYuh3p5h9hjWQkhqXCaZzpJ0SIi9dH3UieBNHVf-SJu4AGrvBlX3B5gfqyaFjOTcGg0eHnyckE9E7hpRQTanjyhHt5EJrCXt0eNiFVt7RkkW7_fmbfRYabgCIktjnv8NAxHj8jnUlgiguabgbs0Kl&gsessionid=HsS8711M90_esAqnWevr-hS7Kku8ZVXrkyrWhFcRKH-TDR41m-B1Sg",
+      "title": "Batman Begins (2005) - Movie"
+     },
+     {
+      "rank": 4,
+      "domain": "unknown site",
+      "url": "https://google.com/goto?url=CAESZwHEIkXXqnDFtwfmf3ENkKYlIC67HLZ4oDFr4MSvk0SayFNMmpGqD_VlhNL1WDzML0adppylqsjVjFsi0BCuTl9u5wboQHnIJLqa_d5ClUQvPTQUx5Q07txO1ipU6oy_9VC9TDFjZUk&gsessionid=HsS8711M90_esAqnWevr-hS7Kku8ZVXrkyrWhFcRKH-TDR41m-B1Sg",
+      "title": "BATMAN BEGINS (2005) TV Spot 9"
+     },
+     {
+      "rank": 5,
+      "domain": "aparat.com",
+      "url": "https://google.com/goto?url=CAESXAHEIkXX9rseRZ9glVA7cPZYSsgia_18Di8C6qMQeUn0Pu0ul920i1Z9fE5nqHvnL6Vq3MAvL_NsZGVKOpfEEufj31ZZlmON_lQtNMzrfr6B9CJudvoCkLrm9B9-&gsessionid=HsS8711M90_esAqnWevr-hS7Kku8ZVXrkyrWhFcRKH-TDR41m-B1Sg",
+      "title": "Batman Begins - 2005 - Official Trailer HD"
+     },
+     {
+      "rank": 6,
+      "domain": "filmaffinity.com",
+      "url": "https://google.com/goto?url=CAESdwHEIkXXBj-U7yhUfZMhVTyM6EfUTjfp22KRhQZzvCzi5XoiEJ98XEJ6VQJOlUTOjKMTDXPmpmq0TtV67M49n2NTUEyhOhqTRp88svYCZ5uSOjN6YKwrLHL1WqFcfkBfswcj0LPFwRGiHIoxiBiaJ2A6PMvJgPiU&gsessionid=HsS8711M90_esAqnWevr-hS7Kku8ZVXrkyrWhFcRKH-TDR41m-B1Sg",
+      "title": "\"Batman Begins \" (2005) - Trailer | vídeos"
+     },
+     {
+      "rank": 7,
+      "domain": "unknown site",
+      "url": "https://google.com/goto?url=CAESZwHEIkXX7NqswRMJslxLyiwPuw6UGCNLU8pDdC0tT761K2jBP66iKHUeuJSz7y35T9zjPN79JOxJ0y8cMElQN0HC_e7KDwml0eUrl1CQzdsW2L2sBCMkqNhuN8UQoFSbjNLz556HHqg&gsessionid=HsS8711M90_esAqnWevr-hS7Kku8ZVXrkyrWhFcRKH-TDR41m-B1Sg",
+      "title": "Opening to Batman Begins 2005 DVD"
+     },
+     {
+      "rank": 8,
+      "domain": "unknown site",
+      "url": "https://google.com/goto?url=CAESrgEBxCJF18kwsvONKaTvT6R_CUfvdB3PMoFM4b2VB2KTMh2fkqqjeMSW6FhI1Zu5BahhC7cpaW5tCxG1LyGr5sWdXpUUkKaQIqTG_6qb5wD_Yi4Spf8YQZZHTT4sPUbij6OyzQimmhgTDcAzV96P_4ZHt8Icr5sR82X6dESQKBxidQHd9wC4Zttsrvt5ZvduvUfn8LQ2F-Liy-bRZ6e-_OyWl4HQsErAe0480y_ZrWc&gsessionid=HsS8711M90_esAqnWevr-hS7Kku8ZVXrkyrWhFcRKH-TDR41m-B1Sg",
+      "title": "Batman Begins 2005 #BatmanBegins #Batman #Batman2005"
      }
     ],
     "impressions": 3,
-    "gscPosition": 90,
-    "ourPage": "/discover/1999-box-office-highlights",
+    "gscPosition": 51.3,
+    "ourPage": "/movies/batman-begins-2005",
     "ourRank": null
    }
   ],
@@ -679,6 +726,15 @@
     "fetch": "SUCCESSFUL"
    },
    {
+    "url": "https://www.movietrailer.channel/free-classic-movies",
+    "verdict": "NEUTRAL",
+    "coverage": "Discovered – currently not indexed",
+    "lastCrawl": null,
+    "googleCanonical": null,
+    "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "fetch": "PAGE_FETCH_STATE_UNSPECIFIED"
+   },
+   {
     "url": "https://www.movietrailer.channel/original-films",
     "verdict": "NEUTRAL",
     "coverage": "Crawled - currently not indexed",
@@ -691,8 +747,26 @@
     "url": "https://www.movietrailer.channel/movies/the-prestige-2006",
     "verdict": "PASS",
     "coverage": "Submitted and indexed",
-    "lastCrawl": "2026-10-18T23:42:55Z",
+    "lastCrawl": "2026-12-07T14:31:11Z",
     "googleCanonical": "https://www.movietrailer.channel/movies/the-prestige-2006",
+    "robots": "ALLOWED",
+    "fetch": "SUCCESSFUL"
+   },
+   {
+    "url": "https://www.movietrailer.channel/discover",
+    "verdict": "PASS",
+    "coverage": "Submitted and indexed",
+    "lastCrawl": "2026-12-08T19:55:17Z",
+    "googleCanonical": "https://www.movietrailer.channel/discover",
+    "robots": "ALLOWED",
+    "fetch": "SUCCESSFUL"
+   },
+   {
+    "url": "https://www.movietrailer.channel/movies/captain-america-the-winter-soldier-2014",
+    "verdict": "PASS",
+    "coverage": "Submitted and indexed",
+    "lastCrawl": "2026-12-01T00:30:30Z",
+    "googleCanonical": "https://www.movietrailer.channel/movies/captain-america-the-winter-soldier-2014",
     "robots": "ALLOWED",
     "fetch": "SUCCESSFUL"
    },
@@ -704,33 +778,6 @@
     "googleCanonical": "https://www.movietrailer.channel/movies/home-alone-1990",
     "robots": "ALLOWED",
     "fetch": "SUCCESSFUL"
-   },
-   {
-    "url": "https://www.movietrailer.channel/movies/the-imitation-game-2014",
-    "verdict": "NEUTRAL",
-    "coverage": "Crawled - currently not indexed",
-    "lastCrawl": "2026-10-28T08:26:39Z",
-    "googleCanonical": "https://www.movietrailer.channel/movies/the-imitation-game-2014",
-    "robots": "ALLOWED",
-    "fetch": "SUCCESSFUL"
-   },
-   {
-    "url": "https://www.movietrailer.channel/movies/weird-science-1985",
-    "verdict": "NEUTRAL",
-    "coverage": "Discovered – currently not indexed",
-    "lastCrawl": null,
-    "googleCanonical": null,
-    "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
-    "fetch": "PAGE_FETCH_STATE_UNSPECIFIED"
-   },
-   {
-    "url": "https://www.movietrailer.channel/movies/the-rocky-horror-picture-show-1975",
-    "verdict": "NEUTRAL",
-    "coverage": "URL is unknown to Google",
-    "lastCrawl": null,
-    "googleCanonical": null,
-    "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
-    "fetch": "PAGE_FETCH_STATE_UNSPECIFIED"
    }
   ],
   "error": null
@@ -740,72 +787,91 @@
   {
    "url": "https://www.movietrailer.channel/",
    "lite": true,
-   "serverSecs": 0.14,
-   "htmlKb": 85,
+   "serverSecs": 0.13,
+   "htmlKb": 90,
    "blocking": 1,
    "images": 36,
    "noDims": 0,
-   "imageKb": 346,
+   "imageKb": 359,
    "psiError": "HTTP Error 429: Too Many Requests"
   },
   {
    "url": "https://www.movietrailer.channel/browse",
    "lite": true,
-   "serverSecs": 0.07,
-   "htmlKb": 243,
+   "serverSecs": 0.26,
+   "htmlKb": 261,
    "blocking": 1,
-   "images": 523,
+   "images": 564,
    "noDims": 0,
    "imageKb": 381,
    "psiError": "HTTP Error 429: Too Many Requests"
   }
  ],
  "quality": {
-  "summary": "557 indexable pages · average 266 words of their own per page · 0 thin · 0 near-duplicate pairs · 0 hard fails",
+  "summary": "600 indexable pages · average 271 words of their own per page · 0 thin · 0 near-duplicate pairs · 0 hard fails",
   "thin": 0,
   "near": 0
  },
  "links": {
-  "internal": 1167,
-  "outside": 1606,
+  "internal": 1259,
+  "outside": 1726,
   "checkedOutside": 150,
   "unsureOutside": 45
  },
- "affiliateOk": 1428,
- "secs": 176,
+ "affiliateOk": 1681,
+ "secs": 185,
  "change": {
   "first": false,
-  "since": "2026-11-25T23:54:45Z",
-  "score": -7,
+  "since": "2026-12-02T15:44:35Z",
+  "score": 0,
   "newIssues": [
-   "4 of your top 8 pages aren't in Google's index",
+   "/browse: 261 KB of HTML",
+   "\"batman begins movie trailer\": we're not in the top 10 (Search Console avg 60); dailymotion.com leads",
+   "\"wes anderson movies\": we're not in the top 10 (Search Console avg 92); imdb.com leads",
+   "\"batman 2005 trailer\": we're not in the top 10 (Search Console avg 51); unknown site leads"
+  ],
+  "fixed": [
    "\"free trailer\": we're not in the top 10 (Search Console avg 72); unknown site leads",
-   "\"the prestige trailer\": we're not in the top 10 (Search Console avg 63); ebay.co.uk leads",
    "\"number 1 movie in 1999\": we're not in the top 10 (Search Console avg 90); en.wikipedia.org leads",
-   "\"insomnia film trailer\": we're not in the top 10 (Search Console avg 73); unknown site leads",
    "\"jurassic park film trailer\": we're not in the top 10 (Search Console avg 77); unknown site leads"
   ],
-  "fixed": [],
-  "impr28": 22,
+  "impr28": 29,
   "clicks28": 0,
-  "views28": -13,
-  "rivals": [],
-  "positions": [
+  "views28": 18,
+  "rivals": [
    {
-    "query": "insomnia film trailer",
-    "was": 62,
-    "now": 72.8
+    "keyword": "the prestige trailer",
+    "new": [
+     "tv.apple.com"
+    ],
+    "dropped": [
+     "ebay.co.uk",
+     "comingsoon.it"
+    ],
+    "ours": null
+   },
+   {
+    "keyword": "insomnia film trailer",
+    "new": [
+     "aparat.com",
+     "themoviedb.org",
+     "filmaffinity.com",
+     "allocine.fr",
+     "pinterest.com"
+    ],
+    "dropped": [
+     "unknown site",
+     "screenrant.com",
+     "tv.apple.com",
+     "unknown site",
+     "uk.news.yahoo.com"
+    ],
+    "ours": null
    }
-  ]
+  ],
+  "positions": []
  },
  "history": [
-  {
-   "at": "2026-11-14T22:17:22Z",
-   "score": 90,
-   "grade": "A",
-   "impr28": 75,
-   "clicks28": 0
-  },
   {
    "at": "2026-11-15T07:41:10Z",
    "score": 96,
@@ -881,6 +947,13 @@
    "score": 99,
    "grade": "A",
    "impr28": 76,
+   "clicks28": 0
+  },
+  {
+   "at": "2026-12-02T15:44:35Z",
+   "score": 92,
+   "grade": "A",
+   "impr28": 98,
    "clicks28": 0
   }
  ],

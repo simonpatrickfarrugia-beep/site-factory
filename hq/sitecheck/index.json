@@ -87,79 +87,79 @@
    "name": "movietrailer.channel",
    "url": "https://www.movietrailer.channel",
    "owner": "imn",
-   "scannedAt": "2026-12-02T15:44:35Z",
+   "scannedAt": "2026-12-09T04:16:08Z",
    "score": 92,
    "grade": "A",
-   "change": -7,
+   "change": 0,
    "first": false,
    "stage": "building",
    "cadenceDays": 7,
-   "nextDue": "2026-12-09",
-   "topFix": "4 of your top 8 pages aren't in Google's index",
+   "nextDue": "2026-12-16",
+   "topFix": "2 of your top 8 pages aren't in Google's index",
    "broken": 0,
-   "newIssues": 6,
-   "fixed": 0,
+   "newIssues": 4,
+   "fixed": 3,
    "costUsd": 0.01,
    "top": [
     {
      "id": "not-indexed",
-     "title": "4 of your top 8 pages aren't in Google's index",
+     "title": "2 of your top 8 pages aren't in Google's index",
      "severity": "high",
      "area": "indexing",
      "fix": "Make the page more useful than what ranks, link to it from the home page, then request indexing in Search Console.",
      "pages": [
-      "/original-films",
-      "/movies/the-imitation-game-2014",
-      "/movies/weird-science-1985",
-      "/movies/the-rocky-horror-picture-show-1975"
+      "/free-classic-movies",
+      "/original-films"
      ],
-     "detail": "/original-films: Crawled - currently not indexed; /movies/the-imitation-game-2014: Crawled - currently not indexed; /movies/weird-science-1985: Discovered – currently not indexed; /movies/the-rocky-ho",
+     "detail": "/free-classic-movies: Discovered – currently not indexed; /original-films: Crawled - currently not indexed",
+     "broken": false
+    },
+    {
+     "id": "speed-html-browse",
+     "title": "/browse: 261 KB of HTML",
+     "severity": "medium",
+     "area": "speed",
+     "fix": "Move long inlined data out of the page or load it on demand.",
+     "pages": [
+      "/browse"
+     ],
+     "detail": "",
      "broken": false
     },
     {
      "id": "few-pages-in-google",
-     "title": "Google shows only 12 of 557 pages (site is 47 days old)",
+     "title": "Google shows only 15 of 600 pages (site is 53 days old)",
      "severity": "low",
      "area": "indexing",
-     "fix": "Nothing to do yet: new sites take about 2 months to show in Google. If it is still under 83 pages on 16 Dec 2026, cut or merge weak pages and earn a few links.",
+     "fix": "Nothing to do yet: new sites take about 2 months to show in Google. If it is still under 90 pages on 16 Dec 2026, cut or merge weak pages and earn a few links.",
      "pages": [],
      "detail": "",
      "broken": false
     },
     {
-     "id": "rival-free-trailer",
-     "title": "\"free trailer\": we're not in the top 10 (Search Console avg 72); unknown site leads",
-     "severity": "low",
-     "area": "rivals",
-     "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
-     "pages": [
-      "/browse"
-     ],
-     "detail": "Top 5: 1. unknown site, 2. play.google.com, 3. unknown site, 4. facebook.com, 5. unknown site",
-     "broken": false
-    },
-    {
      "id": "rival-the-prestige-trailer",
-     "title": "\"the prestige trailer\": we're not in the top 10 (Search Console avg 63); ebay.co.uk leads",
+     "title": "\"the prestige trailer\": we're not in the top 10 (Search Console avg 63); unknown site leads",
      "severity": "low",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
       "/movies/the-prestige-2006"
      ],
-     "detail": "Top 5: 1. ebay.co.uk, 2. imdb.com, 3. unknown site, 4. comingsoon.it, 5. unknown site",
+     "detail": "Top 5: 1. unknown site, 2. imdb.com, 3. unknown site, 4. tv.apple.com, 5. unknown site",
      "broken": false
     },
     {
-     "id": "rival-number-1-movie-in-1999",
-     "title": "\"number 1 movie in 1999\": we're not in the top 10 (Search Console avg 90); en.wikipedia.org leads",
+     "id": "seo-words",
+     "title": "3 page(s) under 250 words",
      "severity": "low",
-     "area": "rivals",
-     "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+     "area": "seo",
+     "fix": "Fine for tools; for guides add the answer people search for.",
      "pages": [
-      "/discover/1999-box-office-highlights"
+      "/movies/mr-irrelevant",
+      "/movies/whalefall-2026",
+      "/movies/winnie-the-pooh-blood-and-honey-3-2025"
      ],
-     "detail": "Top 5: 1. en.wikipedia.org, 2. boxofficemojo.com, 3. imdb.com, 4. the-numbers.com, 5. en.wikipedia.org",
+     "detail": "",
      "broken": false
     }
    ]
@@ -248,18 +248,18 @@
    "name": "tradeadmin.com.au",
    "url": "https://tradeadmin.com.au",
    "owner": "imn",
-   "scannedAt": "2026-12-02T15:44:35Z",
+   "scannedAt": "2026-12-09T04:16:08Z",
    "score": 93,
    "grade": "A",
-   "change": -7,
+   "change": 0,
    "first": false,
    "stage": "building",
    "cadenceDays": 7,
-   "nextDue": "2026-12-09",
+   "nextDue": "2026-12-16",
    "topFix": "1 of your top 8 pages aren't in Google's index",
    "broken": 0,
-   "newIssues": 6,
-   "fixed": 0,
+   "newIssues": 2,
+   "fixed": 2,
    "costUsd": 0.01,
    "top": [
     {
@@ -271,55 +271,55 @@
      "pages": [
       "/job-management-software"
      ],
-     "detail": "/job-management-software: URL is unknown to Google",
+     "detail": "/job-management-software: Discovered – currently not indexed",
      "broken": false
     },
     {
-     "id": "rival-servicem8-vs",
-     "title": "\"servicem8 vs\": we're not in the top 10 (Search Console avg 77); itqlick.com leads",
+     "id": "rival-servicem8-vs-tradify",
+     "title": "\"servicem8 vs tradify\": we're not in the top 10 (Search Console avg 66); tradifyhq.com leads",
      "severity": "low",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
       "/tradify-vs-servicem8"
      ],
-     "detail": "Top 5: 1. itqlick.com, 2. tpstech.au, 3. softwareworld.co, 4. cleverops.com.au, 5. softwareworld.co",
+     "detail": "Top 5: 1. tradifyhq.com, 2. tradietally.com.au, 3. triggrr.com.au, 4. ctrlshift.au, 5. sysbilt.com",
      "broken": false
     },
     {
      "id": "rival-servicem8-tradify-comparison",
-     "title": "\"servicem8 tradify comparison\": we're not in the top 10 (Search Console avg 76); tradifyhq.com leads",
+     "title": "\"servicem8 tradify comparison\": we're not in the top 10 (Search Console avg 71); tpstech.au leads",
      "severity": "low",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
       "/tradify-vs-servicem8"
      ],
-     "detail": "Top 5: 1. tradifyhq.com, 2. tradieautomate.com, 3. kindraai.dev, 4. profitgeeks.com.au, 5. gladstonedigital.com.au",
+     "detail": "Top 5: 1. tpstech.au, 2. tpstech.au, 3. facebook.com, 4. agenticx.au, 5. tradieflow.net.au",
      "broken": false
     },
     {
-     "id": "rival-servicem8-pricing",
-     "title": "\"servicem8 pricing\": we're not in the top 10 (Search Console avg 74); servicescale.com.au leads",
-     "severity": "low",
-     "area": "rivals",
-     "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
-     "pages": [
-      "/tradify-vs-servicem8"
-     ],
-     "detail": "Top 5: 1. servicescale.com.au, 2. stack18.com, 3. sysbilt.com, 4. servly.au, 5. bizzieapp.com",
-     "broken": false
-    },
-    {
-     "id": "rival-job-management-app",
-     "title": "\"job management app\": we're not in the top 10 (Search Console avg 94); play.google.com leads",
+     "id": "rival-job-management-app-australia",
+     "title": "\"job management app australia\": we're not in the top 10 (Search Console avg 67); rosterelf.com leads",
      "severity": "low",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
       "/which-job-app"
      ],
-     "detail": "Top 5: 1. play.google.com, 2. play.google.com, 3. capterra.com.au, 4. tradifyhq.com, 5. invoiceflexi.com",
+     "detail": "Top 5: 1. rosterelf.com, 2. novida.com.au, 3. play.google.com, 4. play.google.com, 5. facebook.com",
+     "broken": false
+    },
+    {
+     "id": "rival-servicem8-pricing",
+     "title": "\"servicem8 pricing\": we're not in the top 10 (Search Console avg 72); cdn.prod.website-files.com leads",
+     "severity": "low",
+     "area": "rivals",
+     "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+     "pages": [
+      "/servicem8-pricing"
+     ],
+     "detail": "Top 5: 1. cdn.prod.website-files.com, 2. itqlick.com, 3. itqlick.com, 4. itqlick.com, 5. simplifi.com.au",
      "broken": false
     }
    ]
@@ -567,31 +567,77 @@
    "name": "discountmate.com.au",
    "url": "https://discountmate.com.au",
    "owner": "imn",
-   "scannedAt": "2026-12-02T23:55:53Z",
-   "score": 96,
-   "grade": "A",
-   "change": 3,
+   "scannedAt": "2026-12-09T04:16:08Z",
+   "score": 89,
+   "grade": "B",
+   "change": -7,
    "first": false,
    "stage": "building",
    "cadenceDays": 7,
-   "nextDue": "2026-12-09",
-   "topFix": "5 page(s) under 250 words",
-   "broken": 0,
-   "newIssues": 0,
-   "fixed": 2,
-   "costUsd": 0,
+   "nextDue": "2026-12-16",
+   "topFix": "\"which online retailers offer the best available coupons for fashion purchases in australia?\": we're not in the top 10 (Search Console avg 6); ru.pinterest.com leads",
+   "broken": 1,
+   "newIssues": 9,
+   "fixed": 0,
+   "costUsd": 0.01,
    "top": [
     {
-     "id": "seo-words",
-     "title": "5 page(s) under 250 words",
-     "severity": "low",
-     "area": "seo",
-     "fix": "Fine for tools; for guides add the answer people search for.",
+     "id": "rival-which-online-retailers-offer-the-best-available-coupons-for-fashion-purchases-in-australia",
+     "title": "\"which online retailers offer the best available coupons for fashion purchases in australia?\": we're not in the top 10 (Search Console avg 6); ru.pinterest.com leads",
+     "severity": "medium",
+     "area": "rivals",
+     "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
-      "/",
-      "/stores",
-      "/still-working",
-      "/about"
+      "/"
+     ],
+     "detail": "Top 5: 1. ru.pinterest.com, 2. au.hotdeals.com, 3. ru.pinterest.com, 4. couponese.com, 5. au.coupert.com",
+     "broken": false
+    },
+    {
+     "id": "rival-what-coupon-codes-are-available-for-clothing-and-fashion-purchases",
+     "title": "\"what coupon codes are available for clothing and fashion purchases?\": we're not in the top 10 (Search Console avg 5); au.coupert.com leads",
+     "severity": "medium",
+     "area": "rivals",
+     "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+     "pages": [
+      "/"
+     ],
+     "detail": "Top 5: 1. au.coupert.com, 2. au.hotdeals.com, 3. clothingric.com, 4. lovecoupons.com.au, 5. dealdrop.com",
+     "broken": false
+    },
+    {
+     "id": "not-indexed",
+     "title": "1 of your top 8 pages aren't in Google's index",
+     "severity": "high",
+     "area": "indexing",
+     "fix": "Make the page more useful than what ranks, link to it from the home page, then request indexing in Search Console.",
+     "pages": [
+      "/showpo-discount-code"
+     ],
+     "detail": "/showpo-discount-code: Excluded by ‘noindex’ tag",
+     "broken": false
+    },
+    {
+     "id": "broken-outside",
+     "title": "3 outside link(s) go to a missing page",
+     "severity": "medium",
+     "area": "health",
+     "fix": "Update or remove the links (often an official website that moved).",
+     "pages": [
+      "/adidas-discount-code",
+      "/sales/boxing-day"
+     ],
+     "detail": "https://www.adidas.com.au/ (no answer); https://www.adidas.com.au/student-discount (no answer); https://www.fairwork.gov.au/employment-conditions/public-holidays/2026-public-holidays (no answer)",
+     "broken": true
+    },
+    {
+     "id": "seo-title",
+     "title": "1 title outside 30–65 characters",
+     "severity": "medium",
+     "area": "seo",
+     "fix": "Rewrite to 30–65 characters with the main search first.",
+     "pages": [
+      "/princess-polly-discount-code"
      ],
      "detail": "",
      "broken": false
@@ -599,12 +645,13 @@
    ]
   }
  },
- "updated": "2026-12-08T06:31:07Z",
+ "updated": "2026-12-09T04:16:08Z",
  "lastRun": {
-  "at": "2026-12-08T06:31:07Z",
+  "at": "2026-12-09T04:16:08Z",
   "scanned": [
-   "vic",
-   "community-help-co"
+   "trailers",
+   "trade-admin",
+   "discountmate"
   ]
  }
 }
