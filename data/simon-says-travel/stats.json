@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-08T19:00:08.840Z",
+ "generatedAt": "2026-12-09T19:00:09.708Z",
  "period": {
-  "start": "2026-11-10",
-  "end": "2026-12-07"
+  "start": "2026-11-11",
+  "end": "2026-12-08"
  },
  "gscPeriod": {
-  "start": "2026-11-08",
-  "end": "2026-12-05"
+  "start": "2026-11-09",
+  "end": "2026-12-06"
  },
  "sources": {
   "ga4": true,
@@ -14,9 +14,9 @@
   "notes": []
  },
  "totals": {
-  "views": 26,
+  "views": 27,
   "prevViews": 3,
-  "users": 25,
+  "users": 26,
   "cta": {},
   "gscClicks": 0,
   "gscImpressions": 22
@@ -106,21 +106,26 @@
    "date": "2026-12-07",
    "views": 3,
    "cta": 0
+  },
+  {
+   "date": "2026-12-08",
+   "views": 1,
+   "cta": 0
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 26,
+   "views": 27,
    "prevViews": 3,
-   "users": 25,
+   "users": 26,
    "cta": {},
    "gscClicks": 0,
    "gscImpressions": 5,
    "gscPosition": 5.2,
    "topQuery": null,
-   "allViews": 29,
-   "d7": 10,
+   "allViews": 30,
+   "d7": 11,
    "prev7": 3
   },
   {
@@ -230,11 +235,6 @@
   }
  ],
  "gscDaily": [
-  {
-   "date": "2026-11-08",
-   "clicks": 0,
-   "impressions": 0
-  },
   {
    "date": "2026-11-09",
    "clicks": 0,
@@ -369,12 +369,17 @@
    "date": "2026-12-05",
    "clicks": 0,
    "impressions": 1
+  },
+  {
+   "date": "2026-12-06",
+   "clicks": 0,
+   "impressions": 0
   }
  ],
  "allTime": {
   "start": "2026-11-05",
-  "views": 29,
-  "users": 28,
+  "views": 30,
+  "users": 29,
   "cta": {},
   "daily": [
    {
@@ -466,6 +471,11 @@
     "date": "2026-12-07",
     "views": 3,
     "cta": 0
+   },
+   {
+    "date": "2026-12-08",
+    "views": 1,
+    "cta": 0
    }
   ]
  },
@@ -474,7 +484,7 @@
    {
     "source": "(direct)",
     "medium": "(none)",
-    "sessions": 25
+    "sessions": 26
    },
    {
     "source": "movietrailer.channel",
@@ -530,6 +540,12 @@
     "source": "(direct)",
     "medium": "(none)",
     "sessions": 3
+   },
+   {
+    "date": "2026-12-08",
+    "source": "(direct)",
+    "medium": "(none)",
+    "sessions": 1
    }
   ]
  }
