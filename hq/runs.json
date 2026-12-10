@@ -2,9 +2,9 @@
  "_about": "Last run of each AI worker (claude.ai scheduled task). Each skill's final step updates only its own entry. Checked daily by scripts/health.py (limits in hq/health.json).",
  "workers": {
   "imn-radar": {
-   "at": "2026-12-08T20:42:23Z",
+   "at": "2026-12-10T20:36:59Z",
    "ok": true,
-   "note": "0 added: queue 23 of 25, IMN full, CHC paced (12 drafts waiting), 3 Vic dead ends (Kyneton, Lakes Entrance, Bright); playbook updated"
+   "note": "0 added: queue 23 of 25; IMN full, CHC paced, Vic 3 dead ends (Daylesford x2, Warrnambool). Bottleneck is sending: none since 18 Nov."
   },
   "morning-report": {
    "at": "2026-12-09T21:57:44Z",
