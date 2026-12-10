@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-09T19:00:09.708Z",
+ "generatedAt": "2026-12-10T19:00:08.690Z",
  "period": {
-  "start": "2026-11-11",
-  "end": "2026-12-08"
+  "start": "2026-11-12",
+  "end": "2026-12-09"
  },
  "gscPeriod": {
-  "start": "2026-11-09",
-  "end": "2026-12-06"
+  "start": "2026-11-10",
+  "end": "2026-12-07"
  },
  "sources": {
   "ga4": true,
@@ -14,9 +14,9 @@
   "notes": []
  },
  "totals": {
-  "views": 27,
+  "views": 28,
   "prevViews": 3,
-  "users": 26,
+  "users": 27,
   "cta": {},
   "gscClicks": 0,
   "gscImpressions": 22
@@ -111,22 +111,27 @@
    "date": "2026-12-08",
    "views": 1,
    "cta": 0
+  },
+  {
+   "date": "2026-12-09",
+   "views": 1,
+   "cta": 0
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 27,
+   "views": 28,
    "prevViews": 3,
-   "users": 26,
+   "users": 27,
    "cta": {},
    "gscClicks": 0,
    "gscImpressions": 5,
    "gscPosition": 5.2,
    "topQuery": null,
-   "allViews": 30,
-   "d7": 11,
-   "prev7": 3
+   "allViews": 31,
+   "d7": 10,
+   "prev7": 5
   },
   {
    "path": "/destinations/japan",
@@ -135,8 +140,8 @@
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 13,
-   "gscPosition": 24.7,
+   "gscImpressions": 12,
+   "gscPosition": 25.8,
    "topQuery": "flights to japan 2027"
   },
   {
@@ -146,8 +151,8 @@
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 3,
-   "gscPosition": 20.3,
+   "gscImpressions": 4,
+   "gscPosition": 25.5,
    "topQuery": "flights to europe 2027"
   },
   {
@@ -171,17 +176,17 @@
    "page": "/destinations/japan"
   },
   {
-   "query": "when should australians book japan flights in 2026",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 10.5,
-   "page": "/destinations/japan"
-  },
-  {
    "query": "flights to europe 2027",
    "clicks": 0,
    "impressions": 1,
    "position": 55,
+   "page": "/destinations/europe"
+  },
+  {
+   "query": "flights to europe from australia",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 41,
    "page": "/destinations/europe"
   },
   {
@@ -232,14 +237,16 @@
    "impressions": 1,
    "position": 10,
    "page": "/destinations/japan"
+  },
+  {
+   "query": "when should australians book japan flights in 2026",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 10,
+   "page": "/destinations/japan"
   }
  ],
  "gscDaily": [
-  {
-   "date": "2026-11-09",
-   "clicks": 0,
-   "impressions": 1
-  },
   {
    "date": "2026-11-10",
    "clicks": 0,
@@ -374,12 +381,17 @@
    "date": "2026-12-06",
    "clicks": 0,
    "impressions": 0
+  },
+  {
+   "date": "2026-12-07",
+   "clicks": 0,
+   "impressions": 1
   }
  ],
  "allTime": {
   "start": "2026-11-05",
-  "views": 30,
-  "users": 29,
+  "views": 31,
+  "users": 30,
   "cta": {},
   "daily": [
    {
@@ -476,6 +488,11 @@
     "date": "2026-12-08",
     "views": 1,
     "cta": 0
+   },
+   {
+    "date": "2026-12-09",
+    "views": 1,
+    "cta": 0
    }
   ]
  },
@@ -484,7 +501,7 @@
    {
     "source": "(direct)",
     "medium": "(none)",
-    "sessions": 26
+    "sessions": 27
    },
    {
     "source": "movietrailer.channel",
@@ -543,6 +560,12 @@
    },
    {
     "date": "2026-12-08",
+    "source": "(direct)",
+    "medium": "(none)",
+    "sessions": 1
+   },
+   {
+    "date": "2026-12-09",
     "source": "(direct)",
     "medium": "(none)",
     "sessions": 1

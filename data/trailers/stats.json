@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-09T19:00:09.708Z",
+ "generatedAt": "2026-12-10T19:00:08.690Z",
  "period": {
-  "start": "2026-11-11",
-  "end": "2026-12-08"
+  "start": "2026-11-12",
+  "end": "2026-12-09"
  },
  "gscPeriod": {
-  "start": "2026-11-09",
-  "end": "2026-12-06"
+  "start": "2026-11-10",
+  "end": "2026-12-07"
  },
  "sources": {
   "ga4": true,
@@ -14,9 +14,9 @@
   "notes": []
  },
  "totals": {
-  "views": 77,
-  "prevViews": 155,
-  "users": 49,
+  "views": 78,
+  "prevViews": 154,
+  "users": 50,
   "cta": {
    "films_banner": 1,
    "disc": 1
@@ -99,27 +99,32 @@
    "date": "2026-12-08",
    "views": 1,
    "cta": 0
+  },
+  {
+   "date": "2026-12-09",
+   "views": 1,
+   "cta": 0
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 30,
+   "views": 31,
    "prevViews": 44,
-   "users": 27,
+   "users": 28,
    "cta": {
     "films_banner": 1
    },
    "gscClicks": 0,
-   "gscImpressions": 3,
-   "gscPosition": 41,
-   "topQuery": "movietr",
-   "allViews": 214,
+   "gscImpressions": 1,
+   "gscPosition": 8,
+   "topQuery": null,
+   "allViews": 215,
    "allCta": {
     "films_banner": 2
    },
-   "d7": 15,
-   "prev7": 2
+   "d7": 12,
+   "prev7": 5
   },
   {
    "path": "/browse",
@@ -133,7 +138,7 @@
    "topQuery": "free trailer",
    "allViews": 43,
    "d7": 2,
-   "prev7": 1
+   "prev7": 0
   },
   {
    "path": "/free-classic-movies",
@@ -267,8 +272,8 @@
    "allCta": {
     "disc": 1
    },
-   "d7": 1,
-   "prev7": 0
+   "prev7": 1,
+   "d7": 0
   },
   {
    "path": "/discover/90s-sci-fi-blockbusters",
@@ -383,7 +388,7 @@
   {
    "path": "/movies/whalefall-2026",
    "views": 0,
-   "prevViews": 1,
+   "prevViews": 0,
    "users": 0,
    "cta": {},
    "gscClicks": 0,
@@ -399,8 +404,8 @@
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 2,
-   "gscPosition": 98,
+   "gscImpressions": 4,
+   "gscPosition": 91.5,
    "topQuery": "the last jedi trailer",
    "allViews": 3
   },
@@ -459,7 +464,7 @@
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 49,
+   "gscImpressions": 48,
    "gscPosition": 61.3,
    "topQuery": "the prestige trailer",
    "allViews": 2
@@ -1290,8 +1295,8 @@
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 13,
-   "gscPosition": 86.2,
+   "gscImpressions": 14,
+   "gscPosition": 86.4,
    "topQuery": "wes anderson movies"
   },
   {
@@ -1412,13 +1417,6 @@
    "page": "/discover/wes-anderson-feature-films"
   },
   {
-   "query": "prestige trailer",
-   "clicks": 0,
-   "impressions": 4,
-   "position": 62.8,
-   "page": "/movies/the-prestige-2006"
-  },
-  {
    "query": "trailer for the prestige",
    "clicks": 0,
    "impressions": 4,
@@ -1447,11 +1445,11 @@
    "page": "/discover/1999-box-office-highlights"
   },
   {
-   "query": "movietr",
+   "query": "prestige trailer",
    "clicks": 0,
-   "impressions": 2,
-   "position": 57.5,
-   "page": "/"
+   "impressions": 3,
+   "position": 63,
+   "page": "/movies/the-prestige-2006"
   },
   {
    "query": "insomnia trailer",
@@ -1538,6 +1536,20 @@
    "page": "/movies/star-wars-episode-viii---the-last-jedi-2017"
   },
   {
+   "query": "trailer for the last jedi",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 86,
+   "page": "/movies/star-wars-episode-viii---the-last-jedi-2017"
+  },
+  {
+   "query": "trailer last jedi",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 84,
+   "page": "/movies/star-wars-episode-viii---the-last-jedi-2017"
+  },
+  {
    "query": "free movie trailers",
    "clicks": 0,
    "impressions": 1,
@@ -1619,6 +1631,13 @@
    "clicks": 0,
    "impressions": 1,
    "position": 93,
+   "page": "/discover/wes-anderson-feature-films"
+  },
+  {
+   "query": "wes anderson filme",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 89,
    "page": "/discover/wes-anderson-feature-films"
   },
   {
@@ -1707,11 +1726,6 @@
   }
  ],
  "gscDaily": [
-  {
-   "date": "2026-11-09",
-   "clicks": 0,
-   "impressions": 3
-  },
   {
    "date": "2026-11-10",
    "clicks": 0,
@@ -1846,12 +1860,17 @@
    "date": "2026-12-06",
    "clicks": 0,
    "impressions": 10
+  },
+  {
+   "date": "2026-12-07",
+   "clicks": 0,
+   "impressions": 3
   }
  ],
  "allTime": {
   "start": "2026-09-13",
-  "views": 449,
-  "users": 282,
+  "views": 450,
+  "users": 283,
   "cta": {
    "films_banner": 2,
    "disc": 1,
@@ -2183,6 +2202,11 @@
     "date": "2026-12-08",
     "views": 1,
     "cta": 0
+   },
+   {
+    "date": "2026-12-09",
+    "views": 1,
+    "cta": 0
    }
   ]
  },
@@ -2191,7 +2215,7 @@
    {
     "source": "(direct)",
     "medium": "(none)",
-    "sessions": 40
+    "sessions": 41
    },
    {
     "source": "chatgpt.com",
@@ -2216,12 +2240,6 @@
    }
   ],
   "daily": [
-   {
-    "date": "2026-11-25",
-    "source": "(direct)",
-    "medium": "(none)",
-    "sessions": 2
-   },
    {
     "date": "2026-11-26",
     "source": "yandex.ru",
@@ -2272,6 +2290,12 @@
    },
    {
     "date": "2026-12-08",
+    "source": "(direct)",
+    "medium": "(none)",
+    "sessions": 1
+   },
+   {
+    "date": "2026-12-09",
     "source": "(direct)",
     "medium": "(none)",
     "sessions": 1
