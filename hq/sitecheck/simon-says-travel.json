@@ -3,11 +3,11 @@
  "name": "simonsaystravel.com.au",
  "url": "https://simonsaystravel.com.au",
  "owner": "imn",
- "scannedAt": "2026-12-03T20:16:16Z",
+ "scannedAt": "2026-12-10T08:30:46Z",
  "stage": "building",
  "stageWhy": "no revenue in the last 60 days",
  "cadenceDays": 7,
- "nextDue": "2026-12-11",
+ "nextDue": "2026-12-17",
  "score": 92,
  "grade": "A",
  "areas": {
@@ -52,7 +52,7 @@
    "label": "Competitors"
   }
  },
- "pages": 27,
+ "pages": 28,
  "findings": [
   {
    "id": "not-indexed",
@@ -62,12 +62,12 @@
    "fix": "Make the page more useful than what ranks, link to it from the home page, then request indexing in Search Console.",
    "pages": [
     "/reports",
+    "/reports/2026-12",
     "/reports/2026-11",
-    "/destinations",
-    "/destinations/sydney"
+    "/destinations"
    ],
    "count": 4,
-   "detail": "/reports: Discovered – currently not indexed; /reports/2026-11: Discovered – currently not indexed; /destinations: Discovered – currently not indexed; /destinations/sydney: Discovered – currently not indexed",
+   "detail": "/reports: URL is unknown to Google; /reports/2026-12: Discovered – currently not indexed; /reports/2026-11: URL is unknown to Google; /destinations: URL is unknown to Google",
    "impact": 5.0,
    "broken": false
   },
@@ -75,7 +75,7 @@
    "id": "few-pages-in-google",
    "area": "indexing",
    "severity": "low",
-   "title": "Google shows only 3 of 27 pages (site is 29 days old)",
+   "title": "Google shows only 4 of 28 pages (site is 35 days old)",
    "fix": "Nothing to do yet: new sites take about 2 months to show in Google. If it is still under 4 pages on 4 Jan 2027, cut or merge weak pages and earn a few links.",
    "pages": [],
    "count": 1,
@@ -87,56 +87,28 @@
    "id": "rival-when-should-australians-book-japan-flights-in-2026",
    "area": "rivals",
    "severity": "medium",
-   "title": "\"when should australians book japan flights in 2026\": we're not in the top 10 (Search Console avg 10); helloroam.com leads",
+   "title": "\"when should australians book japan flights in 2026\": we're not in the top 10 (Search Console avg 10); travelandtourworld.com leads",
    "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
    "pages": [
     "/destinations/japan"
    ],
    "count": 1,
-   "detail": "Top 5: 1. helloroam.com, 2. unknown site, 3. flytravio.com, 4. unknown site, 5. escape.news.com.au",
-   "impact": 2.8,
+   "detail": "Top 5: 1. travelandtourworld.com, 2. ozbargain.com.au, 3. travelandtourworld.com, 4. discoverjapanhidden.com, 5. unknown site",
+   "impact": 2.7,
    "broken": false
   },
   {
    "id": "rival-flights-to-japan-2026",
    "area": "rivals",
    "severity": "medium",
-   "title": "\"flights to japan 2026\": we're not in the top 10 (Search Console avg 11); wegotravel.jp leads",
+   "title": "\"flights to japan 2026\": we're not in the top 10 (Search Console avg 11); sa.wego.com leads",
    "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
    "pages": [
     "/destinations/japan"
    ],
    "count": 1,
-   "detail": "Top 5: 1. wegotravel.jp, 2. wego.qa, 3. google.at, 4. facebook.com, 5. wego.com",
-   "impact": 2.8,
-   "broken": false
-  },
-  {
-   "id": "rival-flights-to-japan-december",
-   "area": "rivals",
-   "severity": "medium",
-   "title": "\"flights to japan december\": we're not in the top 10 (Search Console avg 8); wegotravel.jp leads",
-   "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
-   "pages": [
-    "/destinations/japan"
-   ],
-   "count": 1,
-   "detail": "Top 5: 1. wegotravel.jp, 2. wego.com.sg, 3. instagram.com, 4. wegotravel.jp, 5. facebook.com",
-   "impact": 2.8,
-   "broken": false
-  },
-  {
-   "id": "rival-january-flights-to-japan",
-   "area": "rivals",
-   "severity": "medium",
-   "title": "\"january flights to japan\": we're not in the top 10 (Search Console avg 13); wegotravel.jp leads",
-   "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
-   "pages": [
-    "/destinations/japan"
-   ],
-   "count": 1,
-   "detail": "Top 5: 1. wegotravel.jp, 2. google.at, 3. facebook.com, 4. ozbargain.com.au, 5. travel.raa.com.au",
-   "impact": 2.8,
+   "detail": "Top 5: 1. sa.wego.com, 2. iq.wego.com, 3. shopback.com.au, 4. travelandtourworld.com, 5. travel.raa.com.au",
+   "impact": 2.7,
    "broken": false
   },
   {
@@ -149,23 +121,51 @@
     "/destinations/japan"
    ],
    "count": 1,
-   "detail": "Top 5: 1. wegotravel.jp, 2. wego.qa, 3. wegotravel.jp, 4. sa.wego.com, 5. google.at",
+   "detail": "Top 5: 1. wegotravel.jp, 2. wegotravel.jp, 3. au.wego.com, 4. facebook.com, 5. wego.qa",
    "impact": 1.1,
+   "broken": false
+  },
+  {
+   "id": "rival-best-time-to-fly-to-japan",
+   "area": "rivals",
+   "severity": "low",
+   "title": "\"best time to fly to japan\": we're not in the top 10 (Search Console avg 92); intrepidtravel.com leads",
+   "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+   "pages": [
+    "/destinations/japan"
+   ],
+   "count": 1,
+   "detail": "Top 5: 1. intrepidtravel.com, 2. audleytravel.com, 3. unknown site, 4. travelandleisure.com, 5. skyscanner.com.au",
+   "impact": 1.1,
+   "broken": false
+  },
+  {
+   "id": "rival-flights-to-europe-2027",
+   "area": "rivals",
+   "severity": "low",
+   "title": "\"flights to europe 2027\": we're not in the top 10 (Search Console avg 55); unknown site leads",
+   "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+   "pages": [
+    "/destinations/europe"
+   ],
+   "count": 1,
+   "detail": "Top 5: 1. unknown site, 2. qantas.com, 3. unknown site, 4. escape.news.com.au, 5. knights.htg.com.au",
+   "impact": 1.0,
    "broken": false
   }
  ],
  "google": {
-  "impr7": 6,
-  "imprPrev7": 1,
+  "impr7": 5,
+  "imprPrev7": 6,
   "clicks7": 0,
   "clicksPrev7": 0,
-  "impr28": 17,
+  "impr28": 22,
   "clicks28": 0,
-  "views28": 19,
-  "viewsPrev28": 0,
+  "views28": 27,
+  "viewsPrev28": 3,
   "recentViews": 5,
-  "lastGa4Day": "2026-11-26",
-  "gscTo": "2026-11-29"
+  "lastGa4Day": "2026-12-08",
+  "gscTo": "2026-12-06"
  },
  "queries": [
   {
@@ -177,6 +177,21 @@
    "query": "when should australians book japan flights in 2026",
    "position": 10.5,
    "impressions": 2
+  },
+  {
+   "query": "flights to europe 2027",
+   "position": 55,
+   "impressions": 1
+  },
+  {
+   "query": "best time to fly to japan",
+   "position": 92,
+   "impressions": 1
+  },
+  {
+   "query": "flights to japan",
+   "position": 5,
+   "impressions": 1
   },
   {
    "query": "flights to japan 2026",
@@ -212,56 +227,56 @@
      {
       "rank": 1,
       "domain": "wegotravel.jp",
-      "url": "https://google.com/goto?url=CAESfAHEIkXXsQpVkVy49f_oWJQa7DFe6RopWcUBB6rgEXZk0puZ2Y1TQRvw4e_KlB3bmltuaBpXS_h136-qPLmXnAIkqQCtiCEAsPm_dqvCfcaIC9f1aNobCivU6Q3SsWgkDN0--icjEZDY9JTt_KVOR42qmDBJMoGLPvFhcX4&gsessionid=JQw4FGKullZYEUNePP_Luzx2lOydMijO_QCztZeVpin4nFdewUjC2w",
+      "url": "https://google.com/goto?url=CAESfAHEIkXXsSZPkUK4jtMqsBv4GL9aKPc5VXW9vrBQZkY8HPjP25GQiQVNY9unUriWt91tSszQQLWndEi1FdBVA4K8nvHGg42OjRRqza3rNpky6h_XObgg3OH0ziOeQN_Fz-43V8Mnu_PbffYDH_A6YfVc9ufjOzwbuVN9dHQ&gsessionid=ZumT0XHU9ncRwYO38HJeKRkpnUXMm0Hw1t4pj5KVcA-_vQ009W08ig",
       "title": "Application error: a client-side exception has ..."
      },
      {
       "rank": 2,
-      "domain": "wego.qa",
-      "url": "https://google.com/goto?url=CAEShwEBxCJF12Gg45zPWX4tzUIfJx1j8lPZkAuuJjK6gYjtS7jxyYYQ20KgmMwzDZuJGJixM_-ydjlPhglyfKok3Jl43IutAARX5JwfM1JOgVJX63xGud6p_pTMGZ27Wg9uydBlddeq06Bbo2ae17KvkXBmL7lay8UT9bviiqtdr8DXNeQueFhz4Uk&gsessionid=JQw4FGKullZYEUNePP_Luzx2lOydMijO_QCztZeVpin4nFdewUjC2w",
+      "domain": "wegotravel.jp",
+      "url": "https://google.com/goto?url=CAESfAHEIkXX7dTNNY42ootznYdOiYs-0F5XUSuPpNb9Tp039Vw284lmSAJMcfi6vDYt_lh34ETRsc3y-tCHJ6uOmeZ35fCAbwB5hoJcvzW2XXrt_FtR2OGXU8aeoN6sopsNTHYo3evOOcOKLdfK_qmIgxPf39ccoumat2xTeBg&gsessionid=ZumT0XHU9ncRwYO38HJeKRkpnUXMm0Hw1t4pj5KVcA-_vQ009W08ig",
       "title": "Application error: a client-side exception has ..."
      },
      {
       "rank": 3,
-      "domain": "wegotravel.jp",
-      "url": "https://google.com/goto?url=CAESfAHEIkXXIhAijL8yuUxPz6mqsKNJ_YDooWWdZyxaYXI8flT7IZn4dJUkKFVA5KEi1aSQLof-At6yEe6f14L0hqpxwQp7b0tq8igBDCUEZ_nZpYXKMdD81qEkFg6hZFB6bE1ZmEKijhBkjrO59ac9g6fn4Lh5l3h_ZrAcUnI&gsessionid=JQw4FGKullZYEUNePP_Luzx2lOydMijO_QCztZeVpin4nFdewUjC2w",
-      "title": "Application error: a client-side exception has ..."
+      "domain": "au.wego.com",
+      "url": "https://google.com/goto?url=CAEShgEBxCJF19Is-n_TxXLhbkUVhWV6jUh-_Q4F7_59woQOjRrUVxWoYrOIzMn3haRzgY_Z2FQVdaBZ6G2leunQdY6wSjx_9nNM77Hmz57YRSfoK-uyIptVx13uJbEJvvftKjH6fpM7WSwh5CBq6d9SYNmJroG_c8fD1GWtxd_aii4WbYKph0cT1g&gsessionid=ZumT0XHU9ncRwYO38HJeKRkpnUXMm0Hw1t4pj5KVcA-_vQ009W08ig",
+      "title": "Cheap Flights From Australia To Japan From A$670"
      },
      {
       "rank": 4,
-      "domain": "sa.wego.com",
-      "url": "https://google.com/goto?url=CAESiQEBxCJF1yjCFKJgNG7N2nnmIH-3MsrdbCb6YThxDQoOGws7Zu8Voaq916ot94qkpZ-NV2nc_TzC2tn_6g__mKzW1sBSowdgTAUDU7-Vjm2lF5Ap7G_OM3Yy5Qtr8gC1l6Z544wCpldu96KtT2zPtqMfid7mVvVHpaNNfTE5pPW-BCBcDYr53gR_rw&gsessionid=JQw4FGKullZYEUNePP_Luzx2lOydMijO_QCztZeVpin4nFdewUjC2w",
-      "title": "https://sa.wego.com/en/flights/au/jp/cheapest-flig..."
+      "domain": "facebook.com",
+      "url": "https://google.com/goto?url=CAESjwEBxCJF19HexO4UeiG9_Nct_fdZeSijUQ-I2Bdkh-IoE9OTw2UKA0LqCL3ysx9Qzw1FIX0pwdDrl8g4lVO_mKcYVVlvlzxBanRnNNQ0FCoNnCEjgRcMWCGVV8WimQxo3OrWUq67IM8IfEPJNlYXSSF1A72VWQZZ5V8u7IAHoZRrhH2yMwDI0cnUDsuzG05xsg&gsessionid=ZumT0XHU9ncRwYO38HJeKRkpnUXMm0Hw1t4pj5KVcA-_vQ009W08ig",
+      "title": "HOT! Cheap Flights from Australia to Japan for only A$463 ..."
      },
      {
       "rank": 5,
-      "domain": "google.at",
-      "url": "https://www.google.at/travel/explore/flights-to-Japan.html?gl=AU&hl=en",
-      "title": "Explore - Google"
+      "domain": "wego.qa",
+      "url": "https://google.com/goto?url=CAEShwEBxCJF14PKM3XEBuuKtQu9S1U84s0U0su77x55gUJP6R878TAl2tS6XGeqUBpmM9sC_hB4AcQmJqZGIHHfbdpSKU8Cjb8_5JhMFdWVJBSYRYIHXu07O6RFYeDFQemr6w7xMRKXSqm7eI7IE2jFCUYUMkKqin9jFVJY5Lw2m0PE89RDONQCVvk&gsessionid=ZumT0XHU9ncRwYO38HJeKRkpnUXMm0Hw1t4pj5KVcA-_vQ009W08ig",
+      "title": "Application error: a client-side exception has ..."
      },
      {
       "rank": 6,
       "domain": "facebook.com",
-      "url": "https://google.com/goto?url=CAES0QEBxCJF1_v4AYVxKk1VSG0IHi3Qik4KQX52-Xl3P9Wc4HTahx0nLoMnu1wRyEiITKMyBsO5iXvuR1rmG4Zf2NBQlpPmc673hYsKRmT3OnNkKdJoSJ6VDkzky5j0kseS3EtVft1TiGEKFYeP3XrjrNFIwiPvMgqZSRZ1NbdtrsThgKoMJ-h5_8786zP00hCmi0rQgQUSyZcKlSDxbQPjou-GPisHK-V8h51M6rVqIdlNP0wMcaO0XpyvU89Cxzoz9vVjgQdfix1uwgftlu2cmDqxdw&gsessionid=JQw4FGKullZYEUNePP_Luzx2lOydMijO_QCztZeVpin4nFdewUjC2w",
-      "title": "Got Japan on your travel list? Don't just dream ..."
+      "url": "https://google.com/goto?url=CAESjwEBxCJF1z-9n-OVjN2SBYjJA7ftz8hug_mN_-CbppZxVBE8URLiiAOlbJHEyN6680NPZnYrgOT15k4CvSd6TkYWq8LHHfX4etE7lt1wsdgK39w54VI1Ajsy22QRfNp1DwbyrwE4pxaX5US5cGKaLfyn598-BIf99UGeZptGmEeaLft4WS0VFnmhPcNrtuGKGw&gsessionid=ZumT0XHU9ncRwYO38HJeKRkpnUXMm0Hw1t4pj5KVcA-_vQ009W08ig",
+      "title": "HOT! Cheap Flights from Australia to Japan for only A$516 ..."
      },
      {
       "rank": 7,
-      "domain": "facebook.com",
-      "url": "https://google.com/goto?url=CAESoAEBxCJF150qSm2Z50xrzH6dvddGkvGZFNpbWjuCBZ4-BwN8mCG2P4TpRKajf7VfhOTHyFyYhlzUXf_SxfSdPPi3eTQNL6s0azsSlVNWQtVVAAf-I9_jtf104Zl3O5uXqx4Ud4YiS2v6wfh_S8Ch_-gX3jwMubpHsEWlUqHalRV8MX0KQL8516tHwQixJJh1q55epw0hf7k-DoboARXTvafV&gsessionid=JQw4FGKullZYEUNePP_Luzx2lOydMijO_QCztZeVpin4nFdewUjC2w",
-      "title": "Cheap flights to Tokyo available"
+      "domain": "wego.com.sg",
+      "url": "https://google.com/goto?url=CAESiwEBxCJF1_HsgTrWSF8qTYs-BeOOKvGjZXkJx4SdFnMR2bTbYjymluLd8EEDEyyxrrCiJSSG-UV4d_PpMG9x7cK1NpbcOtKLaQeYdiub9yb7Q-ZO5ND0YRLlwSUAxG3gXK9UJe5Nv-k6Q9nXWsK8CRyV_DlMXD_enu49Siut1MANq969sagb0FuL4XrT&gsessionid=ZumT0XHU9ncRwYO38HJeKRkpnUXMm0Hw1t4pj5KVcA-_vQ009W08ig",
+      "title": "Application error: a client-side exception has ..."
      },
      {
       "rank": 8,
-      "domain": "whatscheap.com.au",
-      "url": "https://google.com/goto?url=CAESZQHEIkXXQVl0EOQCDdSS5gWSrvNuTj7RKpSXArkp2U8ogwjEH-_DxxJ5ncM4ZcOEIQPHvcFRnyATEo4ODkkh2H6lshA11bzVAOWnp7hDVvyYSC5WseuBPPNd4rSQ3rJ79X3yMSc9&gsessionid=JQw4FGKullZYEUNePP_Luzx2lOydMijO_QCztZeVpin4nFdewUjC2w",
-      "title": "Tokyo Deals Australia"
+      "domain": "bookmytrip.com.au",
+      "url": "https://google.com/goto?url=CAESjQEBxCJF1_moXFoBjZbmpHz251rw9FyLbAV4d_Fh1b3Fpe2WMxj4kCqRiyNuBFCwlWql-BdGooN_AcFX4VBEuQ1QMnMBB_8vMdogFrZE2pbp-PAVoSj9LYJrDCnyTZ65w0iRlBO_QSESzdVumxuqUUelZIUlJ8Om0RIRUjTD8EXN420mcva6xl2zQRjQhhg&gsessionid=ZumT0XHU9ncRwYO38HJeKRkpnUXMm0Hw1t4pj5KVcA-_vQ009W08ig",
+      "title": "Flights from Australia to Japan: Find Affordable Deals Today"
      },
      {
       "rank": 9,
-      "domain": "bookmytrip.com.au",
-      "url": "https://google.com/goto?url=CAESjQEBxCJF14vcQkV9xkp67tS6SwQPmNobQ2P4P9BtKrdyopND69ilFz5dhPuRW5FgRcZlSu7B7xZ7UZNBI2fNusW9NRi0g2nvcrc9PpBiS2pwlAczz-Xj987Jq2sL3_nUCK-fOpRpbbnXIqWrUusKuId_d_edhqxWzK4ctCW1cb2m4shxy_WhmxQYdoB9pw4&gsessionid=JQw4FGKullZYEUNePP_Luzx2lOydMijO_QCztZeVpin4nFdewUjC2w",
-      "title": "Flights from Australia to Japan: Find Affordable Deals Today"
+      "domain": "momondo.com.au",
+      "url": "https://google.com/goto?url=CAESZAHEIkXXu3H20DPw1-lWpsC9IgX4WkSSnliduQ_MnLcHEFVC91DUgaoYj4T3NIg4DSazAEi1o5gzc1yPtVQQlFMzTcata2j8_tQSpTqok3c7SMcwbniUKXmDEtA6qLDWtuD_4ig&gsessionid=ZumT0XHU9ncRwYO38HJeKRkpnUXMm0Hw1t4pj5KVcA-_vQ009W08ig",
+      "title": "$340 Cheap Flights to Tokyo in 2026/27 - momondo"
      }
     ],
     "impressions": 2,
@@ -274,57 +289,57 @@
     "top": [
      {
       "rank": 1,
-      "domain": "helloroam.com",
-      "url": "https://google.com/goto?url=CAESpgEBxCJF15jwzSNAQvXImMp3xt3omzOr6etDM9-KwZp5_KCe1ZjhhtLDNME8KbehndcSA8wH8aCqD6o9IhXBLEpjtD0FRnPIMsloimwcKih-yYis1uDfMbFuiS86LMeHvKrQuJdtGKsTrBhnSoGjsTq40DPlYeq3-dTaDVjdWoUCowprwlaYg-6bU6yWSAegmNQzbFCvfqzQhH_AC9I_TPzucjEEa06U&gsessionid=lPteEQbD8MIzNnmUWtD6bsymVpP5LlQ3EPRJASeKWZ-oPS7rBj6zUw",
-      "title": "Flights to Japan From Australia: Best Times, Airlines and Tips"
+      "domain": "travelandtourworld.com",
+      "url": "https://google.com/goto?url=CAES_QEBxCJF19iJ_MooEc5QY5DntzS2TtQltt-m5R4r9Lu0_QxvOmRtePuvW09_DkkM3VW8LKFFFP-Sc3eTxVg-qSPVnd-B2JX9ThurztbYiv8R6RK48LKDNefbRkA2KQWETixcBvu7QahidVO6n2EUpMOnL2rscSnG-Pqk_c4KQ85yMHY1BwYIgrDspYQvfqM4-zjQijC4NmM6ZyeGAqHuRbreoYDRx-B_v1HyWtbz5UCM5sgqC_FdyQg97JQRcCX0Hgqm08VBW8FVcW1ZEkpMvyUKf14-8Pbw-0GCgDTecW2jFNrppUBVGZ_PANG8tIPVpk-1kZaYuNyMXumov_li&gsessionid=NoBSPHb7ZecwsSsQwf14nB4x28-ZHSRTQltxIU2vWDQyWYu0fuuiNw",
+      "title": "Qantas Announces Major Year-End Sale on Flights from ..."
      },
      {
       "rank": 2,
-      "domain": "unknown site",
-      "url": "https://google.com/goto?url=CAESggEBxCJF10dkaRaX9kf06BM7oJp_NKES8trXIdnTnDxuWaCvE2hVZARExQQ81Z0dbcDApxQDKk_qQLq-uURYRYYRQa9Ov7xfqWM-Rpa6RMly7DXlZLQDRR_WUSUCuzio8_yxtnxyj2hiXq5f0lbDZZSp2iXc8PLlTCidhXX1WUzngGW7&gsessionid=lPteEQbD8MIzNnmUWtD6bsymVpP5LlQ3EPRJASeKWZ-oPS7rBj6zUw",
-      "title": "What is the best time to buy flights from Australia to Tokyo ..."
+      "domain": "ozbargain.com.au",
+      "url": "https://google.com/goto?url=CAESZAHEIkXXznaZ3gSfhHQ3vPfJCn2eyUITwFj72Vv9viNK6FGBsvoyaWnKMU7HK5t_1F39sp9R9WA-2mUCkj2jovfTrL8I0WCCLqrWM-cejlaByR4o9q7nEusGRJQ8VPuKr3hkTrM&gsessionid=NoBSPHb7ZecwsSsQwf14nB4x28-ZHSRTQltxIU2vWDQyWYu0fuuiNw",
+      "title": "Japan Flights Advice - Mid Jan 2026 - OzBargain Forums"
      },
      {
       "rank": 3,
-      "domain": "flytravio.com",
-      "url": "https://google.com/goto?url=CAESgAEBxCJF15nw5XNsDtndSbIq7SVVzVzUI_0HeqjKPHhr9Q9-SICjhvn5bryZ3B8xGs2v2dZE_SMJrysFphoK639sbNhTeKu3Id0gk197w3M4y3vkzf72n6PFY9ZOoUOvZaPxy501ucP_kntPeRG8AobvHe4WxLLyApaAj9OH70AeZw&gsessionid=lPteEQbD8MIzNnmUWtD6bsymVpP5LlQ3EPRJASeKWZ-oPS7rBj6zUw",
-      "title": "Best Time to Book Flights from Australia ..."
+      "domain": "travelandtourworld.com",
+      "url": "https://google.com/goto?url=CAESeQHEIkXX3b5tEhO_ILF3GEDSRr-M63BjsbiFtrvsEXC4VA6gpUkXGCbvDJcI785ThyPj7l1qx3LNx2Nxo4dKCzf0d9IJtaQ_P9H-nDrBfEOmiwabQDcz_A3IhuxnIApdawFZbdqPbf1Md5KEhoQ-jhPZ2yZ7UG6G57Y&gsessionid=NoBSPHb7ZecwsSsQwf14nB4x28-ZHSRTQltxIU2vWDQyWYu0fuuiNw",
+      "title": "Australia to Tokyo, as Qantas Boosts Flights by 57% as ..."
      },
      {
       "rank": 4,
-      "domain": "unknown site",
-      "url": "https://google.com/goto?url=CAESnwEBxCJF142GAYXYd-rXfCbfelazbNKDgpun-axGsYKi_6_cQftdKwhBITX23r9XLM_j3OapzMLFNwekh2o4bAxeTC4NjyFLbtjc-XPLcFZuDfeUb4EX0V0322GaEj1OdDESk2n9Oyc7l-xveIgAsminxFPy43lx8xCxNx7Ubc7ain3GsCr8eXcHQNrtxdcsLSsfQVDfp_IpBwqHjnQDr2w&gsessionid=lPteEQbD8MIzNnmUWtD6bsymVpP5LlQ3EPRJASeKWZ-oPS7rBj6zUw",
-      "title": "BRB looking up flights to Japan  🇯🇵"
+      "domain": "discoverjapanhidden.com",
+      "url": "https://google.com/goto?url=CAESfAHEIkXX61MhQWz6sF0I585TGdmnzmADfztle3Ebx48XO1OC5DC3HKJv5Ml2XQKZMYJwHN7R288S_6wonB6gq_q2WxfMW-bdw2ZG31zOL79fBRo0B9IbUrxQPoN1ddli6ou5FzseDB-_QuO2P-BETYASsYDC0Qh55em0GSg&gsessionid=NoBSPHb7ZecwsSsQwf14nB4x28-ZHSRTQltxIU2vWDQyWYu0fuuiNw",
+      "title": "Cheapest Time to Fly to Japan: A Local's 2026 Guide"
      },
      {
       "rank": 5,
-      "domain": "escape.news.com.au",
-      "url": "https://google.com/goto?url=CAES1wEBxCJF11lx37eDvyLblGuZethlwsbcXF7-y340vZwbBXwklAmiklPE06aj8yB4Z2WpWpjK1fuAU604kUE2_A3fB9V2PYrMntXtYCfogTtpXK-x8MdYuufzuYxQsGiQ7MERER4BWTqRjek2MSJtg04LH8WIR-HUwqomn5cNz7_2yvGh2aQ9XqX1tzOLOtVBNo_J1hBUD93zV05Mhs1WMMaf5-eg6ZNkskaLeIK7vVsw2EgdE1yxo4JD5djZbwL7BE53GuI1o50TYe5YMDrq_W5Wgt5WwFi9eA&gsessionid=lPteEQbD8MIzNnmUWtD6bsymVpP5LlQ3EPRJASeKWZ-oPS7rBj6zUw",
-      "title": "Get in quick: August is the best month to book Japan flights"
+      "domain": "unknown site",
+      "url": "https://google.com/goto?url=CAESeQHEIkXXQ5mD9jveOKsYe-WBuZhOAHe8-PLTYN11AfcBCOC1e8Ia673Nyq9Id2gVhpSqsqznjCYkwc9E_9Cg2vhX59_sr_kWkKchQzvgx4kLrzkWHcpiVGng8xPvsW3zqIOr6J9L9AlO1je848AAexzQb9gXSLSgi2s&gsessionid=NoBSPHb7ZecwsSsQwf14nB4x28-ZHSRTQltxIU2vWDQyWYu0fuuiNw",
+      "title": "Japan Flight Tickets in Mid-March 2026: Booking Timing"
      },
      {
       "rank": 6,
-      "domain": "facebook.com",
-      "url": "https://google.com/goto?url=CAESogEBxCJF17m5hi_cYuz1vOD3eO_M0S6CVUmvDmnU6WDqpkwCbTiwe_TLiS2gXmLqzX1DISg_AKRMLyqiKMy_9MD42uVkEeKW_KX50pjAQ8OQFw9UVBAzMAMCz3RuCPvgMoKdsCI66O6ANeOd-zrvnOEkNUs-ZZtqO3Bl2P6sZNSdMutfUjIGaTghcOQD4mrikKaXec-0BwsvRip9BdquGWs6uD8&gsessionid=lPteEQbD8MIzNnmUWtD6bsymVpP5LlQ3EPRJASeKWZ-oPS7rBj6zUw",
-      "title": "Cheapest Time to Book Flights From Melbourne to Japan ..."
+      "domain": "smh.com.au",
+      "url": "https://google.com/goto?url=CAESwQEBxCJF100XFIIWFdyLLNaSt4OTjRYoqFAKpiQygptlUu7P3Z3zr886tcAMUydxzX09y9MKsGAcH90EFkEk367Jxj7sKw5pkVUsVIRMqJK7aR_IjSQd7ddSR5NsE9ltwhmwAa9gwCch5VtkyEcxipsRP6Of_CgrhRRiIXAChqgWgOAGp3of5r2mFj-2SackQ_9P6aWqL9FEPLS3c9gyfJShpC5C3J5dMA0aH48TD_bfIRKsHdEYTYVsBzWI035wcDgu&gsessionid=NoBSPHb7ZecwsSsQwf14nB4x28-ZHSRTQltxIU2vWDQyWYu0fuuiNw",
+      "title": "How can I avoid Japan's tourist crowds? Key questions in ..."
      },
      {
       "rank": 7,
-      "domain": "tripadvisor.com.au",
-      "url": "https://google.com/goto?url=CAESrwEBxCJF10F80qUXCTWFoVgUC14r02QMY9oAfSFscOpX6uH1i3CE7i932K8AWQxE5Ja_u2b0AxxWz_nIf0Gt7d-EU-N9RPJ9lbNrzBfBfGvb8jnyG41gFT9j3n53Gl_K69DsAVFXmluUh4-IbkZltR_QexoWmat4ZhYeme-Fw3QbLZspe-gHoYQNnXPdBaN9AMnusLdV9msUaIUjCrKaQwhqQvkcwrkWqDAFYGQwOJZg&gsessionid=lPteEQbD8MIzNnmUWtD6bsymVpP5LlQ3EPRJASeKWZ-oPS7rBj6zUw",
-      "title": "Is travelling to Japan risky in 2026? - Japan Forum"
+      "domain": "facebook.com",
+      "url": "https://google.com/goto?url=CAESggEBxCJF155f6F9RQh46Lct4mICo3mr_Tj55uKs2c-K4swATHEPxJaFxZlx1R5PZ_h57NrTD7vfmfpJthfl43dTmI2qmiU6UPMgMyPh63pDMIpuCDj4eoyRCzEl92UAfdgWhGcyftJrrbgUHSn84sQZ2Tup-N6SUnmjP6K4l806FWInZ&gsessionid=NoBSPHb7ZecwsSsQwf14nB4x28-ZHSRTQltxIU2vWDQyWYu0fuuiNw",
+      "title": "Should I book Japan flight now or wait?"
      },
      {
       "rank": 8,
-      "domain": "indoneo.com",
-      "url": "https://google.com/goto?url=CAESzAEBxCJF1z1P8Pr_tldooYZQWlAkJEaITwy0GO-wNyYi2HEbtJ-l2ojhGn483u_KhUfFrNsfLWvSejMSGhreRx2TimIZ0cEVoaHt3Pz8WmI2F7xl8YRK8c2MuZjL28C5mhvunoYK_fdrUs44TZNyEHeB9dRiq-9VbjP7qU_H-xM4bYDJxTnF1gzTB_2RPspvX0zydyHdlMfsXVJGpFQyO9zH_m2Fr4tOzSEmRw3pfpNWKGwt5Sefm7ZAEnEnkbFfkYU1_fzf7F5Gslguwh0&gsessionid=lPteEQbD8MIzNnmUWtD6bsymVpP5LlQ3EPRJASeKWZ-oPS7rBj6zUw",
-      "title": "Australian travellers are ditching Europe for cheaper Asian ..."
+      "domain": "unknown site",
+      "url": "https://google.com/goto?url=CAEShAEBxCJF13VLkzNsCdk_oyrxUfeiYrMUtrEucymsyHRCsOxAWbyuZ5AkySXjXDwtmnmNfNXerYgmWQoZOmHRnU7Ehu9ddsLIrMAMuD--4R6XD3kiNrtY8Rj3-IMy7BQDDEdn_TfsqHwI4IrT8x_VsBmXcgS5aCsa7af9IZlCu-OV9wkKJPQ&gsessionid=NoBSPHb7ZecwsSsQwf14nB4x28-ZHSRTQltxIU2vWDQyWYu0fuuiNw",
+      "title": "What months do airlines offer sales for Japan flights?"
      },
      {
       "rank": 9,
       "domain": "unknown site",
-      "url": "https://google.com/goto?url=CAESxgEBxCJF1w-otmqj2V97W91rWWMxQK8nC6MH8ewNHa1tZbIU_xMPMJFfmwww14gVSDmea-uZ8AtbWOCbv3f9_Q7NhfOVK6ksvxMIA1HCIjATQMreqA91b9O_F0s5ZsL9KMnERF0M3nryoGaNpT3deRlVRgyvFr4NX1V-uCndGmk1Prz0Pa2cXO8jF9d7S1M1G7ejy3xXLBsl0-8wtGf1zUa4ZbloqGEGRpDZwE4g6Nbo2CCSa2CJC7o98QzbK_7ji9X0Pks0v8Y&gsessionid=lPteEQbD8MIzNnmUWtD6bsymVpP5LlQ3EPRJASeKWZ-oPS7rBj6zUw",
-      "title": "Most Aussies are motivated to travel overseas in 2026, but ..."
+      "url": "https://google.com/goto?url=CAESggEBxCJF17sAXPPX67KuDu5FrfJpBM45N24dJTNCu0MO0lF1p44fDaSCQ8UgyEJmnC8io_3SAKiC9b7G5hMYZc0gGJMLzluQf7bBIBgKoZWWHhETsdbT-f6La2rAshbKGs7_DgIlYlkHyxI_3Zwf0UigvadBWKA3bE5TBQPh3q22r-MD&gsessionid=NoBSPHb7ZecwsSsQwf14nB4x28-ZHSRTQltxIU2vWDQyWYu0fuuiNw",
+      "title": "Good day! May I know what is the best month to book a ..."
      }
     ],
     "impressions": 2,
@@ -333,203 +348,191 @@
     "ourRank": null
    },
    {
+    "keyword": "flights to europe 2027",
+    "top": [
+     {
+      "rank": 1,
+      "domain": "unknown site",
+      "url": "https://google.com/goto?url=CAESygEBxCJF1yjJPx2WVLiJw_pCMPPSppFgVZdNmTVN5dZ54Qx_c9reZvX__-ze26tWrR9ArNNfMI1ggtduZo_w2xwuzO8enQEaLbNE0Km4ErAUpeNryakj7tdhlqI9wHJcVm0OL1NTw0i6X6nO212b7Ulft2TK02OjzE4iDA1TadCpZv3oEMdDyNNi46AJa7oAXreYuVFUUjVGPiAucBQPF95czS6GefzcVHcnYw14uVlQ7g0NM98WXdNgWSE2VCIrCYNrM-3Uy-p7iEiR&gsessionid=frjMoW_mu4s-oFOPRw8zhnaQkYMG2M7AH9IyEiKYOoBzqZ7CysguSg",
+      "title": "Keen to travel to Europe next year? This premium airline ..."
+     },
+     {
+      "rank": 2,
+      "domain": "qantas.com",
+      "url": "https://google.com/goto?url=CAESeQHEIkXXk8FaaL_upBRtaHYAyWcf1XMgNGiS4ARlsWqckhVMHR9DovmRiDrJHAsuKAlcPaMOGyxKe_ozjGFD-xc51DmMnHdOHmLCvzBhyPqd1Ibw0it4KxRPEJ-aRFIV72D8FwFbPEiTQ9oDsYYPap5oEo0DVLQW9Go&gsessionid=frjMoW_mu4s-oFOPRw8zhnaQkYMG2M7AH9IyEiKYOoBzqZ7CysguSg",
+      "title": "Flight deals to United Kingdom"
+     },
+     {
+      "rank": 3,
+      "domain": "unknown site",
+      "url": "https://google.com/goto?url=CAESlQEBxCJF18D3N7aAAN_4Uc3rW9Mvn8_3suswfQGcth0sbuvAbUbmTvs3CSPHH94BatqkuujM6qEJ4Ajudn63J23jw9rCJUGIIGN1mJdMOYRxRyutTZimgxDBSHQIVd9lxYPw_GDlBZO12axlbVO1I7S7LtK6EWmHaEYt1P6os8abI8Vk69K23Na-VeTeKyjK4dXlzyrCTQ&gsessionid=frjMoW_mu4s-oFOPRw8zhnaQkYMG2M7AH9IyEiKYOoBzqZ7CysguSg",
+      "title": "32-day fly & tour Europe Grand Journey ..."
+     },
+     {
+      "rank": 4,
+      "domain": "escape.news.com.au",
+      "url": "https://google.com/goto?url=CAES4wEBxCJF19vn-bFiDlMhZjNGSWQlyxS4udaSJ-he4s2F-NCQ6no7W6qbMvaeBYUGOMLmL2nuG-oStZ0re6RwI0DAWiuBrEkdaZMw1ZxvkJsU-uE-OjqzRetGksShzywK2en4Q_35Du6PAOBi_HWZ6Uj-GH7S5M4uxn30laUFwqSg0HyWo92ciK32_yzH7d42yN3nIw_LE_lQxd42fO4VckfmJKGep-ni3FGp4v8H1MxykBNcWENAS-o8Mpo1NFsjeiM5g-NUkVbaTlRy8VxfCYLL9wXvvYx8i-C9WaZU09lp7ZkM9A&gsessionid=frjMoW_mu4s-oFOPRw8zhnaQkYMG2M7AH9IyEiKYOoBzqZ7CysguSg",
+      "title": "Flight prices are dropping, here's how to bag a cheap ..."
+     },
+     {
+      "rank": 5,
+      "domain": "knights.htg.com.au",
+      "url": "https://google.com/goto?url=CAESegHEIkXXawFAbFAQiQXDFc1VdnDuLwmIFM0f07i3HV9ej0RLl_jzCh6VMHmfd9T3f66cGeJRk-PGTcYyYkyUL8vMYQsawLIVixrNfYhzcCNeTbCuMeKzFWSSdQVx2rQVehWIw1S4xWXehJiJyCxYPCV3oREGDIEwfOWr&gsessionid=frjMoW_mu4s-oFOPRw8zhnaQkYMG2M7AH9IyEiKYOoBzqZ7CysguSg",
+      "title": "Latest flight offers for Europe"
+     },
+     {
+      "rank": 6,
+      "domain": "unknown site",
+      "url": "https://google.com/goto?url=CAESzQEBxCJF18lPnx8gfY1vsJOWpqvTmweRHfX9V0BA8ceL9t19G534hIVdNLhUTzGXC2am-D2NoKuq00bq-EjEFDHmN83m96dAtkZ2jkr8PU75Wx4D99gjjvzI6NcGosrmZxJnK32y5c-rqdgbeLo3HX3A74dX_q-kk4shjXENQmxe8J2qQ4GtkpV0Xq8rxWO-xNsFqaqyaZd6xvjdAtPiChXD7vWIx0lZIPHnuCkqQfDFx8Tbvod3QPi0AkENX5oZ40if34FDazDFRTO1JgC1&gsessionid=frjMoW_mu4s-oFOPRw8zhnaQkYMG2M7AH9IyEiKYOoBzqZ7CysguSg",
+      "title": "There are now even more Euro Summer flight deals available ..."
+     },
+     {
+      "rank": 7,
+      "domain": "luxuryescapes.com",
+      "url": "https://google.com/goto?url=CAESywEBxCJF18jeiIljnLs9yMxpATJFyZkV0RV6BurPZmwMIgyUyII-yPbRYrhEvj69VfKYkXOAwiEBiJe9WrYGv2HxjjOElSbNqBVGt4Rvp8pX5aJzl6-i_rkkO9oHBf6_0OzOyfgeDKGuEKIB5V921Rp6KYGEOhyUe0PRhP7Wet0oDjCu7kxsdtfi70xoMO7toHdsAJxf13VC-nVT40ugP_QQT-sk-7w8I8FDoxSseJ1R_rtaT-eBqgY-e2UabEArNqhJOekmFr4v9kV1vw&gsessionid=frjMoW_mu4s-oFOPRw8zhnaQkYMG2M7AH9IyEiKYOoBzqZ7CysguSg",
+      "title": "Singapore Airlines Europe Earlybird Specials"
+     },
+     {
+      "rank": 8,
+      "domain": "unknown site",
+      "url": "https://google.com/goto?url=CAESlAEBxCJF19DPwrYztqP8PIOzlIbQImfw_H5_E4YmCrhNdagUJSFIXuygQtEjgMQsT1Al0FhhpZlnMjRwHeHbmRfkP2UTPv_syoA2AswAH-Qzg4OFDCCrwVpNTk7lOVuvg2gLdvs18kNpokr2hzf9B5dJ8iyPzoz_jvyZVnd_1c0jNB_BB_YlfwS1AK80wkViQnAofQPi&gsessionid=frjMoW_mu4s-oFOPRw8zhnaQkYMG2M7AH9IyEiKYOoBzqZ7CysguSg",
+      "title": "32-day fly & tour Europe Grand Journey ..."
+     },
+     {
+      "rank": 9,
+      "domain": "unknown site",
+      "url": "https://google.com/goto?url=CAESoQEBxCJF15l53zpbjqLViTGSyu-Aajx6yERW2cZeE2e1MxzvjwLQIBAjOsZZKrlZr_Xzh4-p0LThdVhjN4QvsM_V2RVlqcGWilRd9ycAAAK7Bn6GJy1Ceb4iHNsqWmGhzq59E5f0hHtdF-yAVnghkJRq0qM0Ma5vDWbVNI4Eowz1THnICRyW_4Lqa5f4nZupM922M2x4pyISoAC8P2oDfpPBmw&gsessionid=frjMoW_mu4s-oFOPRw8zhnaQkYMG2M7AH9IyEiKYOoBzqZ7CysguSg",
+      "title": "Best country to start in for flight prices? : r/AustraliaTravel"
+     }
+    ],
+    "impressions": 1,
+    "gscPosition": 55,
+    "ourPage": "/destinations/europe",
+    "ourRank": null
+   },
+   {
+    "keyword": "best time to fly to japan",
+    "top": [
+     {
+      "rank": 1,
+      "domain": "intrepidtravel.com",
+      "url": "https://google.com/goto?url=CAESewHEIkXX5rjKH_dDES3ehNVXotrVFQ2BjLNikKp7zXzhcXNDkawonMjhNBsGQq5RGwJOwoYAU8kPeqDD-O6zD8MkOGvN2DLiNiiWy0fVfuqj8YLYgXKAdrOx00imrKs8stueMdQSkCafr9OfT6wzFRtxAKNKKw5sRUbLxQ&gsessionid=vX-dIp7-gxkMBLoYMaN156Y0Bye9PkAhbewJ2goRT2qCbhYS_45o_g",
+      "title": "Best time to visit Japan"
+     },
+     {
+      "rank": 2,
+      "domain": "audleytravel.com",
+      "url": "https://google.com/goto?url=CAEScAHEIkXXiBFmG_ayGiFxyip1hbSTrZt8ctbJXJParUio2crvu41cQczUMSRAtwsiJkzPQDOL0R6qM8uOq7h4Fsao1kL9YIVL4GtGl9yp1jchlaydkxUHXra_e9y7_avR5-HYaotji_h-Wcv4uQlc1M0&gsessionid=vX-dIp7-gxkMBLoYMaN156Y0Bye9PkAhbewJ2goRT2qCbhYS_45o_g",
+      "title": "Best Time to Visit Japan | Climate Guide"
+     },
+     {
+      "rank": 3,
+      "domain": "unknown site",
+      "url": "https://google.com/goto?url=CAESpQEBxCJF1zHHmX38DCge0bfEwSjHPdTz_K2ZXb_lmVG8bb4MXo9R3RN6_ssq5niKiZ9JqdyDTLjwmUGVHSoTxpVOrr3lLtCtcNXqCjcr5T2QwOYgwOhVS3YmwJzGNmEf9hPN_faF1xXQnsndJWQcbsnBWcAoAoCQa1ffbLZe2Vka6S2C8xZYLh4lsa_j7xgP2s3mdKZyGOqStoYF_3YpA-TbNyeiGC0&gsessionid=vX-dIp7-gxkMBLoYMaN156Y0Bye9PkAhbewJ2goRT2qCbhYS_45o_g",
+      "title": "When is the best and cheapest time to travel to Japan?"
+     },
+     {
+      "rank": 4,
+      "domain": "travelandleisure.com",
+      "url": "https://google.com/goto?url=CAESgAEBxCJF1xQNJumFY_3KjI-PeOma3j09YYoR1qBU-gE8t2qg-WnvYL-qpGBInBPlw1W8WdajXLUdHSgtneLkW6n0mQoa9BZkfk_O0ErEquoHDNsV8uJf6kIrjKnh9bsRr7uSofZnnR0mHwHAebfDk_P5zalFuuGOJ-IUJKMbQbQi3g&gsessionid=vX-dIp7-gxkMBLoYMaN156Y0Bye9PkAhbewJ2goRT2qCbhYS_45o_g",
+      "title": "The Best and Worst Times to Visit Japan"
+     },
+     {
+      "rank": 5,
+      "domain": "skyscanner.com.au",
+      "url": "https://google.com/goto?url=CAESggEBxCJF1zTbBmCFGIbuEyoSZIo1qoq8uBUg5O7CAtELH_ZeLDKjndMrgIkNrLYYld-nqxUSfP51AKpHCytShbTKNU_16qyv8_8BBp2VikJekdj3y2z9iuJlxuuXkaiBaJQNgO9uEYqlECpMTgTIM2byo1HcClf1DEesO_KSBp6lz_N_&gsessionid=vX-dIp7-gxkMBLoYMaN156Y0Bye9PkAhbewJ2goRT2qCbhYS_45o_g",
+      "title": "Cheap Flights to Japan from $297 - Skyscanner"
+     },
+     {
+      "rank": 6,
+      "domain": "klook.com",
+      "url": "https://google.com/goto?url=CAEScwHEIkXXd2VhkO-B1FYqkJFZLyjzcPvhwuCtyMjcGdqrVkP3H8Wh0FYqphgra5F8WzVwqeKfQFauTd6OZgQHkYkctj9WPVS4V0vrSHLXKPdZEWyUrLNsFQpbShHSY68uO3EPidkxCjV00Sz5Dp4oQ0dS-xI&gsessionid=vX-dIp7-gxkMBLoYMaN156Y0Bye9PkAhbewJ2goRT2qCbhYS_45o_g",
+      "title": "When Is the Cheapest Time to Visit Japan?"
+     },
+     {
+      "rank": 7,
+      "domain": "cntraveler.com",
+      "url": "https://google.com/goto?url=CAESdAHEIkXX8II2R6lux1uf8aTQDbh5WfZE36uThZn7n5eK-2fip4RDqALrDr0mGfxZBanN4JGf2GS1MwIxrg3mNfx_IJgOMYfYA2M2i-073L8If52kkomnyUSI_5q2PQanUrHruzCuDu3JyqV3STDh-M6YgRKS&gsessionid=vX-dIp7-gxkMBLoYMaN156Y0Bye9PkAhbewJ2goRT2qCbhYS_45o_g",
+      "title": "The Best Time to Visit Japan, Whether You Want to Save ..."
+     },
+     {
+      "rank": 8,
+      "domain": "en.japantravel.com",
+      "url": "https://google.com/goto?url=CAESeQHEIkXXAqF_a2l3cpubcYMU7NZG32lGgvBa2z2WWuf0G87VKvo1IfJVA8wxTDmM0GBApabCFoxslKyRp0IbUrYw1NZ3SXyIHDgCaJcB9lAOA1m5tZJWzk2ffVW4DBsKWjMNg2A5WvBWDu9obpnCcHiFL5qk0meuvuo&gsessionid=vX-dIp7-gxkMBLoYMaN156Y0Bye9PkAhbewJ2goRT2qCbhYS_45o_g",
+      "title": "Best Time To Visit Japan — Season By Season"
+     },
+     {
+      "rank": 9,
+      "domain": "wendywutours.com.au",
+      "url": "https://google.com/goto?url=CAESdAHEIkXXVmaquR2pinfG6Sebf6u35QeZv3i11W4jbaYwVMwRTqS9URpfggCggDdBYB77gPLTNGP0NAreKNhjA_76u41m9DfC0dllicCIEigMhXfCnI3VgC8M8_TQqWKrzenT0w3MIzbSTSdOhruN-U62KWpv&gsessionid=vX-dIp7-gxkMBLoYMaN156Y0Bye9PkAhbewJ2goRT2qCbhYS_45o_g",
+      "title": "Best time to Visit Japan"
+     }
+    ],
+    "impressions": 1,
+    "gscPosition": 92,
+    "ourPage": "/destinations/japan",
+    "ourRank": null
+   },
+   {
     "keyword": "flights to japan 2026",
     "top": [
      {
       "rank": 1,
-      "domain": "wegotravel.jp",
-      "url": "https://google.com/goto?url=CAESfAHEIkXXBQheLfZIiTWVYeuZArWpV3gg0DXD6Y6Ng_HGOWf1SPvcQiJrsvLcGnUX6elrl21zMYT1K5rq9lc3swZtVPHjCMjyV3XGx6S9gSz7yg9g9IDaPzsHNXr6nZ2nOg3xaRp6uVJFhqUwZhkoqTs0HVOpsgXYf3LgnP8&gsessionid=FYE9WzsGICZlNT_t29qdIQOZ_61v--eCFqLF9-b9Qeg9CugIhzuImA",
-      "title": "Application error: a client-side exception has ..."
+      "domain": "sa.wego.com",
+      "url": "https://google.com/goto?url=CAESiQEBxCJF15vGOQxLtn2MRKCysiWTWsyMR_11asE_7EEcnRpO51_hB-ASBLbKxvJUoJbHofj5Uk2OPstu-xHKGeUKMFBrcdVD8hE2mIJ1gAxBPBp1q0-xbf-VPJsTAF_kOMetsXeaLZtKW9_fd2yELb4Vw-yNNxSKZTCVMGnmcKOgmbvY-CnsKgNd3w&gsessionid=-EWtIdj8GgONt50L1-6ekO25gCY_JRxZmj0vS7pug5FyfU-ig8LMPA",
+      "title": "https://sa.wego.com/en/flights/au/jp/cheapest-flig..."
      },
      {
       "rank": 2,
-      "domain": "wego.qa",
-      "url": "https://google.com/goto?url=CAEShwEBxCJF17RdfzT5emVq0RzIboICQjSPg907T-CzKAluJjAAFpNyCrQOfb_F1dW-vvXWwCxE0ewHx9G1_8eKd3Ynw6rEvS8eK0EOwvJyF7JEky6sUexWYBPUdRcrr3iSBj1Q73C9vXM3kpG8gauGcCJoC6D9zbHSz7UD1L0rwfpbOsJj_feBMSM&gsessionid=FYE9WzsGICZlNT_t29qdIQOZ_61v--eCFqLF9-b9Qeg9CugIhzuImA",
+      "domain": "iq.wego.com",
+      "url": "https://google.com/goto?url=CAEShwEBxCJF18khNm1CfbLkqnN3QrPCxzgigT2SGfDI7qE6PEBaFzL-1J5MK0Y4zAInhjehkWpmfmAnFyOS6yiHZJCF7MzO9VK-03AkpUzgYjjtrS8C2f-mQYHZshh6yLLLfx5fD0JG32AQJrrmgdvIcWjI8F6-MyZoVlO48Y1hB3Y0325WaJ4Z5vU&gsessionid=-EWtIdj8GgONt50L1-6ekO25gCY_JRxZmj0vS7pug5FyfU-ig8LMPA",
       "title": "Application error: a client-side exception has ..."
      },
      {
       "rank": 3,
-      "domain": "google.at",
-      "url": "https://www.google.at/travel/explore/flights-to-Japan.html?gl=AU&hl=en",
-      "title": "Explore - Google"
+      "domain": "shopback.com.au",
+      "url": "https://google.com/goto?url=CAESkQEBxCJF1xXtUZDDwfdBWA4rCtdmnY87zro_qPlfU-8GoPIe1tZBpzyKlvHTf8NuFzG_84mUokib5ZHzUScRzroAdKQEyxRO731UiCZjAEPb-WSoVIy7iYOOulmFneb96v_d0mhTNrnafRRvvscEqSeUd40cqdyExJIFK22LQsHjiFFRBjQfl7pPyn_sw0BQy_AO&gsessionid=-EWtIdj8GgONt50L1-6ekO25gCY_JRxZmj0vS7pug5FyfU-ig8LMPA",
+      "title": "Cheapest Month to Fly Melbourne to Tokyo 2026: MEL ..."
      },
      {
       "rank": 4,
-      "domain": "facebook.com",
-      "url": "https://google.com/goto?url=CAESjwEBxCJF14cb-bTaL5RyBZZnx1aexTv1VNMG8OB7JnIeE3hnNxmEyg3gClX1Lq-Dx3sOQsV0OkJfiMQ_AqIv_GZ7e5ccvyUxnVeX2TMrMcDWOZ-RZqAtUn3htctHBx2PQSN0C45aNzNvlKqnMEMrIRoYJVsL1-pmnnKiBZWBBI78GnMJG1ybZSj2V7lN_AZBfg&gsessionid=FYE9WzsGICZlNT_t29qdIQOZ_61v--eCFqLF9-b9Qeg9CugIhzuImA",
-      "title": "**HOT! Cheap Flights from Australia to Japan for only A ..."
-     },
-     {
-      "rank": 5,
-      "domain": "wego.com",
-      "url": "https://google.com/goto?url=CAESigEBxCJF14dAdQhio3BywFnm8YJPmnj4iKgZ4sVLATkGIsZ_Srqdm1akk9xHget9vI1C5hHyQmlgoz-8X3nly_NdH6O9lA5R8nLdLPFvLSMM4fEC_ObzTLPkvSgBG6qIU5p0C_MQM_RSozW93QjGr-lpg7BmwfZNGZACM7kOXKi8Fh5iwuRVe7GKtx0&gsessionid=FYE9WzsGICZlNT_t29qdIQOZ_61v--eCFqLF9-b9Qeg9CugIhzuImA",
-      "title": "Flight Schedules and Time from Australia to Tokyo"
-     },
-     {
-      "rank": 6,
-      "domain": "worldtravelerclub.com",
-      "url": "https://google.com/goto?url=CAESmQEBxCJF15XO74FAaxPTyD4qc3o9O8gYsctLHhnbhNzNswCCKjFuKuAej46Yn46EHLxOtbf6MYoQeXYORAAWMr_csrBvtnMlUB0pkhAjJGydW-gJ_mWXsEqyZnmPYjRKfCRDV0M0fUWojDt-HAUCqcMMZZH7J4-_dhOomQCVlcJNySWA303u7O_GblTXIpLHOi-yleRYQ-szJR0&gsessionid=FYE9WzsGICZlNT_t29qdIQOZ_61v--eCFqLF9-b9Qeg9CugIhzuImA",
-      "title": "Fly from Melbourne, Australia to Tokyo, Japan for only A ..."
-     },
-     {
-      "rank": 7,
-      "domain": "au.wego.com",
-      "url": "https://google.com/goto?url=CAESdwHEIkXXv50Vz3qauijZS88K4KZyIa3pmZOMOsp6kJkPf_4U6IOWTA9qABLLnnTAwd7uIpV_e60J6qL_fE4YEa7JnDq2dokKq_iC2X_O2ZCfRRt156vTVdSe3DRrAyCdwUKIOCcdDlTe0bw8cTYHwHCfnzLV-ONt&gsessionid=FYE9WzsGICZlNT_t29qdIQOZ_61v--eCFqLF9-b9Qeg9CugIhzuImA",
-      "title": "Airlines Flying to Japan | au.wego.com"
-     },
-     {
-      "rank": 8,
-      "domain": "travelkon.com.au",
-      "url": "https://google.com/goto?url=CAESvQEBxCJF1wKVdLSLx5WVDko4Y9tFbuZRzhqIZCWLucOJWsh-8KDm6lEdW8HLjtPYrhuKBlR4fYXafpgd9oWBYgkJXY-zQtw7IRa7oQ1DidK2BI8RkuRbnJL0JPOqerAFNpNrjZhSLqFNC3tMRrrv_nrLfxTuqSCNGSi0MS6KkEY3dkw0xTY0nsN4CR8mBCAtkME4ha72_fgO4wiJl7UVvaF1XpKkcJ83FFpQS8NK28O5swLBHgxDPVAMKwndcK0&gsessionid=FYE9WzsGICZlNT_t29qdIQOZ_61v--eCFqLF9-b9Qeg9CugIhzuImA",
-      "title": "Find Cheap Flights To Japan: Unbeatable Deals Await!"
-     },
-     {
-      "rank": 9,
-      "domain": "bookmytrip.com.au",
-      "url": "https://google.com/goto?url=CAESjQEBxCJF191jqXEhuZ79BGslGM0_LMJOGuUootfnPG0-E_tUwNoKd35c8omTPzf1RzAzsXa74BswOGvOTPKb0a4b6Q3e3HCuPB_eZlFNxqDp7adFtGJGjgLOpd25hJiU2tNrRmUfNkXOWpUgjRa3AUFgOYuDPyxMtbjKWcPp1dNZGRxpvrVqASxI2TSvVqU&gsessionid=FYE9WzsGICZlNT_t29qdIQOZ_61v--eCFqLF9-b9Qeg9CugIhzuImA",
-      "title": "Flights from Australia to Japan: Find Affordable Deals Today"
-     }
-    ],
-    "impressions": 1,
-    "gscPosition": 11,
-    "ourPage": "/destinations/japan",
-    "ourRank": null
-   },
-   {
-    "keyword": "flights to japan december",
-    "top": [
-     {
-      "rank": 1,
-      "domain": "wegotravel.jp",
-      "url": "https://google.com/goto?url=CAESewHEIkXXOVs1LFin1qcEDXVkZSyCrh26riTJo4Uf5IrBHJBidxpDL90p07LL3Ghb4LDmO52Qjz0FYGcVtXv-dp0d2dAQiPqQ-XmGANFfp3RNS2yEXprk6ofvZrTgCMffMy1kxLDoyecJcYipn1rU_rBVb4rHaH3pjXQvJg&gsessionid=DiVWPh_SyUUKdJvsJNGeBNiz4eHAyDXmHAl_-EvQZRkUFmYaFDTfPQ",
-      "title": "Application error: a client-side exception has ..."
-     },
-     {
-      "rank": 2,
-      "domain": "wego.com.sg",
-      "url": "https://google.com/goto?url=CAESigEBxCJF1y0zL4at_JJ7CFT2ljCA2lJpeXD-mmBg3409df3qG8NSmR9DsvJ1nuNyXqGXGYRUtty_tmNp1Qte7bhqqUemBEJceoR53rzvewfVYN2qVltuZZrjk9Gu_4tdCv1uuBl-h47jk9fHakF3BF0PYGRQqYO8gapjjxBNdXrM8mfGaSuk8H0UpZw&gsessionid=DiVWPh_SyUUKdJvsJNGeBNiz4eHAyDXmHAl_-EvQZRkUFmYaFDTfPQ",
-      "title": "Application error: a client-side exception has ..."
-     },
-     {
-      "rank": 3,
-      "domain": "instagram.com",
-      "url": "https://google.com/goto?url=CAESbAHEIkXXGPkrdvYdRkRLBgJPF-PnhGFkv_jTlrF2kQfUF41qV_YYt0YbpDq30QiJtxWvtiXxhL09cJEMvaYZzBsGY5P_hYS4V_6jCzo5AmKZP-RYkAHs70b9Uk7pnZ9-ThCaOl-7oPI08W0CyA&gsessionid=DiVWPh_SyUUKdJvsJNGeBNiz4eHAyDXmHAl_-EvQZRkUFmYaFDTfPQ",
-      "title": "Cheap flights to Japan from Australia 🇯🇵 the exact 2027 dates I ..."
-     },
-     {
-      "rank": 4,
-      "domain": "wegotravel.jp",
-      "url": "https://google.com/goto?url=CAESewHEIkXXNtwfTylQ4t9MvG7V32xniYz2W2v5J8p2JedT8LxF8-2XzmJG6UAD6Ba1UrsuFjouvGK_pQTk9veIM2T-qk8uEodiXwZ0jZUwomWms0-1cdbdHVivYRKhjbQbJAo3Oy8F8dZXtXzGzwjxJo9kTwRXIfUygVBr5w&gsessionid=DiVWPh_SyUUKdJvsJNGeBNiz4eHAyDXmHAl_-EvQZRkUFmYaFDTfPQ",
-      "title": "Application error: a client-side exception has ..."
-     },
-     {
-      "rank": 5,
-      "domain": "facebook.com",
-      "url": "https://google.com/goto?url=CAESggEBxCJF17Z1vjOk5nXzNWm2fjzjS-RwQKhCRR-WHFAOWLwLZxNYIorXzXGf-5ja88HXZRCzSA1pQ-v8N56vmP5AODk-7bXCsJQCQykGtXVHyUpIeMUZVISJgIjwwO0wh9_g_YXw7cFmrBFWfud-Qt2uslKLTZtKPnjeR8AWbCitNORh&gsessionid=DiVWPh_SyUUKdJvsJNGeBNiz4eHAyDXmHAl_-EvQZRkUFmYaFDTfPQ",
-      "title": "When do flights from Perth to Osaka and Tokyo go cheaper ..."
-     },
-     {
-      "rank": 6,
-      "domain": "facebook.com",
-      "url": "https://google.com/goto?url=CAESnwEBxCJF12i3Pe6B3aQI9By-zswPrPvqHY88amXiYsVfRLgKeZwWZodHqslaumsSvRwtNkYaRxxiBmtGVSgC1NVfqgACHhbeocxijG9Hbtz6iMJci8fDhZG_kA2gZiL3YzOSDNHRQ2YyIaOl1IDzh7fQLXX8hhrwmhBBQccQgvjofhBQJ3Z-lCyuInbNvU-lzwzCq5rQQ5EOVhLiTZdAkCQ&gsessionid=DiVWPh_SyUUKdJvsJNGeBNiz4eHAyDXmHAl_-EvQZRkUFmYaFDTfPQ",
-      "title": "Cheap flights to Tokyo available"
-     },
-     {
-      "rank": 7,
-      "domain": "bh.wego.com",
-      "url": "https://google.com/goto?url=CAESiAEBxCJF1xzEEOSuefqPwWWdcp9Hdkc_Nwk-NXsKRIPsmvSqwYmnFcnlCeirqokcrZoDlMSqWUcs2RsT38P-p5w-Qq5JfXv6LOODFv2aFYCxvySDubiSvluwmCsuaR2K1Bm_q3jT2Sfd7oqbIbU0alv62d5yKnuf63CylBAJT4SDnpdT5sdC0aSn&gsessionid=DiVWPh_SyUUKdJvsJNGeBNiz4eHAyDXmHAl_-EvQZRkUFmYaFDTfPQ",
-      "title": "Australia to Japan"
-     },
-     {
-      "rank": 8,
-      "domain": "bookmytrip.com.au",
-      "url": "https://google.com/goto?url=CAESjAEBxCJF141qLg06_37TStU1MhORtk7fHu9jN3SUbFYA1IMqliid8iZKwKQ8AWc27izNkgeXbJvJPEawRh6o7Y4ENBR0JLWnxSamFG_jvmR3qrEzMLBbVnHDT8w61DnkNH8HHt4hDXo4xBdaDzr4XivdBpn5wTpeO7jB8PF8v0G5J8Jpkv93_neilQRpoQ&gsessionid=DiVWPh_SyUUKdJvsJNGeBNiz4eHAyDXmHAl_-EvQZRkUFmYaFDTfPQ",
-      "title": "Flights from Australia to Japan: Find Affordable Deals Today"
-     },
-     {
-      "rank": 9,
-      "domain": "facebook.com",
-      "url": "https://google.com/goto?url=CAESgQEBxCJF11GziAkLV02AOt3urkEyor34ZJfAClUdf_n8TVZWlFaG0FNdZ5KSD5ZiTK7SjL2qWIj-jfaV6Qv568JuX-FYWNtm5cgqcsEnDdh9NFjTDI5Z3boF1Jwhb35oIX5ee-twZnwEPkNFUfgVf8bj6Ghv61kIZZigCianiWHFqW8&gsessionid=DiVWPh_SyUUKdJvsJNGeBNiz4eHAyDXmHAl_-EvQZRkUFmYaFDTfPQ",
-      "title": "Best time to book flights to Tokyo in December?"
-     },
-     {
-      "rank": 10,
-      "domain": "momondo.com.au",
-      "url": "https://google.com/goto?url=CAESYwHEIkXXMm4_6cdVZ1pFfI318_kQiFOQ1bF-ClO18ZgeAgFxytuSyiBhreayIJwmbzZa-IQHTXzYRJz5CHUQPATOn_-fc3e7Ie8bvnXdXCF1g1osFkzWbpW9JyIncoMeRgdi5w&gsessionid=DiVWPh_SyUUKdJvsJNGeBNiz4eHAyDXmHAl_-EvQZRkUFmYaFDTfPQ",
-      "title": "Cheap flights to Tokyo"
-     }
-    ],
-    "impressions": 1,
-    "gscPosition": 8,
-    "ourPage": "/destinations/japan",
-    "ourRank": null
-   },
-   {
-    "keyword": "january flights to japan",
-    "top": [
-     {
-      "rank": 1,
-      "domain": "wegotravel.jp",
-      "url": "https://google.com/goto?url=CAESfAHEIkXXXx9ADZonoyftWtmrtAlIAkeEZN12aO0-RhlfKg7PuQPrA3jyRnRblIkPr6OzR7PtZpUrNzaJniqPzSF4h2DQTElfFtmHkH-p-vFmLVEaM7dq0Lrsh-T8FPm6jEHmyWMmsnyHDC1TVae2cnotNaLMZWz8cEnE_KA&gsessionid=gfSBrr-S_ikv0ZFKx5_LU4SYpD-k-qTwP85dE_tL9hKSmIvw_jArkQ",
-      "title": "Application error: a client-side exception has ..."
-     },
-     {
-      "rank": 2,
-      "domain": "google.at",
-      "url": "https://www.google.at/travel/explore/flights-to-Japan.html?gl=AU&hl=en",
-      "title": "Explore - Google"
-     },
-     {
-      "rank": 3,
-      "domain": "facebook.com",
-      "url": "https://google.com/goto?url=CAESjwEBxCJF1xB1WguroUhWIC5HVTmsIr9h3EQlnnMVv8fnnFmUKzcxzPeQ2FY4dLvbCPdBDiMyAmuxIKyWgawkSHBwb9RlZBEJAfxv670eZiNm5sBGj1A8JeVeAcNipDlM2mp3ZWHXfg3MNJ-wXw1_oRZoLYX4CWaollH0QD6sAyURHHt3ixaSmixW69ZebYfNsQ&gsessionid=gfSBrr-S_ikv0ZFKx5_LU4SYpD-k-qTwP85dE_tL9hKSmIvw_jArkQ",
-      "title": "What are the best round trip flights to Japan from Australia ..."
-     },
-     {
-      "rank": 4,
-      "domain": "ozbargain.com.au",
-      "url": "https://google.com/goto?url=CAESZAHEIkXXsAzWQi-uLgbMIYh6QzWfLw9G7mIex7N7aCcBZMdf4qAwR2jQ3vvi8kRt8cB8ALUllJfDf6dVe4jkdmtvv3yscGBg3pzYp8XweZUv7Gj8nKoR6TogdCqrQsi2INBZ6os&gsessionid=gfSBrr-S_ikv0ZFKx5_LU4SYpD-k-qTwP85dE_tL9hKSmIvw_jArkQ",
-      "title": "Japan Flights Advice - Mid Jan 2026 - OzBargain Forums"
+      "domain": "travelandtourworld.com",
+      "url": "https://google.com/goto?url=CAESeQHEIkXXUVLYTRMYXcK0I4yfQAoCjwVEyy_Odrj_WtSqAtxACPixUn_x-dP3gc6ZfnRmz8CJILXl39trPXsbuelQlVkxtvwf_b3-a7n1sL8fwUXzpvx69MugasuWp-dHX9ZJqNob8oxFvPi1etIjfhyNlqAFEpEB4yI&gsessionid=-EWtIdj8GgONt50L1-6ekO25gCY_JRxZmj0vS7pug5FyfU-ig8LMPA",
+      "title": "Australia to Tokyo, as Qantas Boosts Flights by 57% ..."
      },
      {
       "rank": 5,
       "domain": "travel.raa.com.au",
-      "url": "https://google.com/goto?url=CAEShQEBxCJF19DTb5HGrlgXfJ7m-0Cicpc3G5X4FpJ9yr-MIi5dfHEsvjc2JxtbQ3E-OysXThG9Su6E-ITubZmvO1d01gwmJwx4S_gLcK-mIHyf09-P3v5LTlATiX5LRntaxhR8wNEPArg6946QgZHOSHbBheWN0QmYXlYNBoe8jRQ8SMRQg1K7&gsessionid=gfSBrr-S_ikv0ZFKx5_LU4SYpD-k-qTwP85dE_tL9hKSmIvw_jArkQ",
+      "url": "https://google.com/goto?url=CAEShQEBxCJF1166npViLPsYLVeka7tySZarP1XXik3NViiY8DKyTff5wbO9vbHpyfbgs3P3cUeUnUbPdhfVnaBZ7mZToWz9uKYj5pc8-pVS9ButK_CUVzgqdyXRnCpFcFbOsTFV373o6KLLv807PypPNI3cORy2K9xwYGuMQg_6beIKqk_aK93D&gsessionid=-EWtIdj8GgONt50L1-6ekO25gCY_JRxZmj0vS7pug5FyfU-ig8LMPA",
       "title": "Japan – Plan and book your holiday"
      },
      {
       "rank": 6,
-      "domain": "virginaustralia.com",
-      "url": "https://google.com/goto?url=CAESdQHEIkXXtETd6kPLVRNGeIk9U44uvQOaAAuf-TzMkHwTOZ84BcEt5zuCNVWNyIPt-vpY3-X69XQuJU8Ev4c_PS9iO2nawFYXJ-7AUfFKO51N8qcJCmEnLMqVk_V5DRrWIZRHjbkYzAs6_6loT6wviMP2XZaVJQ&gsessionid=gfSBrr-S_ikv0ZFKx5_LU4SYpD-k-qTwP85dE_tL9hKSmIvw_jArkQ",
-      "title": "Tokyo Travel Guide | Destinations"
+      "domain": "au.wego.com",
+      "url": "https://google.com/goto?url=CAESdwHEIkXX0wzpX8aw0OzRykDr78HC2_c3g_2NhbJ_w7NSKmuAeLYpRphLydj8GcbLOt-MjwNZZglTH6kDXTW1z-bVoQrxXb8v-GKDhprI2iP3Ntj8joSyRRYCYPG5TRTsJmKSeWQ5CKYhWHKFp6Ge5qVxKmR3DGHk&gsessionid=-EWtIdj8GgONt50L1-6ekO25gCY_JRxZmj0vS7pug5FyfU-ig8LMPA",
+      "title": "Airlines Flying to Japan | au.wego.com"
      },
      {
       "rank": 7,
-      "domain": "escape.news.com.au",
-      "url": "https://google.com/goto?url=CAESzwEBxCJF1ywDUBl7VOBdusG7vgr_hKbfiOdPB423geKEUThHzDAooWVECoZsb7kxQIfnHZUYZYDTew8OLGjiJE46LhVhmd-rzL8-AQnllalmSZeh8mqAbfVNtpAuH0565-kAuxfwZ4-TuEQ4pWi0eizzjqs0bULEpAonPDMgGQQ-svbyPil0xaHU0ABlHQtXU2yTSnj2AMvxH7CtZHtOfaQKivVfzsn-VyAX0SEfBCL1OdfJxGxgYWTYxxUucZt6K_kzRMs3M707ERGvAqxFBOM&gsessionid=gfSBrr-S_ikv0ZFKx5_LU4SYpD-k-qTwP85dE_tL9hKSmIvw_jArkQ",
-      "title": "Now that Japan is open, how do we get cheap airfares?"
+      "domain": "budgetair.com.au",
+      "url": "https://google.com/goto?url=CAESbAHEIkXXJikbctSFDnRVRmRoLYHoBcVEZ3g23bg9oheBsuIGsMlywfSmhR19M0eERG3YKYPsvK4qMKh_m5AzscNuNLAwqQitbT66MGD0VjogJ44nNY-HMbGF_RaN1lu8Mf2m74Q0l2eTrzAsTA&gsessionid=-EWtIdj8GgONt50L1-6ekO25gCY_JRxZmj0vS7pug5FyfU-ig8LMPA",
+      "title": "Flights to Tokyo | BudgetAir® Australia"
      },
      {
       "rank": 8,
-      "domain": "facebook.com",
-      "url": "https://google.com/goto?url=CAESoAEBxCJF1-Fd9PTPCNFCbslUc6My2F2ifGB7M5F--RTQ5GyboYxg_6x6uK5c3mJTW4dee5M_tI31Ja3F3vzHtXW_pOmMl0QbifI-w3plJVcXk6cDG4nDdiLBfXwnJ1Y9ToOvoewynlxNZG_1z29Vd7V0Ppi5RibAWdn7CnzkqXYiWTt3k_Qt0o4gjzR5fs0VTKtYoBEW4Q3w8_Il-zxfYriU&gsessionid=gfSBrr-S_ikv0ZFKx5_LU4SYpD-k-qTwP85dE_tL9hKSmIvw_jArkQ",
-      "title": "Cheap flights to Tokyo available"
+      "domain": "bookmytrip.com.au",
+      "url": "https://google.com/goto?url=CAESlAEBxCJF1zmrN0yx7H9YPm8tCUaMgk-GeCWxImPjWMzok3Zu7UR4ZgSs75pfkkW3AxaMTDEspNrssiuZjZMOGhvtfN-_ygCj5bl8HSfERtCheaDE3VJxV9k6BTorZ1FnOwoynWrzl6JV8BBhwXlCtJC--42IaBHg9L5YY40mLDSdVC4yYTPHM6hMN7iNIuTe8WWTQ7DR&gsessionid=-EWtIdj8GgONt50L1-6ekO25gCY_JRxZmj0vS7pug5FyfU-ig8LMPA",
+      "title": "Sydney to Tokyo Flights: Affordable Options for Your Journey"
      },
      {
       "rank": 9,
-      "domain": "wego.com.sg",
-      "url": "https://google.com/goto?url=CAESiwEBxCJF186UbLRKP6qGR4c6Q6vMTdXyoJ-hctDhcF_cAJ3avSqP2HOvNdkbz-5B2_gTOXZJjx2dEkHxqXKfL6r5Hxa4IExEcKq873az2nynzLr1P0RJcB_lxqqO2RZNqx-2dSfSZGBkKUssKktqUPDN8e0G8_tVeuXB_DwrOCfB3UMnZEWenDo3nyaH&gsessionid=gfSBrr-S_ikv0ZFKx5_LU4SYpD-k-qTwP85dE_tL9hKSmIvw_jArkQ",
-      "title": "Application error: a client-side exception has ..."
-     },
-     {
-      "rank": 10,
-      "domain": "bookmytrip.com.au",
-      "url": "https://google.com/goto?url=CAESjQEBxCJF1877jeHt6EMpzYVNV_BgI5WTFEOXIvYlekKCuoeaG-boCw61Gg8WDIh453UXr2whN5mqw1krbd6F-FmZfSRmzXNU-gs___VBJ2Mp5Ub3597BIPal_fWuypsH-gU5UXqIE7NtLz0TLbsFmPe-SkeD7UaMX4uzLH3Jp2s9cQ29pCAoe6sPAIPRTm4&gsessionid=gfSBrr-S_ikv0ZFKx5_LU4SYpD-k-qTwP85dE_tL9hKSmIvw_jArkQ",
-      "title": "Flights from Australia to Japan: Find Affordable Deals Today"
+      "domain": "powerfmsa.com.au",
+      "url": "https://google.com/goto?url=CAESpgEBxCJF105Rp3U5bAXb1SizbDHhnpFKu941QxKIinPjc3h0elqCIERPNqmegsQw5nQPap68At1eMWG8C0Wi1utd8zm3-U4SxV3tPf8EyKAzQzfkpK8LjbJQ5v221lFOSwB0zCiM7RdcJGmIZB5IPa_D777Vdi6k7Q904N6hEbzR4qHr1D72Af7RFRRRqJ6-89yr4C_6xsspaC7fFA5AV8iFJIGytPYC&gsessionid=-EWtIdj8GgONt50L1-6ekO25gCY_JRxZmj0vS7pug5FyfU-ig8LMPA",
+      "title": "Australian Airline Offering Flights to Japan From ..."
      }
     ],
     "impressions": 1,
-    "gscPosition": 13,
+    "gscPosition": 11,
     "ourPage": "/destinations/japan",
     "ourRank": null
    }
@@ -548,7 +551,7 @@
     "url": "https://simonsaystravel.com.au/destinations/japan",
     "verdict": "PASS",
     "coverage": "Submitted and indexed",
-    "lastCrawl": "2026-11-06T07:12:15Z",
+    "lastCrawl": "2026-12-05T04:13:34Z",
     "googleCanonical": "https://simonsaystravel.com.au/destinations/japan",
     "robots": "ALLOWED",
     "fetch": "SUCCESSFUL"
@@ -563,7 +566,25 @@
     "fetch": "SUCCESSFUL"
    },
    {
+    "url": "https://simonsaystravel.com.au/destinations/melbourne",
+    "verdict": "PASS",
+    "coverage": "Submitted and indexed",
+    "lastCrawl": "2026-12-09T15:17:07Z",
+    "googleCanonical": "https://simonsaystravel.com.au/destinations/melbourne",
+    "robots": "ALLOWED",
+    "fetch": "SUCCESSFUL"
+   },
+   {
     "url": "https://simonsaystravel.com.au/reports",
+    "verdict": "NEUTRAL",
+    "coverage": "URL is unknown to Google",
+    "lastCrawl": null,
+    "googleCanonical": null,
+    "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "fetch": "PAGE_FETCH_STATE_UNSPECIFIED"
+   },
+   {
+    "url": "https://simonsaystravel.com.au/reports/2026-12",
     "verdict": "NEUTRAL",
     "coverage": "Discovered – currently not indexed",
     "lastCrawl": null,
@@ -574,7 +595,7 @@
    {
     "url": "https://simonsaystravel.com.au/reports/2026-11",
     "verdict": "NEUTRAL",
-    "coverage": "Discovered – currently not indexed",
+    "coverage": "URL is unknown to Google",
     "lastCrawl": null,
     "googleCanonical": null,
     "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -583,29 +604,11 @@
    {
     "url": "https://simonsaystravel.com.au/destinations",
     "verdict": "NEUTRAL",
-    "coverage": "Discovered – currently not indexed",
+    "coverage": "URL is unknown to Google",
     "lastCrawl": null,
     "googleCanonical": null,
     "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
     "fetch": "PAGE_FETCH_STATE_UNSPECIFIED"
-   },
-   {
-    "url": "https://simonsaystravel.com.au/destinations/sydney",
-    "verdict": "NEUTRAL",
-    "coverage": "Discovered – currently not indexed",
-    "lastCrawl": null,
-    "googleCanonical": null,
-    "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
-    "fetch": "PAGE_FETCH_STATE_UNSPECIFIED"
-   },
-   {
-    "url": "https://simonsaystravel.com.au/destinations/melbourne",
-    "verdict": "PASS",
-    "coverage": "Submitted and indexed",
-    "lastCrawl": "2026-11-17T17:37:53Z",
-    "googleCanonical": "https://simonsaystravel.com.au/destinations/melbourne",
-    "robots": "ALLOWED",
-    "fetch": "SUCCESSFUL"
    }
   ],
   "error": null
@@ -615,7 +618,7 @@
   {
    "url": "https://simonsaystravel.com.au/",
    "lite": true,
-   "serverSecs": 0.14,
+   "serverSecs": 0.11,
    "htmlKb": 39,
    "blocking": 1,
    "images": 1,
@@ -626,8 +629,8 @@
   {
    "url": "https://simonsaystravel.com.au/destinations/japan",
    "lite": true,
-   "serverSecs": 0.21,
-   "htmlKb": 17,
+   "serverSecs": 0.12,
+   "htmlKb": 18,
    "blocking": 1,
    "images": 1,
    "noDims": 0,
@@ -636,59 +639,81 @@
   }
  ],
  "quality": {
-  "summary": "27 indexable pages · average 254 words of their own per page · 0 thin · 0 near-duplicate pairs · 0 hard fails",
+  "summary": "28 indexable pages · average 251 words of their own per page · 0 thin · 0 near-duplicate pairs · 0 hard fails",
   "thin": 0,
   "near": 0
  },
  "links": {
-  "internal": 28,
+  "internal": 29,
   "outside": 62,
   "checkedOutside": 5,
   "unsureOutside": 0
  },
  "affiliateOk": 57,
- "secs": 143,
+ "secs": 159,
  "change": {
   "first": false,
-  "since": "2026-11-25T03:07:37Z",
+  "since": "2026-12-03T20:16:16Z",
   "score": 0,
   "newIssues": [
-   "\"when should australians book japan flights in 2026\": we're not in the top 10 (Search Console avg 10); helloroam.com leads",
-   "\"flights to japan 2026\": we're not in the top 10 (Search Console avg 11); wegotravel.jp leads",
+   "\"best time to fly to japan\": we're not in the top 10 (Search Console avg 92); intrepidtravel.com leads",
+   "\"flights to europe 2027\": we're not in the top 10 (Search Console avg 55); unknown site leads"
+  ],
+  "fixed": [
    "\"flights to japan december\": we're not in the top 10 (Search Console avg 8); wegotravel.jp leads",
    "\"january flights to japan\": we're not in the top 10 (Search Console avg 13); wegotravel.jp leads"
   ],
-  "fixed": [],
-  "impr28": 6,
+  "impr28": 5,
   "clicks28": 0,
-  "views28": 3,
+  "views28": 8,
   "rivals": [
    {
     "keyword": "flights to japan 2027",
     "new": [
-     "wegotravel.jp",
-     "wego.qa",
-     "wegotravel.jp",
+     "au.wego.com",
+     "facebook.com"
+    ],
+    "dropped": [
      "sa.wego.com",
      "google.at"
     ],
+    "ours": null
+   },
+   {
+    "keyword": "when should australians book japan flights in 2026",
+    "new": [
+     "travelandtourworld.com",
+     "ozbargain.com.au",
+     "travelandtourworld.com",
+     "discoverjapanhidden.com"
+    ],
     "dropped": [
-     "au.trip.com",
-     "unknown site",
-     "flightlist.io",
-     "momondo.com.au",
-     "au.trip.com"
+     "helloroam.com",
+     "flytravio.com",
+     "escape.news.com.au"
+    ],
+    "ours": null
+   },
+   {
+    "keyword": "flights to japan 2026",
+    "new": [
+     "sa.wego.com",
+     "iq.wego.com",
+     "shopback.com.au",
+     "travelandtourworld.com",
+     "travel.raa.com.au"
+    ],
+    "dropped": [
+     "wegotravel.jp",
+     "wego.qa",
+     "google.at",
+     "facebook.com",
+     "wego.com"
     ],
     "ours": null
    }
   ],
-  "positions": [
-   {
-    "query": "flights to japan 2027",
-    "was": 94,
-    "now": 51
-   }
-  ]
+  "positions": []
  },
  "history": [
   {
@@ -745,6 +770,13 @@
    "score": 92,
    "grade": "A",
    "impr28": 11,
+   "clicks28": 0
+  },
+  {
+   "at": "2026-12-03T20:16:16Z",
+   "score": 92,
+   "grade": "A",
+   "impr28": 17,
    "clicks28": 0
   }
  ],
