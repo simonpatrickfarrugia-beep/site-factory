@@ -3,12 +3,12 @@
  "name": "discountmate.com.au",
  "url": "https://discountmate.com.au",
  "owner": "imn",
- "scannedAt": "2026-12-09T23:54:06Z",
+ "scannedAt": "2026-12-10T00:01:48Z",
  "stage": "building",
  "stageWhy": "no revenue in the last 60 days",
  "cadenceDays": 7,
  "nextDue": "2026-12-17",
- "score": 97,
+ "score": 98,
  "grade": "A",
  "areas": {
   "health": {
@@ -27,7 +27,7 @@
    "label": "Sitemap & indexing"
   },
   "seo": {
-   "score": 92,
+   "score": 96,
    "grade": "A",
    "label": "Titles, descriptions & schema"
   },
@@ -83,21 +83,6 @@
    "count": 4,
    "detail": "",
    "impact": 1.5,
-   "broken": false
-  },
-  {
-   "id": "seo-desc",
-   "area": "seo",
-   "severity": "low",
-   "title": "2 description outside 70–160 characters",
-   "fix": "Rewrite to 70–160 characters: what the page gives the searcher.",
-   "pages": [
-    "/cotton-on-discount-code",
-    "/hungry-jacks-vouchers"
-   ],
-   "count": 2,
-   "detail": "",
-   "impact": 1.0,
    "broken": false
   }
  ],
@@ -287,7 +272,7 @@
   {
    "url": "https://discountmate.com.au/",
    "lite": true,
-   "serverSecs": 0.08,
+   "serverSecs": 0.12,
    "htmlKb": 15,
    "blocking": 1,
    "images": 1,
@@ -298,7 +283,7 @@
   {
    "url": "https://discountmate.com.au/myer-discount-code",
    "lite": true,
-   "serverSecs": 0.12,
+   "serverSecs": 0.11,
    "htmlKb": 25,
    "blocking": 1,
    "images": 1,
@@ -319,22 +304,16 @@
   "unsureOutside": 11
  },
  "affiliateOk": 0,
- "secs": 181,
+ "secs": 179,
  "change": {
   "first": false,
-  "since": "2026-12-09T04:16:08Z",
-  "score": 8,
+  "since": "2026-12-09T23:54:06Z",
+  "score": 1,
   "newIssues": [],
   "fixed": [
-   "\"which online retailers offer the best available coupons for fashion purchases in australia?\": we're not in the top 10 (Search Console avg 6); ru.pinterest.com leads",
-   "\"what coupon codes are available for clothing and fashion purchases?\": we're not in the top 10 (Search Console avg 5); au.coupert.com leads",
-   "1 of your top 8 pages aren't in Google's index",
-   "1 title outside 30–65 characters",
-   "\"myer discount code\": we're not in the top 10 (Search Console avg 52); au.catalogium.com leads",
-   "\"myer coupon code\": we're not in the top 10 (Search Console avg 69); ozbargain.com.au leads",
-   "\"myer promo code\": we're not in the top 10 (Search Console avg 68); myer.com.au leads"
+   "2 description outside 70–160 characters"
   ],
-  "impr28": 23,
+  "impr28": 0,
   "clicks28": 0,
   "views28": 0,
   "rivals": [],
@@ -360,6 +339,13 @@
    "score": 89,
    "grade": "B",
    "impr28": 187,
+   "clicks28": 1
+  },
+  {
+   "at": "2026-12-09T23:54:06Z",
+   "score": 97,
+   "grade": "A",
+   "impr28": 210,
    "clicks28": 1
   }
  ],
