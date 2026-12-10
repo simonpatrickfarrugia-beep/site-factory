@@ -16,12 +16,12 @@
     "not_found_handling": "404-page"
   },
   "vars": { "BRAND": "imn", "FORMS": "start,enquiry,check", "PREVIEWS": "1", "PREVIEW_GUARANTEE": "both", "LABS": "1", "WEBCHECK": "1",
-    // Instant "new enquiry" email to Simon's Outlook (src/worker/site.ts notifySimon). Backup: the enquiries workflow.
+    // Instant "new enquiry" email to Simon's Outlook (src/worker/site.ts notifySimon): MAILER first, NOTIFY as fallback. Backup: the enquiries workflow.
     "NOTIFY_FROM": "forms@imnetwork.com.au", "NOTIFY_TO": "simon@communityhelp.com.au" },
   "send_email": [{ "name": "NOTIFY", "destination_address": "simon@communityhelp.com.au" }],
   // The free website check's engine (workers/health-check): /api/webcheck asks it, so the Labs page, IMN HQ and
   // outreach reports all score a site the same way. Deploy health-check first if it's ever renamed.
-  "services": [{ "binding": "HEALTH_CHECK", "service": "health-check" }],
+  "services": [{ "binding": "HEALTH_CHECK", "service": "health-check" }, { "binding": "MAILER", "service": "imn-hq", "entrypoint": "Mailer" }],
   "d1_databases": [
     { "binding": "DB", "database_name": "site-factory-forms", "database_id": "5441b63f-1ab8-484f-a6c7-0a0af4302774" }
   ],

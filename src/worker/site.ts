@@ -74,7 +74,10 @@ export interface Env {
   CODES?: string;
   /** R2 bucket with the free classic movies (trailers brand only). */
   FILMS?: R2Bucket;
-  /** Cloudflare send_email binding: an instant "new enquiry" email to Simon's Outlook on every form submission.
+  /** Service binding to imn-hq's Mailer entrypoint (Microsoft 365, already used by chc-checkin): the main route for the
+   *  instant "new enquiry" email to Simon. Set on every brand that has FORMS. */
+  MAILER?: { send(msg: { to: string; subject: string; html: string; saveToSentItems?: boolean; replyTo?: string }): Promise<{ ok: boolean; error?: string }> };
+  /** Fallback: Cloudflare send_email binding: an instant "new enquiry" email to Simon's Outlook on every form submission.
    *  Its destination is locked in wrangler.jsonc (a verified Email Routing address), so it can only ever email Simon. */
   NOTIFY?: SendEmail;
   /** From address for the alert, on a domain with Email Routing on, e.g. "forms@imnetwork.com.au". */
@@ -83,24 +86,51 @@ export interface Env {
   NOTIFY_TO?: string;
 }
 
+const BRAND_NAMES: Record<string, string> = {
+  imn: 'IMN (imnetwork.com.au)', 'community-help-co': 'Community Help Co', 'trade-admin': 'Trade Admin',
+  trailers: 'Movie Trailer Channel', vic: 'Vic Tours', 'simon-says-travel': 'Simon Says Travel',
+};
+
 /** Instant alert to Simon for a new form submission. Never throws: the row is already saved and the
- *  thrice-daily `enquiries` workflow is the backup if this email fails. */
+ *  thrice-daily `enquiries` workflow is the backup if this email fails.
+ *  Route 1: MAILER (imn-hq's Microsoft 365 app). Route 2: the NOTIFY send_email binding (IMN only). */
 async function notifySimon(env: Env, form: string, page: string, data: Record<string, string>): Promise<void> {
-  if (!env.NOTIFY || !env.NOTIFY_FROM || !env.NOTIFY_TO) return;
+  const to = env.NOTIFY_TO;
+  if (!to) return;
+  const clean = (v: string) => v.replace(/[\r\n]+/g, ' ').trim();
+  const site = BRAND_NAMES[env.BRAND] ?? env.BRAND;
+  const who = clean(data.business || data.name || data.email || 'someone');
+  const subject = `📬 New ${form} enquiry on ${site}: ${who}`.slice(0, 150);
+  const replyTo = EMAIL.test(data.email ?? '') ? data.email : undefined;
+  const fields = Object.entries(data).filter(([, v]) => v);
+
+  if (env.MAILER) {
+    try {
+      const esc = (t: string) => t.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
+      const rows = fields.map(([k, v]) => `<tr><td style="padding:4px 12px 4px 0;color:#666;vertical-align:top">${esc(k)}</td><td style="padding:4px 0;white-space:pre-wrap">${esc(v)}</td></tr>`).join('');
+      const html = `<div style="font-family:system-ui,sans-serif;font-size:15px;line-height:1.5">` +
+        `<p><b>New "${esc(form)}" form on ${esc(site)}</b> (page ${esc(page)}).</p><table>${rows}</table>` +
+        `<p style="color:#666">${replyTo ? 'Hit Reply to answer them directly. ' : ''}Also saved in D1 (table submissions). Close the GitHub "enquiry" issue once you've replied.</p></div>`;
+      const r = await env.MAILER.send({ to, subject, html, replyTo, saveToSentItems: false });
+      if (r.ok) return;
+      console.error('notify via Mailer failed', r.error);
+    } catch (e) {
+      console.error('notify via Mailer failed', e);
+    }
+  }
+
+  if (!env.NOTIFY || !env.NOTIFY_FROM) return;
   try {
-    const clean = (v: string) => v.replace(/[\r\n]+/g, ' ').trim();
-    const who = clean(data.business || data.name || data.email || 'someone');
-    const subject = `New ${form} enquiry on ${env.BRAND}: ${who}`.slice(0, 150);
-    const lines = Object.entries(data).filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`);
-    const body = [`New "${form}" form submission on ${env.BRAND} (page ${page}).`, '', ...lines, '',
+    const lines = fields.map(([k, v]) => `${k}: ${v}`);
+    const body = [`New "${form}" form submission on ${site} (page ${page}).`, '', ...lines, '',
       'Reply to this email to answer them directly. It is also saved in D1 (table submissions).'].join('\r\n');
     const b64 = (t: string) => btoa(String.fromCharCode(...new TextEncoder().encode(t)));
-    const replyTo = EMAIL.test(data.email ?? '') ? `Reply-To: ${data.email}\r\n` : '';
-    const raw = `From: IMN Forms <${env.NOTIFY_FROM}>\r\nTo: ${env.NOTIFY_TO}\r\n${replyTo}` +
+    const rt = replyTo ? `Reply-To: ${replyTo}\r\n` : '';
+    const raw = `From: IMN Forms <${env.NOTIFY_FROM}>\r\nTo: ${to}\r\n${rt}` +
       `Subject: =?UTF-8?B?${b64(subject)}?=\r\nMessage-ID: <${crypto.randomUUID()}@${env.NOTIFY_FROM.split('@')[1]}>\r\n` +
       `Date: ${new Date().toUTCString()}\r\nMIME-Version: 1.0\r\nContent-Type: text/plain; charset=utf-8\r\n` +
       `Content-Transfer-Encoding: base64\r\n\r\n${(b64(body).match(/.{1,76}/g) ?? []).join('\r\n')}\r\n`;
-    await env.NOTIFY.send(new EmailMessage(env.NOTIFY_FROM, env.NOTIFY_TO, raw));
+    await env.NOTIFY.send(new EmailMessage(env.NOTIFY_FROM, to, raw));
   } catch (e) {
     console.error('notify failed', e);
   }

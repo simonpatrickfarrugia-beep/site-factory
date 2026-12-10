@@ -17,7 +17,9 @@
   // FORMS: filmmaker pitches → table submissions (form "pitch"); the enquiries workflow alerts Simon.
   // Updates signups use /api/subscribe → table subscribers (brand trailers, interests "films"). No emails are sent yet.
   // SOCIAL: public likes, reactions, saves and comments on /watch (src/worker/social.ts), moderated in IMN HQ.
-  "vars": { "BRAND": "trailers", "FORMS": "pitch", "SOCIAL": "1" },
+  "vars": { "BRAND": "trailers", "FORMS": "pitch", "SOCIAL": "1", "NOTIFY_TO": "simon@communityhelp.com.au" },
+  // Instant "new enquiry" email to Simon via imn-hq's Microsoft 365 Mailer (src/worker/site.ts notifySimon).
+  "services": [{ "binding": "MAILER", "service": "imn-hq", "entrypoint": "Mailer" }],
   // Free classic movies (public domain in the US), served at /media/<film>.mp4 to US visitors only.
   "r2_buckets": [{ "binding": "FILMS", "bucket_name": "trailer-films" }],
   "d1_databases": [
