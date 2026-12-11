@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-10T19:00:08.690Z",
+ "generatedAt": "2026-12-11T19:00:08.715Z",
  "period": {
-  "start": "2026-11-12",
-  "end": "2026-12-09"
+  "start": "2026-11-13",
+  "end": "2026-12-10"
  },
  "gscPeriod": {
-  "start": "2026-11-10",
-  "end": "2026-12-07"
+  "start": "2026-11-11",
+  "end": "2026-12-08"
  },
  "sources": {
   "ga4": true,
@@ -14,14 +14,14 @@
   "notes": []
  },
  "totals": {
-  "views": 24,
+  "views": 30,
   "prevViews": 0,
-  "users": 21,
+  "users": 25,
   "cta": {
    "store_click": 3
   },
   "gscClicks": 1,
-  "gscImpressions": 249
+  "gscImpressions": 302
  },
  "daily": [
   {
@@ -48,22 +48,41 @@
    "date": "2026-12-06",
    "views": 5,
    "cta": 0
+  },
+  {
+   "date": "2026-12-10",
+   "views": 6,
+   "cta": 0
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 14,
+   "views": 15,
    "prevViews": 0,
-   "users": 12,
+   "users": 13,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 114,
+   "gscImpressions": 117,
    "gscPosition": 5.5,
    "topQuery": "which online retailers offer the best available coupons for fashion purchases in australia?",
-   "allViews": 14,
-   "prev7": 9,
-   "d7": 5
+   "allViews": 15,
+   "prev7": 11,
+   "d7": 4
+  },
+  {
+   "path": "/stores",
+   "views": 3,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 12,
+   "gscPosition": 10.8,
+   "topQuery": "what stores offer discounts on clothing for members or new shoppers?",
+   "allViews": 3,
+   "d7": 3,
+   "prev7": 0
   },
   {
    "path": "/myer-discount-code",
@@ -74,26 +93,26 @@
     "store_click": 2
    },
    "gscClicks": 0,
-   "gscImpressions": 118,
-   "gscPosition": 59.6,
+   "gscImpressions": 137,
+   "gscPosition": 60,
    "topQuery": "myer discount code",
    "allViews": 2,
    "allCta": {
     "store_click": 2
    },
-   "d7": 1,
-   "prev7": 1
+   "prev7": 2,
+   "d7": 0
   },
   {
-   "path": "/stores",
+   "path": "/still-working",
    "views": 2,
    "prevViews": 0,
    "users": 1,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 11,
-   "gscPosition": 11.4,
-   "topQuery": "what stores offer discounts on clothing for members or new shoppers?",
+   "gscImpressions": 2,
+   "gscPosition": 7.5,
+   "topQuery": "which retailers offer promo codes that work on sale items?",
    "allViews": 2,
    "d7": 2,
    "prev7": 0
@@ -114,8 +133,8 @@
    "allCta": {
     "store_click": 1
    },
-   "d7": 1,
-   "prev7": 1
+   "prev7": 2,
+   "d7": 0
   },
   {
    "path": "/about",
@@ -127,20 +146,6 @@
    "gscImpressions": 2,
    "gscPosition": 5.5,
    "topQuery": null,
-   "allViews": 1,
-   "d7": 1,
-   "prev7": 0
-  },
-  {
-   "path": "/still-working",
-   "views": 1,
-   "prevViews": 0,
-   "users": 1,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 2,
-   "gscPosition": 7.5,
-   "topQuery": "which retailers offer promo codes that work on sale items?",
    "allViews": 1,
    "d7": 1,
    "prev7": 0
@@ -160,7 +165,7 @@
    "d7": 0
   },
   {
-   "path": "/showpo-discount-code",
+   "path": "/hungry-jacks-vouchers",
    "views": 1,
    "prevViews": 0,
    "users": 1,
@@ -174,15 +179,68 @@
    "prev7": 0
   },
   {
+   "path": "/red-rooster-deals",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/showpo-discount-code",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "prev7": 1,
+   "d7": 0
+  },
+  {
+   "path": "/woolworths-discount-code",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/sales/boxing-day",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 18,
+   "gscPosition": 39.8,
+   "topQuery": "boxing day sales"
+  },
+  {
    "path": "/cotton-on-discount-code",
    "views": 0,
    "prevViews": 0,
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 1,
-   "gscPosition": 9,
-   "topQuery": null
+   "gscImpressions": 13,
+   "gscPosition": 57.6,
+   "topQuery": "cotton on discount code"
   },
   {
    "path": "/how-we-make-money",
@@ -200,29 +258,29 @@
   {
    "query": "which online retailers offer the best available coupons for fashion purchases in australia?",
    "clicks": 0,
-   "impressions": 55,
-   "position": 6.3,
+   "impressions": 56,
+   "position": 6.2,
    "page": "/"
   },
   {
    "query": "myer discount code",
    "clicks": 0,
-   "impressions": 42,
-   "position": 52.2,
+   "impressions": 48,
+   "position": 52.4,
    "page": "/myer-discount-code"
   },
   {
    "query": "myer coupon code",
    "clicks": 0,
-   "impressions": 25,
-   "position": 68.9,
+   "impressions": 29,
+   "position": 69.2,
    "page": "/myer-discount-code"
   },
   {
    "query": "myer promo code",
    "clicks": 0,
-   "impressions": 19,
-   "position": 68.7,
+   "impressions": 22,
+   "position": 69.2,
    "page": "/myer-discount-code"
   },
   {
@@ -235,15 +293,22 @@
   {
    "query": "myer coupon",
    "clicks": 0,
-   "impressions": 8,
-   "position": 66.9,
+   "impressions": 9,
+   "position": 64.9,
    "page": "/myer-discount-code"
+  },
+  {
+   "query": "cotton on discount code",
+   "clicks": 0,
+   "impressions": 7,
+   "position": 52.4,
+   "page": "/cotton-on-discount-code"
   },
   {
    "query": "what stores offer discounts on clothing for members or new shoppers?",
    "clicks": 0,
-   "impressions": 6,
-   "position": 6.2,
+   "impressions": 7,
+   "position": 6,
    "page": "/stores"
   },
   {
@@ -296,6 +361,13 @@
    "page": "/"
   },
   {
+   "query": "cotton on coupon code",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 72,
+   "page": "/cotton-on-discount-code"
+  },
+  {
    "query": "myer discount vouchers",
    "clicks": 0,
    "impressions": 3,
@@ -303,11 +375,25 @@
    "page": "/myer-discount-code"
   },
   {
+   "query": "boxing day sales",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 56.3,
+   "page": "/sales/boxing-day"
+  },
+  {
    "query": "which stores are best for finding clearance prices and extra checkout discounts?",
    "clicks": 0,
    "impressions": 2,
    "position": 1,
    "page": "/"
+  },
+  {
+   "query": "boxing day sales 2025",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 71,
+   "page": "/sales/boxing-day"
   },
   {
    "query": "coupon codes australia",
@@ -345,6 +431,13 @@
    "page": "/"
   },
   {
+   "query": "cotton on promo code",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 78.5,
+   "page": "/cotton-on-discount-code"
+  },
+  {
    "query": "myer code discount",
    "clicks": 0,
    "impressions": 2,
@@ -352,10 +445,24 @@
    "page": "/myer-discount-code"
   },
   {
+   "query": "myer dicount code",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 51.5,
+   "page": "/myer-discount-code"
+  },
+  {
    "query": "myer discount cofe",
    "clicks": 0,
    "impressions": 2,
    "position": 51,
+   "page": "/myer-discount-code"
+  },
+  {
+   "query": "myer discount voucher",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 55.5,
    "page": "/myer-discount-code"
   },
   {
@@ -373,10 +480,24 @@
    "page": "/myer-discount-code"
   },
   {
+   "query": "boxing day sales australia",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 84,
+   "page": "/sales/boxing-day"
+  },
+  {
    "query": "discount chemist discount code",
    "clicks": 0,
    "impressions": 1,
    "position": 24,
+   "page": "/"
+  },
+  {
+   "query": "discount codes australia",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 10,
    "page": "/"
   },
   {
@@ -405,6 +526,13 @@
    "clicks": 0,
    "impressions": 1,
    "position": 5,
+   "page": "/"
+  },
+  {
+   "query": "what are the best ways to find limited time welcome deals from online retailers?",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6,
    "page": "/"
   },
   {
@@ -492,18 +620,18 @@
    "page": "/myer-discount-code"
   },
   {
-   "query": "myer discount voucher",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 54,
-   "page": "/myer-discount-code"
-  },
-  {
    "query": "myer promo",
    "clicks": 0,
    "impressions": 1,
    "position": 58,
    "page": "/myer-discount-code"
+  },
+  {
+   "query": "boxing day sale australia",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 89,
+   "page": "/sales/boxing-day"
   },
   {
    "query": "discount clothing stores",
@@ -560,12 +688,17 @@
    "date": "2026-12-07",
    "clicks": 0,
    "impressions": 39
+  },
+  {
+   "date": "2026-12-08",
+   "clicks": 0,
+   "impressions": 53
   }
  ],
  "allTime": {
   "start": "2026-12-01",
-  "views": 24,
-  "users": 21,
+  "views": 30,
+  "users": 25,
   "cta": {
    "store_click": 3
   },
@@ -594,6 +727,11 @@
     "date": "2026-12-06",
     "views": 5,
     "cta": 0
+   },
+   {
+    "date": "2026-12-10",
+    "views": 6,
+    "cta": 0
    }
   ]
  },
@@ -607,10 +745,14 @@
    {
     "source": "google",
     "medium": "organic",
-    "sessions": 1
+    "sessions": 2
    }
   ],
   "referrers": [
+   {
+    "url": "android-app://com.google.android.googlequicksearchbox/",
+    "views": 1
+   },
    {
     "url": "https://www.google.com/",
     "views": 1
@@ -649,6 +791,12 @@
    },
    {
     "date": "2026-12-06",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 1
+   },
+   {
+    "date": "2026-12-10",
     "source": "google",
     "medium": "organic",
     "sessions": 1

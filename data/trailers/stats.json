@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-10T19:00:08.690Z",
+ "generatedAt": "2026-12-11T19:00:08.715Z",
  "period": {
-  "start": "2026-11-12",
-  "end": "2026-12-09"
+  "start": "2026-11-13",
+  "end": "2026-12-10"
  },
  "gscPeriod": {
-  "start": "2026-11-10",
-  "end": "2026-12-07"
+  "start": "2026-11-11",
+  "end": "2026-12-08"
  },
  "sources": {
   "ga4": true,
@@ -14,22 +14,17 @@
   "notes": []
  },
  "totals": {
-  "views": 78,
-  "prevViews": 154,
-  "users": 50,
+  "views": 82,
+  "prevViews": 75,
+  "users": 54,
   "cta": {
    "films_banner": 1,
    "disc": 1
   },
   "gscClicks": 0,
-  "gscImpressions": 137
+  "gscImpressions": 136
  },
  "daily": [
-  {
-   "date": "2026-11-12",
-   "views": 1,
-   "cta": 0
-  },
   {
    "date": "2026-11-13",
    "views": 1,
@@ -104,14 +99,19 @@
    "date": "2026-12-09",
    "views": 1,
    "cta": 0
+  },
+  {
+   "date": "2026-12-10",
+   "views": 5,
+   "cta": 0
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 31,
-   "prevViews": 44,
-   "users": 28,
+   "views": 32,
+   "prevViews": 42,
+   "users": 29,
    "cta": {
     "films_banner": 1
    },
@@ -119,25 +119,25 @@
    "gscImpressions": 1,
    "gscPosition": 8,
    "topQuery": null,
-   "allViews": 215,
+   "allViews": 216,
    "allCta": {
     "films_banner": 2
    },
-   "d7": 12,
+   "d7": 13,
    "prev7": 5
   },
   {
    "path": "/browse",
-   "views": 29,
+   "views": 30,
    "prevViews": 14,
-   "users": 4,
+   "users": 5,
    "cta": {},
    "gscClicks": 0,
    "gscImpressions": 9,
    "gscPosition": 63.7,
    "topQuery": "free trailer",
-   "allViews": 43,
-   "d7": 2,
+   "allViews": 44,
+   "d7": 3,
    "prev7": 0
   },
   {
@@ -204,9 +204,7 @@
    "gscImpressions": 0,
    "gscPosition": null,
    "topQuery": null,
-   "allViews": 4,
-   "prev7": 1,
-   "d7": 0
+   "allViews": 4
   },
   {
    "path": "/movies/weird-science-1985",
@@ -245,16 +243,18 @@
    "allViews": 2
   },
   {
-   "path": "/movies/the-imitation-game-2014",
+   "path": "/movies/the-incredible-hulk-2008",
    "views": 1,
-   "prevViews": 1,
+   "prevViews": 0,
    "users": 1,
    "cta": {},
    "gscClicks": 0,
    "gscImpressions": 0,
    "gscPosition": null,
    "topQuery": null,
-   "allViews": 2
+   "allViews": 2,
+   "d7": 1,
+   "prev7": 0
   },
   {
    "path": "/movies/captain-america-the-winter-soldier-2014",
@@ -290,6 +290,20 @@
    "prev7": 0
   },
   {
+   "path": "/movies/a-serious-man-2009",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
    "path": "/movies/father-of-the-bride-1991",
    "views": 1,
    "prevViews": 0,
@@ -302,9 +316,23 @@
    "allViews": 1
   },
   {
+   "path": "/movies/mad-max-2-the-road-warrior-1981",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
    "path": "/movies/schindlers-list-1994",
    "views": 0,
-   "prevViews": 2,
+   "prevViews": 0,
    "users": 0,
    "cta": {},
    "gscClicks": 0,
@@ -316,7 +344,7 @@
   {
    "path": "/movies/star-wars-episode-v---the-empire-strikes-back-1980",
    "views": 0,
-   "prevViews": 2,
+   "prevViews": 0,
    "users": 0,
    "cta": {},
    "gscClicks": 0,
@@ -328,7 +356,7 @@
   {
    "path": "/movies/star-wars-episode-vii---the-force-awakens-2015",
    "views": 0,
-   "prevViews": 2,
+   "prevViews": 0,
    "users": 0,
    "cta": {},
    "gscClicks": 0,
@@ -340,7 +368,7 @@
   {
    "path": "/movies/batman-begins-2005",
    "views": 0,
-   "prevViews": 3,
+   "prevViews": 1,
    "users": 0,
    "cta": {},
    "gscClicks": 0,
@@ -352,7 +380,7 @@
   {
    "path": "/movies/independence-day-1996",
    "views": 0,
-   "prevViews": 2,
+   "prevViews": 0,
    "users": 0,
    "cta": {},
    "gscClicks": 0,
@@ -364,7 +392,7 @@
   {
    "path": "/movies/lethal-weapon-1987",
    "views": 0,
-   "prevViews": 2,
+   "prevViews": 0,
    "users": 0,
    "cta": {},
    "gscClicks": 0,
@@ -376,7 +404,7 @@
   {
    "path": "/movies/true-lies-1994",
    "views": 0,
-   "prevViews": 2,
+   "prevViews": 0,
    "users": 0,
    "cta": {},
    "gscClicks": 0,
@@ -400,7 +428,7 @@
   {
    "path": "/movies/star-wars-episode-viii---the-last-jedi-2017",
    "views": 0,
-   "prevViews": 2,
+   "prevViews": 0,
    "users": 0,
    "cta": {},
    "gscClicks": 0,
@@ -412,7 +440,19 @@
   {
    "path": "/movies/jurassic-park-1993",
    "views": 0,
-   "prevViews": 2,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 3
+  },
+  {
+   "path": "/movies/masters-of-the-universe",
+   "views": 0,
+   "prevViews": 0,
    "users": 0,
    "cta": {},
    "gscClicks": 0,
@@ -424,7 +464,7 @@
   {
    "path": "/movies/robocop-1987",
    "views": 0,
-   "prevViews": 2,
+   "prevViews": 0,
    "users": 0,
    "cta": {},
    "gscClicks": 0,
@@ -435,18 +475,6 @@
   },
   {
    "path": "/movies/the-wind-rises-2013",
-   "views": 0,
-   "prevViews": 2,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 3
-  },
-  {
-   "path": "/movies/masters-of-the-universe",
    "views": 0,
    "prevViews": 0,
    "users": 0,
@@ -470,309 +498,9 @@
    "allViews": 2
   },
   {
-   "path": "/movies/babel-2006",
+   "path": "/movies/the-imitation-game-2014",
    "views": 0,
-   "prevViews": 2,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 2
-  },
-  {
-   "path": "/movies/die-hard-1988",
-   "views": 0,
-   "prevViews": 2,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 2
-  },
-  {
-   "path": "/movies/godzilla-2014",
-   "views": 0,
-   "prevViews": 2,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 2
-  },
-  {
-   "path": "/movies/letters-from-iwo-jima-2006",
-   "views": 0,
-   "prevViews": 2,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 2
-  },
-  {
-   "path": "/movies/little-miss-sunshine-2006",
-   "views": 0,
-   "prevViews": 2,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 2
-  },
-  {
-   "path": "/movies/lost-in-translation-2003",
-   "views": 0,
-   "prevViews": 2,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 2
-  },
-  {
-   "path": "/movies/master-and-commander-the-far-side-of-the-world-2003",
-   "views": 0,
-   "prevViews": 2,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 2
-  },
-  {
-   "path": "/movies/men-in-black-1997",
-   "views": 0,
-   "prevViews": 2,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 2
-  },
-  {
-   "path": "/movies/my-neighbors-the-yamadas-1999",
-   "views": 0,
-   "prevViews": 2,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 2
-  },
-  {
-   "path": "/movies/mystic-river-2003",
-   "views": 0,
-   "prevViews": 2,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 2
-  },
-  {
-   "path": "/movies/only-yesterday-1991",
-   "views": 0,
-   "prevViews": 2,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 2
-  },
-  {
-   "path": "/movies/revenge-of-the-ninja-1983",
-   "views": 0,
-   "prevViews": 2,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 2
-  },
-  {
-   "path": "/movies/saving-private-ryan-1998",
-   "views": 0,
-   "prevViews": 2,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 2
-  },
-  {
-   "path": "/movies/star-wars-episode-ii---attack-of-the-clones-2002",
-   "views": 0,
-   "prevViews": 2,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 2
-  },
-  {
-   "path": "/movies/star-wars-episode-iii---revenge-of-the-sith-2005",
-   "views": 0,
-   "prevViews": 2,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 2
-  },
-  {
-   "path": "/movies/star-wars-episode-ix---the-rise-of-skywalker-2019",
-   "views": 0,
-   "prevViews": 2,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 2
-  },
-  {
-   "path": "/movies/terminator-2-judgment-day-1991",
-   "views": 0,
-   "prevViews": 2,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 2
-  },
-  {
-   "path": "/movies/the-departed-2006",
-   "views": 0,
-   "prevViews": 2,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 2
-  },
-  {
-   "path": "/movies/the-golden-child-1986",
-   "views": 0,
-   "prevViews": 2,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 2
-  },
-  {
-   "path": "/movies/the-karate-kid-part-ii-1986",
-   "views": 0,
-   "prevViews": 2,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 2
-  },
-  {
-   "path": "/movies/the-lost-world-jurassic-park-1997",
-   "views": 0,
-   "prevViews": 2,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 2
-  },
-  {
-   "path": "/movies/the-matrix-1999",
-   "views": 0,
-   "prevViews": 2,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 2
-  },
-  {
-   "path": "/movies/the-queen-2006",
-   "views": 0,
-   "prevViews": 2,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 2
-  },
-  {
-   "path": "/movies/theres-something-about-mary-1998",
-   "views": 0,
-   "prevViews": 2,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 2
-  },
-  {
-   "path": "/movies/top-gun-1986",
-   "views": 0,
-   "prevViews": 2,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 2
-  },
-  {
-   "path": "/movies/total-recall-1990",
-   "views": 0,
-   "prevViews": 2,
+   "prevViews": 1,
    "users": 0,
    "cta": {},
    "gscClicks": 0,
@@ -783,6 +511,30 @@
   },
   {
    "path": "/movies/avengers-doomsday-2026",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 2
+  },
+  {
+   "path": "/movies/babel-2006",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 2
+  },
+  {
+   "path": "/movies/die-hard-1988",
    "views": 0,
    "prevViews": 0,
    "users": 0,
@@ -806,7 +558,295 @@
    "allViews": 2
   },
   {
+   "path": "/movies/godzilla-2014",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 2
+  },
+  {
+   "path": "/movies/letters-from-iwo-jima-2006",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 2
+  },
+  {
+   "path": "/movies/little-miss-sunshine-2006",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 2
+  },
+  {
+   "path": "/movies/lost-in-translation-2003",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 2
+  },
+  {
+   "path": "/movies/master-and-commander-the-far-side-of-the-world-2003",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 2
+  },
+  {
+   "path": "/movies/men-in-black-1997",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 2
+  },
+  {
+   "path": "/movies/my-neighbors-the-yamadas-1999",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 2
+  },
+  {
+   "path": "/movies/mystic-river-2003",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 2
+  },
+  {
+   "path": "/movies/only-yesterday-1991",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 2
+  },
+  {
+   "path": "/movies/revenge-of-the-ninja-1983",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 2
+  },
+  {
+   "path": "/movies/saving-private-ryan-1998",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 2
+  },
+  {
    "path": "/movies/speed-1994",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 2
+  },
+  {
+   "path": "/movies/star-wars-episode-ii---attack-of-the-clones-2002",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 2
+  },
+  {
+   "path": "/movies/star-wars-episode-iii---revenge-of-the-sith-2005",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 2
+  },
+  {
+   "path": "/movies/star-wars-episode-ix---the-rise-of-skywalker-2019",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 2
+  },
+  {
+   "path": "/movies/terminator-2-judgment-day-1991",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 2
+  },
+  {
+   "path": "/movies/the-departed-2006",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 2
+  },
+  {
+   "path": "/movies/the-golden-child-1986",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 2
+  },
+  {
+   "path": "/movies/the-karate-kid-part-ii-1986",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 2
+  },
+  {
+   "path": "/movies/the-lost-world-jurassic-park-1997",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 2
+  },
+  {
+   "path": "/movies/the-matrix-1999",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 2
+  },
+  {
+   "path": "/movies/the-queen-2006",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 2
+  },
+  {
+   "path": "/movies/theres-something-about-mary-1998",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 2
+  },
+  {
+   "path": "/movies/top-gun-1986",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 2
+  },
+  {
+   "path": "/movies/total-recall-1990",
    "views": 0,
    "prevViews": 0,
    "users": 0,
@@ -903,42 +943,6 @@
   },
   {
    "path": "/movies/raiders-of-the-lost-ark-1981",
-   "views": 0,
-   "prevViews": 1,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 1
-  },
-  {
-   "path": "/movies/seabiscuit-2003",
-   "views": 0,
-   "prevViews": 1,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 1
-  },
-  {
-   "path": "/movies/the-firm-1993",
-   "views": 0,
-   "prevViews": 1,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 1
-  },
-  {
-   "path": "/movies/the-lord-of-the-rings-the-return-of-the-king-2003",
    "views": 0,
    "prevViews": 1,
    "users": 0,
@@ -1170,6 +1174,18 @@
    "allViews": 1
   },
   {
+   "path": "/movies/seabiscuit-2003",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1
+  },
+  {
    "path": "/movies/star-wars-episode-i---the-phantom-menace-1999",
    "views": 0,
    "prevViews": 0,
@@ -1194,6 +1210,18 @@
    "allViews": 1
   },
   {
+   "path": "/movies/the-firm-1993",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1
+  },
+  {
    "path": "/movies/the-hateful-eight-2015",
    "views": 0,
    "prevViews": 0,
@@ -1206,7 +1234,7 @@
    "allViews": 1
   },
   {
-   "path": "/movies/the-incredible-hulk-2008",
+   "path": "/movies/the-lion-king-1994",
    "views": 0,
    "prevViews": 0,
    "users": 0,
@@ -1218,7 +1246,7 @@
    "allViews": 1
   },
   {
-   "path": "/movies/the-lion-king-1994",
+   "path": "/movies/the-lord-of-the-rings-the-return-of-the-king-2003",
    "views": 0,
    "prevViews": 0,
    "users": 0,
@@ -1306,8 +1334,8 @@
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 11,
-   "gscPosition": 69.1,
+   "gscImpressions": 10,
+   "gscPosition": 70.2,
    "topQuery": "insomnia film trailer"
   },
   {
@@ -1389,18 +1417,18 @@
    "page": "/movies/the-prestige-2006"
   },
   {
-   "query": "insomnia film trailer",
-   "clicks": 0,
-   "impressions": 6,
-   "position": 71,
-   "page": "/movies/insomnia-2002"
-  },
-  {
    "query": "batman begins movie trailer",
    "clicks": 0,
    "impressions": 5,
    "position": 60.2,
    "page": "/movies/batman-begins-2005"
+  },
+  {
+   "query": "insomnia film trailer",
+   "clicks": 0,
+   "impressions": 5,
+   "position": 73.6,
+   "page": "/movies/insomnia-2002"
   },
   {
    "query": "batman begins trailer",
@@ -1727,11 +1755,6 @@
  ],
  "gscDaily": [
   {
-   "date": "2026-11-10",
-   "clicks": 0,
-   "impressions": 1
-  },
-  {
    "date": "2026-11-11",
    "clicks": 0,
    "impressions": 1
@@ -1865,12 +1888,17 @@
    "date": "2026-12-07",
    "clicks": 0,
    "impressions": 3
+  },
+  {
+   "date": "2026-12-08",
+   "clicks": 0,
+   "impressions": 0
   }
  ],
  "allTime": {
   "start": "2026-09-13",
-  "views": 450,
-  "users": 283,
+  "views": 455,
+  "users": 288,
   "cta": {
    "films_banner": 2,
    "disc": 1,
@@ -2207,6 +2235,11 @@
     "date": "2026-12-09",
     "views": 1,
     "cta": 0
+   },
+   {
+    "date": "2026-12-10",
+    "views": 5,
+    "cta": 0
    }
   ]
  },
@@ -2215,12 +2248,17 @@
    {
     "source": "(direct)",
     "medium": "(none)",
-    "sessions": 41
+    "sessions": 44
    },
    {
     "source": "chatgpt.com",
     "medium": "ai-assistant",
     "sessions": 3
+   },
+   {
+    "source": "bing",
+    "medium": "organic",
+    "sessions": 1
    },
    {
     "source": "google",
@@ -2235,17 +2273,15 @@
   ],
   "referrers": [
    {
+    "url": "https://www.bing.com/",
+    "views": 1
+   },
+   {
     "url": "https://yandex.ru/",
     "views": 1
    }
   ],
   "daily": [
-   {
-    "date": "2026-11-26",
-    "source": "yandex.ru",
-    "medium": "referral",
-    "sessions": 1
-   },
    {
     "date": "2026-11-27",
     "source": "(direct)",
@@ -2298,6 +2334,18 @@
     "date": "2026-12-09",
     "source": "(direct)",
     "medium": "(none)",
+    "sessions": 1
+   },
+   {
+    "date": "2026-12-10",
+    "source": "(direct)",
+    "medium": "(none)",
+    "sessions": 4
+   },
+   {
+    "date": "2026-12-10",
+    "source": "bing",
+    "medium": "organic",
     "sessions": 1
    }
   ]
