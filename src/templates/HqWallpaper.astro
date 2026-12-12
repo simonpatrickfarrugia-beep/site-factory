@@ -16,7 +16,7 @@ interface Props {
   workers: { name: string; skill: string; when: string; status: string; last: string | null; note: string }[];
   jobs: { name: string; min: number; kind: 'code' | 'ai'; often?: string }[];
   partners: string[];
-  funnel: { found: number; sent: number; replied: number; previews: number | null; viewed: number | null; paid: number; sent7: number; weekGoal: number; waiting: number; sent7All: number; streak: number; asOf: string | null };
+  funnel: { found: number; sent: number; replied: number; previews: number | null; viewed: number | null; paid: number; sent7: number; weekGoal: number; waiting: number; outreachOn: boolean; sent7All: number; streak: number; asOf: string | null };
   oneThing: { what: string; mins: number | null; ready: boolean } | null;
   opp: { name: string; impressions: number; clicks: number; ctr: number } | null;
   moneyClicks: { name: string; n: number }[];
@@ -124,9 +124,11 @@ const rareText = [...new Map(rare.map((j) => [j.name, `${j.name} (${j.often})`])
           <div class="fn__rows">
             {stages.map((st) => <div class="fn__row"><span>{st.k}</span><div class="fn__bar"><i style={`width:${st.v === null ? 0 : Math.max(st.v ? 4 : 0, (st.v / fmax) * 100)}%`}></i></div><b>{st.v === null ? '–' : st.v}</b></div>)}
           </div>
+          {f.outreachOn ? <>
           <div class={`fn__week fn__week--${f.sent7 >= f.weekGoal ? 'ok' : f.sent7 >= f.weekGoal * 0.6 ? 'warn' : 'bad'}`}><span>IMN emails this week</span><b>{f.sent7} / {f.weekGoal}</b></div>
           <div class="fn__bar fn__bar--wk"><i style={`width:${bar(f.sent7, f.weekGoal)}%`}></i></div>
           <span class="fn__note">{f.streak > 0 ? `🔥 ${f.streak}-day streak · ` : ''}{f.waiting ? `${f.waiting} draft${f.waiting === 1 ? '' : 's'} waiting · ` : ''}all brands {f.sent7All} sent this week</span>
+          </> : <span class="fn__note">Outreach off · organic inbound only</span>}
         </li>
         <li data-node="bw" class="bw">
           <b>🐦 Backyard Wild</b>

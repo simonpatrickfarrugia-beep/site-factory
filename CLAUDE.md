@@ -20,6 +20,9 @@ Give full, exact values to type or paste (complete URLs and emails), never place
 - Never invent figures, facts, quotes, contacts or prospects. Verify on the real source page and its real date.
 - No mass thin AI content: every page is built on real data and must pass the quality gate.
 - Simon's employer and its sister brands are never named on any IMN site or outreach. Day-job work stays out of IMN.
+- Outreach is OFF (Simon, 12 Dec 2026: "cancel all IMN outreach, focus is organic inbound"; `outreach` in `hq/prospect-playbook.json`).
+  Don't find prospects, draft or suggest outreach emails, texts or follow-ups, or nudge Simon to send any, for any brand, until he switches it back.
+  Inbound stays on: replies, enquiries, contact forms, website check leads, previews for people who asked.
 - Big, risky or irreversible changes: don't do them. Add a `kind: "decide"` item to `hq/portfolio.json` todo instead.
 - Standing permission: fix, build and push anything free and reversible, then tell Simon after.
 

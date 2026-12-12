@@ -5,6 +5,12 @@ description: IMN Radar — find real organisations that could embed an IMN widge
 
 # IMN Radar
 
+## Switched off (12 Dec 2026)
+Simon: "I want to cancel all IMN outreach, focus is organic inbound." Before anything else, read `outreach` in
+`hq/prospect-targets.json`. If `on` is false: stop. Run no D1 queries, write nothing, commit nothing, research nothing.
+Your whole final message is one line: "Outreach is switched off, so Radar did nothing. Pause the IMN Radar prospects schedule
+in Claude (Scheduled) so it stops running." Only when `on` is true (Simon switched it back) do the steps below.
+
 Each weekday, research a few real organisations that could embed one of Simon's free widgets or link to his sites, work out
 WHY THEM and WHY NOW (buying signals), write the first email to each, and put them in IMN HQ. Simon reviews and sends every email
 himself. You never send or schedule email; you only write to the database. Follow `CLAUDE.md`.

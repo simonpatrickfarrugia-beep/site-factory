@@ -88,7 +88,7 @@ const ago = (iso: string | null) => (iso ? new Date(iso).toLocaleDateString('en-
       <p class="muted fx__lede">Two funnels feed IMN. Outreach wins partners who send visitors; Google sends the rest. Red marks the biggest leak in each.</p>
       <div class="fx__pair">
         {[
-          { title: 'Outreach → partners', f: F.outreachFunnel, leak: F.outreachLeak, foot: `${F.sent7} sent in the last 7 days · goal ${F.goal7}`, link: F.crm, linkLabel: 'Open the outreach board' },
+          { title: 'Outreach → partners', f: F.outreachFunnel, leak: F.outreachLeak, foot: F.outreachOn ? `${F.sent7} sent in the last 7 days · goal ${F.goal7}` : 'Outreach is switched off: organic inbound only', link: F.crm, linkLabel: 'Open the outreach board' },
           { title: 'Search → visits → money', f: F.trafficFunnel, leak: F.trafficLeak, foot: 'Money clicks = affiliate and trial clicks', link: '/hq/traffic', linkLabel: 'Morning traffic' },
         ].map((col) => (
           <div class="fx__col">
@@ -119,7 +119,7 @@ const ago = (iso: string | null) => (iso ? new Date(iso).toLocaleDateString('en-
   {F && (
     <section class="panel bn" id="bottlenecks">
       <h2>Bottlenecks <small>· {F.bottlenecks.length} found, worst first</small></h2>
-      {F.bottlenecks.length === 0 ? <p>No bottlenecks detected. Keep the outreach rhythm going.</p> : (
+      {F.bottlenecks.length === 0 ? <p>No bottlenecks detected.{F.outreachOn ? ' Keep the outreach rhythm going.' : ''}</p> : (
         <ol class="bn__list">
           {F.bottlenecks.map((b: any) => (
             <li class={`bn__item bn--${b.sev}`}>
