@@ -1,0 +1,24 @@
+# Vic Tours: real driving times (Melbourne CBD -> each town, and town -> nearest towns) from OpenStreetMap routing.
+# Runs when the script changes (on any branch, committing back to that branch) or by hand. Two to six small requests.
+name: vic-drive
+on:
+  workflow_dispatch:
+  push:
+    paths: ['scripts/vic/drive_times.py']
+permissions:
+  contents: write
+jobs:
+  drive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch drive times
+        run: python3 scripts/vic/drive_times.py
+      - name: Commit
+        run: |
+          git config user.name "Vic Tours drive times" && git config user.email "pipeline@victours.com.au"
+          git add data/vic/drive.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "Vic Tours: drive times from OpenStreetMap routing [skip ci]"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done; exit 1
