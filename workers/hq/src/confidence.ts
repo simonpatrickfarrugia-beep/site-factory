@@ -28,8 +28,9 @@ async function repoHalf(): Promise<File | null> {
 
 const melbDay = (d: Date) => new Date(d.getTime() + 11 * 3600_000).toISOString().slice(0, 10);
 
-/** `due` = follow-ups due now, `ready` = drafts waiting + Radar prospects to review, `senders` = brands on the mail hub. */
-export async function confidence(db: D1Database, live: { due: number; ready: number; senders: number }) {
+/** `due` = follow-ups due now, `ready` = drafts waiting + Radar prospects to review, `senders` = brands on the mail hub.
+ *  `outreachOn` false (outreach switched off, hq/prospect-playbook.json `outreach`): the two outreach items are left out. */
+export async function confidence(db: D1Database, live: { due: number; ready: number; senders: number; outreachOn?: boolean }) {
   const file = await repoHalf();
   if (!file) return { error: 'No confidence data yet (hq/confidence.json is written daily by the brief job).' };
   await ensureTable(db);
@@ -63,9 +64,10 @@ export async function confidence(db: D1Database, live: { due: number; ready: num
   const fu: Item = { key: 'followups', label: 'Follow-ups done', value: follow7, target: follow7 + live.due, weight: 1, open: 'board',
     status: live.due === 0 ? 'green' : ratioLight(follow7, follow7 + live.due), fix: `Send the ${live.due} follow-up${live.due === 1 ? '' : 's'} due (Outreach tab)`,
     note: live.due === 0 ? 'None due' : `${live.due} due now` };
-  const items = [outreach, fu, ...file.micro.items.map((i) => ({ ...i, open: i.key === 'todos' ? 'imn' : 'checks' }))];
+  const rest = file.micro.items.map((i) => ({ ...i, open: i.key === 'todos' ? 'imn' : 'checks' }));
+  const items = live.outreachOn === false ? rest : [outreach, fu, ...rest];
   const w = items.reduce((a, i) => a + i.weight, 0);
-  const microStatus = light(items.reduce((a, i) => a + SCORE[i.status] * i.weight, 0) / w);
+  const microStatus = w ? light(items.reduce((a, i) => a + SCORE[i.status] * i.weight, 0) / w) : 'green';
 
   const macro = file.macro;
   const sliding = macro.sites.filter((s) => s.trend === 'down');

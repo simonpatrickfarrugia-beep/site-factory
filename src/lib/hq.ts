@@ -361,6 +361,8 @@ export function funnelProps() {
   const outreach = read<any>('hq/outreach.json', { asOf: null, brands: {} });
   const mail = read<any>('hq/mail.json', { steps: [], brands: [] });
   const targets = read<any>('hq/prospect-targets.json', { brands: {} });
+  // Outreach switched off (Simon, 12 Dec 2026: organic inbound only): no "send your drafts" or weekly send-goal nags.
+  const outreachOn = targets.outreach?.on !== false;
   const finance = read<any>('hq/finance.json', { revenue: [] });
   const portfolio = read<any>('hq/portfolio.json', { nodes: [], todo: [] });
   const todo: any[] = portfolio.todo ?? [];
@@ -438,11 +440,11 @@ export function funnelProps() {
   const todoLink = (id: string) => todo.find((x) => x.id === id && !x.done) ?? null;
   for (const b of brands) {
     const o = b.outreach;
-    if (o?.waiting > 0) {
+    if (outreachOn && o?.waiting > 0) {
       const age = daysSince(o.oldestWaiting);
       out.push({ sev: 3, rank: 0, brand: b.name, stage: 'Emails sent', title: `${o.waiting} ${b.name} emails drafted, not sent`, detail: `Ready in IMN HQ${age !== null ? ` for up to ${age} days` : ''}. Every one is a warm prospect going cold.`, fix: 'Open the outreach board and send the best 5 today (about 10 min).', who: 'Simon', link: HQ_CRM, linkLabel: 'Outreach board' });
     }
-    if (b.inOutreach && !b.mailReady) {
+    if (outreachOn && b.inOutreach && !b.mailReady) {
       const t = b.mail?.todo ? todoLink(b.mail.todo) : null;
       const hands = b.slug === 'trade-admin';
       out.push({ sev: hands ? 3 : 1, brand: b.name, stage: 'Prospects found', title: `${b.name} email not connected`, detail: hands ? 'Outreach can’t start, so the 30-day Trade Admin push has no visitors coming in.' : 'No outreach possible yet. Fine while it’s on autopilot.', fix: `Do the mail hub setup with Claude in the Site Factory chat (${t?.mins ?? 15} min). Then Radar starts queuing ${b.name} prospects.`, who: 'Simon', link: t?.link ?? 'https://admin.microsoft.com', linkLabel: t?.linkLabel ?? 'M365 admin' });
@@ -464,7 +466,7 @@ export function funnelProps() {
   const mailBrands = brands.filter((b) => b.mailReady);
   const sent7 = tot((b) => b.outreach?.sent7 ?? 0);
   const goal7 = mailBrands.length * 25;
-  if (mailBrands.length && sent7 < goal7 / 2) {
+  if (outreachOn && mailBrands.length && sent7 < goal7 / 2) {
     out.push({ sev: 3, brand: null, stage: 'Emails sent', title: `Only ${sent7} outreach emails sent this week`, detail: `Target is 5 a day per connected brand (${goal7} a week across ${mailBrands.length}). Outreach is the only lever that works this early: Google takes months.`, fix: 'Block 15 minutes each morning to send what Radar has queued.', who: 'Simon', link: HQ_CRM, linkLabel: 'Outreach board' });
   }
   out.sort((a, b) => b.sev - a.sev || (a.rank ?? 1) - (b.rank ?? 1));
@@ -481,6 +483,7 @@ export function funnelProps() {
     trafficLeak: leakOf(trafficFunnel.slice(0, 4)),
     sent7,
     goal7,
+    outreachOn,
     bottlenecks: out,
     mailSteps: mail.steps ?? [],
     mailUpdated: mail.updated ?? null,
@@ -592,6 +595,7 @@ export function wallpaperProps() {
     previews: pv ? (pv.made ?? 0) : null, viewed: pv ? (pv.viewed ?? 0) : null,
     paid: Math.max(clients, pv?.won ?? 0),
     sent7: imn.sent7 ?? 0, weekGoal: WEEK_GOAL, waiting: imn.waiting ?? 0,
+    outreachOn: read<any>('hq/prospect-targets.json', { brands: {} }).outreach?.on !== false, // off 12 Dec 2026: inbound only
     sent7All: sum(Object.values(ob).map((b: any) => b.sent7 ?? 0)),
     streak: (() => { // weekdays in a row with 5+ IMN sends, ending today (if already hit) or the last weekday before it
       const days: Record<string, number> = {}; for (const x of outreach.imnDays ?? []) days[x.d] = x.n;

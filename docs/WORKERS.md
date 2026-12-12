@@ -18,7 +18,7 @@ To change what a worker does, edit its SKILL.md and push. The scheduled task pic
 | Worker | Skill | When (Melbourne) | Model | Connectors (only these) | Writes to |
 |---|---|---|---|---|---|
 | Morning report | `morning-report` | daily 08:56 | Sonnet | Cloudflare, Claude Code Remote | `hq/milestones.json`, `hq/runs.json` |
-| IMN Radar | `imn-radar` | Mon/Wed/Fri 07:34 | Opus | Cloudflare, Claude Code Remote | D1 orgs/contacts/touches, hq_kv, `hq/runs.json` |
+| IMN Radar (**switched off 12 Dec 2026**: outreach off, organic inbound only; pause its schedule) | `imn-radar` | Mon/Wed/Fri 07:34 | Opus | Cloudflare, Claude Code Remote | D1 orgs/contacts/touches, hq_kv, `hq/runs.json` |
 | Weekly autopilot | `weekly-autopilot` | Mon 07:59 | Opus | Gmail (read), Claude Code Remote | repo data, todo, reports, `hq/runs.json` |
 | RBA rate day | `rba-rate-day` | each RBA decision day 15:15 | Opus | Claude Code Remote | `data/paycalc/rates.json` |
 | Opportunity engine | `opportunity-engine` | Tue 07:47 | Opus | Claude Code Remote | titles in code/data, `hq/opportunities.json`, `hq/ready/opportunities/`, todo, `hq/reports/opportunity-log.md`, `hq/runs.json` |

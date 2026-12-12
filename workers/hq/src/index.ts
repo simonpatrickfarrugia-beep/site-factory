@@ -47,7 +47,13 @@ type Target = {
   base: number; why: string; page?: string | null; offer: string; evidence: string; search: string[];
 };
 type BrandCfg = { name: string; active: boolean; weeklyCap: number; perTargetCap: number; site?: string; from?: string; mailReady?: boolean; segments?: Record<string, string> };
-const T = TARGETS as unknown as { generated: string; brands: Record<string, BrandCfg>; targets: Target[] };
+const T = TARGETS as unknown as { generated: string; outreach?: { on?: boolean; since?: string; why?: string }; brands: Record<string, BrandCfg>; targets: Target[] };
+
+/** Outreach master switch (hq/prospect-playbook.json `outreach`, copied into prospect-targets.json). Off since 12 Dec 2026
+ *  (Simon: "cancel all IMN outreach, focus is organic inbound"): no Radar targets, no drafts / follow-ups / texts to send,
+ *  one-click send and new prospects blocked. Replies, comments, website checks and the Mailer for forms keep working. */
+const OUTREACH_ON = T.outreach?.on !== false;
+const OFF_MSG = 'Outreach is switched off (organic inbound only). Nothing is sent from HQ.';
 
 /** Service-binding entrypoint (not reachable from the internet): lets other IMN Workers send email through
  *  this Worker's Microsoft 365 app. Used by chc-checkin (workers/checkin) for login links and reminder emails,
@@ -63,7 +69,8 @@ export const STAGES = ['found', 'drafted', 'sent', 'replied', 'linked', 'won', '
 export default {
   async scheduled(_event: ScheduledController, env: Env, ctx: ExecutionContext): Promise<void> {
     ctx.waitUntil(daily(env.DB, T.brands));
-    ctx.waitUntil(radarTargets(env));
+    // Outreach off: Radar gets an empty target list, so even a run that ignores the switch finds nothing to research.
+    ctx.waitUntil(OUTREACH_ON ? radarTargets(env) : kvSet(env.DB, 'radar_targets', { generated: new Date().toISOString(), paused: true, brands: [] }));
     ctx.waitUntil(autoClose(env.DB).then((n) => console.log(`auto-closed ${n} cards with no reply`)));
   },
 
@@ -93,11 +100,12 @@ export default {
       const jc = url.pathname.match(/^\/api\/jobs\/(\d+)\/cancel$/);
       if (jc && req.method === 'POST') return json(await cancelJob(env.DB, Number(jc[1])));
       if (url.pathname === '/api/confidence' && req.method === 'GET') {
-        const [b, r] = await Promise.all([board(env), radar(env.DB, targetLabel)]);
+        const [b, r] = await Promise.all([board(env), radarView(env)]);
         return json(await confidence(env.DB, {
           due: b.orgs.filter((o) => o.followUpDue).length,
           ready: b.orgs.filter((o) => o.stage === 'drafted').length + ((r as { queue?: unknown[] }).queue?.length ?? 0),
           senders: Object.values(T.brands).filter((x) => x.active && x.mailReady && x.from).length,
+          outreachOn: OUTREACH_ON,
         }));
       }
       if (url.pathname === '/api/sitecheck' && req.method === 'GET') return json(await siteCheckIndex());
@@ -118,7 +126,7 @@ export default {
       if (sc && req.method === 'GET') return json(await siteCheckCard(sc[1]));
       if (url.pathname === '/api/prospects' && req.method === 'GET') return json(await prospects(env));
       if (url.pathname === '/api/replies' && req.method === 'GET') return json(await replies(env));
-      if (url.pathname === '/api/texts' && req.method === 'GET') return json(await listTexts(env.DB));
+      if (url.pathname === '/api/texts' && req.method === 'GET') return json(OUTREACH_ON ? await listTexts(env.DB) : { template: '', items: [], paused: true });
       if (url.pathname === '/api/comments' && req.method === 'GET') return json(await listComments(env.DB));
       const cm = url.pathname.match(/^\/api\/comments\/(\d+)$/);
       if (cm && req.method === 'POST') return json(await moderateComment(env.DB, Number(cm[1]), String(((await req.json().catch(() => ({}))) as Record<string, unknown>).action ?? '')));
@@ -133,17 +141,18 @@ export default {
         const body = (await req.json().catch(() => ({}))) as Record<string, unknown>;
         if (ft[2] === 'feature') return json(await feature(env.DB, id, body, await orgPage(env, id)));
         if (ft[2] === 'unfeature') return json(await unfeature(env.DB, id));
-        if (ft[2] === 'followup') return json(await followUpOpened(env.DB, id, body));
+        if (ft[2] === 'followup') return json(OUTREACH_ON ? await followUpOpened(env.DB, id, body) : { error: OFF_MSG });
         return json(await closeNoReply(env.DB, id, 'No reply: closed without a follow-up'));
       }
-      if (url.pathname === '/api/send/status' && req.method === 'GET') return json(await sendStatus(env, T.brands));
+      if (url.pathname === '/api/send/status' && req.method === 'GET') return json({ ...(await sendStatus(env, T.brands)), paused: !OUTREACH_ON });
       const sd = url.pathname.match(/^\/api\/orgs\/(\d+)\/send$/);
       if (sd && req.method === 'POST') {
+        if (!OUTREACH_ON) return json({ error: OFF_MSG });
         try { return json(await sendForOrg(env, T.brands, Number(sd[1]), (await req.json().catch(() => ({}))) as Record<string, unknown>)); }
         catch (e) { return json({ error: (e as Error).message }); }
       }
       if (url.pathname === '/api/pipeline' && req.method === 'GET') return json(await pipeline(env.DB, T.brands));
-      if (url.pathname === '/api/radar' && req.method === 'GET') return json(await radar(env.DB, targetLabel));
+      if (url.pathname === '/api/radar' && req.method === 'GET') return json(await radarView(env));
       if (url.pathname === '/api/radar/coaching' && req.method === 'POST') return json(await saveCoaching(env.DB, (await req.json().catch(() => ({}))) as Record<string, unknown>));
       const rv = url.pathname.match(/^\/api\/radar\/(\d+)\/review$/);
       if (rv && req.method === 'POST') return json(await review(env.DB, Number(rv[1]), (await req.json().catch(() => ({}))) as Record<string, unknown>));
@@ -156,7 +165,7 @@ export default {
       const af = url.pathname.match(/^\/api\/affiliates\/([a-z0-9-]{1,60})$/);
       if (af && req.method === 'GET') return json(await affiliateDetail(env.DB, af[1]));
       if (af && req.method === 'POST') return json(await saveAffiliate(env.DB, af[1], (await req.json().catch(() => ({}))) as Record<string, unknown>));
-      if (url.pathname === '/api/prospects/start' && req.method === 'POST') return json(await startOrg(env, (await req.json().catch(() => ({}))) as Record<string, unknown>));
+      if (url.pathname === '/api/prospects/start' && req.method === 'POST') return json(!OUTREACH_ON ? { error: OFF_MSG } : await startOrg(env, (await req.json().catch(() => ({}))) as Record<string, unknown>));
       const m = url.pathname.match(/^\/api\/orgs\/(\d+)(?:\/(stage|note|next))?$/);
       if (m) {
         const id = Number(m[1]);
@@ -293,12 +302,18 @@ async function board(env: Env) {
       ...o,
       days,
       followedUp,
-      followUpDue: o.stage === 'sent' && days >= FOLLOW_UP_DAYS && !followedUp,
+      followUpDue: OUTREACH_ON && o.stage === 'sent' && days >= FOLLOW_UP_DAYS && !followedUp,
       targetLabel: targetLabel(o.brand, o.target),
       page: targetPage(o.brand, o.target),
     };
   });
-  return { stages: STAGES, brands: brandList(), orgs };
+  return { stages: STAGES, brands: brandList(), orgs, outreachOn: OUTREACH_ON };
+}
+
+/** Today's Radar feed. With outreach off the queue is empty (finds stay in D1, untouched) and `paused` tells the page. */
+async function radarView(env: Env) {
+  const r = await radar(env.DB, targetLabel);
+  return OUTREACH_ON ? { ...r, paused: false } : { ...r, queue: [], later: 0, paused: true, pausedSince: T.outreach?.since ?? null };
 }
 
 function brandList() {

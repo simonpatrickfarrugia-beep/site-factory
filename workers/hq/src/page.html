@@ -874,9 +874,10 @@ async function openDraft(brand, key, org) {
 }
 
 // One-click send: on when the Microsoft app is set up, the brand is on the mail hub, and today's ramp has room.
-function canSend(brand) { const s = state.send; return !!(s && s.configured && (s.left[brand] || 0) > 0); }
+function canSend(brand) { const s = state.send; return !!(s && s.configured && !s.paused && (s.left[brand] || 0) > 0); }
 function sendLine(brand) {
   const s = state.send; if (!s || !s.configured) return '';
+  if (s.paused) return '<p class="empty" style="padding:0"><b>Outreach is switched off:</b> nothing is sent from HQ.</p>';
   const left = s.left[brand] || 0;
   return `<p class="empty" style="padding:0"><b>Sending today:</b> ${s.sentToday} sent · ${left} left for ${esc(brandName(brand))} · ${esc(s.ramp)}${left ? '' : '. Today\'s limit is reached; send tomorrow or open in Outlook.'}</p>`;
 }
@@ -892,8 +893,8 @@ function renderNeeds() {
   $('#view').innerHTML = `
     ${sec('Replied: answer them', replied, (o) => `<span class="pill good">Replied ${esc(ago(o.last_in || o.stage_at))}</span>`, 'No replies waiting.')}
     ${sec('Follow up (7+ days)', due, () => '<span class="pill due">Follow up</span>', 'Nothing to chase.')}
-    ${sec('Drafted: send them', drafted, (o) => `<span class="meta">Drafted ${esc(ago(o.stage_at))}</span>`, 'No drafts waiting.', (o) => `<button class="btn ghost retry" data-retry="${o.id}">↻ Open in Outlook again</button>`)}
-    ${drafted.length ? '<p class="empty" style="padding:0 0 8px">Didn\'t reach Outlook (e.g. not signed in)? Sign in at outlook.office.com first, then tap ↻.</p>' : ''}
+    ${outreachOff() ? `<p class="empty" style="padding:0 0 8px">Outreach is switched off, so ${drafted.length} draft${drafted.length === 1 ? '' : 's'} stay${drafted.length === 1 ? 's' : ''} on the full board, unsent.</p>` : sec('Drafted: send them', drafted, (o) => `<span class="meta">Drafted ${esc(ago(o.stage_at))}</span>`, 'No drafts waiting.', (o) => `<button class="btn ghost retry" data-retry="${o.id}">↻ Open in Outlook again</button>`)}
+    ${drafted.length && !outreachOff() ? '<p class="empty" style="padding:0 0 8px">Didn\'t reach Outlook (e.g. not signed in)? Sign in at outlook.office.com first, then tap ↻.</p>' : ''}
     ${sec('Waiting for a reply', sent, (o) => `<span class="meta">Sent ${esc(ago(o.stage_at))}</span>`, 'Nothing out yet.')}
     <button class="btn ghost" id="full-board" style="width:100%;padding:12px">Show the full board (${orgs.length})</button>`;
   $('#full-board').onclick = () => { state.fullBoard = true; renderBoard(); };
@@ -978,6 +979,8 @@ function whenLabel(d) {
   const date = new Date(t).toLocaleDateString('en-AU', { day: 'numeric', month: 'short' });
   return days > 1 ? `${date}, in ${days < 14 ? days + ' days' : Math.round(days / 7) + ' weeks'}` : days >= -1 ? `${date}, now` : `${date}, passed`;
 }
+// Outreach switched off (12 Dec 2026, organic inbound only): the server sends radar.paused; the page drops every send/draft/follow-up nudge.
+const outreachOff = () => !!(state.radar && state.radar.paused);
 const DROP = [['not_fit', 'Not a fit'], ['no_email', 'No public email'], ['already', 'Already links to us']];
 function renderToday() {
   const r = state.radar;
@@ -1025,11 +1028,13 @@ function renderToday() {
     ${renderFollowThrough()}
     ${renderComments()}
     ${renderTexts()}
+    ${outreachOff() ? `<div class="hint"><strong>Outreach is switched off.</strong> Organic inbound only${r.pausedSince ? ' since ' + esc(r.pausedSince) : ''}: Radar finds no new prospects and nothing here asks you to send, follow up or text. Replies and comments above still show up. Earlier finds and drafts are kept, untouched.</div>` : `
     <div class="today-head"><h2>Today's prospects</h2><span class="meta">${q.length} to review${r.later ? ' · ' + r.later + ' saved for later' : ''}</span></div>
     ${q.length ? `<div class="rlist2">${cards}</div>` : empty}
-    ${learned}${coach}
+    ${learned}${coach}`}
     ${segHtml ? `<section class="sec"><h2>How Radar's finds are doing</h2>${segHtml}</section>` : ''}
   </div>`;
+  if (outreachOff()) return;
   const addRule = async () => { const t = $('#coach-in').value.trim(); if (!t) return; try { const res = await api('/api/radar/coaching', { rules: r.coaching.concat([{ text: t }]) }); r.coaching = res.rules; toast('Rule added. Radar uses it from the next run'); renderToday(); } catch (e) { toast(e.message); } };
   $('#coach-add').onclick = addRule;
   $('#coach-in').onkeydown = (e) => { if (e.key === 'Enter') { e.preventDefault(); addRule(); } };
@@ -1265,7 +1270,7 @@ function notesFor(id) {
   if (msgs.length) out.push({ kind: 'reply', sev: 'high', title: `${msgs.length} repl${msgs.length > 1 ? 'ies' : 'y'} waiting`, detail: msgs.slice(0, 2).map((m) => m.org_name || m.mail_from).join(', '), open: { view: 'replies', brand: id } });
   const due = orgs.filter((o) => o.followUpDue).length;
   if (due) out.push({ kind: 'outreach', sev: 'medium', title: `${due} follow-up${due > 1 ? 's' : ''} due`, detail: 'Sent 7+ days ago, no reply', open: { view: 'board', brand: id } });
-  const drafted = orgs.filter((o) => o.stage === 'drafted').length;
+  const drafted = outreachOff() ? 0 : orgs.filter((o) => o.stage === 'drafted').length;
   if (drafted) out.push({ kind: 'outreach', sev: 'medium', title: `${drafted} draft${drafted > 1 ? 's' : ''} to send`, detail: 'Ready in Outreach', open: { view: 'board', brand: id } });
   const radarN = (state.radar?.queue || []).filter((o) => o.brand === id).length;
   if (radarN) out.push({ kind: 'outreach', sev: 'medium', title: `${radarN} Radar prospect${radarN > 1 ? 's' : ''} to review`, detail: 'Approve, drop or later', open: { view: 'today', brand: id } });
@@ -1549,7 +1554,7 @@ function bottlenecks(d) {
   const out = [];
   const go = (view, label, brand) => `<button class="btn" data-hqgo="${view}|${brand || ''}">${label} →</button>`;
   const byBrand = {};
-  d.orgs.filter((o) => o.stage === 'drafted').forEach((o) => { (byBrand[o.brand] = byBrand[o.brand] || []).push(o); });
+  if (!outreachOff()) d.orgs.filter((o) => o.stage === 'drafted').forEach((o) => { (byBrand[o.brand] = byBrand[o.brand] || []).push(o); });
   for (const [b, list] of Object.entries(byBrand)) {
     const oldest = Math.max(...list.map((o) => o.days || 0));
     out.push({ sev: 3, rank: 0, brand: b, stage: 'Sent', title: `${list.length} ${brandName(b)} email${list.length > 1 ? 's' : ''} drafted, not sent`, detail: `Waiting up to ${oldest} day${oldest === 1 ? '' : 's'}. A draft earns nothing until it goes out.`, fix: 'Send the best 5 now. Drop the ones you wouldn’t send.', who: 'Simon', act: go('board', 'Open drafts', b) });
@@ -1561,12 +1566,12 @@ function bottlenecks(d) {
   const rq = (state.radar?.queue || []).filter((o) => inBrand(o.brand));
   if (rq.length) out.push({ sev: 2, brand: null, stage: 'Drafted', title: `${rq.length} Radar prospect${rq.length > 1 ? 's' : ''} to review`, detail: 'Found and researched, waiting for your yes or no.', fix: 'Draft the good ones, drop the rest (it teaches Radar).', who: 'Simon', act: go('today', 'Review prospects') });
   for (const m of (state.hq?.mail || []).filter((x) => inBrand(x.brand))) {
-    if (m.inOutreach && !m.mailReady) out.push({ sev: m.brand === 'trade-admin' ? 3 : 1, brand: m.brand, stage: 'Found', title: `${m.name} email not connected`, detail: m.brand === 'trade-admin' ? 'Radar can’t queue Trade Admin prospects, so the 30-day push has no outreach.' : 'No outreach yet. Fine while it’s on autopilot.', fix: 'Do the 15-minute mail hub setup with Claude in the Site Factory chat.', who: 'Simon', act: '<a class="btn" href="https://admin.microsoft.com" target="_blank" rel="noopener">M365 admin ↗</a>' });
+    if (m.inOutreach && !m.mailReady && !outreachOff()) out.push({ sev: m.brand === 'trade-admin' ? 3 : 1, brand: m.brand, stage: 'Found', title: `${m.name} email not connected`, detail: m.brand === 'trade-admin' ? 'Radar can’t queue Trade Admin prospects, so the 30-day push has no outreach.' : 'No outreach yet. Fine while it’s on autopilot.', fix: 'Do the 15-minute mail hub setup with Claude in the Site Factory chat.', who: 'Simon', act: '<a class="btn" href="https://admin.microsoft.com" target="_blank" rel="noopener">M365 admin ↗</a>' });
     else if (m.mailReady && !m.steps.track) out.push({ sev: 1, brand: m.brand, stage: 'Replied', title: `${m.name} replies aren’t tracked`, detail: 'Not on the mail hub, so replies don’t appear here on their own.', fix: 'Mark replies on the card by hand for now.', who: 'Simon' });
   }
   const live = (state.hq?.mail || []).filter((m) => m.mailReady && inBrand(m.brand)).length;
   const goal = live * 25;
-  if (live && d.sentWeek < goal / 2) out.push({ sev: 3, rank: 2, brand: null, stage: 'Sent', title: `${d.sentWeek} sent this week, goal ${goal}`, detail: `5 a day for each of ${live} connected brand${live > 1 ? 's' : ''}. Outreach is the fastest lever while Google warms up.`, fix: 'Block 15 minutes each morning: Today → send what’s queued.', who: 'Simon', act: go('today', 'Start today’s sends') });
+  if (live && !outreachOff() && d.sentWeek < goal / 2) out.push({ sev: 3, rank: 2, brand: null, stage: 'Sent', title: `${d.sentWeek} sent this week, goal ${goal}`, detail: `5 a day for each of ${live} connected brand${live > 1 ? 's' : ''}. Outreach is the fastest lever while Google warms up.`, fix: 'Block 15 minutes each morning: Today → send what’s queued.', who: 'Simon', act: go('today', 'Start today’s sends') });
   if (state.send && !state.send.configured) out.push({ sev: 1, brand: null, stage: 'Sent', title: 'One-click send is off', detail: 'Each email opens in Outlook instead of sending from here.', fix: 'Add the 3 Microsoft secrets to imn-hq when you have 10 minutes (Claude can walk you through it).', who: 'Simon' });
   for (const [k, s] of d.sites) {
     if (!s.ga4) continue;
@@ -1581,7 +1586,7 @@ function renderHq() {
   const SEV = { 3: 'Critical', 2: 'Leak', 1: 'Watch' };
   const asOf = state.hq && Object.values(state.hq.sites)[0]?.asOf;
   const funnel = `<section class="hqf">
-    <div class="today-head"><h2>Growth funnel</h2><span class="meta">Outreach is live · site numbers last 28 days${asOf ? ', updated ' + esc(ago(asOf)) : ''}</span></div>
+    <div class="today-head"><h2>Growth funnel</h2><span class="meta">${outreachOff() ? 'Outreach is off (inbound only)' : 'Outreach is live'} · site numbers last 28 days${asOf ? ', updated ' + esc(ago(asOf)) : ''}</span></div>
     <p class="hqf__label">Outreach → partners</p>${chevrons(d.outreach)}
     <p class="hqf__label">Search → visits → money</p>${state.hq ? chevrons(d.site) : '<p class="empty">Site numbers unavailable right now.</p>'}
     <p class="meta hqf__key">% = share that moved on from the step before. ▼ marks the biggest leak.</p>

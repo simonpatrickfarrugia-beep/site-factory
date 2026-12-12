@@ -38,6 +38,9 @@ Map columns to keys: found, drafted, sent, replied, linked, waiting, dropped, ol
 Commit with the milestone/log commit (`[skip ci]` is NOT used for this file: HQ must rebuild to show it), message `HQ: outreach snapshot`.
 
 ## Report
+**Outreach switched off** (12 Dec 2026, Simon: organic inbound only; `outreach.on` is false in `hq/prospect-targets.json`):
+leave out 1b (IMN sends), 3 (Radar), the "Radar can find more like <org>" line and any nudge to send, draft, follow up or
+find prospects. Still list outreach replies under Needs you: they're inbound. Skip the Radar queries in Data.
 0. **New milestone** (not already in `hq/milestones.json` `hit`): lead with it. Counts: first money click per site, first Google click per site,
    best day ever once a site has 7+ days of data, daily visits crossing 10/50/100/500/1,000, 28-day visits crossing 1,000/5,000/10,000,
    first revenue, first Tradify trial request, first Fergus trial click. Append `{"date","site","what"}` to `hit`, commit

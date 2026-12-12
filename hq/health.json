@@ -68,11 +68,10 @@
  "workersSince": "2026-11-12",
  "workersMaxAgeDays": {
   "morning-report": 1.5,
-  "imn-radar": 4,
   "weekly-autopilot": 8,
   "opportunity-engine": 9,
   "auto-fix": 4.5,
   "discountmate-worker": 3.5
  },
- "_workersNote": "AI workers log each run in hq/runs.json (last step of their skill). imn-radar runs weekdays only, so 4 days covers a weekend."
+ "_workersNote": "AI workers log each run in hq/runs.json (last step of their skill). imn-radar runs weekdays only, so 4 days covers a weekend. imn-radar left out since 12 Dec 2026: outreach is switched off and its schedule paused, so a quiet log is expected."
 }
