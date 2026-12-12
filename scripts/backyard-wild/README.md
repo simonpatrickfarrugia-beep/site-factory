@@ -11,6 +11,7 @@ The Backyard Wild pipeline runs on the ThinkStation from `C:\BackyardWild`. Only
 | `build_loop.py`, `stream_loop.py` | PC only | 24/7 highlights loop (stopped by Simon on 1 Dec 2026) |
 | `make_music.py` | PC only | original ambient tracks in `C:\BackyardWild\music` |
 | `shorts_sound.py` | repo (copy to PC) | lays one of those tracks under each Short |
+| `weekly_compilation.py` | repo (copy to PC) | weekly 10 to 15 minute "A Week at the Bird Bath" video from the best clips, with music |
 | `snapshot.py` | repo | morning-report line from `hq/backyard-wild.json` |
 
 ## Background music on Shorts (`shorts_sound.py`)
@@ -45,6 +46,30 @@ It does the steps below, keeps a backup of `upload_clips.py`, plays a sample and
    `Caught automatically by our motion camera in a small side garden. Music: original, made for Backyard Wild.`
 4. Close the uploader window and start `start-uploader.bat` again (or restart the PC). Only Shorts made after this get music;
    ones already scheduled on YouTube stay as they are.
+
+## Weekly long video (`weekly_compilation.py`)
+
+Every Sunday after 4pm it scores the past week's bird clips (`Need to upload`, `Uploaded`, `Compilation only`) by how much moves
+at the bath, cuts the busiest 20 s from each, and joins the best into a 10 to 15 minute video in time order, with a day-and-time
+caption on each visit, the Backyard Wild tracks underneath, a thumbnail, and a description with one chapter per day.
+A quiet week is topped up with the best clips not used in an earlier weekly video. It never moves clips or touches the Shorts uploader.
+Output: `C:\BackyardWild\compilations`. Uploads stay off until `UPLOAD_ON = True`; then it uploads scheduled for Sunday 7pm,
+using the uploader's saved YouTube sign-in (read only).
+
+### Preview first (uploads nothing)
+```
+cd C:\BackyardWild
+curl -o setup_compilation.py https://raw.githubusercontent.com/simonpatrickfarrugia-beep/site-factory/backyard-wild-weekly/scripts/backyard-wild/setup_compilation.py
+py -3.12 setup_compilation.py
+```
+
+### Switching weekly uploads on
+```
+cd C:\BackyardWild
+py -3.12 weekly_compilation.py --switch-on
+```
+It sets `UPLOAD_ON = True`, adds `start-weekly-video.bat` to the Startup folder and starts the hourly check in a minimised window.
+`--switch-off` undoes both.
 
 ## Known issue: good clips retired while the PC is off
 `upload_clips.py` moves any unpicked clip older than 7 days (by file date) to `Compilation only`. When the PC is off for a week,
