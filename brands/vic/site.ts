@@ -85,6 +85,19 @@ export function routes(): Route[] {
   const stations = optional<{ stations: Station[] }>('stations', { stations: [] }).stations;
   const extras = optional<{ towns: Record<string, TownExtras> }>('extras', { towns: {} }).towns;
   const demand = optional<{ volumes: Record<string, number> }>('bundle-demand', { volumes: {} }).volumes;
+  // Real road distance and driving time (OpenStreetMap routing, no traffic): Melbourne CBD -> town and town -> nearest towns.
+  // data/vic/drive.json, from scripts/vic/drive_times.py. Answers "melbourne to castlemaine", "daylesford to kyneton" searches (Dec 2026).
+  type Drive = { mins: number; km: number };
+  const driveData = optional<{ fetchedAt?: string; towns: Record<string, Drive & { near: Record<string, Drive> }> }>('drive', { towns: {} });
+  const drive = driveData.towns;
+  // Sitemap <lastmod> for town pages: the day their drive times (and the nearby fix) last changed, so Google rechecks them.
+  const townsUpdated = driveData.fetchedAt?.slice(0, 10);
+  /** "35 min", "1 hr 10 min", "4 hr": rounded to 5 minutes, since the router's estimate has no traffic. */
+  const driveTime = (mins: number) => {
+    const m = mins < 10 ? mins : Math.round(mins / 5) * 5;
+    const h = Math.floor(m / 60), r = m % 60;
+    return h ? `${h} hr${r ? ` ${r} min` : ''}` : `${r} min`;
+  };
   // Stay-demand machine (8 Dec 2026): a town gets the hotel (Booking.com) button near the top of its page when people
   // search for places to stay there: 2,400+ monthly AU "accommodation" searches (towns.json volumes.stay), or any
   // hotel-type query on its pages in Search Console (stats.json, refreshed daily). Rebuilds pick it up automatically.
@@ -249,13 +262,23 @@ export function routes(): Route[] {
       .map((o) => ({ o, d: Math.hypot((o.centre![0] - t.centre![0]) * 111, (o.centre![1] - t.centre![1]) * 88) }))
       .sort((a, b) => a.d - b.d)
       .slice(0, 3)
+      // Distance from THIS town (road, else straight line), not from Melbourne: "Castlemaine 106 km" on the Kyneton page
+      // was Castlemaine's distance from Melbourne (fixed 12 Dec 2026).
+      .map(({ o, d }) => ({ o, d, road: drive[t.slug]?.near[o.slug] ?? null }))
       // Each nearby town also links straight to its eat/stay/do lists (country towns only: neighbourhood lists are noindex),
       // so the section pages Google already shows get links from related towns, not just their own hub.
-      .map(({ o }) => ({
+      .map(({ o, d, road }) => ({
         ...info(o),
+        km: road ? road.km : Math.round(d),
+        drive: road ? driveTime(road.mins) : null,
         sections: isNeighbourhood(o) ? [] : GROUPS.filter((g) => inGroup(o.slug, g).length > ON_HUB).map((g) => ({ href: `/${o.slug}/${g}`, label: GROUP_LABEL[g].title(o.name) })),
       }));
     const totals = Object.fromEntries(sections.map((s) => [s.group, s.total]));
+    const dr = isNeighbourhood(t) || km < 15 ? null : drive[t.slug] ?? null;
+    const drv = dr ? { km: dr.km, time: driveTime(dr.mins) } : null;
+    const howFar = drv
+      ? `${t.name} is about ${drv.km} km from Melbourne's CBD by road, roughly a ${drv.time} drive with no traffic. Allow extra time at peak hour and on long weekends.`
+      : `${t.name} is about ${km} km from Melbourne in a straight line, so the drive is a bit longer by road.`;
     const gt = isNeighbourhood(t) || km < 15 || !t.centre ? null : (() => {
           const R = Math.PI / 180;
           const dist = (st: Station) => { const [la, lo] = t.centre!; const x = (st.lon - lo) * R * Math.cos(((st.lat + la) / 2) * R), y = (st.lat - la) * R; return Math.sqrt(x * x + y * y) * 6371; };
@@ -265,12 +288,17 @@ export function routes(): Route[] {
     out.push({
       path: t.slug,
       template: 'vicTown',
+      lastmod: townsUpdated,
       seo: {
         // Leads with the words people search ("things to do in queenscliff", "activities lorne victoria"); autopilot, 18 Nov 2026.
         title: within65(`Things to Do in ${t.name}: Where to Stay & Eat` + SUFFIX, `Things to Do in ${t.name}: Where to Stay & Eat`, `${t.name}: Things to Do, Where to Stay & Eat`),
         rawTitle: true,
         image: photoUrl(t.slug),
         description: desc160(
+          ...(drv ? [
+            `Things to do in ${t.name}, ${drv.time} from Melbourne by car: ${countsLine(totals)}, with addresses, hours and maps.`,
+            `Things to do in ${t.name}, ${drv.time} from Melbourne by car: ${countsLine(totals)}, with maps.`,
+          ] : []),
           `Things to do in ${t.name}, ${km < 3 ? 'in central Melbourne' : `${km} km from Melbourne`}, plus where to stay and eat: ${countsLine(totals)}, with addresses, hours and maps.`,
           `Things to do in ${t.name}, plus where to stay and eat: ${countsLine(totals)}, with addresses, hours and maps.`,
           `${t.name}, ${km < 3 ? 'in central Melbourne' : `${km} km from Melbourne`}: ${countsLine(totals)}, with addresses, hours and maps.`,
@@ -290,7 +318,7 @@ export function routes(): Route[] {
         ...(gt ? [{
           '@context': 'https://schema.org', '@type': 'FAQPage',
           mainEntity: [
-            { '@type': 'Question', name: `How far is ${t.name} from Melbourne?`, acceptedAnswer: { '@type': 'Answer', text: `${t.name} is about ${km} km from Melbourne in a straight line, so the drive is a bit longer by road.` } },
+            { '@type': 'Question', name: `How far is ${t.name} from Melbourne?`, acceptedAnswer: { '@type': 'Answer', text: howFar } },
             { '@type': 'Question', name: `Can you get to ${t.name} by train?`, acceptedAnswer: { '@type': 'Answer', text: gt.station
               ? `Yes. ${gt.station} station is ${gt.stationKm! < 0.5 ? 'right in town' : `about ${gt.stationKm} km from the centre of ${t.name}`}, on the ${gt.metro ? 'Metro' : 'V/Line'} network. Check times on the PTV journey planner before you go.`
               : `There's no train station in ${t.name} itself, so most visitors drive or join a day tour.` } },
@@ -315,7 +343,8 @@ export function routes(): Route[] {
         longWeekend: nextLongWeekend,
         kids: isNeighbourhood(t) ? null : ((k) => (k.length >= 3 ? k.slice(0, 10) : null))(kidsFor(t.slug)),
         // "melbourne to <town>" searches (Search Console, Dec 2026): real nearest station from OpenStreetMap, within 3 km of the centre.
-        getThere: gt,
+        getThere: gt ? { ...gt, howFar, drive: drv } : null,
+        drive: drv,
         tripBuilder: !isNeighbourhood(t) && km >= 20 && km <= 300 ? `/trip-builder${c.region ? `?region=${encodeURIComponent(c.region)}` : ''}` : null,
         collections: [
           ...content.collections.filter((col) => col.towns.includes(t.slug) && !(hasDayTripsEarly && col.slug === 'day-trips-from-melbourne')).map(({ slug, name }) => ({ href: `/collections/${slug}`, name })),
