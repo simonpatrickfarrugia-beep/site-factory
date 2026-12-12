@@ -9,7 +9,7 @@ import { GROUP_LABEL, type Group, type Place } from '../../../brands/vic/model';
 interface Props {
   town: { name: string; slug: string; km: number; region: string; intro: string; tips: string[]; centre?: [number, number] | null };
   sections: { group: Group; total: number; places: Place[] }[];
-  nearby: { slug: string; name: string; km: number; sections?: { href: string; label: string }[] }[];
+  nearby: { slug: string; name: string; km: number; drive?: string | null; sections?: { href: string; label: string }[] }[];
   collections: { href: string; name: string }[];
   affiliates?: Record<string, any> | null;
   photo?: any;
@@ -28,13 +28,14 @@ interface Props {
   stayFirst?: boolean;
   longWeekend?: { name: string; dates: string } | null;
   kids?: { name: string; kind: string; lat: number; lon: number }[] | null;
-  getThere?: { station: string | null; stationKm: number | null; metro: boolean } | null;
+  getThere?: { station: string | null; stationKm: number | null; metro: boolean; howFar?: string; drive?: { km: number; time: string } | null } | null;
+  drive?: { km: number; time: string } | null;
 }
-const { town, sections, nearby, collections, affiliates = null, photo = null, placePhotos = {}, body = [], members = [], townNames = {}, isRegion = false, plans = [], tripBuilder = null, getThere = null, kids = null, stayFirst = false, longWeekend = null } = Astro.props;
+const { town, sections, nearby, collections, affiliates = null, photo = null, placePhotos = {}, body = [], members = [], townNames = {}, isRegion = false, plans = [], tripBuilder = null, getThere = null, kids = null, stayFirst = false, longWeekend = null, drive = null } = Astro.props;
 ---
 <div class="wrap town">
   <p class="crumb"><a href="/towns">All towns</a></p>
-  <RoadSign name={town.name} km={town.km} size="hero" as="h1" sub={isRegion ? `${members.length} towns · from ${town.km} km from Melbourne` : town.km < 3 ? `${town.region}, central Melbourne` : `${town.region}, ${town.km} km from Melbourne`} />
+  <RoadSign name={town.name} km={drive ? drive.km : town.km} size="hero" as="h1" sub={isRegion ? `${members.length} towns · from ${town.km} km from Melbourne` : town.km < 3 ? `${town.region}, central Melbourne` : drive ? `${town.region}, about ${drive.time} by car from Melbourne` : `${town.region}, ${town.km} km from Melbourne`} />
   {photo && <PhotoFig photo={photo} alt={`${town.name}, Victoria`} />}
   <div class="town__intro">
     <p class="town__lede">{town.intro}</p>
@@ -79,11 +80,13 @@ const { town, sections, nearby, collections, affiliates = null, photo = null, pl
   {getThere && (
     <section class="getthere">
       <h2>Getting to {town.name} from Melbourne</h2>
-      <p>{town.name} is about {town.km} km from Melbourne in a straight line, so the drive is a bit longer by road.</p>
+      <p>{getThere.howFar ?? `${town.name} is about ${town.km} km from Melbourne in a straight line, so the drive is a bit longer by road.`}</p>
       {getThere.station
         ? <p><strong>By train:</strong> {getThere.station} station is {getThere.stationKm! < 0.5 ? 'right in town' : `about ${getThere.stationKm} km from the centre of ${town.name}`}, on the {getThere.metro ? 'Metro' : 'V/Line'} network. Check times on the PTV journey planner before you go.</p>
         : <p><strong>By car:</strong> there's no train station in {town.name} itself, so most visitors drive or join a day tour.</p>}
       {!getThere.station && <AffiliateLink aff={affiliates?.cars} place={town.name} kind="cars" />}
+      {nearby.some((t) => t.drive) && <p><strong>From {town.name}:</strong> {nearby.filter((t) => t.drive).map((t, i, a) => <>{i > 0 && (i === a.length - 1 ? ' and ' : ', ')}<a href={`/${t.slug}`}>{t.name}</a> is about {t.drive} away</>)}.</p>}
+      {getThere.drive && <p class="getthere__src">Drive times: OpenStreetMap routing, without traffic.</p>}
     </section>
   )}
 
@@ -126,12 +129,13 @@ const { town, sections, nearby, collections, affiliates = null, photo = null, pl
   {nearby.length > 0 && (
     <section class="town__section">
       <h2>{isRegion ? 'Nearby regions and towns' : 'Nearby on the list'}</h2>
-      <ul class="signpost">{nearby.map((t) => <li><RoadSign name={t.name} km={t.km} href={`/${t.slug}`} />{t.sections && t.sections.length > 0 && <ul class="inline-list">{t.sections.map((x) => <li><a href={x.href}>{x.label}</a></li>)}</ul>}</li>)}</ul>
+      <ul class="signpost">{nearby.map((t) => <li><RoadSign name={t.name} km={t.km} href={`/${t.slug}`} from={town.name} sub={t.drive ? `About ${t.drive} by car from ${town.name}` : null} />{t.sections && t.sections.length > 0 && <ul class="inline-list">{t.sections.map((x) => <li><a href={x.href}>{x.label}</a></li>)}</ul>}</li>)}</ul>
     </section>
   )}
 </div>
 
 <style>
+  .getthere__src { font-size: 0.85rem; opacity: 0.75; }
   .lw { margin: var(--space-3) 0 0; padding: 0.6rem 0.8rem; border-left: 4px solid var(--sign-green); background: rgba(0,101,59,0.06); }
   .kids__list { list-style: none; padding: 0; display: grid; gap: 0.35rem; }
   .kids__kind { font-size: 0.82rem; color: var(--muted); }
