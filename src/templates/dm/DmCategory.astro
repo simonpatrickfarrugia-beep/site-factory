@@ -1,0 +1,46 @@
+---
+/**
+ * Category answer page, e.g. /fashion-discount-codes: answers "which <category> stores have a code right now?" straight from
+ * data/discountmate/stores.json, so it changes every time the worker re-checks a store. No hand-written claims.
+ */
+import DmSignup from './DmSignup.astro';
+interface Row { name: string; href: string; best: string; kind: 'code' | 'signup' | 'sale'; code: string | null; minSpend: number | null; seen: string; extras: string[] }
+interface Props { title: string; lede: string; answer: string; rows: Row[]; faq: { q: string; a: string }[]; checked: string; category: string }
+const { title, lede, answer, rows, faq, category } = Astro.props;
+const day = (iso: string) => new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-AU', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+const KIND = { code: 'Code to copy', signup: 'Sign up and it’s emailed to you', sale: 'Sale, no code needed' } as const;
+---
+<div class="dm-wrap dm-section">
+  <p class="dm-crumb"><a href="/">Home</a> / <a href="/stores">Stores</a> / {category}</p>
+  <h1 class="dm-h1">{title}</h1>
+  <p class="dm-lede">{lede}</p>
+
+  <aside class="dm-verdict" aria-labelledby="answer-h">
+    <h2 id="answer-h" class="dm-verdict__h">The short answer</h2>
+    <p class="dm-verdict__main">{answer}</p>
+    <p class="dm-small">Worked out from each store’s own website. Open a store for the full terms and its code history.</p>
+  </aside>
+
+  <section class="dm-block">
+    <h2 class="dm-h2">Best offer at each {category.toLowerCase()} store right now</h2>
+    <ol class="dm-list">
+      {rows.map((r) => (
+        <li>
+          <a class="dm-list__row" href={r.href}>
+            <span class="dm-list__name">{r.name}</span>
+            <span class="dm-list__best">{r.code ? `${r.code}: ` : ''}{r.best}{r.minSpend ? ` (min spend $${r.minSpend})` : ''}</span>
+            <span class="dm-list__meta">{KIND[r.kind]} · seen {day(r.seen)}</span>
+          </a>
+          {r.extras.length > 0 && <p class="dm-muted">Also: {r.extras.join(' · ')}</p>}
+        </li>
+      ))}
+    </ol>
+  </section>
+
+  <section class="dm-block">
+    <h2 class="dm-h2">Questions</h2>
+    {faq.map((f) => <details class="dm-faq"><summary>{f.q}</summary><p>{f.a}</p></details>)}
+  </section>
+
+  <div class="dm-block"><DmSignup heading={`Get new ${category.toLowerCase()} codes by email`} text="The Sunday list: every code that worked this week, from the stores we check. Unsubscribe any time." interests="sunday" button="Send me the list" /></div>
+</div>
