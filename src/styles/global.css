@@ -1482,6 +1482,10 @@ main { display: block; }
 [data-theme='network'] .imn-btn--coin { background: var(--coin); color: var(--paper); box-shadow: 0 2px 0 var(--coin-deep); }
 [data-theme='network'] .imn-btn--coin:hover { background: #F6BA5C; color: var(--paper); }
 .imn-btn--block { display: block; width: 100%; }
+[data-theme='network'] .imn-btn--ghost { background: transparent; color: var(--paper); box-shadow: inset 0 0 0 2px var(--paper); }
+[data-theme='network'] .imn-btn--ghost:hover { background: var(--paper); color: #fff; }
+.imn-check { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1rem; margin-top: 1.6rem; padding-top: 1.4rem; border-top: 1px solid color-mix(in srgb, var(--paper) 15%, transparent); }
+.imn-check span { font-size: var(--step--1); color: var(--muted); max-width: 34ch; }
 .imn-btn:disabled { opacity: 0.6; cursor: wait; }
 .imn-link { font-weight: 700; }
 .imn-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.8rem 1.4rem; margin-top: 1.6rem; }
