@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-11T19:00:08.715Z",
+ "generatedAt": "2026-12-12T19:00:08.819Z",
  "period": {
-  "start": "2026-11-13",
-  "end": "2026-12-10"
+  "start": "2026-11-14",
+  "end": "2026-12-11"
  },
  "gscPeriod": {
-  "start": "2026-11-11",
-  "end": "2026-12-08"
+  "start": "2026-11-12",
+  "end": "2026-12-09"
  },
  "sources": {
   "ga4": true,
@@ -14,22 +14,17 @@
   "notes": []
  },
  "totals": {
-  "views": 89,
-  "prevViews": 84,
-  "users": 84,
+  "views": 88,
+  "prevViews": 90,
+  "users": 83,
   "cta": {
-   "journal_90": 9,
-   "google_reviews": 2
+   "journal_90": 8,
+   "google_reviews": 1
   },
-  "gscClicks": 11,
-  "gscImpressions": 450
+  "gscClicks": 10,
+  "gscImpressions": 459
  },
  "daily": [
-  {
-   "date": "2026-11-13",
-   "views": 6,
-   "cta": 2
-  },
   {
    "date": "2026-11-14",
    "views": 4,
@@ -134,47 +129,66 @@
    "date": "2026-12-08",
    "views": 6,
    "cta": 0
+  },
+  {
+   "date": "2026-12-11",
+   "views": 5,
+   "cta": 0
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 27,
-   "prevViews": 30,
-   "users": 23,
+   "views": 24,
+   "prevViews": 34,
+   "users": 20,
    "cta": {
-    "google_reviews": 2
+    "google_reviews": 1
    },
-   "gscClicks": 5,
+   "gscClicks": 4,
    "gscImpressions": 264,
-   "gscPosition": 6.9,
+   "gscPosition": 6.8,
    "topQuery": "community services placement",
-   "allViews": 57,
+   "allViews": 58,
    "allCta": {
     "google_reviews": 3,
     "email_chat": 1
    },
-   "d7": 2,
+   "d7": 3,
    "prev7": 2
   },
   {
    "path": "/free-daily-journal",
-   "views": 20,
-   "prevViews": 7,
-   "users": 20,
+   "views": 19,
+   "prevViews": 8,
+   "users": 19,
    "cta": {
-    "journal_90": 9
+    "journal_90": 8
    },
    "gscClicks": 5,
-   "gscImpressions": 70,
-   "gscPosition": 10.2,
+   "gscImpressions": 77,
+   "gscPosition": 10.1,
    "topQuery": "90 day gratitude journal",
    "allViews": 27,
    "allCta": {
     "journal_90": 12
    },
-   "d7": 4,
-   "prev7": 4
+   "prev7": 4,
+   "d7": 3
+  },
+  {
+   "path": "/contact",
+   "views": 7,
+   "prevViews": 8,
+   "users": 6,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 30,
+   "gscPosition": 10.3,
+   "topQuery": "simon support",
+   "allViews": 15,
+   "d7": 3,
+   "prev7": 1
   },
   {
    "path": "/resume-builder",
@@ -197,38 +211,10 @@
    "users": 5,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 42,
-   "gscPosition": 21.7,
+   "gscImpressions": 41,
+   "gscPosition": 21.3,
    "topQuery": "part time jobs in australia",
    "allViews": 13
-  },
-  {
-   "path": "/contact",
-   "views": 5,
-   "prevViews": 8,
-   "users": 5,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 29,
-   "gscPosition": 10.5,
-   "topQuery": "simon support",
-   "allViews": 13,
-   "d7": 1,
-   "prev7": 1
-  },
-  {
-   "path": "/affiliate-disclosure",
-   "views": 4,
-   "prevViews": 3,
-   "users": 2,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 5,
-   "gscPosition": 11.6,
-   "topQuery": null,
-   "allViews": 7,
-   "d7": 1,
-   "prev7": 0
   },
   {
    "path": "/job-catalyst",
@@ -240,6 +226,34 @@
    "gscImpressions": 2,
    "gscPosition": 6,
    "topQuery": null,
+   "allViews": 6,
+   "d7": 1,
+   "prev7": 1
+  },
+  {
+   "path": "/affiliate-disclosure",
+   "views": 3,
+   "prevViews": 4,
+   "users": 2,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 5,
+   "gscPosition": 11.6,
+   "topQuery": null,
+   "allViews": 7,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/about",
+   "views": 3,
+   "prevViews": 3,
+   "users": 3,
+   "cta": {},
+   "gscClicks": 1,
+   "gscImpressions": 17,
+   "gscPosition": 12.6,
+   "topQuery": "support community",
    "allViews": 6,
    "d7": 1,
    "prev7": 1
@@ -273,18 +287,18 @@
    "prev7": 0
   },
   {
-   "path": "/about",
+   "path": "/faq",
    "views": 2,
    "prevViews": 3,
    "users": 2,
    "cta": {},
-   "gscClicks": 1,
-   "gscImpressions": 16,
-   "gscPosition": 13.1,
-   "topQuery": "support community",
+   "gscClicks": 0,
+   "gscImpressions": 6,
+   "gscPosition": 13.5,
+   "topQuery": "ndis mentoring",
    "allViews": 5,
-   "prev7": 1,
-   "d7": 0
+   "d7": 2,
+   "prev7": 0
   },
   {
    "path": "/cover-letter-builder",
@@ -311,20 +325,6 @@
    "gscPosition": null,
    "topQuery": null,
    "allViews": 2,
-   "d7": 1,
-   "prev7": 0
-  },
-  {
-   "path": "/faq",
-   "views": 1,
-   "prevViews": 3,
-   "users": 1,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 5,
-   "gscPosition": 15,
-   "topQuery": "ndis mentoring",
-   "allViews": 4,
    "d7": 1,
    "prev7": 0
   },
@@ -413,20 +413,9 @@
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 5,
-   "gscPosition": 9,
+   "gscImpressions": 6,
+   "gscPosition": 7.7,
    "topQuery": "intentions and reflections a daily journal"
-  },
-  {
-   "path": "/find-staff",
-   "views": 0,
-   "prevViews": 0,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 1,
-   "gscPosition": 26,
-   "topQuery": "hr support ringwood"
   },
   {
    "path": "/privacy-policy",
@@ -449,17 +438,17 @@
    "page": "/"
   },
   {
-   "query": "community service placement",
+   "query": "community help",
    "clicks": 0,
    "impressions": 29,
-   "position": 10.7,
+   "position": 8.4,
    "page": "/"
   },
   {
-   "query": "community help",
-   "clicks": 1,
-   "impressions": 28,
-   "position": 8.7,
+   "query": "community service placement",
+   "clicks": 0,
+   "impressions": 29,
+   "position": 10.6,
    "page": "/"
   },
   {
@@ -470,18 +459,18 @@
    "page": "/"
   },
   {
-   "query": "part time jobs in australia",
-   "clicks": 0,
-   "impressions": 8,
-   "position": 33.8,
-   "page": "/job-finder"
-  },
-  {
    "query": "simon support",
    "clicks": 0,
    "impressions": 7,
    "position": 7.6,
    "page": "/contact"
+  },
+  {
+   "query": "part time jobs in australia",
+   "clicks": 0,
+   "impressions": 7,
+   "position": 34.3,
+   "page": "/job-finder"
   },
   {
    "query": "student placement community services near me",
@@ -496,6 +485,13 @@
    "impressions": 5,
    "position": 13,
    "page": "/"
+  },
+  {
+   "query": "90 day gratitude journal",
+   "clicks": 0,
+   "impressions": 5,
+   "position": 8.4,
+   "page": "/free-daily-journal"
   },
   {
    "query": "jobfinder",
@@ -531,13 +527,6 @@
    "impressions": 3,
    "position": 9,
    "page": "/downloads/daily-journal-1-day.pdf"
-  },
-  {
-   "query": "90 day gratitude journal",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 6.7,
-   "page": "/free-daily-journal"
   },
   {
    "query": "how to get part time jobs in australia",
@@ -601,13 +590,6 @@
    "impressions": 1,
    "position": 1,
    "page": "/free-daily-journal"
-  },
-  {
-   "query": "community help near me",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 17,
-   "page": "/"
   },
   {
    "query": "community help services",
@@ -743,13 +725,6 @@
    "page": "/job-finder"
   },
   {
-   "query": "how to apply for part time",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 17,
-   "page": "/job-finder"
-  },
-  {
    "query": "job finder",
    "clicks": 0,
    "impressions": 1,
@@ -776,21 +751,9 @@
    "impressions": 1,
    "position": 29,
    "page": "/job-finder"
-  },
-  {
-   "query": "hr support ringwood",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 26,
-   "page": "/find-staff"
   }
  ],
  "gscDaily": [
-  {
-   "date": "2026-11-11",
-   "clicks": 1,
-   "impressions": 15
-  },
   {
    "date": "2026-11-12",
    "clicks": 0,
@@ -925,12 +888,17 @@
    "date": "2026-12-08",
    "clicks": 0,
    "impressions": 15
+  },
+  {
+   "date": "2026-12-09",
+   "clicks": 0,
+   "impressions": 22
   }
  ],
  "allTime": {
   "start": "2026-10-27",
-  "views": 173,
-  "users": 146,
+  "views": 178,
+  "users": 150,
   "cta": {
    "journal_90": 12,
    "google_reviews": 3,
@@ -1116,6 +1084,11 @@
     "date": "2026-12-08",
     "views": 6,
     "cta": 0
+   },
+   {
+    "date": "2026-12-11",
+    "views": 5,
+    "cta": 0
    }
   ]
  },
@@ -1124,12 +1097,7 @@
    {
     "source": "(direct)",
     "medium": "(none)",
-    "sessions": 48
-   },
-   {
-    "source": "google",
-    "medium": "organic",
-    "sessions": 10
+    "sessions": 47
    },
    {
     "source": "chatgpt.com",
@@ -1137,30 +1105,26 @@
     "sessions": 9
    },
    {
-    "source": "bing",
+    "source": "google",
     "medium": "organic",
-    "sessions": 1
+    "sessions": 9
    }
   ],
   "referrers": [
    {
     "url": "https://www.google.com/",
-    "views": 9
+    "views": 8
    },
    {
     "url": "android-app://com.google.android.gm/",
     "views": 2
    },
    {
-    "url": "android-app://com.google.android.googlequicksearchbox/",
-    "views": 1
-   },
-   {
-    "url": "https://bing.com/",
-    "views": 1
-   },
-   {
     "url": "https://chatgpt.com/",
+    "views": 2
+   },
+   {
+    "url": "android-app://com.google.android.googlequicksearchbox/",
     "views": 1
    },
    {
@@ -1169,12 +1133,6 @@
    }
   ],
   "daily": [
-   {
-    "date": "2026-11-27",
-    "source": "chatgpt.com",
-    "medium": "ai-assistant",
-    "sessions": 1
-   },
    {
     "date": "2026-11-28",
     "source": "(direct)",
@@ -1252,6 +1210,18 @@
     "source": "(direct)",
     "medium": "(none)",
     "sessions": 3
+   },
+   {
+    "date": "2026-12-11",
+    "source": "(direct)",
+    "medium": "(none)",
+    "sessions": 2
+   },
+   {
+    "date": "2026-12-11",
+    "source": "chatgpt.com",
+    "medium": "ai-assistant",
+    "sessions": 1
    }
   ]
  }

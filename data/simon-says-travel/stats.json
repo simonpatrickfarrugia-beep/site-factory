@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-10T19:00:08.690Z",
+ "generatedAt": "2026-12-12T19:00:08.819Z",
  "period": {
-  "start": "2026-11-12",
-  "end": "2026-12-09"
+  "start": "2026-11-14",
+  "end": "2026-12-11"
  },
  "gscPeriod": {
-  "start": "2026-11-10",
-  "end": "2026-12-07"
+  "start": "2026-11-12",
+  "end": "2026-12-09"
  },
  "sources": {
   "ga4": true,
@@ -15,23 +15,13 @@
  },
  "totals": {
   "views": 28,
-  "prevViews": 3,
-  "users": 27,
+  "prevViews": 7,
+  "users": 26,
   "cta": {},
   "gscClicks": 0,
-  "gscImpressions": 22
+  "gscImpressions": 21
  },
  "daily": [
-  {
-   "date": "2026-11-12",
-   "views": 1,
-   "cta": 0
-  },
-  {
-   "date": "2026-11-13",
-   "views": 3,
-   "cta": 0
-  },
   {
    "date": "2026-11-14",
    "views": 1,
@@ -116,22 +106,32 @@
    "date": "2026-12-09",
    "views": 1,
    "cta": 0
+  },
+  {
+   "date": "2026-12-10",
+   "views": 1,
+   "cta": 0
+  },
+  {
+   "date": "2026-12-11",
+   "views": 3,
+   "cta": 0
   }
  ],
  "pages": [
   {
    "path": "/",
    "views": 28,
-   "prevViews": 3,
-   "users": 27,
+   "prevViews": 7,
+   "users": 26,
    "cta": {},
    "gscClicks": 0,
    "gscImpressions": 5,
-   "gscPosition": 5.2,
+   "gscPosition": 5.4,
    "topQuery": null,
-   "allViews": 31,
-   "d7": 10,
-   "prev7": 5
+   "allViews": 35,
+   "d7": 12,
+   "prev7": 4
   },
   {
    "path": "/destinations/japan",
@@ -140,8 +140,8 @@
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 12,
-   "gscPosition": 25.8,
+   "gscImpressions": 11,
+   "gscPosition": 27.3,
    "topQuery": "flights to japan 2027"
   },
   {
@@ -237,26 +237,9 @@
    "impressions": 1,
    "position": 10,
    "page": "/destinations/japan"
-  },
-  {
-   "query": "when should australians book japan flights in 2026",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10,
-   "page": "/destinations/japan"
   }
  ],
  "gscDaily": [
-  {
-   "date": "2026-11-10",
-   "clicks": 0,
-   "impressions": 1
-  },
-  {
-   "date": "2026-11-11",
-   "clicks": 0,
-   "impressions": 1
-  },
   {
    "date": "2026-11-12",
    "clicks": 0,
@@ -386,12 +369,22 @@
    "date": "2026-12-07",
    "clicks": 0,
    "impressions": 1
+  },
+  {
+   "date": "2026-12-08",
+   "clicks": 0,
+   "impressions": 1
+  },
+  {
+   "date": "2026-12-09",
+   "clicks": 0,
+   "impressions": 0
   }
  ],
  "allTime": {
   "start": "2026-11-05",
-  "views": 31,
-  "users": 30,
+  "views": 35,
+  "users": 33,
   "cta": {},
   "daily": [
    {
@@ -493,6 +486,16 @@
     "date": "2026-12-09",
     "views": 1,
     "cta": 0
+   },
+   {
+    "date": "2026-12-10",
+    "views": 1,
+    "cta": 0
+   },
+   {
+    "date": "2026-12-11",
+    "views": 3,
+    "cta": 0
    }
   ]
  },
@@ -501,7 +504,7 @@
    {
     "source": "(direct)",
     "medium": "(none)",
-    "sessions": 27
+    "sessions": 26
    },
    {
     "source": "movietrailer.channel",
@@ -516,12 +519,6 @@
    }
   ],
   "daily": [
-   {
-    "date": "2026-11-26",
-    "source": "(direct)",
-    "medium": "(none)",
-    "sessions": 2
-   },
    {
     "date": "2026-12-02",
     "source": "(direct)",
@@ -569,6 +566,18 @@
     "source": "(direct)",
     "medium": "(none)",
     "sessions": 1
+   },
+   {
+    "date": "2026-12-10",
+    "source": "(direct)",
+    "medium": "(none)",
+    "sessions": 1
+   },
+   {
+    "date": "2026-12-11",
+    "source": "(direct)",
+    "medium": "(none)",
+    "sessions": 2
    }
   ]
  }
