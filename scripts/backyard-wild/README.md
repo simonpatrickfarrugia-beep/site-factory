@@ -28,6 +28,13 @@ py -3.12 shorts_sound.py "C:\BackyardWild\shorts\<any Short>.mp4"
 It writes `<name> with music.mp4` next to it and changes nothing else.
 
 ### Switching it on
+Easiest: in a Command Prompt on the ThinkStation run
+```
+cd C:\BackyardWild
+curl -o setup_music.py https://raw.githubusercontent.com/simonpatrickfarrugia-beep/site-factory/main/scripts/backyard-wild/setup_music.py
+py -3.12 setup_music.py
+```
+It does the steps below, keeps a backup of `upload_clips.py`, plays a sample and restarts the uploader. By hand instead:
 1. In `shorts_sound.py`, set `MUSIC_ON = True`.
 2. In `upload_clips.py`, in `make_short`, change the last line `return dst` to:
    ```python
