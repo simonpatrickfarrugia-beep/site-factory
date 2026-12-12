@@ -19,6 +19,10 @@ const { site, glance } = Astro.props;
         <a class="imn-link" href="/pricing">Or have us run it: ${site.price.monthly} + GST a month</a>
       </p>
       {site.setup.promo ? <p class="imn-promo"><span>{site.setup.promoLabel}</span> No setup fee for our first {site.setup.promoSpots} clients.</p> : <p class="imn-promo"><span>Free for good</span> No card, no catch. Yours to keep.</p>}
+      <p class="imn-check">
+        <a class="imn-btn imn-btn--ghost" href="/labs/website-check" data-cta="check_hero">Check my website free</a>
+        <span>See how your site scores in about 20 seconds, with the 3 fixes that matter most.</span>
+      </p>
     </div>
     <ImnReceipt site={site} />
   </div>
