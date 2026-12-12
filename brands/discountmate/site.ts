@@ -98,12 +98,84 @@ export function routes(): Route[] {
   }));
   const out: Route[] = [];
 
+  // Category answer pages (added 12 Dec 2026): Google already shows the home page at ~position 5 for questions like
+  // "which online retailers offer the best coupons for fashion purchases in australia?". One page per category answers
+  // that from the data, and is only built once 3+ stores in it have a live offer (no thin pages).
+  const CATEGORY_PAGES: Record<string, { path: string; noun: string }> = {
+    Fashion: { path: 'fashion-discount-codes', noun: 'fashion' },
+    Sport: { path: 'sportswear-discount-codes', noun: 'sportswear' },
+    Beauty: { path: 'beauty-discount-codes', noun: 'beauty' },
+  };
+  const categoryLinks: { href: string; label: string }[] = [];
+  const categoryRoutes: Route[] = [];
+  for (const [category, cp] of Object.entries(CATEGORY_PAGES)) {
+    const inCat = stores.filter((s) => s.category === category);
+    const withLive = inCat.filter((s) => s.offers.some((o) => o.status === 'live'));
+    if (withLive.length < 3) continue;
+    const href = (s: Store) => `/${s.path ?? `${s.slug}-discount-code`}`;
+    const liveOf = (s: Store) => s.offers.filter((o) => o.status === 'live');
+    const bestOf = (s: Store) => liveOf(s).slice().sort((a, b) => KIND_ORDER[a.kind] - KIND_ORDER[b.kind])[0];
+    const rows = withLive
+      .map((s) => {
+        const b = bestOf(s);
+        const extras = waysOf(s).filter((f) => f.way === 'student' || f.way === 'birthday' || f.way === 'loyalty').map((f) => f.k);
+        return { name: s.name, href: href(s), best: b.title, kind: b.kind, code: b.code, minSpend: b.minSpend, seen: b.lastSeen, extras };
+      })
+      .sort((a, b) => KIND_ORDER[a.kind] - KIND_ORDER[b.kind] || a.name.localeCompare(b.name));
+    const list = (xs: string[]) => (xs.length <= 1 ? xs.join('') : `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}`);
+    const lower = (t: string) => t.charAt(0).toLowerCase() + t.slice(1);
+    const coded = withLive.filter((s) => liveOf(s).some((o) => o.kind === 'code' && o.code));
+    const codeBits = coded.map((s) => { const o = liveOf(s).find((x) => x.kind === 'code' && x.code)!; return `${s.name} (${o.code}, ${lower(o.title)})`; });
+    const signups = withLive.filter((s) => liveOf(s).some((o) => o.kind === 'signup'));
+    const signupBits = signups.map((s) => `${s.name} (${lower(liveOf(s).find((o) => o.kind === 'signup')!.title)})`);
+    const saleOnly = withLive.filter((s) => liveOf(s).every((o) => o.kind === 'sale'));
+    const n = withLive.length;
+    const codeLine = coded.length === 0
+      ? `None of the ${n} ${cp.noun} stores we check has a public code to copy right now.`
+      : coded.length === 1
+        ? `Right now only ${codeBits[0].replace(' (', ' has a public code to copy (')}.`
+        : `${coded.length} of the ${n} ${cp.noun} stores we check have a public code to copy right now: ${list(codeBits)}.`;
+    const signupLine = signups.length ? ` For a first order, joining can be worth more: ${list(signupBits)}.` : '';
+    const saleLine = saleOnly.length ? ` ${list(saleOnly.map((s) => s.name))} ${saleOnly.length === 1 ? 'has' : 'have'} sale prices with no code needed.` : '';
+    const students = withLive.filter((s) => waysOf(s).some((f) => f.way === 'student'));
+    const birthdays = withLive.filter((s) => waysOf(s).some((f) => f.way === 'birthday'));
+    const first = (s: Store, way: string) => firstSentence(waysOf(s).find((f) => f.way === way)!.v).replace(/([^.!?)])$/, '$1.');
+    const faq = [
+      { q: `Which Australian ${cp.noun} stores have a discount code right now?`, a: codeLine + saleLine },
+      ...(signups.length ? [{ q: `Which ${cp.noun} stores give you a discount on your first order?`, a: `${list(signupBits)}. Each comes by email or at checkout once you join; the store page has the terms.` }] : []),
+      ...(students.length ? [{ q: `Which ${cp.noun} stores have a student discount?`, a: students.map((s) => `${s.name}: ${first(s, 'student')}`).join(' ') }] : []),
+      ...(birthdays.length ? [{ q: `Which ${cp.noun} stores give a birthday reward?`, a: birthdays.map((s) => `${s.name}: ${first(s, 'birthday')}`).join(' ') }] : []),
+    ];
+    const Noun = cp.noun.charAt(0).toUpperCase() + cp.noun.slice(1);
+    categoryLinks.push({ href: `/${cp.path}`, label: `${Noun}: which stores have a code right now` });
+    categoryRoutes.push({
+      path: cp.path,
+      template: 'dmCategory',
+      seo: {
+        title: `${Noun} Discount Codes Australia: Who Has One Now` + SUFFIX,
+        rawTitle: true,
+        description: `${n} Australian ${cp.noun} stores checked on their own sites in ${month(data.checked)}: ${coded.length} with a code to copy, ${signups.length} with a first-order discount when you sign up.`,
+      },
+      lastmod: data.checked,
+      schema: [
+        crumbs([{ name: 'Home', path: '' }, { name: 'Stores', path: 'stores' }, { name: Noun, path: cp.path }]),
+        { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+      ],
+      props: {
+        title: `Which ${cp.noun} stores have a discount code right now?`,
+        lede: `We check ${n} Australian ${cp.noun} stores on their own websites, a few times a week. Last checked ${plainDay(data.checked)}.`,
+        answer: codeLine + signupLine + saleLine,
+        rows, faq, checked: data.checked, category: Noun,
+      },
+    });
+  }
+
   out.push({
     path: '',
     template: 'dmHome',
     seo: { title: 'DiscountMate: Australian Discount Codes That Actually Work', rawTitle: true, description: 'Australian discount codes, checked and timestamped. See when each code last worked, copy it in one tap, and see every store’s sale history.' },
     schema: [org, { '@context': 'https://schema.org', '@type': 'WebSite', name: 'DiscountMate', url: SITE }],
-    props: { stores: list, checked: data.checked, sales: getSingleton<Sales>('sales').events.map((ev) => ({ href: `/sales/${ev.slug}`, label: `${ev.name.replace(/ sales$/, '')} ${ev.year}: which stores have announced their sales` })) },
+    props: { stores: list, checked: data.checked, sales: [...getSingleton<Sales>('sales').events.map((ev) => ({ href: `/sales/${ev.slug}`, label: `${ev.name.replace(/ sales$/, '')} ${ev.year}: which stores have announced their sales` })), ...categoryLinks] },
   });
 
   out.push({
@@ -113,6 +185,8 @@ export function routes(): Route[] {
     schema: [crumbs([{ name: 'Home', path: '' }, { name: 'Stores', path: 'stores' }])],
     props: { stores: list, checked: data.checked },
   });
+
+  out.push(...categoryRoutes);
 
   const salesData = getSingleton<Sales>('sales');
   for (const s of stores) {

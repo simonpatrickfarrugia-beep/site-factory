@@ -49,6 +49,7 @@ import TaQuiz from './ta/TaQuiz.astro';
 import TaHelp from './ta/TaHelp.astro';
 import DmHome from './dm/DmHome.astro';
 import DmStores from './dm/DmStores.astro';
+import DmCategory from './dm/DmCategory.astro';
 import DmStore from './dm/DmStore.astro';
 import DmStill from './dm/DmStill.astro';
 import DmSale from './dm/DmSale.astro';
@@ -138,6 +139,7 @@ export const templates = {
   taHelp: TaHelp,
   dmHome: DmHome,
   dmStores: DmStores,
+  dmCategory: DmCategory,
   dmStore: DmStore,
   dmStill: DmStill,
   dmSale: DmSale,
