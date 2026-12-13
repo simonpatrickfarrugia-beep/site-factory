@@ -49,6 +49,8 @@ export interface QueueItem {
   source?: 'feed' | 'demand' | 'chat' | 'catalogue';
   /** Optional IMDb id (tt…): enrich looks the film up by id first, for classics OMDb's title lookup and search miss. */
   imdbId?: string | null;
+  /** Optional hand-set genres, used when OMDb has none for the film (e.g. Paddington 2). */
+  genres?: string[] | null;
   /** new = not looked up yet; pending = not in OMDb yet (rechecked monthly); review = needs a person;
    *  rejected = not a film (label promo, box set). Kept in the queue so intake doesn't re-add it from the feed. */
   status: 'new' | 'pending' | 'review' | 'rejected';
@@ -240,7 +242,7 @@ async function process(state: State, svc: Services, limit: number, which: QueueI
       }
     }
     // Every film needs at least one genre (genre channels and collections are built from them).
-    if (found && !why && !na(found.Genre)) {
+    if (found && !why && !na(found.Genre) && !item.genres?.length) {
       item.status = 'review';
       item.note = 'NEEDS REVIEW: OMDb has no genre for this film (add genres by hand)';
       item.lastChecked = nowIso;
@@ -353,7 +355,7 @@ function toMovie(item: QueueItem, m: OmdbMovie, copy: Copy, slug: string, nowIso
     slug,
     name: m.Title,
     year: yearOf(m),
-    genres: (na(m.Genre) ?? '').split(',').map((s) => s.trim()).filter(Boolean),
+    genres: na(m.Genre) ? m.Genre.split(',').map((s) => s.trim()).filter(Boolean) : (item.genres ?? []),
     director: na(m.Director),
     cast: (na(m.Actors) ?? '').split(',').map((s) => s.trim()).filter(Boolean),
     runtimeMinutes: Number.isFinite(runtime) ? runtime : null,
