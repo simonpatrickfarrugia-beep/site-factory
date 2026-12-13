@@ -216,7 +216,7 @@
  "actions": [
   {
    "who": "Claude",
-   "what": "Vic towns: Colac and Heathcote published 7 Dec (79 live). Simon said yes to 25 new towns 7 Dec: volumes checked, top 12 being probed; publish the ones with ~25+ places next Monday",
+   "what": "Vic towns: 84 live. 14 Dec: published Rosebud, Prahran, Albert Park, Seymour, Bacchus Marsh; held Elwood (St Kilda covers it, none to stay) and Avoca (11 places). Re-probing Werribee, Horsham, Northcote, Hastings, Euroa (Overpass failed 7 Dec) + Kilmore, Camperdown, Orbost, Leongatha, Dimboola, Corryong, Lancefield; publish the ~25+ ones next Monday",
    "site": "vic"
   },
   {
@@ -238,6 +238,11 @@
    "who": "Claude",
    "what": "DiscountMate affiliate applications: draft the Commission Factory, CJ, Awin and Impact answers for Simon once 15+ stores are live or stats show 100+ visits in 28 days (7 Dec: 13 stores, 19 visits). Moved off Simon's list until then",
    "site": "discountmate"
+  },
+  {
+   "who": "Claude",
+   "what": "Trailers actor pages stay hidden (noindex), as recommended 23 Nov with no reply: ask Simon 'index actors?' again once Google shows 65+ trailer pages",
+   "site": "trailers"
   }
  ],
  "_stations": [
@@ -281,7 +286,7 @@
   "sprint": {
    "name": "First $1",
    "deadline": "2027-01-11",
-   "why": "Prove the loop: a real visitor clicks an affiliate link and buys. Extended 7 Dec 2026 (Simon) from 30 Nov to 11 Jan 2027, same steps: Amazon AU, Trade Admin mail hub, Search Console."
+   "why": "Prove the loop: a real visitor clicks an affiliate link and buys. Extended 7 Dec 2026 (Simon) from 30 Nov to 11 Jan 2027, same steps: Amazon AU, Trade Admin mail hub, Search Console. 14 Dec: Trade Admin mail hub parked (outreach off since 12 Dec), so the steps are Amazon AU and Search Console."
   },
   "rules": [
    {
@@ -335,19 +340,6 @@
    "addedAt": "2026-11-19",
    "brand": "community-help-co",
    "doneAt": "2026-11-22"
-  },
-  {
-   "id": "ta-mail-hub",
-   "kind": "do",
-   "sprint": true,
-   "mins": 15,
-   "what": "Trade Admin mail hub setup with Claude in the Site Factory chat (checklist in claude/MAIL-HUB.md). Then Claude switches Trade Admin on in IMN HQ outreach",
-   "why": "Trade Admin is the best money path now (Tradify + Fergus partner links live); outreach to associations, TAFE and bookkeepers needs a brand address. Needs your Microsoft 365 admin sign-in, so Claude can't prep further.",
-   "link": "https://admin.microsoft.com",
-   "linkLabel": "M365 admin",
-   "done": false,
-   "addedAt": "2026-11-05",
-   "brand": "trade-admin"
   },
   {
    "id": "chc-review-quotes",
@@ -987,21 +979,6 @@
    }
   },
   {
-   "id": "trailers-actor-pages-index",
-   "kind": "decide",
-   "mins": 1,
-   "what": "Trailers: let Google index the 42 new actor pages (e.g. /actors/arnold-schwarzenegger)? Reply 'index actors' in the Site Factory chat. Suggest waiting until Google shows 65+ pages",
-   "why": "Actor searches are big (Tom Hanks movies ~305k/mo) but Google only shows 31 of 437 pages now, so the pages start hidden (noindex) and just help Google find film pages",
-   "link": "https://www.movietrailer.channel/actors/arnold-schwarzenegger",
-   "linkLabel": "Example",
-   "done": false,
-   "addedAt": "2026-11-22",
-   "ready": {
-    "what": "Recommendation: not yet. Google shows only 31 of 437 pages, so new pages should go to film pages first. Reply 'not yet' and I'll ask again once Google shows 65+ pages.",
-    "at": "2026-11-23"
-   }
-  },
-  {
    "id": "opp-daylesford-things-to-do",
    "kind": "do",
    "mins": 3,
@@ -1167,6 +1144,24 @@
     "at": "2026-12-07"
    },
    "doneAt": "2026-12-07"
+  },
+  {
+   "id": "dm-worker-approve",
+   "kind": "do",
+   "sprint": false,
+   "mins": 1,
+   "what": "DiscountMate worker: let its scheduled runs read web pages. In the Claude app → Scheduled tasks → the DiscountMate worker → turn on 'Automatically approve' (if your account offers it)",
+   "why": "Its last 2 runs (11 and 14 Dec) checked 0 stores because reading store pages needs an approval nobody is there to give at 5:37am. 13 stores' offers go stale until this is on. Needs your app, so Claude can't do it.",
+   "link": "https://claude.ai/code",
+   "linkLabel": "Claude scheduled tasks",
+   "done": false,
+   "addedAt": "2026-12-14",
+   "brand": "discountmate",
+   "ready": {
+    "what": "One switch: open the DiscountMate worker scheduled task's settings and turn on Automatically approve. If that option isn't there, open its latest run, reply 'run again' and tap Allow.",
+    "link": "https://claude.ai/code",
+    "at": "2026-12-14"
+   }
   }
  ],
  "notes": [
@@ -1203,6 +1198,20 @@
    "why": "Gives Shortlisted its preview link",
    "link": "https://dash.cloudflare.com",
    "done": false
+  },
+  {
+   "id": "ta-mail-hub",
+   "kind": "do",
+   "sprint": false,
+   "mins": 15,
+   "what": "Trade Admin mail hub setup with Claude in the Site Factory chat (checklist in claude/MAIL-HUB.md). Then Claude switches Trade Admin on in IMN HQ outreach",
+   "why": "Trade Admin is the best money path now (Tradify + Fergus partner links live); outreach to associations, TAFE and bookkeepers needs a brand address. Needs your Microsoft 365 admin sign-in, so Claude can't prep further. Parked 14 Dec 2026 (autopilot): its purpose was Trade Admin outreach, and outreach is off (Simon, 12 Dec). Back on the list if outreach is switched on.",
+   "link": "https://admin.microsoft.com",
+   "linkLabel": "M365 admin",
+   "done": false,
+   "addedAt": "2026-11-05",
+   "brand": "trade-admin"
   }
- ]
+ ],
+ "sprint": null
 }
