@@ -111,9 +111,9 @@
   ],
   "kmFromMelbourne": 1,
   "counts": {
-   "stay": 24,
-   "eat": 230,
-   "do": 51
+   "stay": 23,
+   "eat": 221,
+   "do": 46
   }
  },
  {
@@ -414,8 +414,8 @@
   "kmFromMelbourne": 6,
   "counts": {
    "stay": 20,
-   "eat": 151,
-   "do": 35
+   "eat": 139,
+   "do": 28
   }
  },
  {
@@ -647,9 +647,9 @@
   ],
   "kmFromMelbourne": 4,
   "counts": {
-   "stay": 12,
-   "eat": 167,
-   "do": 28
+   "stay": 11,
+   "eat": 120,
+   "do": 22
   }
  },
  {
@@ -2169,6 +2169,17 @@
    "withWebsite": 2,
    "withHours": 0,
    "total": 80
+  },
+  "published": true,
+  "centre": [
+   -38.3710325,
+   144.9095115
+  ],
+  "kmFromMelbourne": 62,
+  "counts": {
+   "stay": 12,
+   "eat": 35,
+   "do": 31
   }
  },
  {
@@ -2260,7 +2271,7 @@
   "counts": {
    "stay": 5,
    "eat": 26,
-   "do": 32
+   "do": 31
   }
  },
  {
@@ -2305,7 +2316,7 @@
  {
   "name": "Prahran",
   "slug": "prahran",
-  "kind": "town",
+  "kind": "suburb",
   "volume": 3880,
   "volumes": {
    "do": 170,
@@ -2328,6 +2339,17 @@
    "withWebsite": 139,
    "withHours": 75,
    "total": 544
+  },
+  "published": true,
+  "centre": [
+   -37.8519135,
+   145.0005993
+  ],
+  "kmFromMelbourne": 5,
+  "counts": {
+   "stay": 3,
+   "eat": 108,
+   "do": 32
   }
  },
  {
@@ -2454,7 +2476,7 @@
  {
   "name": "Albert Park",
   "slug": "albert-park",
-  "kind": "town",
+  "kind": "suburb",
   "volume": 3580,
   "volumes": {
    "do": 90,
@@ -2477,6 +2499,17 @@
    "withWebsite": 267,
    "withHours": 127,
    "total": 736
+  },
+  "published": true,
+  "centre": [
+   -37.8452062,
+   144.957105
+  ],
+  "kmFromMelbourne": 4,
+  "counts": {
+   "stay": 1,
+   "eat": 104,
+   "do": 28
   }
  },
  {
@@ -2808,6 +2841,17 @@
    "withWebsite": 9,
    "withHours": 0,
    "total": 38
+  },
+  "published": true,
+  "centre": [
+   -37.0241543,
+   145.1362432
+  ],
+  "kmFromMelbourne": 89,
+  "counts": {
+   "stay": 10,
+   "eat": 9,
+   "do": 18
   }
  },
  {
@@ -3231,6 +3275,17 @@
    "withWebsite": 2,
    "withHours": 3,
    "total": 41
+  },
+  "published": true,
+  "centre": [
+   -37.6751897,
+   144.4366202
+  ],
+  "kmFromMelbourne": 49,
+  "counts": {
+   "stay": 7,
+   "eat": 18,
+   "do": 16
   }
  },
  {
@@ -3635,7 +3690,8 @@
    "withWebsite": 2,
    "withHours": 0,
    "total": 11
-  }
+  },
+  "note": "Held back: 11 places in OpenStreetMap (probe 7 Dec)"
  },
  {
   "name": "San Remo",
@@ -3708,7 +3764,7 @@
  {
   "name": "Elwood",
   "slug": "elwood",
-  "kind": "town",
+  "kind": "suburb",
   "volume": 1470,
   "volumes": {
    "do": 30,
@@ -3731,7 +3787,8 @@
    "withWebsite": 82,
    "withHours": 35,
    "total": 312
-  }
+  },
+  "note": "Held back: 1.7 km from St Kilda; once St Kilda keeps its nearer places Elwood has 85 places and none to stay (probe 7 Dec)"
  },
  {
   "name": "Point Lonsdale",
