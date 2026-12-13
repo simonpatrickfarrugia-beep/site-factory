@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-12T19:00:08.819Z",
+ "generatedAt": "2026-12-13T19:00:08.582Z",
  "period": {
-  "start": "2026-11-14",
-  "end": "2026-12-11"
+  "start": "2026-11-15",
+  "end": "2026-12-12"
  },
  "gscPeriod": {
-  "start": "2026-11-12",
-  "end": "2026-12-09"
+  "start": "2026-11-13",
+  "end": "2026-12-10"
  },
  "sources": {
   "ga4": true,
@@ -14,19 +14,14 @@
   "notes": []
  },
  "totals": {
-  "views": 28,
-  "prevViews": 7,
-  "users": 26,
+  "views": 29,
+  "prevViews": 8,
+  "users": 27,
   "cta": {},
   "gscClicks": 0,
-  "gscImpressions": 21
+  "gscImpressions": 29
  },
  "daily": [
-  {
-   "date": "2026-11-14",
-   "views": 1,
-   "cta": 0
-  },
   {
    "date": "2026-11-15",
    "views": 1,
@@ -116,33 +111,27 @@
    "date": "2026-12-11",
    "views": 3,
    "cta": 0
+  },
+  {
+   "date": "2026-12-12",
+   "views": 2,
+   "cta": 0
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 28,
-   "prevViews": 7,
-   "users": 26,
+   "views": 29,
+   "prevViews": 8,
+   "users": 27,
    "cta": {},
    "gscClicks": 0,
    "gscImpressions": 5,
    "gscPosition": 5.4,
    "topQuery": null,
-   "allViews": 35,
+   "allViews": 37,
    "d7": 12,
-   "prev7": 4
-  },
-  {
-   "path": "/destinations/japan",
-   "views": 0,
-   "prevViews": 0,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 11,
-   "gscPosition": 27.3,
-   "topQuery": "flights to japan 2027"
+   "prev7": 6
   },
   {
    "path": "/destinations/europe",
@@ -151,9 +140,20 @@
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 4,
-   "gscPosition": 25.5,
-   "topQuery": "flights to europe 2027"
+   "gscImpressions": 13,
+   "gscPosition": 28.8,
+   "topQuery": "airline deals to europe"
+  },
+  {
+   "path": "/destinations/japan",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 10,
+   "gscPosition": 20.6,
+   "topQuery": "best time to fly to japan"
   },
   {
    "path": "/destinations/melbourne",
@@ -169,11 +169,25 @@
  ],
  "queries": [
   {
-   "query": "flights to japan 2027",
+   "query": "airline deals to europe",
    "clicks": 0,
    "impressions": 2,
-   "position": 51,
-   "page": "/destinations/japan"
+   "position": 6,
+   "page": "/destinations/europe"
+  },
+  {
+   "query": "flight deals europe",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 4,
+   "page": "/destinations/europe"
+  },
+  {
+   "query": "europe flights sale",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 69,
+   "page": "/destinations/europe"
   },
   {
    "query": "flights to europe 2027",
@@ -187,6 +201,13 @@
    "clicks": 0,
    "impressions": 1,
    "position": 41,
+   "page": "/destinations/europe"
+  },
+  {
+   "query": "tickets to europe",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 45,
    "page": "/destinations/europe"
   },
   {
@@ -208,6 +229,13 @@
    "clicks": 0,
    "impressions": 1,
    "position": 11,
+   "page": "/destinations/japan"
+  },
+  {
+   "query": "flights to japan 2027",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 8,
    "page": "/destinations/japan"
   },
   {
@@ -240,11 +268,6 @@
   }
  ],
  "gscDaily": [
-  {
-   "date": "2026-11-12",
-   "clicks": 0,
-   "impressions": 1
-  },
   {
    "date": "2026-11-13",
    "clicks": 0,
@@ -379,12 +402,17 @@
    "date": "2026-12-09",
    "clicks": 0,
    "impressions": 0
+  },
+  {
+   "date": "2026-12-10",
+   "clicks": 0,
+   "impressions": 9
   }
  ],
  "allTime": {
   "start": "2026-11-05",
-  "views": 35,
-  "users": 33,
+  "views": 37,
+  "users": 35,
   "cta": {},
   "daily": [
    {
@@ -496,6 +524,11 @@
     "date": "2026-12-11",
     "views": 3,
     "cta": 0
+   },
+   {
+    "date": "2026-12-12",
+    "views": 2,
+    "cta": 0
    }
   ]
  },
@@ -504,7 +537,7 @@
    {
     "source": "(direct)",
     "medium": "(none)",
-    "sessions": 26
+    "sessions": 27
    },
    {
     "source": "movietrailer.channel",
@@ -575,6 +608,12 @@
    },
    {
     "date": "2026-12-11",
+    "source": "(direct)",
+    "medium": "(none)",
+    "sessions": 2
+   },
+   {
+    "date": "2026-12-12",
     "source": "(direct)",
     "medium": "(none)",
     "sessions": 2
