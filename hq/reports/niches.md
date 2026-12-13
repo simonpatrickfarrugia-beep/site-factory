@@ -1,6 +1,6 @@
 # Niche finder
 
-Updated 2026-12-06. Google searches in the United States unless an idea says otherwise (Market column). Score = 30% demand + 25% money (CPC) + 25% ease (SEO difficulty) + 20% fit (Claude: data source, automation, monetisation, risk).
+Updated 2026-12-13. Google searches in the United States unless an idea says otherwise (Market column). Score = 30% demand + 25% money (CPC) + 25% ease (SEO difficulty) + 20% fit (Claude: data source, automation, monetisation, risk).
 
 Add ideas by chat: "score these niches: …". Rules: launch at most one new site a month, only while the last one is on track.
 
@@ -33,23 +33,26 @@ Add ideas by chat: "score these niches: …". Rules: launch at most one new site
 | 23 | Pet insurance quotes by breed and state | United States | **52** | 0 | 100 | 89 | 22 | 310 | $18.53 | 11 |
 | 24 | Heat pump and furnace installer cost by state | United States | **52** | 0 | 100 | 81 | 36 | 140 | $5.45 | 19 |
 | 25 | Pet-friendly RV and campground by park | United States | **52** | 8 | 65 | 99 | 42 | 17,130 | $1.26 | 1 |
-| 26 | Victoria: where to eat by town | Australia | **51** | 40 | 41 | 96 | 22 | 155,710 | $0.50 | 4 |
-| 27 | Australian clothing brands directory (beason.com.au) | Australia | **50** | 43 | 61 | 60 | 34 | 189,760 | $1.09 | 40 |
-| 28 | Australian winter wear: beanies, jackets and knitwear | Australia | **50** | 13 | 57 | 96 | 38 | 24,330 | $0.92 | 4 |
-| 29 | Hiking boot and trail shoe fit by brand and foot width | United States | **49** | 0 | 76 | 98 | 28 | 630 | $1.93 | 2 |
-| 30 | Cruise line port guide: ship itineraries by port with shore excursion booking | United States | **47** | 0 | 64 | 98 | 30 | 6,770 | $1.24 | 2 |
-| 31 | US public library branches by city | United States | **46** | 22 | 54 | 77 | 34 | 45,100 | $0.84 | 23 |
-| 32 | Retro game finder: where to play classic games today (AU) | Australia | **42** | 31 | 19 | 82 | 38 | 84,660 | $0.21 | 18 |
-| 33 | Australian loungewear and comfortwear brands | Australia | **42** | 0 | 55 | 90 | 28 | 7,150 | $0.86 | 10 |
-| 34 | Hurricane history by coastal state | United States | **33** | 0 | 0 | 97 | 42 | 30 | — | 3 |
-| 35 | US airport runway and elevation facts | United States | **33** | 0 | 0 | 100 | 42 | 730 | — | 0 |
-| 36 | US school district enrollment by county | United States | **31** | 0 | 0 | 95 | 38 | 20 | — | 5 |
-| 37 | Freshwater fish species by state | United States | **28** | 0 | 0 | 94 | 22 | 650 | $0.03 | 6 |
-| 38 | Whole-home water filter and softener cost by water quality | United States | **22** | 0 | 0 | 50 | 45 | 0 | — | — |
-| 39 | Rail travel times between NSW stations | Australia | **21** | 0 | 0 | 50 | 44 | 0 | — | — |
-| 40 | Dog walking and boarding rates by city | United States | **21** | 0 | 0 | 50 | 42 | 0 | — | — |
-| 41 | Hunting and fishing licence prices by US state | United States | **21** | 0 | 0 | 50 | 42 | 0 | — | — |
-| 42 | Wedding venue and caterer prices by US metro | United States | **17** | 0 | 0 | 50 | 20 | 0 | — | — |
+| 26 | Amusement and water park ticket cost by region | United States | **52** | 27 | 55 | 87 | 42 | 63,690 | $0.86 | 13 |
+| 27 | Victoria: where to eat by town | Australia | **51** | 40 | 41 | 96 | 22 | 155,710 | $0.50 | 4 |
+| 28 | Australian clothing brands directory (beason.com.au) | Australia | **50** | 43 | 61 | 60 | 34 | 189,760 | $1.09 | 40 |
+| 29 | Australian winter wear: beanies, jackets and knitwear | Australia | **50** | 13 | 57 | 96 | 38 | 24,330 | $0.92 | 4 |
+| 30 | Hiking boot and trail shoe fit by brand and foot width | United States | **49** | 0 | 76 | 98 | 28 | 630 | $1.93 | 2 |
+| 31 | Cruise line port guide: ship itineraries by port with shore excursion booking | United States | **47** | 0 | 64 | 98 | 30 | 6,770 | $1.24 | 2 |
+| 32 | US public library branches by city | United States | **46** | 22 | 54 | 77 | 34 | 45,100 | $0.84 | 23 |
+| 33 | Golf course green fee and tee time by US city | United States | **43** | 0 | 56 | 94 | 27 | 7,780 | $0.90 | 6 |
+| 34 | Retro game finder: where to play classic games today (AU) | Australia | **42** | 31 | 19 | 82 | 38 | 84,660 | $0.21 | 18 |
+| 35 | Australian loungewear and comfortwear brands | Australia | **42** | 0 | 55 | 90 | 28 | 7,150 | $0.86 | 10 |
+| 36 | Wine tasting room fees by US wine region | United States | **41** | 0 | 48 | 100 | 22 | 440 | $0.65 | 0 |
+| 37 | Hurricane history by coastal state | United States | **33** | 0 | 0 | 97 | 42 | 30 | — | 3 |
+| 38 | US airport runway and elevation facts | United States | **33** | 0 | 0 | 100 | 42 | 730 | — | 0 |
+| 39 | US school district enrollment by county | United States | **31** | 0 | 0 | 95 | 38 | 20 | — | 5 |
+| 40 | Freshwater fish species by state | United States | **28** | 0 | 0 | 94 | 22 | 650 | $0.03 | 6 |
+| 41 | Whole-home water filter and softener cost by water quality | United States | **22** | 0 | 0 | 50 | 45 | 0 | — | — |
+| 42 | Rail travel times between NSW stations | Australia | **21** | 0 | 0 | 50 | 44 | 0 | — | — |
+| 43 | Dog walking and boarding rates by city | United States | **21** | 0 | 0 | 50 | 42 | 0 | — | — |
+| 44 | Hunting and fishing licence prices by US state | United States | **21** | 0 | 0 | 50 | 42 | 0 | — | — |
+| 45 | Wedding venue and caterer prices by US metro | United States | **17** | 0 | 0 | 50 | 20 | 0 | — | — |
 
 ## US take-home pay by salary and state: 77/100
 
@@ -1288,6 +1291,56 @@ _Seeds: heat pump installation cost in minnesota, furnace replacement cost in oh
 
 _Seeds: dog friendly campground [park], pet friendly rv park [state], campsite with dog [park] price. Data cost: US$0.105._
 
+## Amusement and water park ticket cost by region: 52/100
+
+**Verdict:** The demand is real, but the core data problem is serious: open data and OpenStreetMap give park locations, not current ticket prices, and prices change with dynamic pricing and season. Pages can only be genuinely useful if each price is verified and refreshed, which makes this a semi-manual niche rather than an automated one.
+
+**Site angle:** A single state-by-state map site, parkticketmap.com, with one page per park that has a verified, dated price. Each page shows the current adult and child ticket, a season-pass break-even calculator, and nearby hotels. Pages for parks without a verified price stay out of the index until one is added.
+
+**Data sources:** OpenStreetMap (park polygons, locations, opening status; ODbL attribution required); Wikidata (park identifiers, operator, opening year); Official park ticket pages, checked manually or on a schedule with a logged date for each price; Park season-pass terms (manually transcribed, with source URL and retrieval date); US Census or state tourism data for regional grouping (optional)
+
+**Money:** Undercover Tourist affiliate links on ticket and pass pages; Viator partner links for ticket bundles where a park is offered; Booking.com affiliate links for hotels near each park; Light display ads on hub and state pages once traffic supports them
+
+**Page types:** /park/[park-slug]: verified ticket price, date checked, affiliate ticket link, hotel block; /park/[park-slug]/season-pass: pass price and break-even visits calculator; /state/[state]: hub listing verified parks and price ranges; /region/[region]: comparison of ticket costs across parks in a region; /park/[park-slug]/fast-pass: paid queue-skip price where it is published (not a generated template)
+
+**Risks:** Stale prices: ticket and pass prices change often and dynamically, so a wrong price damages trust and may breach consumer-protection expectations; Scraping official sites may breach their terms of service; prefer manual checks or licensed feeds; Brand-intent queries like 'how much are knotts tickets' are won by the official park site and Google's own results, so ranking is harder than the low KD suggests; The 1.4M/month figure is an aggregate across many small queries; the top queries shown are mostly one park (Knott's), so traffic is concentrated; Low CPCs (around $0.4 to $1.3) make display ads weak; income depends on ticket and hotel commissions; Thin or templated pages without verified per-park data risk Google's scaled-content penalties; Viator and Undercover Tourist commissions may not apply to every ticket type or be paid on resale or third-party tickets; Park names, lineups and pass products change, so pages need ongoing upkeep
+
+**Easy wins** (500+ searches, difficulty ≤ 30):
+
+| Search | /mo | Difficulty | CPC |
+|---|---:|---:|---:|
+| how much is a knotts ticket | 3,600 | 7 | $0.86 |
+| how much for knott's berry farm tickets | 3,600 | 7 | $0.86 |
+| how much knotts tickets | 3,600 | 7 | $0.86 |
+| how much tickets for knott's berry farm | 3,600 | 21 | $0.86 |
+| how much are knott's berry farm passes | 1,000 | 30 | $0.82 |
+| how much is knotts pass | 1,000 | 8 | $0.82 |
+| how much are fast pass at knotts | 720 | 4 | $0.69 |
+| how much is fast pass at knotts | 720 | 4 | $0.69 |
+| how much are knott's scary farm tickets | 590 | 13 | $0.41 |
+
+**Biggest searches:**
+
+| Search | /mo | Difficulty | CPC |
+|---|---:|---:|---:|
+| how much are tickets at knott's berry farm | 3,600 | — | $0.86 |
+| how much is a knotts ticket | 3,600 | 7 | $0.86 |
+| how much are the tickets for knott's | 3,600 | — | $0.86 |
+| how much for knott's berry farm tickets | 3,600 | 7 | $0.86 |
+| how much for knotts tickets | 3,600 | — | $0.86 |
+| how much is a knott's berry farm ticket | 3,600 | — | $0.86 |
+| how much is a ticket for knott's berry farm | 3,600 | — | $0.86 |
+| how much is the knotts ticket | 3,600 | — | $0.86 |
+| how much is the ticket for knotts | 3,600 | — | $0.86 |
+| how much knotts tickets | 3,600 | 7 | $0.86 |
+| how much tickets for knott's berry farm | 3,600 | 21 | $0.86 |
+| how much is a knotts pass | 1,000 | — | $0.82 |
+| how much are knott's berry farm passes | 1,000 | 30 | $0.82 |
+| how much are the knotts passes | 1,000 | — | $0.82 |
+| how much is a knott's berry farm pass | 1,000 | — | $0.82 |
+
+_Seeds: how much are tickets at knott's berry farm, cheapest water park near dallas with ticket price, water parks in orlando with wristband prices. Data cost: US$0.114._
+
 ## Victoria: where to eat by town: 51/100
 
 **Verdict:** The data can produce hundreds of venue pages, but OSM gives names, cuisine and hours only, with no ratings, menus or quality signal. The high-volume queries ask for judgement ('best', 'nice', 'good'), which generated lists can't honestly answer, and the commercial value is low (CPC about $0.50, weak affiliates).
@@ -1557,6 +1610,50 @@ _Seeds: cruise ports near Juneau, things to do in Cozumel cruise port, best shor
 
 _Seeds: libraries in tulsa oklahoma, how many library branches in phoenix, public library hours near denver. Data cost: US$0.107._
 
+## Golf course green fee and tee time by US city: 43/100
+
+**Verdict:** The headline numbers don't reconcile: the listed top searches sum to roughly 5,500/mo, not 3.18M, and that volume is concentrated in one course (Pebble Beach). The real blocker is data: OSM and USGS give course locations but no green fees, cart fees, or live tee times, so pages would either be thin or depend on scraping GolfNow/TeeOff, which breaks their terms.
+
+**Site angle:** Do not build the 50-state programmatic site as pitched. Test a small, hand-verified guide to roughly 50 high-volume US destination courses (Pebble Beach, Pinehurst, Bandon, Torrey Pines, etc.) with rates taken from each course's own published pricing page and a 'last checked' date, linking to booking. Expand only if the pages earn clicks and the rate-collection workflow proves sustainable.
+
+**Data sources:** OpenStreetMap golf=course features (names, addresses, websites, phones, coordinates; no pricing); USGS GNIS place-name data (location context only, no golf pricing); State golf trail or public-course lists, if they exist (verify each; most carry no prices); Each course's own published rates page (manual or permissioned collection, with date stamp); GolfNow/TeeOff: affiliate deep links only; no free rate API and scraping conflicts with ToS
+
+**Money:** GolfNow affiliate (commission on booked rounds; verify current terms and rate); TeeOff or other booking affiliate programmes, if open to new publishers; Golfsmith affiliate (verify network and rate); Rock Bottom Golf affiliate (verify it exists before planning around it); Display ads once traffic justifies it; expect low RPM on golf pricing queries
+
+**Page types:** /green-fee/[course-slug]: one page per top course with verified green fee, cart fee, season, and booking link; /courses-in-[state]: hub listing only courses whose rates were verified; /golf-cost-[city]: city hub only where at least 3 courses have verified rates; Avoid /[course]/[city] combinations generated without per-course verified prices, which would be thin and misleading
+
+**Risks:** Rates change by season, weekday, and twilight; stale prices create misleading content and user complaints; Scraping GolfNow/TeeOff or course sites risks ToS breaches and blocking; Data is thin for most courses: OSM and USGS lack pricing, so mass-generated pages would fall under Google's scaled-content rules; Search demand is concentrated in a few famous courses; long-tail volume per city page is tiny; Low CPCs ($0.45-1.58) mean display ads earn little; affiliate conversion on golf bookings is uncertain; Affiliate programme terms and commission rates are unverified and may change or be withdrawn; Competition from GolfNow, TeeOff, Golf Digest, and course sites themselves, which already rank for these queries
+
+**Easy wins** (500+ searches, difficulty ≤ 30):
+
+| Search | /mo | Difficulty | CPC |
+|---|---:|---:|---:|
+| how much to play pebble beach | 1,900 | 6 | $1.58 |
+| how much does it cost to play pebble beach | 1,900 | 1 | $0.90 |
+| how much is it to play at pebble beach | 1,900 | 6 | $1.58 |
+
+**Biggest searches:**
+
+| Search | /mo | Difficulty | CPC |
+|---|---:|---:|---:|
+| how much to play pebble beach | 1,900 | 6 | $1.58 |
+| how much does it cost to play pebble beach | 1,900 | 1 | $0.90 |
+| how much is it to play at pebble beach | 1,900 | 6 | $1.58 |
+| how much is it to play pebble beach golf course | 320 | 9 | $0.50 |
+| how much is pebble beach to play | 320 | 5 | $0.45 |
+| how much to play pebble beach golf course | 320 | 8 | $0.50 |
+| pebble beach how much to play | 320 | 7 | $0.45 |
+| how much does it cost to play pebble beach golf | 210 | — | $0.53 |
+| how much to play golf at pebble beach | 140 | 10 | $0.92 |
+| how much are green fees at pebble beach | 140 | 4 | $0.61 |
+| how much is it to play golf at pebble beach | 140 | — | $0.92 |
+| how much to play a round at pebble beach | 50 | 5 | $0.96 |
+| how much is green fee at pebble beach | 20 | — | — |
+| how much is the green fee at pebble beach | 20 | — | — |
+| how much cost to play pebble beach | 10 | — | — |
+
+_Seeds: cheap golf courses in phoenix green fee, public golf courses near tampa with twilight rate, how much to play golf at pebble beach. Data cost: US$0.105._
+
 ## Retro game finder: where to play classic games today (AU): 42/100
 
 **Verdict:** Only a narrow version works: a PC-first classic game price and availability finder built on Steam and GOG APIs, plus Wikidata for metadata. The console side (Switch Online, PS Plus Classics) has no public catalogue API and needs manual curation, and the biggest keywords are Nintendo brand queries with low CPC, so the money sits in long-tail game pages.
@@ -1655,6 +1752,38 @@ _Seeds: chrono trigger steam, chrono trigger switch, super mario 64 switch, game
 | mens track pants australia | 110 | 0 | $1.61 |
 
 _Seeds: loungewear australia, australian loungewear brands, best hoodies australia, trackpants australia, comfortable clothes australia. Data cost: US$0.114._
+
+## Wine tasting room fees by US wine region: 41/100
+
+**Verdict:** The headline numbers don't hold up: the listed searches total roughly 300/mo, not 3.6M, and the tasting-fee data this model needs isn't in TTB permits or OpenStreetMap, so hundreds of accurate per-winery pages would need manual or scraped fee data that goes stale fast. Even a good version earns little from 10-110/mo queries at $0.27-0.65 CPC, so treat this as a small single-region guide, not a scalable page farm.
+
+**Site angle:** One well-verified guide site for Sonoma County: a hand-checked list of wineries with confirmed free or paid tasting, updated quarterly, with a small number of town and filter pages (free tastings in Sebastopol, Sonoma Valley, Healdsburg). Skip the national 'by region' expansion until the Sonoma version earns.
+
+**Data sources:** TTB Public Permit / Winery Listings (permit holder name and address only, used to confirm winery existence and location, not fees); OpenStreetMap winery and tourism=wine nodes (coordinates and names); Winery websites and visitor pages, checked manually with a dated 'last verified' field; Viator Partner API (wine tour inventory and prices, for booking widgets); Tripadvisor Content API (requires partner approval; optional)
+
+**Money:** Viator affiliate commission on wine tours (around 8%, confirm current rate in the partner terms); Tripadvisor Experiences affiliate links, if approved; Wine country limo or shuttle affiliate or referral programs (the ~10% rate is unverified; get the signed contract first); Light display ads, which will earn little at $0.27-0.65 CPC
+
+**Page types:** /free-wine-tasting-sonoma/ (hub, editorially maintained); /wineries/[winery-slug]/ (only for wineries with manually verified fee and reservation data, roughly 20-40 pages to start); /[town]-free-wine-tasting/ for Sebastopol, Healdsburg, Sonoma Valley (only where there are enough verified wineries to make the page useful); /wine-tours-sonoma/ (booking comparison, Viator widget)
+
+**Risks:** Aggregate volume figure (3,645,800/mo, 11,047 searches) conflicts with the listed data and should be re-pulled from a keyword tool before any decision; TTB and OSM lack tasting fees and reservation rules, so fee data depends on scraping winery sites (possible ToS issues) or manual work that doesn't scale; Fees, free-tasting policies and reservation rules change often; stale pages become misleading and hurt trust; Low CPC and small volumes cap display revenue; affiliate conversion for tours is uncertain for day-trip visitors; Thin, templated per-winery pages with AI-written filler are the exact pattern Google penalises; Alcohol-related ad and affiliate restrictions vary by platform; check Viator and limo program policies on alcohol content; Drink-driving and responsible-service messaging is expected on this type of site; omitting it weakens trust; Domains winepassage.com and cellarroster.com are unregistered as of 2026-12-12; verify availability and trademark conflicts before buying
+
+**Biggest searches:**
+
+| Search | /mo | Difficulty | CPC |
+|---|---:|---:|---:|
+| free wine tasting sonoma | 110 | 0 | $0.65 |
+| free tastings in sonoma | 110 | 0 | $0.65 |
+| sonoma wineries with free tastings | 110 | 0 | $0.65 |
+| how much is wine tasting in paso robles | 20 | — | — |
+| free wine tasting in sonoma county | 20 | 0 | $0.27 |
+| sonoma county free wine tasting | 20 | 0 | $0.27 |
+| best free wine tasting in sonoma | 10 | — | — |
+| free wine tasting sebastopol | 10 | — | — |
+| free wine tasting sonoma valley | 10 | 0 | — |
+| free wineries in sonoma | 10 | — | — |
+| free winery tours sonoma | 10 | — | — |
+
+_Seeds: how much is wine tasting in paso robles, free wine tasting in sonoma county, wineries in willamette valley with tours cost. Data cost: US$0.103._
 
 ## Hurricane history by coastal state: 33/100
 
@@ -1871,40 +2000,42 @@ _Seeds: wedding venues in Austin under 10000, average caterer cost per guest Den
 
 Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits × affiliate clicks × conversion × payout (average of the top 3 matching programmes), plus display ads. These numbers rank ideas against each other; they are not forecasts. They get replaced by our own measured rates as our sites earn.
 
-**Model:** Calibrated from 457 page views, 1 affiliate clicks and 0 reported sales (trailers, vic, community-help-co, trade-admin, paycalc, simon-says-travel, imn, discountmate): click rate 4.1% (assumed 5.0%), conversion 5.0% (assumed 5.0%). The assumption weighs as much as 2,000 views / 200 clicks, so real data takes over as it grows.
+**Model:** Calibrated from 515 page views, 1 affiliate clicks and 0 reported sales (trailers, vic, community-help-co, trade-admin, paycalc, simon-says-travel, imn, discountmate): click rate 4.0% (assumed 5.0%), conversion 5.0% (assumed 5.0%). The assumption weighs as much as 2,000 views / 200 clicks, so real data takes over as it grows.
 
 | Idea | Market | Visits/mo (mid) | Est. revenue/mo (low · mid · high) | Avg payout per sale | Score |
 |---|---|---:|---|---:|---:|
-| Dog breeds | United States | 274,520 | $1,430 · **$13,236** · $63,735 | $18.33 | 75 |
-| US national parks and hiking trails | United States | 89,156 | $300 · **$2,590** · $11,959 | $9 | 74 |
-| US take-home pay by salary and state | United States | 58,948 | $316 · **$2,500** · $10,861 | $9 | 77 |
-| Anime: where to watch and watch order | United States | 102,419 | $195 · **$1,429** · $5,848 | $1.7 | 70 |
-| TV shows: where to watch | United States | 27,719 | $109 · **$762** · $2,988 | $1.7 | 73 |
-| Video games: release dates and trailers | United States | 70,520 | $58 · **$450** · $1,919 | $1.17 | 62 |
-| AU pay and tax calculators (take-home pay by salary) | Australia | 8,647 | $46 · **$367** · $1,593 | $9 | 76 |
-| US cost of living by city | United States | 6,358 | $35 · **$321** · $1,530 | $18.33 | 66 |
-| Book series in reading order | United States | 24,564 | $22 · **$170** · $737 | $1.43 | 53 |
-| Victoria: where to stay by town | Australia | 3,903 | $16 · **$138** · $640 | $11.33 | 66 |
-| AU electric car running costs vs petrol by model | Australia | 2,312 | $12 · **$97** · $437 | $11.5 | 69 |
-| Movie soundtracks and film music | United States | 11,888 | $10 · **$82** · $357 | $1.43 | 53 |
-| Car rental cost by airport and car type | United States | 1,815 | $10 · **$82** · $360 | $10.33 | 69 |
-| AU stamp duty and home buying costs by state | Australia | 2,985 | $11 · **$78** · $300 | $1 | 64 |
-| Board games | United States | 11,226 | $10 · **$77** · $333 | $1.4 | 61 |
-| Victoria: things to do by town | Australia | 1,769 | $5 · **$50** · $243 | $11.33 | 60 |
-| Retro game finder: where to play classic games today (US) | United States | 6,967 | $5 · **$40** · $168 | $0.87 | 58 |
-| AU electricity prices by postcode and retailer | Australia | 604 | $3 · **$21** · $86 | $5 | 61 |
+| Dog breeds | United States | 274,520 | $1,407 · **$12,998** · $62,520 | $18.33 | 75 |
+| US national parks and hiking trails | United States | 89,156 | $296 · **$2,552** · $11,766 | $9 | 74 |
+| US take-home pay by salary and state | United States | 58,948 | $314 · **$2,475** · $10,732 | $9 | 77 |
+| Anime: where to watch and watch order | United States | 102,419 | $194 · **$1,421** · $5,806 | $1.7 | 70 |
+| TV shows: where to watch | United States | 27,719 | $109 · **$759** · $2,977 | $1.7 | 73 |
+| Video games: release dates and trailers | United States | 70,520 | $58 · **$446** · $1,899 | $1.17 | 62 |
+| AU pay and tax calculators (take-home pay by salary) | Australia | 8,647 | $46 · **$363** · $1,574 | $9 | 76 |
+| US cost of living by city | United States | 6,358 | $35 · **$315** · $1,502 | $18.33 | 66 |
+| Book series in reading order | United States | 24,564 | $21 · **$169** · $729 | $1.43 | 53 |
+| Victoria: where to stay by town | Australia | 3,903 | $16 · **$136** · $629 | $11.33 | 66 |
+| AU electric car running costs vs petrol by model | Australia | 2,312 | $11 · **$95** · $431 | $11.5 | 69 |
+| Movie soundtracks and film music | United States | 11,888 | $10 · **$82** · $353 | $1.43 | 53 |
+| Car rental cost by airport and car type | United States | 1,815 | $10 · **$81** · $355 | $10.33 | 69 |
+| AU stamp duty and home buying costs by state | Australia | 2,985 | $11 · **$78** · $299 | $1 | 64 |
+| Board games | United States | 11,226 | $10 · **$76** · $329 | $1.4 | 61 |
+| Victoria: things to do by town | Australia | 1,769 | $5 · **$49** · $239 | $11.33 | 60 |
+| Retro game finder: where to play classic games today (US) | United States | 6,967 | $5 · **$40** · $166 | $0.87 | 58 |
+| AU electricity prices by postcode and retailer | Australia | 604 | $3 · **$21** · $85 | $5 | 61 |
 | AU solar and home battery payback by postcode | Australia | 624 | $3 · **$19** · $79 | $3.5 | 66 |
-| Victoria: where to eat by town | Australia | 779 | $2 · **$17** · $85 | $9 | 51 |
-| Australian clothing brands directory (beason.com.au) | Australia | 949 | $2 · **$15** · $66 | $3.5 | 50 |
-| AU suburb profiles: prices, rent and demographics | Australia | 134 | $1 · **$5** · $23 | $9 | 55 |
-| Pet-friendly RV and campground by park | United States | 86 | $0 · **$4** · $20 | $18.33 | 52 |
+| Victoria: where to eat by town | Australia | 779 | $2 · **$17** · $83 | $9 | 51 |
+| Australian clothing brands directory (beason.com.au) | Australia | 949 | $2 · **$15** · $65 | $3.5 | 50 |
+| Amusement and water park ticket cost by region | United States | 318 | $1 · **$8** · $38 | $9 | 52 |
+| AU suburb profiles: prices, rent and demographics | Australia | 134 | $1 · **$5** · $22 | $9 | 55 |
+| Pet-friendly RV and campground by park | United States | 86 | $0 · **$4** · $19 | $18.33 | 52 |
 | Retro game finder: where to play classic games today (AU) | Australia | 423 | $0 · **$3** · $11 | $1 | 42 |
 | Australian winter wear: beanies, jackets and knitwear | Australia | 122 | $0 · **$3** · $15 | $9 | 50 |
-| Dog-friendly hotels by city | United States | 55 | $0 · **$3** · $16 | $18.33 | 54 |
+| Dog-friendly hotels by city | United States | 55 | $0 · **$3** · $15 | $18.33 | 54 |
 | US public library branches by city | United States | 226 | $0 · **$2** · $9 | $1.43 | 46 |
 | Mattress and sleep product buyer guides by size and firmness | United States | 46 | $0 · **$2** · $8 | $9 | 54 |
 | Australian loungewear and comfortwear brands | Australia | 36 | $0 · **$1** · $4 | $9 | 42 |
 | Cruise line port guide: ship itineraries by port with shore excursion booking | United States | 34 | $0 · **$1** · $4 | $9 | 47 |
+| Golf course green fee and tee time by US city | United States | 39 | $0 · **$1** · $5 | $9 | 43 |
 | Hurricane history by coastal state | United States | 0 | $0 · **$0** · $0 | $3.83 | 33 |
 | Freshwater fish species by state | United States | 3 | $0 · **$0** · $0 | $7 | 28 |
 | Rail travel times between NSW stations | Australia | 0 | $0 · **$0** · $0 | $11.33 | 21 |
@@ -1917,6 +2048,7 @@ Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits �
 | Hunting and fishing licence prices by US state | United States | 0 | $0 · **$0** · $0 | $7 | 21 |
 | Hiking boot and trail shoe fit by brand and foot width | United States | 3 | $0 · **$0** · $0 | $4.27 | 49 |
 | Whole-home water filter and softener cost by water quality | United States | 0 | $0 · **$0** · $0 | $4.27 | 22 |
+| Wine tasting room fees by US wine region | United States | 2 | $0 · **$0** · $0 | $9 | 41 |
 
 ## Programmes to consider, by idea
 
@@ -1937,7 +2069,7 @@ Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits �
 
 | Programme | Pays | Approval | To qualify | Status |
 |---|---|---|---|---|
-| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | applying |
+| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | approved |
 | Hotel groups (Marriott, Hilton, IHG) | ~3–7% | moderate | check | not applied |
 | Expedia Group Affiliate | ~2–6% by product | moderate | Travel content site | approved |
 | Viator Partner Program | ~8% of booking value | easy | Website with travel content | approved |
@@ -1950,7 +2082,7 @@ Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits �
 
 | Programme | Pays | Approval | To qualify | Status |
 |---|---|---|---|---|
-| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | applying |
+| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | approved |
 | Hotel groups (Marriott, Hilton, IHG) | ~3–7% | moderate | check | not applied |
 | Expedia Group Affiliate | ~2–6% by product | moderate | Travel content site | approved |
 | Impact (affiliate network) | varies by brand | moderate | Publisher account; verify site by meta tag; then apply to each brand | applying |
@@ -1986,7 +2118,7 @@ Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits �
 
 | Programme | Pays | Approval | To qualify | Status |
 |---|---|---|---|---|
-| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | applying |
+| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | approved |
 | Hotel groups (Marriott, Hilton, IHG) | ~3–7% | moderate | check | not applied |
 | Expedia Group Affiliate | ~2–6% by product | moderate | Travel content site | approved |
 | Travel insurance (World Nomads, SafetyWing, Allianz) | ~10–40% | moderate | check | not applied |
@@ -2001,7 +2133,7 @@ Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits �
 | BarkBox | $20.80 per sale | moderate | Application (likely via FlexOffers) with site + audience details; a website expected | not applied |
 | Embrace Pet Insurance | Listed as $36 per lead; one listing says ~$5 per lead / $36 per policy sale (confirm in Impact) | moderate | Join via Impact; traffic must be US-based (US pets only); no adult, religious or political content | not applied |
 | Chewy | $15 per new-customer order (Chewy says ~8% equivalent) | moderate | Join via Partnerize; no coupon/deal sites; required disclosure line; no "Chewy" in domain | not applied |
-| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | applying |
+| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | approved |
 | Hotel groups (Marriott, Hilton, IHG) | ~3–7% | moderate | check | not applied |
 | Expedia Group Affiliate | ~2–6% by product | moderate | Travel content site | approved |
 | Rover (pet sitting) | ~15% per referral | moderate | check | not applied |
@@ -2021,7 +2153,7 @@ Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits �
 | Programme | Pays | Approval | To qualify | Status |
 |---|---|---|---|---|
 | Discover Cars / Rentalcars (car hire) | 70% of Discover Cars' profit on the hire + 30% of Full Coverage revenue (their worked example: ~£17 on a 7-day hire) | easy | Free sign-up with your website URL; no stated traffic minimum. Paid monthly by PayPal or wire. | approved |
-| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | applying |
+| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | approved |
 | Hotel groups (Marriott, Hilton, IHG) | ~3–7% | moderate | check | not applied |
 | Expedia Group Affiliate | ~2–6% by product | moderate | Travel content site | approved |
 | Viator Partner Program | ~8% of booking value | easy | Website with travel content | approved |
@@ -2074,7 +2206,7 @@ Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits �
 | Programme | Pays | Approval | To qualify | Status |
 |---|---|---|---|---|
 | Discover Cars / Rentalcars (car hire) | 70% of Discover Cars' profit on the hire + 30% of Full Coverage revenue (their worked example: ~£17 on a 7-day hire) | easy | Free sign-up with your website URL; no stated traffic minimum. Paid monthly by PayPal or wire. | approved |
-| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | applying |
+| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | approved |
 | Hotel groups (Marriott, Hilton, IHG) | ~3–7% | moderate | check | not applied |
 | Expedia Group Affiliate | ~2–6% by product | moderate | Travel content site | approved |
 | Viator Partner Program | ~8% of booking value | easy | Website with travel content | approved |
@@ -2112,7 +2244,7 @@ Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits �
 
 | Programme | Pays | Approval | To qualify | Status |
 |---|---|---|---|---|
-| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | applying |
+| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | approved |
 | Hotel groups (Marriott, Hilton, IHG) | ~3–7% | moderate | check | not applied |
 | Expedia Group Affiliate | ~2–6% by product | moderate | Travel content site | approved |
 | Viator Partner Program | ~8% of booking value | easy | Website with travel content | approved |
@@ -2129,11 +2261,24 @@ Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits �
 | Amazon Associates Australia | By category (third-party table, 2021): 9% pet, outdoors, home; 5.5% books; 5% electronics; 3.5% DVD/Blu-ray; 2% digital video; 4% other | easy | Separate amazon.com.au account; 3 qualifying sales within 180 days or the account closes | not applied |
 | Commission Factory (Australian network) | varies by brand | easy | Sign up as an Affiliate; ABN + GST status; at least one live, finished website; email on the site's own domain helps; clear promotion plan; AU$5 card pre-authorisation (refunded); review within 3 business days. Then apply to each brand inside the network. | declined |
 
+### Amusement and water park ticket cost by region
+
+| Programme | Pays | Approval | To qualify | Status |
+|---|---|---|---|---|
+| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | approved |
+| Hotel groups (Marriott, Hilton, IHG) | ~3–7% | moderate | check | not applied |
+| Expedia Group Affiliate | ~2–6% by product | moderate | Travel content site | approved |
+| Viator Partner Program | ~8% of booking value | easy | Website with travel content | approved |
+| GetYourGuide Partner Program | ~8% baseline, tiered up for volume | easy | Website with travel content | approved |
+| Klook Affiliate | 2–5% per booking | easy | Application via CJ with site + audience details; $50 payout threshold | approved |
+| Impact (affiliate network) | varies by brand | moderate | Publisher account; verify site by meta tag; then apply to each brand | applying |
+| Agoda Partners | ~4–7% on completed stays | moderate | Travel content site | approved |
+
 ### AU suburb profiles: prices, rent and demographics
 
 | Programme | Pays | Approval | To qualify | Status |
 |---|---|---|---|---|
-| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | applying |
+| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | approved |
 | Hotel groups (Marriott, Hilton, IHG) | ~3–7% | moderate | check | not applied |
 | Expedia Group Affiliate | ~2–6% by product | moderate | Travel content site | approved |
 | Ruffwear (dog gear) | ~8% | easy | check | not applied |
@@ -2149,7 +2294,7 @@ Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits �
 | BarkBox | $20.80 per sale | moderate | Application (likely via FlexOffers) with site + audience details; a website expected | not applied |
 | Embrace Pet Insurance | Listed as $36 per lead; one listing says ~$5 per lead / $36 per policy sale (confirm in Impact) | moderate | Join via Impact; traffic must be US-based (US pets only); no adult, religious or political content | not applied |
 | Chewy | $15 per new-customer order (Chewy says ~8% equivalent) | moderate | Join via Partnerize; no coupon/deal sites; required disclosure line; no "Chewy" in domain | not applied |
-| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | applying |
+| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | approved |
 | Hotel groups (Marriott, Hilton, IHG) | ~3–7% | moderate | check | not applied |
 | Expedia Group Affiliate | ~2–6% by product | moderate | Travel content site | approved |
 | Rover (pet sitting) | ~15% per referral | moderate | check | not applied |
@@ -2167,7 +2312,7 @@ Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits �
 
 | Programme | Pays | Approval | To qualify | Status |
 |---|---|---|---|---|
-| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | applying |
+| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | approved |
 | Hotel groups (Marriott, Hilton, IHG) | ~3–7% | moderate | check | not applied |
 | Expedia Group Affiliate | ~2–6% by product | moderate | Travel content site | approved |
 | Ruffwear (dog gear) | ~8% | easy | check | not applied |
@@ -2183,7 +2328,7 @@ Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits �
 | BarkBox | $20.80 per sale | moderate | Application (likely via FlexOffers) with site + audience details; a website expected | not applied |
 | Embrace Pet Insurance | Listed as $36 per lead; one listing says ~$5 per lead / $36 per policy sale (confirm in Impact) | moderate | Join via Impact; traffic must be US-based (US pets only); no adult, religious or political content | not applied |
 | Chewy | $15 per new-customer order (Chewy says ~8% equivalent) | moderate | Join via Partnerize; no coupon/deal sites; required disclosure line; no "Chewy" in domain | not applied |
-| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | applying |
+| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | approved |
 | Hotel groups (Marriott, Hilton, IHG) | ~3–7% | moderate | check | not applied |
 | Expedia Group Affiliate | ~2–6% by product | moderate | Travel content site | approved |
 | Travel insurance (World Nomads, SafetyWing, Allianz) | ~10–40% | moderate | check | not applied |
@@ -2202,7 +2347,7 @@ Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits �
 
 | Programme | Pays | Approval | To qualify | Status |
 |---|---|---|---|---|
-| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | applying |
+| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | approved |
 | Hotel groups (Marriott, Hilton, IHG) | ~3–7% | moderate | check | not applied |
 | Expedia Group Affiliate | ~2–6% by product | moderate | Travel content site | approved |
 | Ruffwear (dog gear) | ~8% | easy | check | not applied |
@@ -2215,7 +2360,7 @@ Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits �
 
 | Programme | Pays | Approval | To qualify | Status |
 |---|---|---|---|---|
-| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | applying |
+| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | approved |
 | Hotel groups (Marriott, Hilton, IHG) | ~3–7% | moderate | check | not applied |
 | Expedia Group Affiliate | ~2–6% by product | moderate | Travel content site | approved |
 | Amazon Associates Australia | By category (third-party table, 2021): 9% pet, outdoors, home; 5.5% books; 5% electronics; 3.5% DVD/Blu-ray; 2% digital video; 4% other | easy | Separate amazon.com.au account; 3 qualifying sales within 180 days or the account closes | not applied |
@@ -2227,7 +2372,7 @@ Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits �
 
 | Programme | Pays | Approval | To qualify | Status |
 |---|---|---|---|---|
-| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | applying |
+| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | approved |
 | Hotel groups (Marriott, Hilton, IHG) | ~3–7% | moderate | check | not applied |
 | Expedia Group Affiliate | ~2–6% by product | moderate | Travel content site | approved |
 | Viator Partner Program | ~8% of booking value | easy | Website with travel content | approved |
@@ -2235,6 +2380,19 @@ Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits �
 | GetYourGuide Partner Program | ~8% baseline, tiered up for volume | easy | Website with travel content | approved |
 | Klook Affiliate | 2–5% per booking | easy | Application via CJ with site + audience details; $50 payout threshold | approved |
 | Impact (affiliate network) | varies by brand | moderate | Publisher account; verify site by meta tag; then apply to each brand | applying |
+
+### Golf course green fee and tee time by US city
+
+| Programme | Pays | Approval | To qualify | Status |
+|---|---|---|---|---|
+| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | approved |
+| Hotel groups (Marriott, Hilton, IHG) | ~3–7% | moderate | check | not applied |
+| Expedia Group Affiliate | ~2–6% by product | moderate | Travel content site | approved |
+| Viator Partner Program | ~8% of booking value | easy | Website with travel content | approved |
+| GetYourGuide Partner Program | ~8% baseline, tiered up for volume | easy | Website with travel content | approved |
+| Ruffwear (dog gear) | ~8% | easy | check | not applied |
+| REI | 5% per sale | moderate | Apply via AvantLink with site + audience details; $50 payout threshold | not applied |
+| Klook Affiliate | 2–5% per booking | easy | Application via CJ with site + audience details; $50 payout threshold | approved |
 
 ### Hurricane history by coastal state
 
@@ -2264,7 +2422,7 @@ Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits �
 | Programme | Pays | Approval | To qualify | Status |
 |---|---|---|---|---|
 | Discover Cars / Rentalcars (car hire) | 70% of Discover Cars' profit on the hire + 30% of Full Coverage revenue (their worked example: ~£17 on a 7-day hire) | easy | Free sign-up with your website URL; no stated traffic minimum. Paid monthly by PayPal or wire. | approved |
-| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | applying |
+| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | approved |
 | Hotel groups (Marriott, Hilton, IHG) | ~3–7% | moderate | check | not applied |
 | Expedia Group Affiliate | ~2–6% by product | moderate | Travel content site | approved |
 | Viator Partner Program | ~8% of booking value | easy | Website with travel content | approved |
@@ -2276,7 +2434,7 @@ Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits �
 
 | Programme | Pays | Approval | To qualify | Status |
 |---|---|---|---|---|
-| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | applying |
+| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | approved |
 | Hotel groups (Marriott, Hilton, IHG) | ~3–7% | moderate | check | not applied |
 | Expedia Group Affiliate | ~2–6% by product | moderate | Travel content site | approved |
 | Bookshop.org affiliates *(check)* | check (commonly quoted ~10%) | easy | check | not applied |
@@ -2289,7 +2447,7 @@ Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits �
 | Programme | Pays | Approval | To qualify | Status |
 |---|---|---|---|---|
 | Discover Cars / Rentalcars (car hire) | 70% of Discover Cars' profit on the hire + 30% of Full Coverage revenue (their worked example: ~£17 on a 7-day hire) | easy | Free sign-up with your website URL; no stated traffic minimum. Paid monthly by PayPal or wire. | approved |
-| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | applying |
+| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | approved |
 | Hotel groups (Marriott, Hilton, IHG) | ~3–7% | moderate | check | not applied |
 | Expedia Group Affiliate | ~2–6% by product | moderate | Travel content site | approved |
 | Impact (affiliate network) | varies by brand | moderate | Publisher account; verify site by meta tag; then apply to each brand | applying |
@@ -2333,7 +2491,7 @@ Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits �
 
 | Programme | Pays | Approval | To qualify | Status |
 |---|---|---|---|---|
-| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | applying |
+| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | approved |
 | Hotel groups (Marriott, Hilton, IHG) | ~3–7% | moderate | check | not applied |
 | Expedia Group Affiliate | ~2–6% by product | moderate | Travel content site | approved |
 | Viator Partner Program | ~8% of booking value | easy | Website with travel content | approved |
@@ -2369,6 +2527,19 @@ Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits �
 | Ruffwear (dog gear) | ~8% | easy | check | not applied |
 | REI | 5% per sale | moderate | Apply via AvantLink with site + audience details; $50 payout threshold | not applied |
 | Amazon Associates US: sports and outdoors | 3% | easy | Same Associates account | approved |
+
+### Wine tasting room fees by US wine region
+
+| Programme | Pays | Approval | To qualify | Status |
+|---|---|---|---|---|
+| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | approved |
+| Hotel groups (Marriott, Hilton, IHG) | ~3–7% | moderate | check | not applied |
+| Expedia Group Affiliate | ~2–6% by product | moderate | Travel content site | approved |
+| Viator Partner Program | ~8% of booking value | easy | Website with travel content | approved |
+| GetYourGuide Partner Program | ~8% baseline, tiered up for volume | easy | Website with travel content | approved |
+| Klook Affiliate | 2–5% per booking | easy | Application via CJ with site + audience details; $50 payout threshold | approved |
+| Impact (affiliate network) | varies by brand | moderate | Publisher account; verify site by meta tag; then apply to each brand | applying |
+| Agoda Partners | ~4–7% on completed stays | moderate | Travel content site | approved |
 
 ## Ad networks (when traffic qualifies)
 
