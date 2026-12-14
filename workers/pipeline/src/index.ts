@@ -75,7 +75,7 @@ export interface Env {
   STATUS?: KVNamespace;
 }
 
-type Job = 'intake' | 'enrich' | 'recheck' | 'demand' | 'catalogue' | 'collections' | 'stats' | 'niches' | 'towns' | 'keywords' | 'competition' | 'collcheck' | 'ratings' | 'discover' | 'travel' | 'indexcheck';
+type Job = 'intake' | 'enrich' | 'recheck' | 'demand' | 'catalogue' | 'collections' | 'stats' | 'niches' | 'towns' | 'keywords' | 'competition' | 'collcheck' | 'ratings' | 'discover' | 'travel' | 'indexcheck' | 'indexcheck-vic' | 'indexcheck-paycalc';
 
 /**
  * Workers Free allows 5 cron schedules per ACCOUNT, so the pipeline uses two (see wrangler.jsonc)
@@ -142,7 +142,7 @@ export default {
 
   async fetch(req: Request, env: Env): Promise<Response> {
     const url = new URL(req.url);
-    const m = url.pathname.match(/^\/run\/(intake|enrich|recheck|demand|catalogue|collections|stats|niches|competition|collcheck|towns|keywords|ratings|discover|travel|indexcheck)$/);
+    const m = url.pathname.match(/^\/run\/(intake|enrich|recheck|demand|catalogue|collections|stats|niches|competition|collcheck|towns|keywords|ratings|discover|travel|indexcheck|indexcheck-vic|indexcheck-paycalc)$/);
     if (url.pathname === '/status') {
       if (!env.RUN_KEY || url.searchParams.get('key') !== env.RUN_KEY) return new Response('Forbidden\n', { status: 403 });
       const status = (await env.STATUS?.get('runs', 'json')) ?? {};
@@ -225,7 +225,9 @@ const NEEDS: Record<Job, (keyof Env)[]> = {
   discover: ['GITHUB_TOKEN', 'DATAFORSEO_LOGIN', 'DATAFORSEO_PASSWORD', 'ANTHROPIC_API_KEY'],
   collcheck: ['GITHUB_TOKEN', 'DATAFORSEO_LOGIN', 'DATAFORSEO_PASSWORD'],
   travel: ['GITHUB_TOKEN', 'DATAFORSEO_LOGIN', 'DATAFORSEO_PASSWORD'],
-    indexcheck: ['GITHUB_TOKEN', 'GSC_SERVICE_ACCOUNT'],
+  indexcheck: ['GITHUB_TOKEN', 'GSC_SERVICE_ACCOUNT'],
+  'indexcheck-vic': ['GITHUB_TOKEN', 'GSC_SERVICE_ACCOUNT'],
+  'indexcheck-paycalc': ['GITHUB_TOKEN', 'GSC_SERVICE_ACCOUNT'],
 };
 
 export async function run(job: Job, env: Env, dryRun: boolean) {
@@ -239,6 +241,8 @@ export async function run(job: Job, env: Env, dryRun: boolean) {
       ? [TRAVEL_TERMS, TRAVEL_ARCHIVE]
       : job === 'indexcheck'
       ? [VIC_TOWNS]
+      : job === 'indexcheck-vic' || job === 'indexcheck-paycalc'
+      ? [] // only the branch sha: keeps the 50-call budget for inspections
       : job === 'keywords'
       ? [KEYWORDS]
       : job === 'towns'
@@ -274,7 +278,7 @@ export async function run(job: Job, env: Env, dryRun: boolean) {
   if (job === 'towns') return townsJob(env, repo, snap, now, dryRun);
   if (job === 'keywords') return keywordsJob(env, repo, snap, now, dryRun);
   if (job === 'travel') return travelJob(env, repo, snap, now, dryRun);
-  if (job === 'indexcheck') return indexCheckJob(env, repo, snap, now, dryRun);
+  if (job === 'indexcheck' || job === 'indexcheck-vic' || job === 'indexcheck-paycalc') return indexCheckJob(env, repo, snap, now, dryRun, job);
   if (job === 'collections') return collectionsJob(env, repo, snap, now, dryRun, maxYear({ now, minAgeYears }));
 
   const state: State = {
@@ -870,7 +874,21 @@ async function travelJob(env: Env, repo: Repo, snap: Snap, now: Date, dryRun: bo
  *   "Crawled - not indexed" = Google read it and passed (quality, duplication).
  * Free; quota 2,000 a day per property. 8 at a time, 20 s each at most (the run workflow allows 4 minutes).
  */
-type IndexTarget = { label: string; site: string; host: string; sitemap: string; report: string; pick: (urls: string[]) => string[] };
+type IndexTarget = { label: string; site: string; host: string; sitemap: string; report: string; pick: (urls: string[]) => string[]; type?: (path: string) => string };
+/** n URLs spread evenly across a list (first, last and between), for a fair sample of a page type. */
+const spread = (list: string[], n: number) => (list.length <= n ? list : Array.from({ length: n }, (_, i) => list[Math.round((i * (list.length - 1)) / Math.max(1, n - 1))]));
+/** Named pages first (those that exist in the sitemap), then a spread of each group, no repeats, at most 34 (50-call budget). */
+const pickSample = (urls: string[], host: string, must: string[], groups: [(path: string) => boolean, number][]) => {
+  const set = new Set(urls), out: string[] = [];
+  const add = (u: string) => { if (set.has(u) && !out.includes(u)) out.push(u); };
+  for (const p of must) add(p === '/' ? `${host}/` : `${host}${p}`), add(`${host}${p}`);
+  for (const [test, n] of groups) spread(urls.filter((u) => !out.includes(u) && test(u.replace(host, '') || '/')), n).forEach(add);
+  return out.slice(0, 34);
+};
+const vicType = (path: string) => {
+  const seg = path.split('/').filter(Boolean);
+  return !seg.length ? 'Home' : seg.length === 1 ? 'Town hubs and guides' : ['eat', 'stay', 'do'].includes(seg[1]) ? `/${seg[1]} pages` : 'Other pages';
+};
 async function inspectAll(token: string, site: string, urls: string[], log: string[]) {
   const rows: UrlInspection[] = [];
   // 8 at a time: one by one takes longer than the 4-minute run limit; Google allows 600 inspections a minute.
@@ -882,7 +900,7 @@ async function inspectAll(token: string, site: string, urls: string[], log: stri
   return rows;
 }
 const pageType = (path: string) => (path.startsWith('/movies/') ? 'Film pages' : path.startsWith('/discover/') ? 'Collections' : 'Other pages');
-async function indexCheckJob(env: Env, repo: Repo, snap: Snap, now: Date, dryRun: boolean) {
+async function indexCheckJob(env: Env, repo: Repo, snap: Snap, now: Date, dryRun: boolean, job: Job = 'indexcheck') {
   // Cloudflare's free plan allows 50 outside calls per run (inspections + sitemap + GitHub), so one site per run:
   // the trailer site (34 pages: 10 non-film pages + 24 film pages, a different spread each day). Vic's last report stays.
   const dayNo = Math.floor(now.getTime() / 86400000);
@@ -897,6 +915,25 @@ async function indexCheckJob(env: Env, repo: Repo, snap: Snap, now: Date, dryRun
       },
     },
   ];
+  // Vic Tours and MyPayCalc on request (15 Dec 2026: their inner pages lost most Google impressions since early Nov).
+  // The pages named first are the ones the opportunity engine re-checked; the rest is a spread of each page type.
+  const VIC = 'https://victours.com.au', PAY = 'https://mypaycalc.com.au';
+  const site: Record<string, IndexTarget> = {
+    'indexcheck-vic': {
+      label: 'Vic Tours', site: 'sc-domain:victours.com.au', host: VIC, sitemap: `${VIC}/sitemap.xml`, report: 'reports/vic/index-status.md', type: vicType,
+      pick: (u) => pickSample(u, VIC,
+        ['/', '/sorrento/eat', '/mornington-peninsula/eat', '/daylesford/eat', '/ballarat/do', '/phillip-island/do', '/daylesford/do', '/warrnambool/stay', '/lorne', '/bright', '/queenscliff', '/kyneton', '/lakes-entrance'],
+        [[(p) => p.endsWith('/stay'), 6], [(p) => p.endsWith('/eat'), 5], [(p) => p.endsWith('/do'), 5], [(p) => vicType(p) === 'Town hubs and guides', 5]]),
+    },
+    'indexcheck-paycalc': {
+      label: 'MyPayCalc', site: 'sc-domain:mypaycalc.com.au', host: PAY, sitemap: `${PAY}/sitemap.xml`, report: 'reports/paycalc/index-status.md',
+      type: (p) => (p.startsWith('/salary/') ? 'Salary pages' : 'Other pages'),
+      pick: (u) => pickSample(u, PAY,
+        ['/', '/tax-brackets', '/hecs-help-repayments', '/salary/300000-after-tax', '/salary/25000-after-tax', '/salary', '/how-we-calculate', '/about'],
+        [[(p) => p.startsWith('/salary/'), 16], [() => true, 10]]),
+    },
+  };
+  if (site[job]) targets.splice(0, targets.length, site[job]);
   const token = await googleAccessToken(env.GSC_SERVICE_ACCOUNT!, 'https://www.googleapis.com/auth/webmasters.readonly');
   const log: string[] = [];
   const files: Record<string, string> = {};
@@ -911,12 +948,13 @@ async function indexCheckJob(env: Env, repo: Repo, snap: Snap, now: Date, dryRun
     for (const r of rows) counts.set(r.coverage, (counts.get(r.coverage) ?? 0) + 1);
     const summary = [...counts].sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k}: ${v}`).join(' · ');
     log.push(`${t.label}: ${rows.length} of ${urls.length} pages inspected. ${summary}`);
-    const types = [...new Set(rows.map((r) => pageType(r.url.replace(t.host, ''))))];
+    const ty0 = t.type ?? pageType;
+    const types = [...new Set(rows.map((r) => ty0(r.url.replace(t.host, '') || '/')))];
     const states = [...counts.keys()];
     const byType = [
       '## By page type', '',
       `| Page type | ${states.join(' | ')} |`, `|---|${states.map(() => '---:').join('|')}|`,
-      ...types.map((ty) => `| ${ty} | ${states.map((st) => rows.filter((r) => pageType(r.url.replace(t.host, '')) === ty && r.coverage === st).length).join(' | ')} |`), '',
+      ...types.map((ty) => `| ${ty} | ${states.map((st) => rows.filter((r) => ty0(r.url.replace(t.host, '') || '/') === ty && r.coverage === st).length).join(' | ')} |`), '',
     ];
     files[t.report] = [
       `# ${t.label}: is Google indexing the pages?`, '',
@@ -930,7 +968,7 @@ async function indexCheckJob(env: Env, repo: Repo, snap: Snap, now: Date, dryRun
     log.push(...errs.slice(0, 3));
   }
   const commit = await save(repo, snap.sha, files, `Index check [skip ci]\n\n${log.join('\n')}`, dryRun, log);
-  return { job: 'indexcheck' as const, dryRun, commit, log, added: [] as string[], queued: [] as string[], moviesChanged: false, queueChanged: false, callsLeft: null, report: Object.values(files)[0] };
+  return { job, dryRun, commit, log, added: [] as string[], queued: [] as string[], moviesChanged: false, queueChanged: false, callsLeft: null, report: Object.values(files)[0] };
 }
 
 async function keywordsJob(env: Env, repo: Repo, snap: Snap, now: Date, dryRun: boolean) {
