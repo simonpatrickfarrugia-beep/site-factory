@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-13T19:00:08.582Z",
+ "generatedAt": "2026-12-14T19:00:08.633Z",
  "period": {
-  "start": "2026-11-15",
-  "end": "2026-12-12"
+  "start": "2026-11-16",
+  "end": "2026-12-13"
  },
  "gscPeriod": {
-  "start": "2026-11-13",
-  "end": "2026-12-10"
+  "start": "2026-11-14",
+  "end": "2026-12-11"
  },
  "sources": {
   "ga4": true,
@@ -14,9 +14,9 @@
   "notes": []
  },
  "totals": {
-  "views": 56,
-  "prevViews": 201,
-  "users": 31,
+  "views": 62,
+  "prevViews": 202,
+  "users": 37,
   "cta": {
    "salary_to_calc": 1
   },
@@ -24,11 +24,6 @@
   "gscImpressions": 373
  },
  "daily": [
-  {
-   "date": "2026-11-15",
-   "views": 1,
-   "cta": 0
-  },
   {
    "date": "2026-11-16",
    "views": 5,
@@ -113,34 +108,55 @@
    "date": "2026-12-10",
    "views": 2,
    "cta": 0
+  },
+  {
+   "date": "2026-12-13",
+   "views": 7,
+   "cta": 0
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 43,
-   "prevViews": 188,
-   "users": 19,
+   "views": 44,
+   "prevViews": 189,
+   "users": 20,
    "cta": {},
    "gscClicks": 0,
    "gscImpressions": 371,
-   "gscPosition": 63.1,
+   "gscPosition": 61.9,
    "topQuery": "mypaycalc",
-   "allViews": 231,
-   "prev7": 10,
-   "d7": 0
+   "allViews": 233,
+   "prev7": 8,
+   "d7": 2
   },
   {
    "path": "/salary",
-   "views": 3,
+   "views": 4,
    "prevViews": 1,
-   "users": 3,
+   "users": 4,
    "cta": {},
    "gscClicks": 0,
    "gscImpressions": 0,
    "gscPosition": null,
    "topQuery": null,
-   "allViews": 4
+   "allViews": 5,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/hecs-help-repayments",
+   "views": 2,
+   "prevViews": 4,
+   "users": 2,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 1,
+   "gscPosition": 74,
+   "topQuery": "ato hecs repayment",
+   "allViews": 6,
+   "d7": 1,
+   "prev7": 1
   },
   {
    "path": "/contact",
@@ -157,18 +173,32 @@
    "prev7": 0
   },
   {
-   "path": "/hecs-help-repayments",
+   "path": "/tax-brackets",
+   "views": 2,
+   "prevViews": 1,
+   "users": 2,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 3,
+   "d7": 2,
+   "prev7": 0
+  },
+  {
+   "path": "/mortgage-repayment-calculator",
    "views": 1,
-   "prevViews": 4,
+   "prevViews": 1,
    "users": 1,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 1,
-   "gscPosition": 74,
-   "topQuery": "ato hecs repayment",
-   "allViews": 5,
-   "prev7": 1,
-   "d7": 0
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 2,
+   "d7": 1,
+   "prev7": 0
   },
   {
    "path": "/salary/150000-after-tax",
@@ -292,31 +322,7 @@
    "allViews": 1
   },
   {
-   "path": "/mortgage-repayment-calculator",
-   "views": 0,
-   "prevViews": 1,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 1
-  },
-  {
    "path": "/salary/50000-after-tax",
-   "views": 0,
-   "prevViews": 1,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 1
-  },
-  {
-   "path": "/tax-brackets",
    "views": 0,
    "prevViews": 1,
    "users": 0,
@@ -343,8 +349,8 @@
   {
    "query": "mypaycalc",
    "clicks": 0,
-   "impressions": 41,
-   "position": 3.8,
+   "impressions": 43,
+   "position": 3.7,
    "page": "/"
   },
   {
@@ -376,17 +382,17 @@
    "page": "/"
   },
   {
-   "query": "pay calculator australia",
-   "clicks": 0,
-   "impressions": 10,
-   "position": 78.9,
-   "page": "/"
-  },
-  {
    "query": "online pay calculator australia",
    "clicks": 0,
    "impressions": 9,
    "position": 73.1,
+   "page": "/"
+  },
+  {
+   "query": "pay calculator australia",
+   "clicks": 0,
+   "impressions": 9,
+   "position": 78.9,
    "page": "/"
   },
   {
@@ -425,6 +431,13 @@
    "page": "/"
   },
   {
+   "query": "81000 after tax australia",
+   "clicks": 0,
+   "impressions": 4,
+   "position": 66.5,
+   "page": "/"
+  },
+  {
    "query": "australian salary calculator",
    "clicks": 0,
    "impressions": 4,
@@ -436,13 +449,6 @@
    "clicks": 0,
    "impressions": 4,
    "position": 67.5,
-   "page": "/"
-  },
-  {
-   "query": "paycalculator",
-   "clicks": 0,
-   "impressions": 4,
-   "position": 78.5,
    "page": "/"
   },
   {
@@ -460,10 +466,10 @@
    "page": "/"
   },
   {
-   "query": "pay calculator australia 2026–27",
+   "query": "paycalculator",
    "clicks": 0,
    "impressions": 3,
-   "position": 89.7,
+   "position": 75.7,
    "page": "/"
   },
   {
@@ -572,13 +578,6 @@
    "page": "/"
   },
   {
-   "query": "fortnightly payroll",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 82.5,
-   "page": "/"
-  },
-  {
    "query": "free pay calculator",
    "clicks": 0,
    "impressions": 2,
@@ -597,6 +596,13 @@
    "clicks": 0,
    "impressions": 2,
    "position": 73.5,
+   "page": "/"
+  },
+  {
+   "query": "pay calculator australia 2026–27",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 90,
    "page": "/"
   },
   {
@@ -698,10 +704,24 @@
    "page": "/"
   },
   {
+   "query": "simple pay calculator",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 76,
+   "page": "/"
+  },
+  {
    "query": "take home salary australia",
    "clicks": 0,
    "impressions": 2,
    "position": 56,
+   "page": "/"
+  },
+  {
+   "query": "tax calculator paycheck",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 62,
    "page": "/"
   },
   {
@@ -782,13 +802,6 @@
    "page": "/"
   },
   {
-   "query": "calculate my pay",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 100,
-   "page": "/"
-  },
-  {
    "query": "calculate my paycheck",
    "clicks": 0,
    "impressions": 1,
@@ -817,13 +830,6 @@
    "page": "/"
   },
   {
-   "query": "calculator pay",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 98,
-   "page": "/"
-  },
-  {
    "query": "calculator salary",
    "clicks": 0,
    "impressions": 1,
@@ -835,6 +841,13 @@
    "clicks": 0,
    "impressions": 1,
    "position": 51,
+   "page": "/"
+  },
+  {
+   "query": "fortnightly payroll",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 70,
    "page": "/"
   },
   {
@@ -957,20 +970,6 @@
    "page": "/"
   },
   {
-   "query": "net pay to salary calculator",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 77,
-   "page": "/"
-  },
-  {
-   "query": "net paycheck",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 98,
-   "page": "/"
-  },
-  {
    "query": "netpay calculator",
    "clicks": 0,
    "impressions": 1,
@@ -1039,14 +1038,16 @@
    "impressions": 1,
    "position": 93,
    "page": "/"
+  },
+  {
+   "query": "pay calculator sydney",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 46,
+   "page": "/"
   }
  ],
  "gscDaily": [
-  {
-   "date": "2026-11-13",
-   "clicks": 0,
-   "impressions": 13
-  },
   {
    "date": "2026-11-14",
    "clicks": 0,
@@ -1181,12 +1182,17 @@
    "date": "2026-12-10",
    "clicks": 0,
    "impressions": 8
+  },
+  {
+   "date": "2026-12-11",
+   "clicks": 0,
+   "impressions": 13
   }
  ],
  "allTime": {
   "start": "2026-10-29",
-  "views": 257,
-  "users": 121,
+  "views": 264,
+  "users": 128,
   "cta": {
    "salary_to_calc": 1
   },
@@ -1355,6 +1361,11 @@
     "date": "2026-12-10",
     "views": 2,
     "cta": 0
+   },
+   {
+    "date": "2026-12-13",
+    "views": 7,
+    "cta": 0
    }
   ]
  },
@@ -1363,7 +1374,7 @@
    {
     "source": "(direct)",
     "medium": "(none)",
-    "sessions": 18
+    "sessions": 24
    },
    {
     "source": "bing",
@@ -1411,12 +1422,6 @@
   ],
   "daily": [
    {
-    "date": "2026-11-29",
-    "source": "(direct)",
-    "medium": "(none)",
-    "sessions": 2
-   },
-   {
     "date": "2026-12-03",
     "source": "bing",
     "medium": "organic",
@@ -1445,6 +1450,12 @@
     "source": "(direct)",
     "medium": "(none)",
     "sessions": 1
+   },
+   {
+    "date": "2026-12-13",
+    "source": "(direct)",
+    "medium": "(none)",
+    "sessions": 7
    }
   ]
  }

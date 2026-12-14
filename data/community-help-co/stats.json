@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-13T19:00:08.582Z",
+ "generatedAt": "2026-12-14T19:00:08.633Z",
  "period": {
-  "start": "2026-11-15",
-  "end": "2026-12-12"
+  "start": "2026-11-16",
+  "end": "2026-12-13"
  },
  "gscPeriod": {
-  "start": "2026-11-13",
-  "end": "2026-12-10"
+  "start": "2026-11-14",
+  "end": "2026-12-11"
  },
  "sources": {
   "ga4": true,
@@ -14,15 +14,15 @@
   "notes": []
  },
  "totals": {
-  "views": 85,
+  "views": 92,
   "prevViews": 94,
-  "users": 81,
+  "users": 87,
   "cta": {
    "journal_90": 7,
    "google_reviews": 1
   },
-  "gscClicks": 10,
-  "gscImpressions": 461
+  "gscClicks": 9,
+  "gscImpressions": 448
  },
  "daily": [
   {
@@ -134,28 +134,33 @@
    "date": "2026-12-12",
    "views": 1,
    "cta": 0
+  },
+  {
+   "date": "2026-12-13",
+   "views": 7,
+   "cta": 0
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 23,
+   "views": 26,
    "prevViews": 36,
-   "users": 20,
+   "users": 22,
    "cta": {
     "google_reviews": 1
    },
-   "gscClicks": 4,
-   "gscImpressions": 261,
-   "gscPosition": 6.9,
+   "gscClicks": 3,
+   "gscImpressions": 251,
+   "gscPosition": 7,
    "topQuery": "community services placement",
-   "allViews": 59,
+   "allViews": 62,
    "allCta": {
     "google_reviews": 3,
     "email_chat": 1
    },
-   "d7": 4,
-   "prev7": 1
+   "d7": 6,
+   "prev7": 2
   },
   {
    "path": "/free-daily-journal",
@@ -166,15 +171,15 @@
     "journal_90": 7
    },
    "gscClicks": 5,
-   "gscImpressions": 84,
-   "gscPosition": 10.5,
+   "gscImpressions": 82,
+   "gscPosition": 10.9,
    "topQuery": "90 day gratitude journal",
    "allViews": 27,
    "allCta": {
     "journal_90": 12
    },
    "prev7": 4,
-   "d7": 2
+   "d7": 1
   },
   {
    "path": "/contact",
@@ -183,8 +188,8 @@
    "users": 6,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 29,
-   "gscPosition": 10.2,
+   "gscImpressions": 26,
+   "gscPosition": 10.8,
    "topQuery": "simon support",
    "allViews": 15,
    "d7": 3,
@@ -201,8 +206,22 @@
    "gscPosition": 5,
    "topQuery": null,
    "allViews": 15,
-   "d7": 1,
-   "prev7": 0
+   "prev7": 1,
+   "d7": 0
+  },
+  {
+   "path": "/job-catalyst",
+   "views": 5,
+   "prevViews": 2,
+   "users": 5,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 3,
+   "gscPosition": 7.3,
+   "topQuery": null,
+   "allViews": 7,
+   "d7": 2,
+   "prev7": 1
   },
   {
    "path": "/job-finder",
@@ -211,23 +230,23 @@
    "users": 4,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 38,
-   "gscPosition": 17.8,
+   "gscImpressions": 37,
+   "gscPosition": 17.6,
    "topQuery": "part time jobs in australia",
    "allViews": 13
   },
   {
-   "path": "/job-catalyst",
+   "path": "/about",
    "views": 4,
-   "prevViews": 2,
+   "prevViews": 3,
    "users": 4,
    "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 2,
-   "gscPosition": 6,
-   "topQuery": null,
-   "allViews": 6,
-   "d7": 1,
+   "gscClicks": 1,
+   "gscImpressions": 20,
+   "gscPosition": 11.5,
+   "topQuery": "support community",
+   "allViews": 7,
+   "d7": 2,
    "prev7": 1
   },
   {
@@ -238,25 +257,11 @@
    "cta": {},
    "gscClicks": 0,
    "gscImpressions": 5,
-   "gscPosition": 11.6,
+   "gscPosition": 11.4,
    "topQuery": null,
    "allViews": 7,
-   "d7": 1,
-   "prev7": 0
-  },
-  {
-   "path": "/about",
-   "views": 3,
-   "prevViews": 3,
-   "users": 3,
-   "cta": {},
-   "gscClicks": 1,
-   "gscImpressions": 19,
-   "gscPosition": 12.4,
-   "topQuery": "community help",
-   "allViews": 6,
-   "d7": 1,
-   "prev7": 1
+   "prev7": 1,
+   "d7": 0
   },
   {
    "path": "/life-goals-mentoring",
@@ -265,8 +270,8 @@
    "users": 3,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 3,
-   "gscPosition": 5.7,
+   "gscImpressions": 2,
+   "gscPosition": 5,
    "topQuery": null,
    "allViews": 6,
    "d7": 1,
@@ -287,6 +292,20 @@
    "prev7": 0
   },
   {
+   "path": "/community-services-placement",
+   "views": 3,
+   "prevViews": 0,
+   "users": 3,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 3,
+   "d7": 1,
+   "prev7": 1
+  },
+  {
    "path": "/faq",
    "views": 2,
    "prevViews": 3,
@@ -297,8 +316,8 @@
    "gscPosition": 13.5,
    "topQuery": "ndis mentoring",
    "allViews": 5,
-   "d7": 2,
-   "prev7": 0
+   "d7": 1,
+   "prev7": 1
   },
   {
    "path": "/cover-letter-builder",
@@ -315,7 +334,7 @@
    "prev7": 0
   },
   {
-   "path": "/community-services-placement",
+   "path": "/security-officer-vic",
    "views": 2,
    "prevViews": 0,
    "users": 2,
@@ -325,7 +344,7 @@
    "gscPosition": null,
    "topQuery": null,
    "allViews": 2,
-   "d7": 1,
+   "d7": 2,
    "prev7": 0
   },
   {
@@ -336,7 +355,7 @@
    "cta": {},
    "gscClicks": 0,
    "gscImpressions": 6,
-   "gscPosition": 16.5,
+   "gscPosition": 16.8,
    "topQuery": "community advocacy",
    "allViews": 3
   },
@@ -393,28 +412,14 @@
    "prev7": 0
   },
   {
-   "path": "/security-officer-vic",
-   "views": 1,
-   "prevViews": 0,
-   "users": 1,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 1,
-   "d7": 1,
-   "prev7": 0
-  },
-  {
    "path": "/downloads/daily-journal-1-day.pdf",
    "views": 0,
    "prevViews": 0,
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 6,
-   "gscPosition": 7.7,
+   "gscImpressions": 8,
+   "gscPosition": 8.3,
    "topQuery": "intentions and reflections a daily journal"
   },
   {
@@ -433,22 +438,22 @@
   {
    "query": "community services placement",
    "clicks": 0,
-   "impressions": 36,
+   "impressions": 35,
    "position": 7.6,
-   "page": "/"
-  },
-  {
-   "query": "community help",
-   "clicks": 0,
-   "impressions": 30,
-   "position": 8.2,
    "page": "/"
   },
   {
    "query": "community service placement",
    "clicks": 0,
-   "impressions": 28,
+   "impressions": 27,
    "position": 10.7,
+   "page": "/"
+  },
+  {
+   "query": "community help",
+   "clicks": 0,
+   "impressions": 26,
+   "position": 7.9,
    "page": "/"
   },
   {
@@ -473,25 +478,32 @@
    "page": "/"
   },
   {
-   "query": "part time jobs in australia",
-   "clicks": 0,
-   "impressions": 6,
-   "position": 24.3,
-   "page": "/job-finder"
-  },
-  {
-   "query": "community services work placement",
-   "clicks": 0,
-   "impressions": 5,
-   "position": 13,
-   "page": "/"
-  },
-  {
    "query": "90 day gratitude journal",
    "clicks": 0,
    "impressions": 5,
    "position": 8.4,
    "page": "/free-daily-journal"
+  },
+  {
+   "query": "part time jobs in australia",
+   "clicks": 0,
+   "impressions": 5,
+   "position": 24,
+   "page": "/job-finder"
+  },
+  {
+   "query": "community services work placement",
+   "clicks": 0,
+   "impressions": 4,
+   "position": 13,
+   "page": "/"
+  },
+  {
+   "query": "intentions and reflections a daily journal",
+   "clicks": 0,
+   "impressions": 4,
+   "position": 9.3,
+   "page": "/downloads/daily-journal-1-day.pdf"
   },
   {
    "query": "jobfinder",
@@ -527,13 +539,6 @@
    "impressions": 3,
    "position": 21.3,
    "page": "/contact"
-  },
-  {
-   "query": "intentions and reflections a daily journal",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 9,
-   "page": "/downloads/daily-journal-1-day.pdf"
   },
   {
    "query": "gratitude journal pdf free download",
@@ -669,13 +674,6 @@
    "page": "/contact"
   },
   {
-   "query": "online help chat free",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 11,
-   "page": "/contact"
-  },
-  {
    "query": "ndis mentoring",
    "clicks": 0,
    "impressions": 1,
@@ -768,11 +766,6 @@
   }
  ],
  "gscDaily": [
-  {
-   "date": "2026-11-13",
-   "clicks": 1,
-   "impressions": 17
-  },
   {
    "date": "2026-11-14",
    "clicks": 0,
@@ -907,12 +900,17 @@
    "date": "2026-12-10",
    "clicks": 0,
    "impressions": 18
+  },
+  {
+   "date": "2026-12-11",
+   "clicks": 0,
+   "impressions": 10
   }
  ],
  "allTime": {
   "start": "2026-10-27",
-  "views": 179,
-  "users": 151,
+  "views": 186,
+  "users": 157,
   "cta": {
    "journal_90": 12,
    "google_reviews": 3,
@@ -1108,6 +1106,11 @@
     "date": "2026-12-12",
     "views": 1,
     "cta": 0
+   },
+   {
+    "date": "2026-12-13",
+    "views": 7,
+    "cta": 0
    }
   ]
  },
@@ -1116,7 +1119,7 @@
    {
     "source": "(direct)",
     "medium": "(none)",
-    "sessions": 46
+    "sessions": 50
    },
    {
     "source": "google",
@@ -1152,12 +1155,6 @@
    }
   ],
   "daily": [
-   {
-    "date": "2026-11-29",
-    "source": "google",
-    "medium": "organic",
-    "sessions": 1
-   },
    {
     "date": "2026-11-30",
     "source": "(direct)",
@@ -1241,6 +1238,12 @@
     "source": "(direct)",
     "medium": "(none)",
     "sessions": 1
+   },
+   {
+    "date": "2026-12-13",
+    "source": "(direct)",
+    "medium": "(none)",
+    "sessions": 4
    }
   ]
  }

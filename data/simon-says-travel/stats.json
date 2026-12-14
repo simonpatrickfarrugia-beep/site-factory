@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-13T19:00:08.582Z",
+ "generatedAt": "2026-12-14T19:00:08.633Z",
  "period": {
-  "start": "2026-11-15",
-  "end": "2026-12-12"
+  "start": "2026-11-16",
+  "end": "2026-12-13"
  },
  "gscPeriod": {
-  "start": "2026-11-13",
-  "end": "2026-12-10"
+  "start": "2026-11-14",
+  "end": "2026-12-11"
  },
  "sources": {
   "ga4": true,
@@ -14,19 +14,14 @@
   "notes": []
  },
  "totals": {
-  "views": 29,
-  "prevViews": 8,
-  "users": 27,
+  "views": 28,
+  "prevViews": 9,
+  "users": 26,
   "cta": {},
   "gscClicks": 0,
-  "gscImpressions": 29
+  "gscImpressions": 33
  },
  "daily": [
-  {
-   "date": "2026-11-15",
-   "views": 1,
-   "cta": 0
-  },
   {
    "date": "2026-11-16",
    "views": 1,
@@ -121,17 +116,17 @@
  "pages": [
   {
    "path": "/",
-   "views": 29,
-   "prevViews": 8,
-   "users": 27,
+   "views": 28,
+   "prevViews": 9,
+   "users": 26,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 5,
-   "gscPosition": 5.4,
+   "gscImpressions": 3,
+   "gscPosition": 6.3,
    "topQuery": null,
    "allViews": 37,
-   "d7": 12,
-   "prev7": 6
+   "d7": 11,
+   "prev7": 7
   },
   {
    "path": "/destinations/europe",
@@ -140,9 +135,9 @@
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 13,
-   "gscPosition": 28.8,
-   "topQuery": "airline deals to europe"
+   "gscImpressions": 19,
+   "gscPosition": 31.2,
+   "topQuery": "plane tickets to europe"
   },
   {
    "path": "/destinations/japan",
@@ -152,7 +147,7 @@
    "cta": {},
    "gscClicks": 0,
    "gscImpressions": 10,
-   "gscPosition": 20.6,
+   "gscPosition": 26.3,
    "topQuery": "best time to fly to japan"
   },
   {
@@ -169,6 +164,13 @@
  ],
  "queries": [
   {
+   "query": "plane tickets to europe",
+   "clicks": 0,
+   "impressions": 4,
+   "position": 36,
+   "page": "/destinations/europe"
+  },
+  {
    "query": "airline deals to europe",
    "clicks": 0,
    "impressions": 2,
@@ -183,10 +185,24 @@
    "page": "/destinations/europe"
   },
   {
+   "query": "airfare to europe",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 70,
+   "page": "/destinations/europe"
+  },
+  {
    "query": "europe flights sale",
    "clicks": 0,
    "impressions": 1,
    "position": 69,
+   "page": "/destinations/europe"
+  },
+  {
+   "query": "europe trip from australia",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 2,
    "page": "/destinations/europe"
   },
   {
@@ -208,6 +224,13 @@
    "clicks": 0,
    "impressions": 1,
    "position": 45,
+   "page": "/destinations/europe"
+  },
+  {
+   "query": "trip to europe from australia",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 5,
    "page": "/destinations/europe"
   },
   {
@@ -268,11 +291,6 @@
   }
  ],
  "gscDaily": [
-  {
-   "date": "2026-11-13",
-   "clicks": 0,
-   "impressions": 2
-  },
   {
    "date": "2026-11-14",
    "clicks": 0,
@@ -407,6 +425,11 @@
    "date": "2026-12-10",
    "clicks": 0,
    "impressions": 9
+  },
+  {
+   "date": "2026-12-11",
+   "clicks": 0,
+   "impressions": 8
   }
  ],
  "allTime": {
@@ -537,7 +560,7 @@
    {
     "source": "(direct)",
     "medium": "(none)",
-    "sessions": 27
+    "sessions": 26
    },
    {
     "source": "movietrailer.channel",
