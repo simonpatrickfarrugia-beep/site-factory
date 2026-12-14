@@ -81,3 +81,27 @@ Mornington Main Street, Warrnambool stay, Daylesford, Lorne). Publishing those i
 (pages drafted 12 and 16 Nov, drafts still waiting), "daylesford" (drafted 24 Nov), "mildura tours" (no tour data in the repo).
 
 **Re-checks:** none due today. 12 Nov title fixes due 2026-12-10; Sorrento restaurants due 2026-12-14; Daylesford junk filter 2026-12-22.
+
+## 2026-12-15 (scheduled run)
+
+Data: Search Console 14 Nov–11 Dec 2026 (both sites), compared with 11 Oct–7 Nov (the 12 Nov baseline). No DataForSEO spend.
+
+**Re-checks (12 Nov title fixes, Sorrento): down.** On both sites, Google now shows the inner pages far less and the hub/home far more.
+- Vic page impressions, 28 days: eat pages 402 → 25, stay 358 → 28, things-to-do 303 → 3, town hubs 769 → 1,896 (avg position 62.7 → 78.9).
+  Searches like "<town> restaurants", "<town> accommodation", "things to do in <town>" have mostly left the top 100; bare town names ("kyneton", "lakes entrance") took their place, all on hubs at 75–100.
+- Every 12 Nov search is gone from the data except "things to do in queenscliff" (61.1 → 78.8, hub). /sorrento/eat 72 impressions → 0 after the 16 Nov strengthen.
+- MyPayCalc: salary pages 91 → 1 impression, /tax-brackets 198 → 0, /hecs-help-repayments 40 → 1, home 134 → 371. "tax on 300k" (9.4) and "tax on 25000" (10.5) no longer appear.
+- Not a site fault: live pages checked today (probe) return 200, self-canonical, no noindex, Googlebot allowed. Stay pages and /tax-brackets were never retitled
+  and fell just as hard, so the title changes are not the likely cause. The Search Console page method changed 15 Nov (page-only rows), but the query rows, which didn't change, show the same shift.
+- Lesson so far: title tweaks did not move these pages; Google's view of the inner template pages did. Next useful fact is whether they are still indexed:
+  the index check job only inspects the trailer site since 24 Nov (reports/vic/index-status.md is from 11 Nov).
+
+**Fixed:** nothing. The held hub-title change ("<Town>, Victoria: …") stays held: the hub title already changed on 18 Nov (autopilot, "Things to Do in <Town>")
+and hubs are the one page type that gained, so another template change now would blur what moved them.
+
+**Drafted:** nothing. Simon's list has 12 open items, 6 of them opportunity drafts not yet published. Same bottleneck as 8 Dec.
+
+**Skipped on judgement:** "australian pay calculator" (301,000/mo head term), "gross pay estimator 2019" and "pay calculator 2024" (1 impression each),
+"daylesford" (drafted 24 Nov), "dockside mildura" (one venue, no data in the repo). Day trips hub and Phillip Island stay first in line.
+
+**Re-checks next:** 22 Dec: Daylesford junk filter, plus the 18 Nov hub title (hub impressions and position vs 769 / 62.7 on the 11 Oct–7 Nov baseline).
