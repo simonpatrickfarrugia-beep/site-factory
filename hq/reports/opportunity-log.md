@@ -105,3 +105,9 @@ and hubs are the one page type that gained, so another template change now would
 "daylesford" (drafted 24 Nov), "dockside mildura" (one venue, no data in the repo). Day trips hub and Phillip Island stay first in line.
 
 **Re-checks next:** 22 Dec: Daylesford junk filter, plus the 18 Nov hub title (hub impressions and position vs 769 / 62.7 on the 11 Oct–7 Nov baseline).
+
+**Index check, 15 Dec (new jobs `indexcheck-vic` / `indexcheck-paycalc`, 34 pages each):** the pages that lost impressions are all still
+indexed, self-canonical. So it's ranking, not de-indexing. Vic 26/34 indexed (4 discovered-not-indexed, 4 unknown: small-town inner pages);
+MyPayCalc 25/34 (9 unknown: newer mortgage pages, a few salary pages). Key detail: Google last crawled /sorrento/eat on 22 Oct,
+/daylesford/eat and /ballarat/do on 21 Oct, /salary/25000-after-tax on 29 Oct, so it hasn't seen the 12 Nov titles or the 16 Nov Sorrento rewrite yet.
+Re-check results for those pages are not a verdict on the changes. Reports: reports/vic/index-status.md, reports/paycalc/index-status.md.
