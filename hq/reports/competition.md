@@ -1,9 +1,11 @@
 # Competition check
 
-Updated 2026-12-07. Google top 10 for each niche's best keywords. A slot is **beatable** when a forum (Reddit, Quora, Fandom...) or a small site (under 30k est. search visits/month) holds it. **Openness** 0-100 weights the top 3 positions most. Rough guide: 40+ open, 20-40 possible with a strong angle, under 20 owned by big brands.
+Updated 2026-12-14. Google top 10 for each niche's best keywords. A slot is **beatable** when a forum (Reddit, Quora, Fandom...) or a small site (under 30k est. search visits/month) holds it. **Openness** 0-100 weights the top 3 positions most. Rough guide: 40+ open, 20-40 possible with a strong angle, under 20 owned by big brands.
 
 | Idea | Openness | Keywords checked | Biggest players |
 |---|---:|---:|---|
+| Mattress and sleep product buyer guides by size and firmness | **79** | 6 | youtube.com (614.6M), walmart.com (103.5M), amazon.com (214.4M), ebay.com (57.4M) |
+| Heat pump and furnace installer cost by state | **69** | 5 | ny.gov (11.3M), nyseg.com (156k), psegliny.com (102k), cbs6albany.com (114k) |
 | Pet insurance quotes by breed and state | **68** | 6 | pawlicy.com (493k), petinsurance.com (168k), pumpkin.care (66k), usnews.com (23.2M) |
 | AU suburb profiles: prices, rent and demographics | **64** | 6 | google.com (33.2M), domain.com.au (1.8M), realestate.com.au (8.6M), cotality.com (50k) |
 | Australian clothing brands directory (beason.com.au) | **59** | 6 | davidjones.com (1.2M), theurbanlist.com (903k), superprof.com.au (52k), glamcorner.com.au (39k) |
@@ -38,6 +40,27 @@ Updated 2026-12-07. Google top 10 for each niche's best keywords. A slot is **be
 | US airport runway and elevation facts | **0** | 2 | google.com (566.1M) |
 | US public library branches by city | **0** | 6 | google.com (566.1M) |
 | Dog walking and boarding rates by city | **0** | 0 | — |
+
+## Mattress and sleep product buyer guides by size and firmness (openness 79)
+
+| Keyword | /mo | Openness | Beatable slots | Top 3 |
+|---|---:|---:|---|---|
+| best mattress for big people | 8,100 | 79 | #1 sleepiverse.com, #3 nestbedding.com, #4 supercomfortliving.com, #5 mybestmattress.com, #6 bestmattresspicks.com, #7 winstonsbeds.com, #8 thenumberonemattress.com, #9 honestbrandreviews.com | sleepiverse.com, youtube.com, nestbedding.com |
+| best firm mattress for heavy person | 210 | 89 | #1 mattressnut.com, #2 mattressnut.com, #3 mattressnut.com, #4 puffy.com, #5 compare-usa.com, #6 reddit.com (forum), #8 lucasfurniturestore.com, #9 reddit.com (forum) | mattressnut.com, mattressnut.com, mattressnut.com |
+| best firm mattress for heavy people | 210 | 84 | #1 puffy.com, #2 mattressnut.com, #3 mattressnut.com, #4 mattressnut.com, #5 reddit.com (forum), #7 sleepsmarter.io, #8 compare-usa.com, #9 johnryanbydesign.co.uk | puffy.com, mattressnut.com, mattressnut.com |
+| best mattresses for big guys | 110 | 89 | #1 redditrecs.com, #2 puffy.com, #3 unknown site, #4 mattressnut.com, #5 mattressnut.com, #6 yawnder.com, #7 reddit.com (forum), #8 compare-usa.com | redditrecs.com, puffy.com, unknown site |
+| best memory foam mattress for heavy people | 110 | 79 | #1 wikirelax.org, #3 winstonsbeds.com, #4 mybestmattress.com, #5 mattressnut.com, #6 consumervoice.org, #7 sleeplabhq.com, #8 mattressnut.com, #9 puffy.com | wikirelax.org, sleepdoctorcom-prod.mystagingwebsite.com, winstonsbeds.com |
+| allswell side sleeper memory foam pillow standard queen | 20 | 16 | #4 unknown site, #7 unknown site | amazon.com, walmart.com, target.com |
+
+## Heat pump and furnace installer cost by state (openness 69)
+
+| Keyword | /mo | Openness | Beatable slots | Top 3 |
+|---|---:|---:|---|---|
+| ny state heat pump rebate | 40 | 79 | #1 highmark.co, #2 modelclimatelaws.org, #4 unknown site, #5 facebook.com (forum), #6 switchison.org, #7 unknown site, #8 nationalhousingtrust.org, #9 splitsizer.com | highmark.co, modelclimatelaws.org, cleanheat.ny.gov |
+| new york state heat pump rebate | 30 | 68 | #2 hometsair.com, #3 weathermakers.nyc, #4 tripleotoday.com, #5 fredfcollis.com, #6 quitcarbon.com, #7 switchison.org | click.nyserda.ny.gov, hometsair.com, weathermakers.nyc |
+| new york state hot water heater rebate | 10 | 68 | #1 geo-us.com, #2 bedford2030.org, #3 platinumcomfortcare.com, #6 gridrebate.com, #7 forum.heatinghelp.com, #9 facebook.com (forum) | geo-us.com, bedford2030.org, platinumcomfortcare.com |
+| nyc heat pump rebate | 10 | 37 | #4 unknown site, #5 nyscleanheat-findacontractor.icfsightline.com, #6 nyscleanheatrebates.com, #9 rycorhvac.com | cleanheat.ny.gov, nyseg.com, nyserda.ny.gov |
+| heat pump water heater rebate new york | 10 | 63 | #2 quitcarbon.com, #3 quitcarbon.com, #4 unknown site, #6 unknown site, #7 nyct.sila.com, #8 bondicorp.com | nyseg.com, quitcarbon.com, quitcarbon.com |
 
 ## Pet insurance quotes by breed and state (openness 68)
 
