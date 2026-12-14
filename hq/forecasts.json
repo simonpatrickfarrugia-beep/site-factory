@@ -8,7 +8,9 @@
    "due": "2026-12-14",
    "low": 52,
    "likely": 82,
-   "high": 115
+   "high": 115,
+   "actual": 100,
+   "hit": true
   },
   {
    "made": "2026-11-16",
@@ -48,7 +50,9 @@
    "due": "2026-12-14",
    "low": 64,
    "likely": 102,
-   "high": 143
+   "high": 143,
+   "actual": 96,
+   "hit": true
   },
   {
    "made": "2026-11-16",
@@ -88,7 +92,9 @@
    "due": "2026-12-14",
    "low": 66,
    "likely": 118,
-   "high": 164
+   "high": 164,
+   "actual": 85,
+   "hit": true
   },
   {
    "made": "2026-11-16",
@@ -128,7 +134,9 @@
    "due": "2026-12-14",
    "low": 23,
    "likely": 45,
-   "high": 63
+   "high": 63,
+   "actual": 52,
+   "hit": true
   },
   {
    "made": "2026-11-16",
@@ -168,7 +176,9 @@
    "due": "2026-12-14",
    "low": 141,
    "likely": 267,
-   "high": 374
+   "high": 374,
+   "actual": 56,
+   "hit": false
   },
   {
    "made": "2026-11-16",
@@ -799,6 +809,206 @@
    "low": 52,
    "likely": 126,
    "high": 190
+  },
+  {
+   "made": "2026-12-14",
+   "site": "trailers",
+   "metric": "views28",
+   "from": 100,
+   "due": "2027-01-11",
+   "low": 70,
+   "likely": 103,
+   "high": 144
+  },
+  {
+   "made": "2026-12-14",
+   "site": "trailers",
+   "metric": "views28",
+   "from": 100,
+   "due": "2027-03-14",
+   "low": 83,
+   "likely": 108,
+   "high": 120
+  },
+  {
+   "made": "2026-12-14",
+   "site": "trailers",
+   "metric": "views28",
+   "from": 100,
+   "due": "2027-06-12",
+   "low": 78,
+   "likely": 112,
+   "high": 135
+  },
+  {
+   "made": "2026-12-14",
+   "site": "trailers",
+   "metric": "views28",
+   "from": 100,
+   "due": "2027-12-14",
+   "low": 75,
+   "likely": 116,
+   "high": 154
+  },
+  {
+   "made": "2026-12-14",
+   "site": "vic",
+   "metric": "views28",
+   "from": 96,
+   "due": "2027-01-11",
+   "low": 67,
+   "likely": 149,
+   "high": 208
+  },
+  {
+   "made": "2026-12-14",
+   "site": "vic",
+   "metric": "views28",
+   "from": 96,
+   "due": "2027-03-14",
+   "low": 135,
+   "likely": 295,
+   "high": 469
+  },
+  {
+   "made": "2026-12-14",
+   "site": "vic",
+   "metric": "views28",
+   "from": 96,
+   "due": "2027-06-12",
+   "low": 154,
+   "likely": 577,
+   "high": 1440
+  },
+  {
+   "made": "2026-12-14",
+   "site": "vic",
+   "metric": "views28",
+   "from": 96,
+   "due": "2027-12-14",
+   "low": 164,
+   "likely": 1055,
+   "high": 5318
+  },
+  {
+   "made": "2026-12-14",
+   "site": "community-help-co",
+   "metric": "views28",
+   "from": 85,
+   "due": "2027-01-11",
+   "low": 59,
+   "likely": 85,
+   "high": 119
+  },
+  {
+   "made": "2026-12-14",
+   "site": "community-help-co",
+   "metric": "views28",
+   "from": 85,
+   "due": "2027-03-14",
+   "low": 60,
+   "likely": 85,
+   "high": 92
+  },
+  {
+   "made": "2026-12-14",
+   "site": "community-help-co",
+   "metric": "views28",
+   "from": 85,
+   "due": "2027-06-12",
+   "low": 52,
+   "likely": 85,
+   "high": 97
+  },
+  {
+   "made": "2026-12-14",
+   "site": "community-help-co",
+   "metric": "views28",
+   "from": 85,
+   "due": "2027-12-14",
+   "low": 49,
+   "likely": 85,
+   "high": 102
+  },
+  {
+   "made": "2026-12-14",
+   "site": "trade-admin",
+   "metric": "views28",
+   "from": 52,
+   "due": "2027-01-11",
+   "low": 36,
+   "likely": 64,
+   "high": 90
+  },
+  {
+   "made": "2026-12-14",
+   "site": "trade-admin",
+   "metric": "views28",
+   "from": 52,
+   "due": "2027-03-14",
+   "low": 59,
+   "likely": 90,
+   "high": 119
+  },
+  {
+   "made": "2026-12-14",
+   "site": "trade-admin",
+   "metric": "views28",
+   "from": 52,
+   "due": "2027-06-12",
+   "low": 61,
+   "likely": 122,
+   "high": 210
+  },
+  {
+   "made": "2026-12-14",
+   "site": "trade-admin",
+   "metric": "views28",
+   "from": 52,
+   "due": "2027-12-14",
+   "low": 63,
+   "likely": 160,
+   "high": 397
+  },
+  {
+   "made": "2026-12-14",
+   "site": "paycalc",
+   "metric": "views28",
+   "from": 56,
+   "due": "2027-01-11",
+   "low": 39,
+   "likely": 58,
+   "high": 82
+  },
+  {
+   "made": "2026-12-14",
+   "site": "paycalc",
+   "metric": "views28",
+   "from": 56,
+   "due": "2027-03-14",
+   "low": 39,
+   "likely": 62,
+   "high": 70
+  },
+  {
+   "made": "2026-12-14",
+   "site": "paycalc",
+   "metric": "views28",
+   "from": 56,
+   "due": "2027-06-12",
+   "low": 35,
+   "likely": 65,
+   "high": 80
+  },
+  {
+   "made": "2026-12-14",
+   "site": "paycalc",
+   "metric": "views28",
+   "from": 56,
+   "due": "2027-12-14",
+   "low": 32,
+   "likely": 68,
+   "high": 94
   }
  ]
 }
