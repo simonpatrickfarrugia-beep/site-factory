@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "note": "Every offer comes from the store's own website, with the page and the date we saw it. Codes go to history when they end; they're never shown as live after that.",
   "stores": [
     {
@@ -382,8 +382,8 @@
       "path": "dominos-vouchers",
       "term": "vouchers",
       "facts": [
-        { "k": "Minimum delivery order", "v": "Varies by store, no more than $22.90 including surcharges", "source": "https://www.dominos.com.au/offers/", "checked": "2026-12-09" },
-        { "k": "Surcharges", "v": "10% on Sundays, 10% after 10pm in selected stores, 15% on public holidays, 20% on Christmas Day", "source": "https://www.dominos.com.au/offers/", "checked": "2026-12-09" }
+        { "k": "Minimum delivery order", "v": "Varies by store, no more than $22.90 including surcharges", "source": "https://www.dominos.com.au/offers/", "checked": "2026-12-16" },
+        { "k": "Surcharges", "v": "10% on Sundays, 10% after 10pm in selected stores, 15% on public holidays, 20% on Christmas Day", "source": "https://www.dominos.com.au/offers/", "checked": "2026-12-16" }
       ],
       "offers": [],
       "history": []
@@ -468,7 +468,8 @@
       "url": "https://www.woolworths.com.au/",
       "category": "Groceries",
       "facts": [
-        { "k": "Everyday Rewards", "v": "Free to join: 1 point per dollar, and every 2,000 points gives you $10 off a future shop (or 1,000 Qantas points). Spend $30+ at Woolworths Supermarkets and save 4c per litre on fuel at participating Ampol Foodary, U-GO and EG Ampol sites.", "source": "https://www.woolworths.com.au/shop/everyday", "way": "loyalty", "checked": "2026-12-07" }
+        { "k": "Everyday Rewards", "v": "Free to join: 1 point per dollar, and every 2,000 points gives you $10 off a future shop (or 1,000 Qantas points). Spend $30+ at Woolworths Supermarkets and save 4c per litre on fuel at participating Ampol Foodary, U-GO and EG Ampol sites.", "source": "https://www.woolworths.com.au/shop/everyday", "way": "loyalty", "checked": "2026-12-07" },
+        { "k": "Online shopping", "v": "Woolworths says its website and app are temporarily unavailable after a cyber attack. Its stores are open.", "source": "https://www.woolworths.com.au/shop/explore/christmas", "checked": "2026-12-16" }
       ],
       "offers": [
         {
@@ -483,7 +484,7 @@
           "firstSeen": "2026-12-07",
           "lastSeen": "2026-12-07",
           "ends": "2027-01-05",
-          "status": "live"
+          "status": "ended"
         },
         {
           "id": "spend40-save10",
@@ -501,7 +502,8 @@
         }
       ],
       "history": [
-        { "date": "2026-12-09", "text": "Woolworths Online's spend $40, save $10 offer on selected Christmas products ended on 8 December." }
+        { "date": "2026-12-09", "text": "Woolworths Online's spend $40, save $10 offer on selected Christmas products ended on 8 December." },
+        { "date": "2026-12-16", "text": "Woolworths has temporarily shut its online services after a cyber attack, so the GET15 Everyday Market code can't be used." }
       ]
     },
     {
@@ -593,9 +595,25 @@
           "lastSeen": "2026-12-07",
           "ends": null,
           "status": "live"
+        },
+        {
+          "id": "bogo-half-price",
+          "kind": "sale",
+          "code": null,
+          "title": "Buy one, get one half price on selected styles",
+          "value": null,
+          "minSpend": null,
+          "terms": "From 10 Dec 2026, limited time. The second selected item must be of equal or lesser value. Applies automatically online and at the register in stores; not valid with any other offer; excludes gift cards, event tickets and shipping fees.",
+          "source": "https://www.universalstore.com/pages/terms-conditions",
+          "firstSeen": "2026-12-16",
+          "lastSeen": "2026-12-16",
+          "ends": null,
+          "status": "live"
         }
       ],
-      "history": []
+      "history": [
+        { "date": "2026-12-16", "text": "Universal Store started a buy one, get one half price offer on selected styles (from 10 December)." }
+      ]
     },
     {
       "slug": "adidas",
@@ -662,12 +680,57 @@
       "category": "Beauty",
       "path": "sephora-discount-code",
       "facts": [
-        { "k": "Free shipping", "v": "On orders of $25 or more", "source": "https://www.sephora.com.au/pages/beauty-pass-sale", "checked": "2026-12-09" },
+        { "k": "Free shipping", "v": "On orders of $25 or more", "source": "https://www.sephora.com.au/pages/beauty-pass-sale", "checked": "2026-12-16" },
         { "k": "Beauty Pass", "v": "Sephora's rewards program. Signing up in the Sephora app gets 90 bonus points.", "source": "https://www.sephora.com.au/pages/beauty-pass-gifts", "way": "loyalty", "checked": "2026-12-09" },
         { "k": "Birthday gift", "v": "Black and Gold tier members get a birthday-month gift. Your date of birth has to be on your account before that month starts.", "source": "https://www.sephora.com.au/pages/beauty-pass-gifts", "way": "birthday", "checked": "2026-12-09" }
       ],
-      "offers": [],
-      "history": []
+      "offers": [
+        {
+          "id": "beauty-pass-sale-20",
+          "kind": "sale",
+          "code": null,
+          "title": "Beauty Pass Sale: up to 20% off, no minimum spend",
+          "value": { "type": "percent", "n": 20 },
+          "minSpend": null,
+          "terms": "The page doesn't give an end date or say who qualifies; it invites non-members to sign up. See the store for full terms.",
+          "source": "https://www.sephora.com.au/pages/beauty-pass-sale",
+          "firstSeen": "2026-12-16",
+          "lastSeen": "2026-12-16",
+          "ends": null,
+          "status": "live"
+        },
+        {
+          "id": "sephora-collection-30",
+          "kind": "sale",
+          "code": null,
+          "title": "30% off Sephora Collection everyday beauty staples",
+          "value": { "type": "percent", "n": 30 },
+          "minSpend": null,
+          "terms": "Sephora's own brand. No end date shown; the banner's asterisk terms apply.",
+          "source": "https://www.sephora.com.au/pages/beauty-pass-sale",
+          "firstSeen": "2026-12-16",
+          "lastSeen": "2026-12-16",
+          "ends": null,
+          "status": "live"
+        },
+        {
+          "id": "markdowns-50",
+          "kind": "sale",
+          "code": null,
+          "title": "Up to 50% off markdowns",
+          "value": { "type": "percent", "n": 50 },
+          "minSpend": null,
+          "terms": "Selected products. No end date shown; the banner's asterisk terms apply.",
+          "source": "https://www.sephora.com.au/pages/beauty-pass-sale",
+          "firstSeen": "2026-12-16",
+          "lastSeen": "2026-12-16",
+          "ends": null,
+          "status": "live"
+        }
+      ],
+      "history": [
+        { "date": "2026-12-16", "text": "Sephora's Beauty Pass Sale is on, with up to 20% off and no minimum spend." }
+      ]
     },
     {
       "slug": "gymshark",
@@ -678,7 +741,7 @@
       "facts": [
         { "k": "Free shipping", "v": "On standard delivery for orders over $100", "source": "https://au.gymshark.com/", "checked": "2026-12-09" },
         { "k": "Holiday returns", "v": "Free returns extended until 31 January 2027", "source": "https://au.gymshark.com/", "checked": "2026-12-09" },
-        { "k": "Student discount", "v": "Students get an extra 15% off.", "source": "https://au.gymshark.com/", "way": "student", "checked": "2026-12-09" },
+        { "k": "Student discount", "v": "Students get an extra 15% off.", "source": "https://au.gymshark.com/collections/outlet", "way": "student", "checked": "2026-12-16" },
         { "k": "Refer a friend", "v": "$10 off for referring a friend (the page doesn't list the terms).", "source": "https://au.gymshark.com/", "way": "refer", "checked": "2026-12-09" },
         { "k": "Outlet", "v": "An Outlet section with marked-down gym clothing.", "source": "https://au.gymshark.com/collections/outlet?page=2", "way": "sale", "checked": "2026-12-09" }
       ],
@@ -704,6 +767,132 @@
           "source": "https://information.iherb.com/hc/en-us/articles/40675330600724-New-Customer-Discount-Information",
           "firstSeen": "2026-12-09",
           "lastSeen": "2026-12-09",
+          "ends": null,
+          "status": "live"
+        }
+      ],
+      "history": []
+    },
+    {
+      "slug": "mecca",
+      "name": "Mecca",
+      "url": "https://www.mecca.com/en-au/",
+      "category": "Beauty",
+      "path": "mecca-discount-code",
+      "facts": [
+        { "k": "Free shipping", "v": "Free standard shipping in Australia on orders of $25 or more. Priority shipping is free on $75 or more, otherwise $10. Click & Collect is free.", "source": "https://www.mecca.com/en-au/help/does-mecca-offer-free-shipping-au/", "checked": "2026-12-16" },
+        { "k": "Beauty Loop", "v": "Rewards levels based on what you spend in a year, starting at $300. Gifts at every level.", "source": "https://www.mecca.com/en-au/beauty-loop/", "way": "loyalty", "checked": "2026-12-16" },
+        { "k": "Birthday surprise", "v": "Beauty Loop members get a birthday surprise (the store doesn't state its value).", "source": "https://www.mecca.com/en-au/beauty-loop/", "way": "birthday", "checked": "2026-12-16" }
+      ],
+      "offers": [],
+      "history": []
+    },
+    {
+      "slug": "adairs",
+      "name": "Adairs",
+      "url": "https://www.adairs.com.au/",
+      "category": "Home",
+      "path": "adairs-discount-code",
+      "facts": [
+        { "k": "Linen Lovers", "v": "Membership program: free standard shipping within Australia and 5% off sale prices.", "source": "https://www.adairs.com.au/sales/", "way": "loyalty", "checked": "2026-12-16" },
+        { "k": "Sale and outlet", "v": "Sale, clearance and outlet sections with marked-down items.", "source": "https://www.adairs.com.au/sales/", "way": "sale", "checked": "2026-12-16" }
+      ],
+      "offers": [],
+      "history": []
+    },
+    {
+      "slug": "petbarn",
+      "name": "Petbarn",
+      "url": "https://www.petbarn.com.au/",
+      "category": "Pets",
+      "path": "petbarn-discount-code",
+      "facts": [
+        { "k": "Free 2-hour delivery", "v": "On orders over $135 (conditions apply).", "source": "https://www.petbarn.com.au/c/special-offers", "checked": "2026-12-16" },
+        { "k": "Price match", "v": "Petbarn says: \"Found it cheaper? We'll match it.\" Check its price guarantee for conditions.", "source": "https://www.petbarn.com.au/c/special-offers", "way": "price-match", "checked": "2026-12-16" },
+        { "k": "Friends for Life", "v": "Members get lower member prices on many products.", "source": "https://www.petbarn.com.au/c/special-offers", "way": "loyalty", "checked": "2026-12-16" },
+        { "k": "Repeat Delivery", "v": "Set up automatic orders for a lower price on many products; you can skip, pause or cancel any time. The saving varies by product.", "source": "https://www.petbarn.com.au/c/shop-repeat-delivery", "way": "subscribe", "checked": "2026-12-16" }
+      ],
+      "offers": [],
+      "history": []
+    },
+    {
+      "slug": "booktopia",
+      "name": "Booktopia",
+      "url": "https://www.booktopia.com.au/",
+      "category": "Books",
+      "path": "booktopia-discount-code",
+      "facts": [
+        { "k": "Email codes", "v": "Booktopia emails promo codes for discounts or free shipping to subscribers. Some have a minimum order.", "source": "https://www.booktopia.com.au/helpCentre?p=ordering&o=applying-promotional-codes", "checked": "2026-12-16" }
+      ],
+      "offers": [
+        {
+          "id": "top100-free-shipping",
+          "kind": "code",
+          "code": "TOP100",
+          "title": "Free standard shipping with code TOP100",
+          "value": null,
+          "minSpend": null,
+          "terms": "From the Top 100 New Releases of 2026 promotion. No minimum spend, standard shipping only, while stocks last, not New Zealand. The store's page shows both 27 and 29 December as the end date; we list the earlier one.",
+          "source": "https://www.booktopia.com.au/australia-post-christmas-catalogue-offer/promo2482.html",
+          "firstSeen": "2026-12-16",
+          "lastSeen": "2026-12-16",
+          "ends": "2026-12-27",
+          "status": "live"
+        },
+        {
+          "id": "free-shipping-49",
+          "kind": "sale",
+          "code": null,
+          "title": "Free standard shipping on orders over $49",
+          "value": null,
+          "minSpend": 49,
+          "terms": "Shown as limited time only; terms and conditions apply.",
+          "source": "https://www.booktopia.com.au/helpCentre?p=ordering&o=applying-promotional-codes",
+          "firstSeen": "2026-12-16",
+          "lastSeen": "2026-12-16",
+          "ends": null,
+          "status": "live"
+        }
+      ],
+      "history": []
+    },
+    {
+      "slug": "bonds",
+      "name": "Bonds",
+      "url": "https://www.bonds.com.au/",
+      "category": "Fashion",
+      "path": "bonds-discount-code",
+      "facts": [
+        { "k": "Shipping", "v": "Free for Bonds Rewards members. Non-members: free standard shipping over $59, otherwise $6.95. Click & Collect is free.", "source": "https://www.bonds.com.au/shipping-options", "checked": "2026-12-16" },
+        { "k": "Bonds Rewards", "v": "Free to join: 1 point per $1, a $5 voucher at 100 points with no minimum spend, free delivery and 60 day returns (Australian addresses).", "source": "https://www.bonds.com.au/rewards", "way": "loyalty", "checked": "2026-12-16" },
+        { "k": "Sale", "v": "A sale section with up to 50% off.", "source": "https://www.bonds.com.au/rewards", "way": "sale", "checked": "2026-12-16" }
+      ],
+      "offers": [
+        {
+          "id": "rewards-welcome-5",
+          "kind": "signup",
+          "code": null,
+          "title": "$5 voucher when you join Bonds Rewards",
+          "value": { "type": "amount", "n": 5 },
+          "minSpend": 29,
+          "terms": "Free to join. A first member purchase online using a voucher needs a $29 minimum cart. Terms and conditions apply.",
+          "source": "https://www.bonds.com.au/rewards",
+          "firstSeen": "2026-12-16",
+          "lastSeen": "2026-12-16",
+          "ends": null,
+          "status": "live"
+        },
+        {
+          "id": "mens-womens-2for40",
+          "kind": "sale",
+          "code": null,
+          "title": "40% off men's or women's when you buy 2",
+          "value": { "type": "percent", "n": 40 },
+          "minSpend": null,
+          "terms": "Selected items. See the store for full terms.",
+          "source": "https://www.bonds.com.au/rewards",
+          "firstSeen": "2026-12-16",
+          "lastSeen": "2026-12-16",
           "ends": null,
           "status": "live"
         }

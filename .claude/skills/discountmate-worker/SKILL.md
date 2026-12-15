@@ -25,6 +25,9 @@ Data: `data/discountmate/stores.json` (live stores), `data/discountmate/sales.js
 - Don't touch `code_reports` or `subscribers` in D1. Don't send email. In `code_inbox` you may only SELECT and set `used_at`.
 
 ## Steps
+Unattended runs: before fetching, find each store page with WebSearch (`allowed_domains` = the store's domain) and fetch the exact links it returns.
+Links taken only from the data files can stop on an approval prompt nobody is there to answer. If a page is still refused, leave it and log it.
+
 1. Clone the repo, `git pull`. Today's date = Melbourne date (YYYY-MM-DD).
 2. **Re-check existing stores** (`stores.json`), oldest `lastSeen` first, at most 10 stores a run:
    - Fetch each live offer's `source` page (plus the store home page if the offer came from it).
