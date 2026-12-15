@@ -335,7 +335,86 @@
    },
    "status": "measuring",
    "measureFrom": "2027-01-14"
+  },
+  {
+   "site": "vic",
+   "owner": "imn",
+   "name": "victours.com.au",
+   "findingId": "broken-outside",
+   "area": "health",
+   "title": "6 outside link(s) go to a missing page",
+   "pages": [
+    "/frankston",
+    "/gippsland/eat",
+    "/great-ocean-road/eat",
+    "/high-country",
+    "/high-country/eat",
+    "/warrnambool",
+    "/warrnambool/eat",
+    "/weekends/warrnambool-by-train"
+   ],
+   "scope": "pages",
+   "fixedBy": "2026-12-15",
+   "seenFixedAfter": "2026-12-08",
+   "baseline": {
+    "target": {
+     "impr": 24,
+     "clicks": 0,
+     "views": 1,
+     "pos": 85.5,
+     "window": "2026-12-11",
+     "pages": [
+      "/warrnambool",
+      "/warrnambool/eat",
+      "/weekends/warrnambool-by-train"
+     ]
+    },
+    "site": {
+     "impr": 2072,
+     "clicks": 0,
+     "views": 101,
+     "pos": null,
+     "window": "2026-12-11"
+    }
+   },
+   "status": "measuring",
+   "measureFrom": "2027-01-20"
+  },
+  {
+   "site": "trailers",
+   "owner": "imn",
+   "name": "movietrailer.channel",
+   "findingId": "speed-html-browse",
+   "area": "speed",
+   "title": "/browse: 261 KB of HTML",
+   "pages": [
+    "/browse"
+   ],
+   "scope": "pages",
+   "fixedBy": "2026-12-15",
+   "seenFixedAfter": "2026-12-09",
+   "baseline": {
+    "target": {
+     "impr": 9,
+     "clicks": 0,
+     "views": 33,
+     "pos": 63.7,
+     "window": "2026-12-10",
+     "pages": [
+      "/browse"
+     ]
+    },
+    "site": {
+     "impr": 140,
+     "clicks": 0,
+     "views": 100,
+     "pos": null,
+     "window": "2026-12-10"
+    }
+   },
+   "status": "measuring",
+   "measureFrom": "2027-01-20"
   }
  ],
- "updated": "2026-12-14"
+ "updated": "2026-12-16"
 }

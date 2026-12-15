@@ -3,16 +3,16 @@
  "name": "victours.com.au",
  "url": "https://victours.com.au",
  "owner": "imn",
- "scannedAt": "2026-12-08T06:31:07Z",
+ "scannedAt": "2026-12-15T14:46:19Z",
  "stage": "building",
  "stageWhy": "no revenue in the last 60 days",
  "cadenceDays": 7,
- "nextDue": "2026-12-15",
- "score": 93,
+ "nextDue": "2026-12-23",
+ "score": 95,
  "grade": "A",
  "areas": {
   "health": {
-   "score": 90,
+   "score": 100,
    "grade": "A",
    "label": "Broken pages & links"
   },
@@ -52,40 +52,33 @@
    "label": "Competitors"
   }
  },
- "pages": 359,
+ "pages": 373,
  "findings": [
-  {
-   "id": "broken-outside",
-   "area": "health",
-   "severity": "medium",
-   "title": "6 outside link(s) go to a missing page",
-   "fix": "Update or remove the links (often an official website that moved).",
-   "pages": [
-    "/frankston",
-    "/gippsland/eat",
-    "/great-ocean-road/eat",
-    "/high-country",
-    "/high-country/eat",
-    "/warrnambool",
-    "/warrnambool/eat",
-    "/weekends/warrnambool-by-train"
-   ],
-   "count": 27,
-   "detail": "https://laporchetta.com.au/ (no answer); https://www.seanchai.com.au (no answer); https://australiannationalsurfingmuseum.com.au/ (no answer); https://allsmiles.com.au/ (no answer); https://www.brooklandsofmornington.com.au/ (no answer); https://laporchetta.com.au/phillip-island/ (no answer)",
-   "impact": 2.9,
-   "broken": true
-  },
   {
    "id": "rival-kyneton",
    "area": "rivals",
    "severity": "low",
-   "title": "\"kyneton\": we're not in the top 10 (Search Console avg 92); evendo.com leads",
+   "title": "\"kyneton\": we're not in the top 10 (Search Console avg 91); australiaexploring.com leads",
    "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
    "pages": [
     "/kyneton"
    ],
    "count": 1,
-   "detail": "Top 5: 1. evendo.com, 2. australiaexploring.com, 3. instagram.com, 4. geocountries.com, 5. tripadvisor.com.au",
+   "detail": "Top 5: 1. australiaexploring.com, 2. tripadvisor.com, 3. whereis.com, 4. citypopulation.de, 5. youtube.com",
+   "impact": 1.2,
+   "broken": false
+  },
+  {
+   "id": "rival-red-hill-barn",
+   "area": "rivals",
+   "severity": "low",
+   "title": "\"red hill barn\": we're not in the top 10 (Search Console avg 70); google.com.jm leads",
+   "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+   "pages": [
+    "/red-hill"
+   ],
+   "count": 1,
+   "detail": "Top 5: 1. google.com.jm, 2. airbnb.com, 3. airbnb.co.nz, 4. airbnb.com, 5. vrbo.com",
    "impact": 1.2,
    "broken": false
   },
@@ -93,27 +86,13 @@
    "id": "rival-beechworth",
    "area": "rivals",
    "severity": "low",
-   "title": "\"beechworth\": we're not in the top 10 (Search Console avg 96); unknown site leads",
+   "title": "\"beechworth\": we're not in the top 10 (Search Console avg 96); explorebeechworth.com.au leads",
    "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
    "pages": [
     "/beechworth"
    ],
    "count": 1,
-   "detail": "Top 5: 1. unknown site, 2. unknown site, 3. smh.com.au, 4. klook.com, 5. shovelandgumby.com",
-   "impact": 1.1,
-   "broken": false
-  },
-  {
-   "id": "rival-omeo",
-   "area": "rivals",
-   "severity": "low",
-   "title": "\"omeo\": we're not in the top 10 (Search Console avg 91); getoutofthehouse.com.au leads",
-   "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
-   "pages": [
-    "/omeo"
-   ],
-   "count": 1,
-   "detail": "Top 5: 1. getoutofthehouse.com.au, 2. facebook.com, 3. tripadvisor.ru, 4. tripadvisor.com, 5. nb-no.facebook.com",
+   "detail": "Top 5: 1. explorebeechworth.com.au, 2. en.wikipedia.org, 3. visitmelbourne.com, 4. visitvictoria.com, 5. beechworth.com",
    "impact": 1.1,
    "broken": false
   },
@@ -121,13 +100,13 @@
    "id": "rival-dromana",
    "area": "rivals",
    "severity": "low",
-   "title": "\"dromana\": we're not in the top 10 (Search Console avg 94); attractions.net.au leads",
+   "title": "\"dromana\": we're not in the top 10 (Search Console avg 94); tripadvisor.nl leads",
    "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
    "pages": [
     "/dromana"
    ],
    "count": 1,
-   "detail": "Top 5: 1. attractions.net.au, 2. alamy.com, 3. dromana.vic.guide, 4. tripadvisor.nl, 5. unknown site",
+   "detail": "Top 5: 1. tripadvisor.nl, 2. sandee.com, 3. facebook.com, 4. dromana.com.au, 5. exploroz.com",
    "impact": 1.1,
    "broken": false
   },
@@ -135,110 +114,115 @@
    "id": "rival-myrtleford",
    "area": "rivals",
    "severity": "low",
-   "title": "\"myrtleford\": we're not in the top 10 (Search Console avg 79); facebook.com leads",
+   "title": "\"myrtleford\": we're not in the top 10 (Search Console avg 81); unknown site leads",
    "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
    "pages": [
     "/myrtleford"
    ],
    "count": 1,
-   "detail": "Top 5: 1. facebook.com, 2. tripadvisor.com, 3. travelvictoria.com.au, 4. alpineshire.vic.gov.au, 5. booking.com",
+   "detail": "Top 5: 1. unknown site, 2. attractions.net.au, 3. alamy.com, 4. eu-es.facebook.com, 5. facebook.com",
    "impact": 1.1,
    "broken": false
   }
  ],
  "google": {
-  "impr7": 586,
-  "imprPrev7": 396,
+  "impr7": 673,
+  "imprPrev7": 499,
   "clicks7": 0,
   "clicksPrev7": 0,
-  "impr28": 1483,
+  "impr28": 2072,
   "clicks28": 0,
-  "views28": 41,
-  "viewsPrev28": 83,
-  "recentViews": 9,
-  "lastGa4Day": "2026-12-05",
-  "gscTo": "2026-12-03"
+  "views28": 101,
+  "viewsPrev28": 92,
+  "recentViews": 55,
+  "lastGa4Day": "2026-12-13",
+  "gscTo": "2026-12-11"
  },
  "queries": [
   {
    "query": "1004 mornington-flinders road red hill vic 3937",
-   "position": 61.8,
-   "impressions": 33
+   "position": 63.1,
+   "impressions": 55
   },
   {
    "query": "kyneton",
-   "position": 92.1,
-   "impressions": 31
+   "position": 91.4,
+   "impressions": 48
   },
   {
    "query": "beechworth",
-   "position": 96.4,
-   "impressions": 28
-  },
-  {
-   "query": "omeo",
-   "position": 90.9,
-   "impressions": 25
-  },
-  {
-   "query": "dromana",
-   "position": 94.2,
-   "impressions": 21
-  },
-  {
-   "query": "myrtleford",
-   "position": 78.9,
-   "impressions": 21
-  },
-  {
-   "query": "110 metung road metung vic 3904",
-   "position": 76.1,
-   "impressions": 18
-  },
-  {
-   "query": "179 day avenue omeo vic 3898",
-   "position": 69.9,
-   "impressions": 18
-  },
-  {
-   "query": "486 omeo valley road omeo",
-   "position": 22.6,
-   "impressions": 17
-  },
-  {
-   "query": "ocean grove",
-   "position": 92.4,
-   "impressions": 16
-  },
-  {
-   "query": "port campbell",
-   "position": 93,
-   "impressions": 15
+   "position": 95.6,
+   "impressions": 31
   },
   {
    "query": "red hill barn",
-   "position": 71.3,
-   "impressions": 14
+   "position": 70.2,
+   "impressions": 31
+  },
+  {
+   "query": "dromana",
+   "position": 93.7,
+   "impressions": 30
+  },
+  {
+   "query": "myrtleford",
+   "position": 80.7,
+   "impressions": 30
+  },
+  {
+   "query": "omeo",
+   "position": 90.4,
+   "impressions": 24
+  },
+  {
+   "query": "port campbell",
+   "position": 94,
+   "impressions": 21
+  },
+  {
+   "query": "ocean grove",
+   "position": 92.7,
+   "impressions": 20
+  },
+  {
+   "query": "red hill",
+   "position": 81.8,
+   "impressions": 20
   },
   {
    "query": "williamstown",
-   "position": 93,
-   "impressions": 14
+   "position": 93.3,
+   "impressions": 19
   },
   {
    "query": "bright victoria",
-   "position": 73.7,
+   "position": 74.6,
+   "impressions": 18
+  },
+  {
+   "query": "kyneton australia",
+   "position": 88.6,
+   "impressions": 13
+  },
+  {
+   "query": "486 omeo valley road omeo",
+   "position": 3,
    "impressions": 12
   },
   {
-   "query": "110 metung road metung",
-   "position": 87.5,
+   "query": "lorne victoria",
+   "position": 91.8,
    "impressions": 11
   },
   {
-   "query": "rye",
-   "position": 92,
-   "impressions": 11
+   "query": "110 metung road metung vic 3904",
+   "position": 74.1,
+   "impressions": 10
+  },
+  {
+   "query": "melbourne to castlemaine",
+   "position": 49.3,
+   "impressions": 9
   },
   {
    "query": "things to do in castlemaine with kids",
@@ -246,38 +230,58 @@
    "impressions": 9
   },
   {
-   "query": "lorne victoria",
-   "position": 92.1,
+   "query": "lakes entrance",
+   "position": 88.7,
    "impressions": 9
   },
   {
-   "query": "red hill",
-   "position": 82.9,
+   "query": "blowhard hut",
+   "position": 87.2,
    "impressions": 9
   },
   {
-   "query": "things to do queenscliff",
-   "position": 79.6,
+   "query": "hotham victoria",
+   "position": 78.3,
+   "impressions": 9
+  },
+  {
+   "query": "mansfield",
+   "position": 77.9,
    "impressions": 8
   },
   {
+   "query": "things to do in belgrave",
+   "position": 66.4,
+   "impressions": 7
+  },
+  {
    "query": "day tours victoria",
-   "position": 82.9,
+   "position": 82,
    "impressions": 7
   },
   {
-   "query": "melbourne day trips",
-   "position": 77.1,
+   "query": "daylesford",
+   "position": 106.6,
    "impressions": 7
   },
   {
-   "query": "kyneton australia",
-   "position": 87.9,
+   "query": "kyneton victoria",
+   "position": 84.6,
    "impressions": 7
   },
   {
    "query": "lake entrance vic",
-   "position": 82.4,
+   "position": 82.7,
+   "impressions": 7
+  },
+  {
+   "query": "lorne vic",
+   "position": 91.1,
+   "impressions": 7
+  },
+  {
+   "query": "110 metung road metung",
+   "position": 86.1,
    "impressions": 7
   },
   {
@@ -291,13 +295,13 @@
    "impressions": 7
   },
   {
-   "query": "things to do in queenscliff",
-   "position": 76.9,
+   "query": "torquay",
+   "position": 89.1,
    "impressions": 7
   },
   {
-   "query": "melbourne to castlemaine",
-   "position": 48.3,
+   "query": "belgrave australia",
+   "position": 89.3,
    "impressions": 6
   },
   {
@@ -306,109 +310,84 @@
    "impressions": 6
   },
   {
+   "query": "kyenton",
+   "position": 92,
+   "impressions": 6
+  },
+  {
+   "query": "lake entrance australia",
+   "position": 93.3,
+   "impressions": 6
+  },
+  {
+   "query": "group activities lorne",
+   "position": 83.5,
+   "impressions": 6
+  },
+  {
    "query": "lorne sea baths",
    "position": 74.3,
    "impressions": 6
   },
   {
-   "query": "torquay",
-   "position": 89.2,
+   "query": "hotham vic",
+   "position": 76.2,
    "impressions": 6
   },
   {
-   "query": "anglesea to geelong",
-   "position": 57.4,
+   "query": "things to do queenscliff",
+   "position": 82.5,
+   "impressions": 6
+  },
+  {
+   "query": "1004 mornington-flinders road red hill",
+   "position": 71.7,
+   "impressions": 6
+  },
+  {
+   "query": "day trips victoria",
+   "position": 77,
    "impressions": 5
   },
   {
-   "query": "things to do in belgrave",
-   "position": 68.8,
+   "query": "apollo bay",
+   "position": 91.8,
    "impressions": 5
   },
   {
-   "query": "visit bright",
-   "position": 68.6,
+   "query": "barnsdale",
+   "position": 76,
    "impressions": 5
   },
   {
    "query": "dunkeld",
-   "position": 89.4,
+   "position": 95.4,
    "impressions": 5
   },
   {
-   "query": "kyneton victoria",
-   "position": 83.8,
+   "query": "lakes entrance gippsland",
+   "position": 93,
    "impressions": 5
   },
   {
-   "query": "hotham vic",
-   "position": 74.2,
+   "query": "lakes entrance victoria",
+   "position": 94.6,
    "impressions": 5
   },
   {
-   "query": "hotham victoria",
-   "position": 82.8,
+   "query": "melbourne to lakes entrance",
+   "position": 72.6,
    "impressions": 5
   },
   {
-   "query": "spargos hut",
-   "position": 90.4,
+   "query": "mansfield victoria",
+   "position": 80.6,
    "impressions": 5
   },
   {
-   "query": "family activities queenscliff",
-   "position": 82.2,
+   "query": "dinner in mansfield",
+   "position": 57.2,
    "impressions": 5
-  },
-  {
-   "query": "lavender farm red hill",
-   "position": 74.4,
-   "impressions": 5
-  },
-  {
-   "query": "geelong to anglesea",
-   "position": 63,
-   "impressions": 4
-  },
-  {
-   "query": "belgrave australia",
-   "position": 94.8,
-   "impressions": 4
-  },
-  {
-   "query": "day trips victoria",
-   "position": 75.5,
-   "impressions": 4
-  },
-  {
-   "query": "daylesford",
-   "position": 120.8,
-   "impressions": 4
-  },
-  {
-   "query": "daylesford town map",
-   "position": 82.5,
-   "impressions": 4
-  },
-  {
-   "query": "flinders 3929",
-   "position": 91.8,
-   "impressions": 4
-  },
-  {
-   "query": "royal george hotel kyneton",
-   "position": 87,
-   "impressions": 4
-  },
-  {
-   "query": "lake entrance",
-   "position": 91,
-   "impressions": 4
-  },
-  {
-   "query": "lake entrance australia",
-   "position": 92.3,
-   "impressions": 4
   }
  ],
  "live": {
@@ -418,55 +397,61 @@
     "top": [
      {
       "rank": 1,
-      "domain": "evendo.com",
-      "url": "https://google.com/goto?url=CAESlwEBxCJF1zbyikflPP0FEsFC03C5i87rOfsTB8ttlHwym-iXew0FUIGQP30vX0wNwW_XQqfjj116YRCgrroMNHG57w9q_om_vz4nRRwnfClZc3HSH1aJdoFSNqUygEVxytQKp7GPEfkfnU_D8CrMaZvd8sxZ2lb7SqN-wvykDwSdMdq_k4e2QNemTsA0Uzac_r39JL74UG05&gsessionid=vTwVK1qmur9bynl7iLuzD9yNhiwblagSZ3zPQBI1scLGnyeF87JsbA",
-      "title": "Kyneton Botanic Gardens Travel Guide"
-     },
-     {
-      "rank": 2,
       "domain": "australiaexploring.com",
-      "url": "https://google.com/goto?url=CAEShQEBxCJF12ZreEDDqVTuPNWf5KbxEF4cgKgTyWGT-_i79ieuqnGezcdumttRpZlVwHyKAKvSnPA27ixfyaTIQ28nzx3d9wFfHQMTufxfH_cgHlnuconklOdsD-9s_z0gbotCt72GYZ_GjMVIxX0NEkz1BZtYNXTQTiNMPMkN1iCGc6wKuic8&gsessionid=vTwVK1qmur9bynl7iLuzD9yNhiwblagSZ3zPQBI1scLGnyeF87JsbA",
+      "url": "https://google.com/goto?url=CAEShQEBxCJF13B6G7gNvf--QjAYfiijmOc1iwE_x5A12obI9QoXLqSk8gvYXydDGTKpYqrwXGI8dIU4-WH5CsHR-AemEcy5ntvUZb1eJdwllCK7i8tURLvvATHuQ7x4dgEhwBw4YKAEb-hZPth1Vo5Zli5BoM4yPe1TJepGMYJdfprF633LYOtb&gsessionid=2kVs9xziJGe5Y0uvbYWlDjqFt2WsqoWzcKhfYvWbGBPkU2K5ML44uA",
       "title": "Kyneton: Best Weekends Away From Melbourne"
      },
      {
+      "rank": 2,
+      "domain": "tripadvisor.com",
+      "url": "https://google.com/goto?url=CAESlgEBxCJF1wJbt2Q8VimKkVbnP93DH2dHl-t469mGx4jiBvC8MBJF2wqc_mUftZ-HsxKdlKgaNqf3J5_Z0DCZJB7f1j38Ov0zLyRSgeWTnN4UWYYXDgWmiPiIKFAmc-_Pz4wdox5AAREBtRro8qQX1yCqxrrMIhg-4vEFewKOMCBAzEyoEbeBiyogiq3x_GOIRKdhffKzVxE&gsessionid=2kVs9xziJGe5Y0uvbYWlDjqFt2WsqoWzcKhfYvWbGBPkU2K5ML44uA",
+      "title": "Kyneton, Australia: All You Must Know Before You Go (2026)"
+     },
+     {
       "rank": 3,
-      "domain": "instagram.com",
-      "url": "https://google.com/goto?url=CAESdgHEIkXXwFDMpNkJoszqugflvZ96VF_F0rkU4Iyqws4Ff8q1tEhWwRTmFyYcy1oJcS7aMf_Q8AQwFt7aRGDolZ4kYCQyhX7GGVCMADuwJ6cVaP3FjQjdwFc-j6hvJoSvNRcvOGXSg02D3_fQ-E0uZQG2DxEC7HI&gsessionid=vTwVK1qmur9bynl7iLuzD9yNhiwblagSZ3zPQBI1scLGnyeF87JsbA",
-      "title": "Map Of Kyneton Victoria"
-     },
-     {
-      "rank": 4,
-      "domain": "geocountries.com",
-      "url": "https://google.com/goto?url=CAESegHEIkXXZrvaVENSRc-eeG2E98_IR0L5p0jteP8TlZgjmzG3v_mx4JzVQeW6QX5KdxPQs18R8cVWUef5jgxJfEWi41oq01rC0ablRG9Kx5eoPVLeLm_gIhiY0GxE9QCNqC8mjaWg0I0JSbv3USXjh8cPrtO2AIrLR-AF&gsessionid=vTwVK1qmur9bynl7iLuzD9yNhiwblagSZ3zPQBI1scLGnyeF87JsbA",
-      "title": "Kyneton Travel Essentials 2026 - Australia"
-     },
-     {
-      "rank": 5,
-      "domain": "tripadvisor.com.au",
-      "url": "https://google.com/goto?url=CAESkQEBxCJF11dL-LitY-bT5TYCEcWHW7TzxWfYBmaRXG6-NdQYv3fzWaDpwJENTGVBeJQ18y94_zE4H-qjWy8nabNWwvTaXzlsyWUlqV9aondsK03jYdDE-OIxvhUl8cX81PRv1tTMOdY7aWDhoUTcBsb3XUc76p2XpKYiXo4_fkSjbRlmhD8xxPRS5lj7jCnf5uVy&gsessionid=vTwVK1qmur9bynl7iLuzD9yNhiwblagSZ3zPQBI1scLGnyeF87JsbA",
-      "title": "Kyneton - Victoria Forum - Tripadvisor"
-     },
-     {
-      "rank": 6,
       "domain": "whereis.com",
-      "url": "https://google.com/goto?url=CAESggEBxCJF1yjLQrg_kgJE-oWOknQ7ycwrNsY3YB7Nl0T3tXuIopAGI_-_fvhz-RDN1SFDjd3E0_nK1Rsmra5NeuH15oZV-JoCNgjqd21UQfERym8srSVu1gdsV8KkWBS0HoJXY4BM22p1-s01Kg55gb5ROyrtXTz_lgJLqJXNMw80_eVY&gsessionid=vTwVK1qmur9bynl7iLuzD9yNhiwblagSZ3zPQBI1scLGnyeF87JsbA",
+      "url": "https://google.com/goto?url=CAESggEBxCJF1z6mDd-K8lqBeamVokKRCHXDWERqeqKSXd00LY-8TMl2g1mp_ewny-mBPRZvQKnckPxARlKUbUMrlxGyavwDwddhZJnSfJVyBd3rXiG92IJf8J4lja7DmurRoODtRhaY-tMyG2L3oplei-JbcVNDAAjMQTH0o_uyi1iJuA9X&gsessionid=2kVs9xziJGe5Y0uvbYWlDjqFt2WsqoWzcKhfYvWbGBPkU2K5ML44uA",
       "title": "Visit Macedon Ranges - Kyneton"
      },
      {
+      "rank": 4,
+      "domain": "citypopulation.de",
+      "url": "https://google.com/goto?url=CAESggEBxCJF1_wTw0PZ21nHcXzITNhE_VkHW3q2yx4xg9vG89UwZKnqo0levYl1YCmS3wQBIAC_F0Oo5p0B1Af_8owcmxb8XSSAG-Bz1xCKRQ7YVUJHBnapvB4gx_E_UzMdjFcf5SxHYWCQo_ooM7mCLcSDNagRfDfZjJdxp7lLsyGDlGH6&gsessionid=2kVs9xziJGe5Y0uvbYWlDjqFt2WsqoWzcKhfYvWbGBPkU2K5ML44uA",
+      "title": "Kyneton (Victoria, Australia) - Population Statistics, Charts ..."
+     },
+     {
+      "rank": 5,
+      "domain": "youtube.com",
+      "url": "https://google.com/goto?url=CAESZwHEIkXX6bDSy1KmKAsVgOkEH7Nw-DCuzqLmKrXbB-FgYA0uIKRWx0gUN0t5kJxG1qh4Sn5o7Z6wKBWTY4o7EXyM9SCUzCQCWzR9uRfdVgjrlifJsv6TwbI_kCxjmgVMKHA3S99vmxE&gsessionid=2kVs9xziJGe5Y0uvbYWlDjqFt2WsqoWzcKhfYvWbGBPkU2K5ML44uA",
+      "title": "Kyneton | Victoria, Australia"
+     },
+     {
+      "rank": 6,
+      "domain": "tripadvisor.com.my",
+      "url": "https://google.com/goto?url=CAESngEBxCJF17ExgDxr8VbqbDJso02ohzZAt4TyXT3rXlz2jmxUGxxfp2_5KLbzpotJca57PzGTK7P4kB30fCXrtqS40WFxjR66sTmlieg2cP4Icc5_F6WTSyp1Z0zJ-6NCxaX--T_tZ7EYFnCeqTemo-TZSfMYwtKrph743c6e0GysmDU62_CtrSWS_Gepm5oXfY7M85qJ0QU21qnk7n_p3A&gsessionid=2kVs9xziJGe5Y0uvbYWlDjqFt2WsqoWzcKhfYvWbGBPkU2K5ML44uA",
+      "title": "THE 10 BEST Things to Do in Kyneton - Must-See Attractions"
+     },
+     {
       "rank": 7,
-      "domain": "stagingapi.we-connect.io",
-      "url": "https://google.com/goto?url=CAESgAEBxCJF14-HnQSKUBjVCJaScSG_oYGGcXhemsiXGzURowjA8zrgtT7jbGyXJmMQBk34jTRZjLgh_QFWRCfLMdDhTSSAI4Czl3vfKHSfKq6ZDc4TaFrUSOvl0PeDBa9aqgyBfF3MqJrtkrFmoiVuagjaR53YQKHqFI-gOaC7y-MX0w&gsessionid=vTwVK1qmur9bynl7iLuzD9yNhiwblagSZ3zPQBI1scLGnyeF87JsbA",
-      "title": "Things To Do In Kyneton Victoria"
+      "domain": "youtube.com",
+      "url": "https://google.com/goto?url=CAESZwHEIkXXthMbRBvXM-kerpmPbcpevDcEDhVNNPM_Aq2DeuoLvL6ICbdvH-4kHRa-3CNWu9Mg_EoyIkjn9pAtcdN3bKs4qcYBrIBAz6VVHb8sVj7IueSPkSRl6mfSt2wlni8zwYE2MYM&gsessionid=2kVs9xziJGe5Y0uvbYWlDjqFt2WsqoWzcKhfYvWbGBPkU2K5ML44uA",
+      "title": "Kyneton - Morning Walk Through Historic Gold Rush Town"
      },
      {
       "rank": 8,
-      "domain": "worldmap.cc",
-      "url": "https://google.com/goto?url=CAESdwHEIkXXMbmB02b_ylCJdZfDFK-oWIaBeObATPMPpFoCc2ths2C09kZeYX2Od1tw0rrOsv2PGfIhcKfFBrTndjaVW9Brpa-xZ1pzNnZojUl4ovS7uQZ7qKis0padydNqWSB7MxqZwsA30pqEei1jvWgMpwP6Ve_f&gsessionid=vTwVK1qmur9bynl7iLuzD9yNhiwblagSZ3zPQBI1scLGnyeF87JsbA",
-      "title": "Satellite map of Kyneton - Victoria"
+      "domain": "thefold.com.au",
+      "url": "https://google.com/goto?url=CAESfAHEIkXX_g2wFvACjVLFvlWrG74cM-X7pbiRIvdZ9sntsC8a0uerkyc-J8REPpJaqw9itC0gL5bxYbXzmqkaGdjKDIMvZK8Poi4GhkzKQ-EYF7ubDcrojDaYVJ8ZW1shea5ndTDUe--VJVXLGAAvIAicPObO1eEv1pf9_Gs&gsessionid=2kVs9xziJGe5Y0uvbYWlDjqFt2WsqoWzcKhfYvWbGBPkU2K5ML44uA",
+      "title": "Explore Kyneton, VIC - Macedon Ranges - The Fold"
+     },
+     {
+      "rank": 9,
+      "domain": "kynetononriverside.com.au",
+      "url": "https://google.com/goto?url=CAEScAHEIkXXJolBiyJty7Atb0W9mYKWSJOXGgE70DnCVt5xtBfAwVkCdQqJcTTUcHSbEztwamKx7ttez_YJGpKpJEAUgQmNTkjmkbpq0zTlDJMEAxu4K0B2lxgSwDIEQfbEbyjuwgKxMafIipFm3T7tGv8&gsessionid=2kVs9xziJGe5Y0uvbYWlDjqFt2WsqoWzcKhfYvWbGBPkU2K5ML44uA",
+      "title": "Blog"
      }
     ],
-    "impressions": 31,
-    "gscPosition": 92.1,
+    "impressions": 48,
+    "gscPosition": 91.4,
     "ourPage": "/kyneton",
     "ourRank": null
    },
@@ -475,119 +460,113 @@
     "top": [
      {
       "rank": 1,
-      "domain": "unknown site",
-      "url": "https://google.com/goto?url=CAESZwHEIkXXP-Da0itQTYKGH4o-cz7UFoZvDnM072aqs3IF5UsRarmILxWgXNYkQAPfE9Ae8heRAMA0aeeBcFac0QjlAWwDTLR-_QRyNUo7bX1UHJKhkEU8n20IfmcxMZ56NOOJAgG5mB8&gsessionid=9mgz5l-1wCSzz_NAoaMEvZca0VaddSIBXStcptHvjMCnd94Nu9k3kQ",
-      "title": "Beechworth - a fair distance from Melbourne, but worth visiting. ..."
+      "domain": "explorebeechworth.com.au",
+      "url": "https://google.com/goto?url=CAESYQHEIkXX9jX18771xxRMAkJfMCecpJVZR0e-uE8SnRzl3trzr7KVKFhJCfxcZjfjNI_XFr667p4XA2JJGOlgyvye5K2Sn_AjbiEQkPxj46hsGZc_3CnmPw8W6u8tU_SBHhE&gsessionid=3yOTfMaofn4HTPtAwz2zZJMqlYpJUivZqc9xh_KnPKILiZ5b7AHSpw",
+      "title": "Beechworth, Victoria - Official Travel Website"
      },
      {
       "rank": 2,
-      "domain": "unknown site",
-      "url": "https://google.com/goto?url=CAESgwEBxCJF1x-Xy-duU_oIbI_neSf263j8WmHWlTXX18Ma07oAMemHatuP4j9PvuwbY1lTMzSGPc1fi42gHbJDaFpP-nAfawjYJOnFwnr36MRKvdAYCns9ul0IuZQioSycgar1O9cwwcUEtjkG_hVEV_kEmwmyQoFf3HnsQFikoqy1UO-2Ag&gsessionid=9mgz5l-1wCSzz_NAoaMEvZca0VaddSIBXStcptHvjMCnd94Nu9k3kQ",
-      "title": "Suggestions for Beechworth, VIC?"
+      "domain": "en.wikipedia.org",
+      "url": "https://google.com/goto?url=CAESZAHEIkXX3FmoqSw5cUIP3mGtLlGxv6Mda9trdFmZkC7xLAXJEKIQkCxd31ROmAD5LTge99XfwhveRbe_GJNDDYjUwNh9IEjAJHz9uF7MFK89ppI-XZkmaegcPPvs6hX67e2oKRQ&gsessionid=3yOTfMaofn4HTPtAwz2zZJMqlYpJUivZqc9xh_KnPKILiZ5b7AHSpw",
+      "title": "Beechworth"
      },
      {
       "rank": 3,
-      "domain": "smh.com.au",
-      "url": "https://google.com/goto?url=CAEScQHEIkXX9FAcmXfZBDk7hCW7BxsWRZyzS3akzXLx2Jzxh0F8nWNz8Bl0YEfNJjoC_qvuJtcEMeBEDmGdkuOjDyHiftIcww3CD2SuMlHWp4fJD5We-fjGaA5n6NCd7IXJCo-KFE3E045_S3V_jOnPSjDN&gsessionid=9mgz5l-1wCSzz_NAoaMEvZca0VaddSIBXStcptHvjMCnd94Nu9k3kQ",
-      "title": "Beechworth | Travel News, Guides, Ideas & Tips"
+      "domain": "visitmelbourne.com",
+      "url": "https://google.com/goto?url=CAEShwEBxCJF13_uI6k9SR-ltPjCbC2mN-CSSu6jnaJqqYwz2i4fMfqHPUD0grlly_91VUhtAoBmkfbEWE5CwK55doQ5BxJHMfPTpOa1Kkxl7lFWaPs7XhgV686KKzSJCzbwgdxvGRsOwMODzsNkMf8rE3g15RGfs3SemmVtrVpDNKGpuwmRM_4KuN4&gsessionid=3yOTfMaofn4HTPtAwz2zZJMqlYpJUivZqc9xh_KnPKILiZ5b7AHSpw",
+      "title": "Beechworth, Destinations, High Country, Victoria, Australia"
      },
      {
       "rank": 4,
-      "domain": "klook.com",
-      "url": "https://google.com/goto?url=CAEShgEBxCJF1-9G60frDoX89fpfQXxYZ9mgQO-JUEXeupq1uxWtATfa6uv5JCQhFKdah8N7pVsjvFb0TpdbmYMy9WYeCcNHulbfLWQ4gQp1hZJ1qfOTR8SAOpXWSdt7RznRLu2xXjJJVLbXf-CG3_83NQGOeAG_0N1QKk1Socd3A64fHUsHCSd_Fg&gsessionid=9mgz5l-1wCSzz_NAoaMEvZca0VaddSIBXStcptHvjMCnd94Nu9k3kQ",
-      "title": "Best Things to Do in Beechworth"
+      "domain": "visitvictoria.com",
+      "url": "https://google.com/goto?url=CAESxwEBxCJF19YS_D77X_G6HM4mWnYA7wexwNNF6TVf5cYaYuwcPnaLs-BoOoyuurWRnzyXu4Jz_dP9D64Zgk39YZDj6EQ23LiFxCz0XgqijyAL1KGg7il0tfgmmKQvY1DX-Hjg707S84mWRDADaJqez8RZVqZGR8l5QakXfbXm5-Cahk0o6tl7aR9KOD-t6g_ilj7GWSVJgGgzgmYy7t5V6nLAnqwNDhZtSg3dT6YL8XheN9mCRYF5DZDsMvQqBvLBCRU-lJ2eeKkR&gsessionid=3yOTfMaofn4HTPtAwz2zZJMqlYpJUivZqc9xh_KnPKILiZ5b7AHSpw",
+      "title": "Beechworth Visitor Information Centre"
      },
      {
       "rank": 5,
-      "domain": "shovelandgumby.com",
-      "url": "https://google.com/goto?url=CAESdwHEIkXXgFxaTxfMgdCnZeW7Z5P-xx6b72IqRlF5J1i6O_iaKZynTYueWouXSifyNNv0W8tTjprX2TUL7MxZ82R2XXk3iYzZ1105tVJnYPXaewuVLFscTX8eKTfDgmlI474k_PfDDnJ2pb8nxau5jDUAUISxf7Dw&gsessionid=9mgz5l-1wCSzz_NAoaMEvZca0VaddSIBXStcptHvjMCnd94Nu9k3kQ",
-      "title": "Beechworth, Victoria - wild and free"
+      "domain": "beechworth.com",
+      "url": "https://google.com/goto?url=CAESVwHEIkXXZTNDDmduW0D-N3Ki9xJn0dirHc3VIbPZh-mlC3uF2fGujC6jehz2MnwoThaeEMpUYRIlOHb1TSJp9eG5NlpYc8-te6ys2nc7_jkQcnb6nj2fSA&gsessionid=3yOTfMaofn4HTPtAwz2zZJMqlYpJUivZqc9xh_KnPKILiZ5b7AHSpw",
+      "title": "Beechworth Accommodation Victoria Restaurants Wineries ..."
      },
      {
       "rank": 6,
-      "domain": "tripadvisor.com.au",
-      "url": "https://google.com/goto?url=CAESlwEBxCJF1wYYQWnbk8JVnp2oBVhFLyq8RcfwE-9UznLhnGQ7v_l9M9re_k-9UAZSBhCyjm2sA7x5-R54Hwjik8Uk6mohyMSeYO9nL8-3QKuCUVvaDv9gz776Kpw7P4t08s8Eh3w8plFzwbjRZuTO6X9WIkkcQKxtHeNyqGS9pdzaT21dsolXHyEthFyYHAFRT80eaTkzlBDH&gsessionid=9mgz5l-1wCSzz_NAoaMEvZca0VaddSIBXStcptHvjMCnd94Nu9k3kQ",
-      "title": "THE 15 BEST Things to Do in Beechworth (2026)"
+      "domain": "victoriashighcountry.com.au",
+      "url": "https://google.com/goto?url=CAESfAHEIkXXkq592XSsme_q8I4DEUNAoftnfg59EIIpKQMPHro1FrS_NpHlYsPDHnxTawIcpx8CSO8j7Wh-oYsS4QCi5oh8PXq4hjzR5zy43v6BPJme20R0xA5nq9tphMM43JyvzHKrAautSBkMJ_wXODicMm5HIwbSAYYk_CA&gsessionid=3yOTfMaofn4HTPtAwz2zZJMqlYpJUivZqc9xh_KnPKILiZ5b7AHSpw",
+      "title": "Beechworth - Towns Culture Lifestyle"
      },
      {
       "rank": 7,
-      "domain": "shutterstock.com",
-      "url": "https://google.com/goto?url=CAESagHEIkXXPre7nJ9AwXk8w15ybgqF9HvJeIqgztfhV0_EDy8GwkMqo-gR0gdJbHKNchxB7slcCnYBwArDiCFvq5aQA3TXZUpd3HMwZP4MM9vrNbIEGd_sMgAE93_qHN9WaKMWLV8CpR0NdVY&gsessionid=9mgz5l-1wCSzz_NAoaMEvZca0VaddSIBXStcptHvjMCnd94Nu9k3kQ",
-      "title": "Beechworth royalty-free images - Shutterstock"
+      "domain": "maps.google.com",
+      "url": "https://maps.google.com/maps/search/beechworth/data=!4m2!3m1!1s0x6b26ac599f7be39b:0x40579a430a04be0",
+      "title": "Beechworth VIC 3747, Australia - Google Maps"
      },
      {
       "rank": 8,
-      "domain": "unknown site",
-      "url": "https://google.com/goto?url=CAESbgHEIkXXyV6mLvHEajFNcEpqRZHUSB2h4Dqu5R3g3579QBxLToCmINJERFTE0wLwiR5FvENYhGOjpBp5_ptX5UrVzK5GWGv2CnjxnPJyysx1S_INMucQM0iqPwn7MJfRQfK5Nr51deekZUan-H1Z&gsessionid=9mgz5l-1wCSzz_NAoaMEvZca0VaddSIBXStcptHvjMCnd94Nu9k3kQ",
-      "title": "Beechworth.com (@visitbeechworthvictoria)"
+      "domain": "travelvictoria.com.au",
+      "url": "https://google.com/goto?url=CAEScAHEIkXXMVALCkK3Rvik80WdXf9xG39lsCVBolT254spngQIsqDEfnt1UhYUJVtObfGp7t4qxoZxpWy2Uuo9JCjGSHFhSJ1uU2Kcz8q-_XTSk_6lD5z6a7gjH0hDxD1eMTLGfnribBPrhsycaz7g_VE&gsessionid=3yOTfMaofn4HTPtAwz2zZJMqlYpJUivZqc9xh_KnPKILiZ5b7AHSpw",
+      "title": "Beechworth photos"
      }
     ],
-    "impressions": 28,
-    "gscPosition": 96.4,
+    "impressions": 31,
+    "gscPosition": 95.6,
     "ourPage": "/beechworth",
     "ourRank": null
    },
    {
-    "keyword": "omeo",
+    "keyword": "red hill barn",
     "top": [
      {
       "rank": 1,
-      "domain": "getoutofthehouse.com.au",
-      "url": "https://google.com/goto?url=CAESgAEBxCJF10uVBdpZo5zbahJC1UKKdqWHe5es3m_268orVyq_SCrQVFTnCkjk6qGZaJn72n9F3bbiaAcBAG0dMzdsL8i-QVuV4fkJddjZbyxkx0ad3PFWJDtd0XzDDnprLPra39qzYErwAuauf9_oqUZxfDKCczSHbESHuDAYvCLLTw&gsessionid=JPkHPRXgJn7seBWrZeCrBrfmsylm_1tYFcUWZo-rjoDhk8XgHN9vXQ",
-      "title": "Hal seru di Omeo Valley | Get Out of the House"
+      "domain": "google.com.jm",
+      "url": "https://www.google.com.jm/travel/hotels/entity/CiMIhLOeu4CJtKwNEMzEqsanhKGgIRoNL2cvMTF5eWY3YnprYhAC",
+      "title": "The Red Hill Barn - Apartment with Garden View"
      },
      {
       "rank": 2,
-      "domain": "facebook.com",
-      "url": "https://google.com/goto?url=CAESfAHEIkXXrMiCee_2Ts5yd7k16_L-ZNhytTJPQarmHPeBtJZTDex8fTmkpu_3ENilOIBXk2x_6wIpDh9zWWRTemWrwbzcvQSZckZ8u0-XMl1h_u1yIwM7urXUsc7CY5urR4VAQ-eIlih-LKboPKHbGCHP5sMEHcCKW2oiuuY&gsessionid=JPkHPRXgJn7seBWrZeCrBrfmsylm_1tYFcUWZo-rjoDhk8XgHN9vXQ",
-      "title": "Omeo Post & News"
+      "domain": "airbnb.com",
+      "url": "https://google.com/goto?url=CAEShgEBxCJF17BLhWr225Oy2jV2GOR2vl8DEpfM9gJovaseokH47YcMDU8ETmzNx5_kSnWlEksRoL7b26v-TEPkjRxPhOnSuXK3xk6R6NhjmOFitGI4C1_fD7QzwZjkYO5oZo_qSxheEiv4uhO2vcYyhPnZ7C5a3exX2vy7FDNBt7iw66QwE7ph9A&gsessionid=KYa7ynwkRfylkA-CfG2u7JSGyJgzTPL7ynKWWW4h1AEJ7kRMcZsMug",
+      "title": "Red Hill, Australia Vacation Rentals (4.9 out of 5)"
      },
      {
       "rank": 3,
-      "domain": "tripadvisor.ru",
-      "url": "https://google.com/goto?url=CAESigEBxCJF18qlS3YEGtuh3g_NlvYhKgmGxUs9yjlCsFnZGf7ujfc0tjtinOWni-FJcsNlH7bK6jbkeUX_z-OLXwd4qHcZbmdd7oRiFuBWdEcjZ2SJQrsvCPY51pyC-DJtGZUpo0UbgN6oVCwxfngjzOhTofPEqYUqZPD618PrDxPUe8nqXVnxb7J9Ih8&gsessionid=JPkHPRXgJn7seBWrZeCrBrfmsylm_1tYFcUWZo-rjoDhk8XgHN9vXQ",
-      "title": "Избранные изображения: Omeo, Джипсленд"
+      "domain": "airbnb.co.nz",
+      "url": "https://google.com/goto?url=CAESYwHEIkXXax2_lfxUoRrQsw80_aZ3FF9mgMWOjCVBM4n_KEdqBfmv5htPoDchKmY-Fd-t5G0fFT6OEBBTqPBbJ5Y-5AqRRy36aw4JyqFlqYqzh4GSKUyz3Ji3FCRo52GTwcp3pw&gsessionid=KYa7ynwkRfylkA-CfG2u7JSGyJgzTPL7ynKWWW4h1AEJ7kRMcZsMug",
+      "title": "Whileaway Barn in idyllic rural Red Hill setting"
      },
      {
       "rank": 4,
-      "domain": "tripadvisor.com",
-      "url": "https://google.com/goto?url=CAESkwEBxCJF19xyXdRAxBshXQ5YJZhlT9B9zMA0KW5KVwP1cyGocZOZkpi5bpgAYHmES8LYvFpWcinAmo5ApkKXC2PJ7Ty9lRjiGj7zbMq_ucJETJ2GuYafXzsWyFmRTVThjScXyqoSDvXFPGh49yXcS1IG2dVlb-02_c9TEOKOLhvfIhBRDOFVxqOKAVFfdhtmAYavggE&gsessionid=JPkHPRXgJn7seBWrZeCrBrfmsylm_1tYFcUWZo-rjoDhk8XgHN9vXQ",
-      "title": "THE 15 BEST Things to Do in Omeo (2026)"
+      "domain": "airbnb.com",
+      "url": "https://google.com/goto?url=CAEScQHEIkXXv6p4ZgtyGUCnFbUCgTItQD4xBlT2qd66yCqOXk4w8niuEGjVDSFPLf0STvl-ga_IcSkt-jtwOqGQxL0c7_rUk0isB7drGNHxHfF9MNGVl71kd9kLqqhB6QvAXT3TMXuTJ4BoUPKZy517-ZZN&gsessionid=KYa7ynwkRfylkA-CfG2u7JSGyJgzTPL7ynKWWW4h1AEJ7kRMcZsMug",
+      "title": "Red Hill South, Australia Vacation Rentals (4.9 out of 5)"
      },
      {
       "rank": 5,
-      "domain": "nb-no.facebook.com",
-      "url": "https://google.com/goto?url=CAESegHEIkXXADhoykjcDTd6Xv3MxeJS9nfYsymNJjokHE3fmBy8YlBkeHkrACewB9nZI7EbIeqR12WeL1j6tK0GZIpq9phtAEI6tldQDsiq88ihQnyr199mpKySSunFA_ifQx5n9fAVgjFaYYOveqJNRIsqMJQOBmRbgzAe&gsessionid=JPkHPRXgJn7seBWrZeCrBrfmsylm_1tYFcUWZo-rjoDhk8XgHN9vXQ",
-      "title": "Omeo, Victoria - Hjem"
+      "domain": "vrbo.com",
+      "url": "https://google.com/goto?url=CAESWgHEIkXXs8bjD_AlmavdQcIocTgk4oZo2hmZ8M1wG2pc5l-LmjIEkOsGVmHGdDhUEsjxe5RTILB1FmR53r5nPLW0GT_knTB7hAz9jFJvG3VzY7xtTYVY5efSUg&gsessionid=KYa7ynwkRfylkA-CfG2u7JSGyJgzTPL7ynKWWW4h1AEJ7kRMcZsMug",
+      "title": "Whileaway Barn in idyllic rural Red Hill setting - Melbourne"
      },
      {
       "rank": 6,
-      "domain": "tripadvisor.com",
-      "url": "https://google.com/goto?url=CAESjgEBxCJF12R3pZulTlHItui6vOLAk_GK9ag_R5TYaIqFVIJcKHJJjEEEMlcdMvCu9Rj2Q04DPUZKw_B0puHASyUqK_h5q3kYBe0jvoEbUOuNFap7y3K7b_uuwSNIU2w4N4SCZHF-dt2etl8vbpPhGLPAW4DZMWx7InuPPCAwNeXC8vyUPf84gb5VIVnfUOwY&gsessionid=JPkHPRXgJn7seBWrZeCrBrfmsylm_1tYFcUWZo-rjoDhk8XgHN9vXQ",
-      "title": "Omeo, Australia: All You Must Know Before You Go (2026)"
+      "domain": "booking.com",
+      "url": "https://google.com/goto?url=CAESkwEBxCJF18rxetHx-ckuAApbw6MkRxu5g9a1xGbDbOJow8cKvi_Nl5vRruYHFjPsUajpw3WZdKwSvgvrRUrjNj6axQD-IByKripWWGmGNd8HMWvVWEi99mSSufawA7t8pwY8KA1PSW7tWdg2-Yjfuq_JNiDVefi8I-QRCrnhbARhOsgEwhBYZklzpkH6rC_brfY6LJg&gsessionid=KYa7ynwkRfylkA-CfG2u7JSGyJgzTPL7ynKWWW4h1AEJ7kRMcZsMug",
+      "title": "The Old Barn - A Blooming Couple's Retreat"
      },
      {
       "rank": 7,
-      "domain": "omeo.vic.guide",
-      "url": "https://google.com/goto?url=CAESUwHEIkXX0GqeiGzSYeM3NAv8i2I32Xo0lIu0k4eSysXTEd0FDr2qMdJTFLnSKZMRkg17-yBEVHEX4sV_K7LCUmf2iuK5P3YinvduoutkAkUFEBIf&gsessionid=JPkHPRXgJn7seBWrZeCrBrfmsylm_1tYFcUWZo-rjoDhk8XgHN9vXQ",
-      "title": "Omeo - Home"
+      "domain": "tripadvisor.com",
+      "url": "https://google.com/goto?url=CAESmQEBxCJF13rjIdMW3r0Cfl-TrOu6KApJn9ilADJk9rKrxfw01KDCNxu1lpOQJB2m4BGSAIFT4HHZygssoR1OrTuiW_RruHLSyrGdLCUt3fXyE7obeexWPJXkqR-VjYFoZ1rrHbeYOTR43NM5S6W0PTUvBM826Q_fiy8K9toR4Am9VaRYInUW8Qx9_9xW_TKcum5GydIgo5FhJMY&gsessionid=KYa7ynwkRfylkA-CfG2u7JSGyJgzTPL7ynKWWW4h1AEJ7kRMcZsMug",
+      "title": "THE 10 BEST Hotels in Red Hill, Australia 2026 (from $252)"
      },
      {
       "rank": 8,
-      "domain": "geographic.org",
-      "url": "https://google.com/goto?url=CAESdQHEIkXX29fjPUDij0EKb2qmrIEiNFwok4nQIRXn79A0xC27RLrefJT8yeKED3k-e1LE2gLm6NysQE8S2rSL5OqGF9LGyEvbcFPR4RUP83yUL1xj_mmywaIUgXK9oWIPBY5HszsZVGi0NJJcggVjO9x50X5icw&gsessionid=JPkHPRXgJn7seBWrZeCrBrfmsylm_1tYFcUWZo-rjoDhk8XgHN9vXQ",
-      "title": "List of Streets in Omeo, Victoria, Australia, Google Maps ..."
-     },
-     {
-      "rank": 9,
-      "domain": "mapquest.com",
-      "url": "https://google.com/goto?url=CAESkAEBxCJF1ychXBs6nUYWaux9icTC9V4loltGt5WT76uj2TU1UT1Uydh40hq8VmNndmdsWLEM4gwAIAuPV8zR2_mANWsgrPiBcZA4TkSIHgpV1_62X0PRsF8e4QtA3kbTfQ-V1-SvVDnRK25_-zMP6zguyecz0ypB3J27yWQgsidFn0WJATupY3SgQfUfEusd4eQ&gsessionid=JPkHPRXgJn7seBWrZeCrBrfmsylm_1tYFcUWZo-rjoDhk8XgHN9vXQ",
-      "title": "Directions to Omeo, VIC 3898, Australia"
+      "domain": "cozycozy.com",
+      "url": "https://google.com/goto?url=CAEScgHEIkXXyJTgkIVCmV5XCHc7sdE0fK7QAGoAbpUyTjcugq2d3hEjke7ih4JptYs7I1vkj1ikaRStFqANDjTyqGTrXOEdjYFvAXQqyQy8A7hAlvHD9SN9ZA8aBGX3lAxgy0WTaKDD9PhHGrkPbtnxKCHc3w&gsessionid=KYa7ynwkRfylkA-CfG2u7JSGyJgzTPL7ynKWWW4h1AEJ7kRMcZsMug",
+      "title": "Red Hill Bed and Breakfasts at the Best Price"
      }
     ],
-    "impressions": 25,
-    "gscPosition": 90.9,
-    "ourPage": "/omeo",
+    "impressions": 31,
+    "gscPosition": 70.2,
+    "ourPage": "/red-hill",
     "ourRank": null
    },
    {
@@ -595,67 +574,67 @@
     "top": [
      {
       "rank": 1,
-      "domain": "attractions.net.au",
-      "url": "https://google.com/goto?url=CAESeAHEIkXXJirKNtLQJmMsMcVrM0gbgEw9Yco9tWKVAX9Qt_w5_nQuZnoSPVDF2Nsfof0M39y0uRwR_C9xcAfS9bQud0L553NNwsMurkcVjOyYbpTsUunyM5g_xfjJUgp_dbhbfAl_5eR5NHk5p6v6uvqUyALqepSJyA&gsessionid=-liBwNkzWWqkDMbm3-zTu6XeQ0fJrYQAhm8L1E-DyY3s5XXgKT2HDQ",
-      "title": "Suburb Activities Dromana, VIC - Attractions"
-     },
-     {
-      "rank": 2,
-      "domain": "alamy.com",
-      "url": "https://google.com/goto?url=CAESqwEBxCJF1-t4fdI8pPvrom2OxZcQWIeYt0sgSVpANzvwBnEzLIVQdtNv7WsyTrMzezsRHrg3_FURp9B8e30hNiKZKsYvB_MD2indUVA3J76LxayiieCYWBuruH0_mCXP38HNjA3x7sMYS09ZC9QzCeDLsPp7Zd6NfqY-w9llOM7SyDYGfP7bI4EIOGTZcpW8DcnQH0AlHted5pVMWeW5VOn_eOIlKTQUmGwDamQ&gsessionid=-liBwNkzWWqkDMbm3-zTu6XeQ0fJrYQAhm8L1E-DyY3s5XXgKT2HDQ",
-      "title": "Dromana victoria australia Stock Photos and Images"
-     },
-     {
-      "rank": 3,
-      "domain": "dromana.vic.guide",
-      "url": "https://google.com/goto?url=CAESZQHEIkXX36lxYCdEcwst6vr82MyqTTdQilIxMdujW0uHD4TKvv6MOwq_oePXTc2TbbWD5O8FH3i5Abo2daUFUsPlyRALzbH9Fc7H4PcFeisHH7taW7vgbszikh7zcL3etCaGWZ0N&gsessionid=-liBwNkzWWqkDMbm3-zTu6XeQ0fJrYQAhm8L1E-DyY3s5XXgKT2HDQ",
-      "title": "Dromana - Home & Garden Directory - Victoria"
-     },
-     {
-      "rank": 4,
       "domain": "tripadvisor.nl",
-      "url": "https://google.com/goto?url=CAESoAEBxCJF1yriH652SRa43Npneb14e3ZieKXSQfi__BhAm99YteK8qLD8SRO-M_fPgltAn5n7fm2G3O9jAeTu7zP1IOVAacUAafYvAdB2EG2miz7UI4EM_eYFewX2XRVFWd37FkjKndm7xzZI3zTsjHBX2M94Hxs9afH6G3nKSLDcoYCMvwHG_mFSbg966O6dgmW1h_7MYVTz_6oIkH0xZq1L&gsessionid=-liBwNkzWWqkDMbm3-zTu6XeQ0fJrYQAhm8L1E-DyY3s5XXgKT2HDQ",
+      "url": "https://google.com/goto?url=CAESoAEBxCJF1wr3qIAk3q6exyY6fyKzeEb1PpDsXU8J-Wvd_tiOjwK-uu0RZ7j7F-MGVohSBI8sm5-IhYW8tAlblj4jYV_6mVtQukLPpdTJNxQ_ACD9t-JfC5VBsDwMEC891OjLeyP7DZ3RceZ_ikla5nxVF8ui3uaAuz6siyqCfU1XahecPGe4WoEUf6KPRrnmkj6EzAmQBcUD4mFd3THB-YY4&gsessionid=cmkNby6V_juY-6xa5KDIw-tVjLCWTZ3IAYL2NKQdzIY9KJ6IIwSZsQ",
       "title": "Wat te doen in Dromana: de 10 beste activiteiten (2026)"
      },
      {
+      "rank": 2,
+      "domain": "sandee.com",
+      "url": "https://google.com/goto?url=CAEScQHEIkXXHY_I2qEAMHWoZkIlg4VEzzE3l37Bdgce-8xFGl9vwMThn-G0hIkzc-vNjJs2Q0OcKy5LsRpVI6NS-2JAaf-ddYGd96kQjPAdfssLCq29RNgsywQPwfnYEqvUs5ZvGK75hUp92izNW7CQxhwN&gsessionid=cmkNby6V_juY-6xa5KDIw-tVjLCWTZ3IAYL2NKQdzIY9KJ6IIwSZsQ",
+      "title": "Dromana Beach | Australia, Victoria - Sandee"
+     },
+     {
+      "rank": 3,
+      "domain": "facebook.com",
+      "url": "https://google.com/goto?url=CAESZAHEIkXXzOBwQ68EAQEK1sRjFT2uGnuRYBE7ps3uCAhqVAVmHDDpc1HsrPh22bEal9o4JiWWA64s2Jedg_yP8pAy7sCDVGEaUvV3Auu6y_RLefMb0m5772msmLHvVjjMLrJluyQ&gsessionid=cmkNby6V_juY-6xa5KDIw-tVjLCWTZ3IAYL2NKQdzIY9KJ6IIwSZsQ",
+      "title": "Dormana - Home"
+     },
+     {
+      "rank": 4,
+      "domain": "dromana.com.au",
+      "url": "https://google.com/goto?url=CAESUwHEIkXXripH-pKFrSz_KqqTcZ93XV5JrXDP8rYCSinDaAPzR3S5CywIpRkpNyqUL0Vx3VO7CLW_qlfk3SWeNRbg9rJZrV8aXb3U3Jd2TwcaC86x&gsessionid=cmkNby6V_juY-6xa5KDIw-tVjLCWTZ3IAYL2NKQdzIY9KJ6IIwSZsQ",
+      "title": "dromana.com.au — Premium Domain For Sale | Buy or Rent"
+     },
+     {
       "rank": 5,
-      "domain": "unknown site",
-      "url": "https://google.com/goto?url=CAESZAHEIkXX17rE5xdGAJIyw3oINWyh7L6d3SPzs3jLOJfrb1VOybmDtpLMLSm83F4MuDLJQ4ytve0WRt-RRT1Pr0Lv7MN7PHCgz4kknNMvhCPcm-TW-Hjma7RdYXmxpFcAjM1l_mQ&gsessionid=-liBwNkzWWqkDMbm3-zTu6XeQ0fJrYQAhm8L1E-DyY3s5XXgKT2HDQ",
-      "title": "Dromana Safety Beach - Home"
+      "domain": "exploroz.com",
+      "url": "https://google.com/goto?url=CAESbQHEIkXX3PvlCqkrUgqtAVyCxaJUWeIOIchkt3Pc5vbbuTxKQXsyaonwIAnuhOnklpg3XRnTNmUPLzPH7LSX16DWbcUqLAhDIZTwuMkiRPEe9XdexFQ7b9QgCJqLe-BJBX-GaHDBzRjNn6fC-gg&gsessionid=cmkNby6V_juY-6xa5KDIw-tVjLCWTZ3IAYL2NKQdzIY9KJ6IIwSZsQ",
+      "title": "Dromana VIC"
      },
      {
       "rank": 6,
-      "domain": "alamy.com",
-      "url": "https://google.com/goto?url=CAESqwEBxCJF1xbrVqiN24mGTp9GFDfexd2vqNQQvsEd1vKtKkgxmVuRrHAOQFbZnS5ToZUNj4JMoU5oR7VCy6wayGI2vxhhI7RMXEWeAXJWJlj6-pL3baq8w4t2b3kLyXdHxctDKJvTV8CTSPoPP8MPnFLssEVbjqgnp2MWFIj255gmNTPCFYMFmkWQ9fTPtAktIYpJyWq8tFRZ_ot3PFHYgtYDAH0eh1aajsJtuS8&gsessionid=-liBwNkzWWqkDMbm3-zTu6XeQ0fJrYQAhm8L1E-DyY3s5XXgKT2HDQ",
-      "title": "Dromana victoria australia Stock Photos and Images"
-     },
-     {
-      "rank": 7,
-      "domain": "realestate.com.au",
-      "url": "https://google.com/goto?url=CAESeQHEIkXXeSa4Kt3yZsLLKTE6Le-FDYgQ-jGcEjfBpqjw3RJYbyZ17nx2bQeuqaiA0IaL9_uui6Bt4XSYt7fy7Gee1eVQO35NAdmfoVgzbpqJhVvDrGwrhh5b-Mgc5Qjjzvp7psk6Kp6Kw_a6iY8l6JQlLFHTI3XW9ZM&gsessionid=-liBwNkzWWqkDMbm3-zTu6XeQ0fJrYQAhm8L1E-DyY3s5XXgKT2HDQ",
-      "title": "Real Estate & Property for Sale in Dromana, VIC 3936"
-     },
-     {
-      "rank": 8,
       "domain": "tripadvisor.com",
-      "url": "https://google.com/goto?url=CAESnAEBxCJF1wT5LUSH-oAEjMufabG-D2qKz9qfNjQRI3b3HaPgAgF1yiTOLqvbI_KOArLLCm1bMLAqMr9T_bCXtQutNRsoZkT5wtIbYQESSbd05djD4S1vlYIxT0BpAJiMIAaY0hqkgUM4nF8A2rPWOZ0L9qFO7fF3lYRY37O6dwpkQ_BsY44SG04PBkuVGq--t0q5h4fw-eKHqAQDJGU&gsessionid=-liBwNkzWWqkDMbm3-zTu6XeQ0fJrYQAhm8L1E-DyY3s5XXgKT2HDQ",
+      "url": "https://google.com/goto?url=CAESnAEBxCJF141go1WPrQL7JnA-ftJpr5RUerSUEpZeWj0CGvgjM6R-Roh29iRSCDsjLiuEZKP96BxuWk7A-1OG3LzqypEjQRNpyNuN0OTcqOHl4QotdhUufOBH10eTBOcqA-NJD_UtC8nvI6s3TLanY68iHbw09znJKrydTMCeKIfYV6knmPmiuWkLq4EJhVCpDnANDDT9WHjDx1Jtg8c&gsessionid=cmkNby6V_juY-6xa5KDIw-tVjLCWTZ3IAYL2NKQdzIY9KJ6IIwSZsQ",
       "title": "Dromana, Australia: All You Must Know Before ..."
      },
      {
+      "rank": 7,
+      "domain": "youtube.com",
+      "url": "https://google.com/goto?url=CAESYwHEIkXXJEyxWcItKfLMZnZn8A4a7A1c_uao76UqToZOJUK1XH9eTyqcWbhz8CQTlAMsDNr9D5NOiNf-gLYs_7aseeghl_atzmDN5aFhvCvyAg0zTZPFzt8XgosMVSJfNX-0xA&gsessionid=cmkNby6V_juY-6xa5KDIw-tVjLCWTZ3IAYL2NKQdzIY9KJ6IIwSZsQ",
+      "title": "Dromana"
+     },
+     {
+      "rank": 8,
+      "domain": "placecoastal.com.au",
+      "url": "https://google.com/goto?url=CAESeQHEIkXXjxC5mYqp6WF-gmp4foNu6oV9NGIHqXy-L1GEg-Bb05VA8KeY5B_78U46WW_87wZBCZBK_hYxpfPAlE_SEU3G9ozquOZ9Bovpjv0Y1h-2Vscijoi_aOEaurAn-b-oLlMyGD9pTDk5JNs2YB3R7-RrunQn2ws&gsessionid=cmkNby6V_juY-6xa5KDIw-tVjLCWTZ3IAYL2NKQdzIY9KJ6IIwSZsQ",
+      "title": "Real Estate Agents Dromana VIC 3936"
+     },
+     {
       "rank": 9,
-      "domain": "en-academic.com",
-      "url": "https://google.com/goto?url=CAESaQHEIkXXy-kGJVplmsVFwCBGahRdY4dZW-Ix1iRLZcaRBU63HBphzUg9J1CLeU4LW6TiwkLXNNNVdf8h6cuuZH9wPdTaHjDBlAOSpDMq6Kf8fLI4Rasg2bwC85o2gD2wcp_znOBBqmR-Og&gsessionid=-liBwNkzWWqkDMbm3-zTu6XeQ0fJrYQAhm8L1E-DyY3s5XXgKT2HDQ",
-      "title": "Dromana, Victoria"
+      "domain": "sitchu.com.au",
+      "url": "https://google.com/goto?url=CAEScgHEIkXXiVZdEsBlAv8EmRiVoKsjN79LNaImITpGB4ZUIT7ExUZCWRrxwkBvjyBl6_OY1lS0yCCWAmsFJh-LYKll_iwcLxD89A_Y-ulo-CP8R2D99MghV7w6rbIrnZvaDIano_eStstItRYtkREkWhVxuw&gsessionid=cmkNby6V_juY-6xa5KDIw-tVjLCWTZ3IAYL2NKQdzIY9KJ6IIwSZsQ",
+      "title": "Dromana Suburb Profile"
      },
      {
       "rank": 10,
-      "domain": "mapquest.com",
-      "url": "https://google.com/goto?url=CAESjQEBxCJF15Xle0Qwj_PR7bcDJ1vx5cxyqqGw7-svA2abESFlNSrRquOk41uqLMZALDBePJksQuDDuuvMpYU06QUcTffJFxaarX6E-uG2cEWCgHWv6iQJy-1qWUmhGAbYmC2XXLFxxVYDfZAdWMWRhiCCLFrGDz2Ac_AwsC0OYyPEduTiwFEsWfzWMCk81Ng&gsessionid=-liBwNkzWWqkDMbm3-zTu6XeQ0fJrYQAhm8L1E-DyY3s5XXgKT2HDQ",
-      "title": "Dromana, VIC, 3936 - Australia"
+      "domain": "visitmorningtonpeninsula.org",
+      "url": "https://google.com/goto?url=CAESvgEBxCJF13AgdX108n_u_UC-yvw3LdMeGhzZIezsTGxiw6Tn59-mV2B0cmjqeWjhIZy_F-NaBDUoHm2CdaElvJM-6z95N2Q52YjbZQnnnO17uHXTzv39iBerOJt4hjCHonb6uy1uSbO1bAWi1NsqzdnlW4XhQ9fAKn-Moi7-HYKXJuLlZzwRPW-TzW5L11yDCG8CBVCuYwuzdQADcsb9coehs6YAXGdx0_9nP2EzeFIMfohjo_O7aQ8JPTOZYpbm&gsessionid=cmkNby6V_juY-6xa5KDIw-tVjLCWTZ3IAYL2NKQdzIY9KJ6IIwSZsQ",
+      "title": "Dromana Pier"
      }
     ],
-    "impressions": 21,
-    "gscPosition": 94.2,
+    "impressions": 30,
+    "gscPosition": 93.7,
     "ourPage": "/dromana",
     "ourRank": null
    },
@@ -664,67 +643,55 @@
     "top": [
      {
       "rank": 1,
-      "domain": "facebook.com",
-      "url": "https://google.com/goto?url=CAESZAHEIkXX2FFuaviH9sW1nLwkGwEzEwl1H8gL5TLFTszkUY-qpvNIcKNl7RC0KZm-NpOYHySgyAEJ_e8XpABHTapL09cRcIE2PXPNmoSvGJXcGs-Dp9TRW5PhXu8ksiNQIw8O9a8&gsessionid=uS9NtLl-cdk4CWekiYTrTJxI58wFpuLbZeRqez_iKzQRuzzpP8rbEA",
-      "title": "Myrtylford - Home"
+      "domain": "unknown site",
+      "url": "https://google.com/goto?url=CAESYwHEIkXX931clYF4ogmcU1wsbIk8g8y8N6UhsOgyeLrH5QUw080Z-DaLq0cxJ060OIsC-3oU7dK9u7yfoYOvWL88Y5JyPUw9M2ZItxouMuWS3RwkMPXo8xJDskkaPk_GAYe2MQ&gsessionid=qT7ReB1Uce06NSZLvxN_XXdwVf8OYr7Bo51zOjNlfAHlKxO-4A-UWA",
+      "title": "Mytleford - Home"
      },
      {
       "rank": 2,
-      "domain": "tripadvisor.com",
-      "url": "https://google.com/goto?url=CAESigEBxCJF153x-31VJ7b7frRyW_JggGgkZMIevs1aRbPiq_4IDonIpQG1Qbby5XpuOJoSO5Q9Ybbf-R-O15tJTHeMry59Xj6ASQAgybjfxCwSgSfxiE4wUPsjVyrIQhbekAN0Av4_gM0hvfHsrtIQgZAqpLCUvw62iXoImRUtRNG4009I6vivSitbjCo&gsessionid=uS9NtLl-cdk4CWekiYTrTJxI58wFpuLbZeRqez_iKzQRuzzpP8rbEA",
-      "title": "Myrtleford, Australia: All You Must Know Before ..."
+      "domain": "attractions.net.au",
+      "url": "https://google.com/goto?url=CAESfQHEIkXX8uD6jlfW3-gkWClo1IPky2W78zBVwg3zcy0yOuiFzjaxJQ_1_M_fiXfarF5fQA-F40CpZiuW7thlN8CHSsaYkrL-fHO6G-aNJvc6atJENLtO9ynFhJUVXzE0RPpZyKiKcQcRj07_QYo_toqw1m5o7dGD_31wKrpZ&gsessionid=qT7ReB1Uce06NSZLvxN_XXdwVf8OYr7Bo51zOjNlfAHlKxO-4A-UWA",
+      "title": "Suburb Search Myrtleford, VIC - Attractions"
      },
      {
       "rank": 3,
-      "domain": "travelvictoria.com.au",
-      "url": "https://google.com/goto?url=CAEShAEBxCJF11w9jMfBijvaw3bYh0JO0tt6UJWCDgQaC0QUbve0sCL_6N7MQJjWVx-jYJjNl1IySyFsJQm0ah9cF6WhdEIHf09l-hd7Gb5H1FDeg3vBZBlOrPNQqMcMChGlFLbvuEqU0HPexJRzRifM-tnPBthXl1YKd1M0WRse9mcz2FUae0E&gsessionid=uS9NtLl-cdk4CWekiYTrTJxI58wFpuLbZeRqez_iKzQRuzzpP8rbEA",
-      "title": "Myrtleford accommodation availability"
+      "domain": "alamy.com",
+      "url": "https://google.com/goto?url=CAESmgEBxCJF15J1vQmCgX-T57cWRXF2IgRTzf-ALftsOzs6P7WPYUqvm8dBiKiaULQ6A4kNex1Fuf6F8Fsl01ld9SLNYHe6ZhtyaaLKbyppHABUlbuP0D-iEk62PXmq48ZVXije3rhkfqWUtg3uFXQ6eMRHlhsuTqxee54gEj_QFyADXfyHIWrnYYcq_nt2Habm3ovNVYReWGX32hHk&gsessionid=qT7ReB1Uce06NSZLvxN_XXdwVf8OYr7Bo51zOjNlfAHlKxO-4A-UWA",
+      "title": "Myrtleford, small town in northeast Victoria, Australia"
      },
      {
       "rank": 4,
-      "domain": "alpineshire.vic.gov.au",
-      "url": "https://google.com/goto?url=CAESjgEBxCJF1w4S4BBvQrivZXeUPrTp8acSYSlDl9vtQYvRWu-IyDjtR1mgIUPgzWlJq8m9ywVANYFDPgA0XokNwBkeMwxq0HFYqMrHmTnFPHrSjBgvfqvIFXKhWF5e4RYQqX5W0WRi17kc8rV9whRhj7d6dmCvk6VInsr9YSzaOralNdg_SlokRsu5Ut3O4zZ0&gsessionid=uS9NtLl-cdk4CWekiYTrTJxI58wFpuLbZeRqez_iKzQRuzzpP8rbEA",
-      "title": "https://www.alpineshire.vic.gov.au/news/challenge-..."
+      "domain": "eu-es.facebook.com",
+      "url": "https://google.com/goto?url=CAESfwHEIkXXAoiE_nuWsO8jtC93VPfqiHsJiIR0flYSO3sbhKbVDFGp3vh_6VSHPSCLka3C9_J4sQAFyCjZAc4viKM52AYPwItxhgZpyJPigOd_ljEeOHRarC7VoHxHOnqe_6NVb7kqtNwea9IIVV3eZj-zZRhNt2chAWIzQzIoVss&gsessionid=qT7ReB1Uce06NSZLvxN_XXdwVf8OYr7Bo51zOjNlfAHlKxO-4A-UWA",
+      "title": "Myrtleford, Victoria - Hasiera"
      },
      {
       "rank": 5,
-      "domain": "booking.com",
-      "url": "https://google.com/goto?url=CAESfgHEIkXXfZ2TGK7IQ2oLXNkhR2A1wTtEbkAy5-Gs-UnyPnexfMWCTsF4_1bvJLitFmOJrU1xwNj76vpALqmV39CL_sC4zpnlg1TVBOJ5NqeUe1Je1xd2wdH2vvV1iopAEi2h8Rw1THtOyeGt8cWN9-Tur2Km0_GXTbLERL-BGw&gsessionid=uS9NtLl-cdk4CWekiYTrTJxI58wFpuLbZeRqez_iKzQRuzzpP8rbEA",
-      "title": "Places to Stay in Myrtleford"
+      "domain": "facebook.com",
+      "url": "https://google.com/goto?url=CAESgwEBxCJF14KBD-mjMj4RNz1FBB8j-EXq2fFCHTsJ_tCAVUM3ACdd0p78Lb9ddFO3EKnHUeU-6Dpm033U2fcL-WhmUXL1iCIUehGN5U6SO0sVf__OA4HnU-4DYG9Ffzj_1yIs1jWPN_gg3GXpeyNIkjNuGn5RvuwNNNMN0iAw5R8U925H1g&gsessionid=qT7ReB1Uce06NSZLvxN_XXdwVf8OYr7Bo51zOjNlfAHlKxO-4A-UWA",
+      "title": "any recommendations for a night in Myrtleford in November"
      },
      {
       "rank": 6,
       "domain": "visiting.com.au",
-      "url": "https://google.com/goto?url=CAESfwHEIkXX7Ynchl_8tlTXtbAc0UhGGqRg7GYQ0ZHSqAmJjVE3AEVmgJ4YE4bjx1cRly0bVpoZG56Zoh-ZwWrzJr43ozPuVy92l-iBW8LNRsgOXm9IvRjNTtgNFvg9jgfgH0LU_MJSjzOgCK2MvJLODtcccKieYQQizmkMhR9fJ7c&gsessionid=uS9NtLl-cdk4CWekiYTrTJxI58wFpuLbZeRqez_iKzQRuzzpP8rbEA",
+      "url": "https://google.com/goto?url=CAESfgHEIkXXUvWtISfbeXmlanC5UEZhuxmM6hGvtTHge-inMUYA-McNNvL5qhDh9UrsISzgfR82KJ5dSUeySuMEU-D3EgfDLXvQm3N7byp0lDVD5o3wznT8RPuWPPA1g-qu118IASzXUzF02k5_NS2Pja3EaAXIiVhqsF5B7CIv5A&gsessionid=qT7ReB1Uce06NSZLvxN_XXdwVf8OYr7Bo51zOjNlfAHlKxO-4A-UWA",
       "title": "15 Things to Do in Myrtleford, VIC"
      },
      {
       "rank": 7,
-      "domain": "city-facts.com",
-      "url": "https://google.com/goto?url=CAESbAHEIkXXKKFzSUTxpg_RfuVqijQ3XqT-VlKFQqNPMWkQFN1X4H7DXM5XfnVPmUVkQwG38OUqxSwnP2uTNTL5de0XPPCkVJaoHIUDRHsde-MWFm_b0yF7oi56VqgE2NNfgLpHoI1VF_EL-GVp3w&gsessionid=uS9NtLl-cdk4CWekiYTrTJxI58wFpuLbZeRqez_iKzQRuzzpP8rbEA",
-      "title": "Myrtleford - Population Trends and Demographics - CityFacts"
+      "domain": "agoda.com",
+      "url": "https://google.com/goto?url=CAESbgHEIkXXBwNavLVvII_cdTnXYgnYvGYhbzfPGyjqXq5q73YyivBShPC_CU-s1oCYwz0F4eQVlgItrsb__ZBjh_Yxp6Vizp3eXP_QXuwxn2e1azHFtGxSEFCplSBPWW-457q8VygdVfRS9d2L0KJu&gsessionid=qT7ReB1Uce06NSZLvxN_XXdwVf8OYr7Bo51zOjNlfAHlKxO-4A-UWA",
+      "title": "10 Top Hotels in Myrtleford | Places to Stay w"
      },
      {
       "rank": 8,
-      "domain": "vandemonian.info",
-      "url": "https://google.com/goto?url=CAESXwHEIkXXR93CMcul1ygmY-FBlwbhegnqhOdHXPxmbHYJsh7hvUwbONa-mnQiJnNc4wLrNKNQ33j0z5xVpFZ3M6HR5vBMlMtV-ggm0fYd1LpfsH0A_ViOE3xqLnxiwE0w&gsessionid=uS9NtLl-cdk4CWekiYTrTJxI58wFpuLbZeRqez_iKzQRuzzpP8rbEA",
-      "title": "Taxonomy Term"
-     },
-     {
-      "rank": 9,
-      "domain": "tripadvisor.com.au",
-      "url": "https://google.com/goto?url=CAESmwEBxCJF1_wat6uFuHs_QndDWnjlOh_SLuyNrNoYDuUVToiaY4aJHpKH-PR37gF7K5QBD2VTbi6Rot6yHggY23SereyoMivbu-JXJtUUAOYjvfaMpHWzT8UDVRiyfhFxvMyPVMkkd0rEOsFxlCoksoQGdG3b4l6aWhvZWF4Lc_qvDaDTn7qYKrfXS-tXmMnyoOQuFdP24Se-k-0j0Q&gsessionid=uS9NtLl-cdk4CWekiYTrTJxI58wFpuLbZeRqez_iKzQRuzzpP8rbEA",
-      "title": "THE BEST Cheap Things to Do in Myrtleford (2026)"
-     },
-     {
-      "rank": 10,
-      "domain": "explorehighcountry.com",
-      "url": "https://google.com/goto?url=CAEScAHEIkXX8cO0_YwcYIJoH3hHJY5_KrKfnSIioTNzhoqOb0GVzeFMQzjRJbsBsmEaHcbxIzmZgzHUiI39AGHPvCN6z5_fzbqa6hwoxkcKlnnJhmk3zu3Afp1XK6RSEIhGGZVeCNU3Svr0O2c_T0_CQa8&gsessionid=uS9NtLl-cdk4CWekiYTrTJxI58wFpuLbZeRqez_iKzQRuzzpP8rbEA",
-      "title": "Myrtleford · High Country - Victoria's Alpine Atlas"
+      "domain": "facebook.com",
+      "url": "https://google.com/goto?url=CAESYwHEIkXX_BiQoqO7rBkwRIRedtQr5vT_b_3J4KigXgNoRZeFLvKGAwdek5NDmO5quW1fQn79iovcvCusyQqnAt_qaeY0gW5QLV3-u5dLAe3-WwC3fS0ZPpWuTX5jXYnLWxZ1Cg&gsessionid=qT7ReB1Uce06NSZLvxN_XXdwVf8OYr7Bo51zOjNlfAHlKxO-4A-UWA",
+      "title": "Myrtylford - Home"
      }
     ],
-    "impressions": 21,
-    "gscPosition": 78.9,
+    "impressions": 30,
+    "gscPosition": 80.7,
     "ourPage": "/myrtleford",
     "ourRank": null
    }
@@ -776,29 +743,29 @@
     "fetch": "SUCCESSFUL"
    },
    {
-    "url": "https://victours.com.au/weekends",
+    "url": "https://victours.com.au/bairnsdale/eat",
     "verdict": "PASS",
     "coverage": "Submitted and indexed",
-    "lastCrawl": "2026-10-23T11:59:07Z",
-    "googleCanonical": "https://victours.com.au/weekends",
+    "lastCrawl": "2026-10-23T22:55:08Z",
+    "googleCanonical": "https://victours.com.au/bairnsdale/eat",
     "robots": "ALLOWED",
     "fetch": "SUCCESSFUL"
    },
    {
-    "url": "https://victours.com.au/metung",
+    "url": "https://victours.com.au/day-trips",
     "verdict": "PASS",
     "coverage": "Submitted and indexed",
-    "lastCrawl": "2026-11-25T23:55:06Z",
-    "googleCanonical": "https://victours.com.au/metung",
+    "lastCrawl": "2026-12-15T13:13:17Z",
+    "googleCanonical": "https://victours.com.au/day-trips",
     "robots": "ALLOWED",
     "fetch": "SUCCESSFUL"
    },
    {
-    "url": "https://victours.com.au/port-campbell",
+    "url": "https://victours.com.au/dromana",
     "verdict": "PASS",
     "coverage": "Submitted and indexed",
-    "lastCrawl": "2026-12-04T02:05:39Z",
-    "googleCanonical": "https://victours.com.au/port-campbell",
+    "lastCrawl": "2026-12-09T03:55:51Z",
+    "googleCanonical": "https://victours.com.au/dromana",
     "robots": "ALLOWED",
     "fetch": "SUCCESSFUL"
    }
@@ -810,8 +777,8 @@
   {
    "url": "https://victours.com.au/",
    "lite": true,
-   "serverSecs": 0.05,
-   "htmlKb": 64,
+   "serverSecs": 0.06,
+   "htmlKb": 66,
    "blocking": 1,
    "images": 11,
    "noDims": 0,
@@ -821,8 +788,8 @@
   {
    "url": "https://victours.com.au/kyneton",
    "lite": true,
-   "serverSecs": 0.19,
-   "htmlKb": 42,
+   "serverSecs": 0.1,
+   "htmlKb": 44,
    "blocking": 1,
    "images": 3,
    "noDims": 0,
@@ -831,91 +798,96 @@
   }
  ],
  "quality": {
-  "summary": "359 indexable pages · average 435 words of their own per page · 0 thin · 0 near-duplicate pairs · 0 hard fails",
+  "summary": "373 indexable pages · average 440 words of their own per page · 0 thin · 0 near-duplicate pairs · 0 hard fails",
   "thin": 0,
   "near": 0
  },
  "links": {
-  "internal": 414,
-  "outside": 6178,
+  "internal": 433,
+  "outside": 6418,
   "checkedOutside": 150,
-  "unsureOutside": 2
+  "unsureOutside": 1
  },
- "affiliateOk": 677,
- "secs": 232,
+ "affiliateOk": 702,
+ "secs": 172,
  "change": {
   "first": false,
-  "since": "2026-12-01T09:02:53Z",
-  "score": -2,
+  "since": "2026-12-08T06:31:07Z",
+  "score": 2,
   "newIssues": [
-   "6 outside link(s) go to a missing page",
-   "\"dromana\": we're not in the top 10 (Search Console avg 94); attractions.net.au leads"
+   "\"red hill barn\": we're not in the top 10 (Search Console avg 70); google.com.jm leads"
   ],
   "fixed": [
-   "\"port campbell\": we're not in the top 10 (Search Console avg 93); unknown site leads"
+   "6 outside link(s) go to a missing page",
+   "\"omeo\": we're not in the top 10 (Search Console avg 91); getoutofthehouse.com.au leads"
   ],
-  "impr28": 313,
+  "impr28": 589,
   "clicks28": 0,
-  "views28": 2,
+  "views28": 60,
   "rivals": [
    {
     "keyword": "kyneton",
     "new": [
-     "geocountries.com",
-     "tripadvisor.com.au"
+     "tripadvisor.com",
+     "whereis.com",
+     "citypopulation.de",
+     "youtube.com"
     ],
     "dropped": [
-     "worldmap.cc",
-     "whereis.com"
+     "evendo.com",
+     "instagram.com",
+     "geocountries.com",
+     "tripadvisor.com.au"
     ],
     "ours": null
    },
    {
     "keyword": "beechworth",
     "new": [
+     "explorebeechworth.com.au",
+     "en.wikipedia.org",
+     "visitmelbourne.com",
+     "visitvictoria.com",
+     "beechworth.com"
+    ],
+    "dropped": [
      "unknown site",
      "unknown site",
      "smh.com.au",
      "klook.com",
      "shovelandgumby.com"
     ],
-    "dropped": [
-     "explorebeechworth.com.au",
-     "visitmelbourne.com",
-     "en.wikipedia.org",
-     "caravanparkbeechworth.com.au",
-     "beechworth.com"
-    ],
     "ours": null
    },
    {
-    "keyword": "omeo",
+    "keyword": "dromana",
     "new": [
-     "getoutofthehouse.com.au",
+     "sandee.com",
      "facebook.com",
-     "tripadvisor.ru",
-     "tripadvisor.com",
-     "nb-no.facebook.com"
+     "dromana.com.au",
+     "exploroz.com"
     ],
     "dropped": [
-     "en.wikipedia.org",
-     "visitvictoria.com",
-     "visitomeo.com.au",
-     "visitgippsland.com.au",
-     "roamingdownunder.com"
+     "attractions.net.au",
+     "alamy.com",
+     "dromana.vic.guide",
+     "unknown site"
     ],
     "ours": null
    },
    {
     "keyword": "myrtleford",
     "new": [
-     "tripadvisor.com",
-     "alpineshire.vic.gov.au",
-     "booking.com"
+     "unknown site",
+     "attractions.net.au",
+     "alamy.com",
+     "eu-es.facebook.com"
     ],
     "dropped": [
-     "tripadvisor.com.au",
-     "expedia.co.th"
+     "tripadvisor.com",
+     "travelvictoria.com.au",
+     "alpineshire.vic.gov.au",
+     "booking.com"
     ],
     "ours": null
    }
@@ -923,24 +895,32 @@
   "positions": [
    {
     "query": "486 omeo valley road omeo",
-    "was": 34.5,
-    "now": 22.6
+    "was": 22.6,
+    "now": 3
    },
    {
-    "query": "things to do queenscliff",
-    "was": 76,
-    "now": 79.6
+    "query": "daylesford",
+    "was": 120.8,
+    "now": 106.6
+   },
+   {
+    "query": "belgrave australia",
+    "was": 94.8,
+    "now": 89.3
+   },
+   {
+    "query": "hotham victoria",
+    "was": 82.8,
+    "now": 78.3
+   },
+   {
+    "query": "dunkeld",
+    "was": 89.4,
+    "now": 95.4
    }
   ]
  },
  "history": [
-  {
-   "at": "2026-11-14T21:44:23Z",
-   "score": 82,
-   "grade": "B",
-   "impr28": 2101,
-   "clicks28": 4
-  },
   {
    "at": "2026-11-14T21:52:19Z",
    "score": 89,
@@ -1017,7 +997,14 @@
    "grade": "A",
    "impr28": 1170,
    "clicks28": 0
+  },
+  {
+   "at": "2026-12-08T06:31:07Z",
+   "score": 93,
+   "grade": "A",
+   "impr28": 1483,
+   "clicks28": 0
   }
  ],
- "issue": "open"
+ "issue": "closed"
 }

@@ -4,81 +4,78 @@
    "name": "victours.com.au",
    "url": "https://victours.com.au",
    "owner": "imn",
-   "scannedAt": "2026-12-08T06:31:07Z",
-   "score": 93,
+   "scannedAt": "2026-12-15T14:46:19Z",
+   "score": 95,
    "grade": "A",
-   "change": -2,
+   "change": 2,
    "first": false,
    "stage": "building",
    "cadenceDays": 7,
-   "nextDue": "2026-12-15",
-   "topFix": "6 outside link(s) go to a missing page",
-   "broken": 1,
-   "newIssues": 2,
-   "fixed": 1,
+   "nextDue": "2026-12-23",
+   "topFix": "\"kyneton\": we're not in the top 10 (Search Console avg 91); australiaexploring.com leads",
+   "broken": 0,
+   "newIssues": 1,
+   "fixed": 2,
    "costUsd": 0.01,
    "top": [
     {
-     "id": "broken-outside",
-     "title": "6 outside link(s) go to a missing page",
-     "severity": "medium",
-     "area": "health",
-     "fix": "Update or remove the links (often an official website that moved).",
-     "pages": [
-      "/frankston",
-      "/gippsland/eat",
-      "/great-ocean-road/eat",
-      "/high-country"
-     ],
-     "detail": "https://laporchetta.com.au/ (no answer); https://www.seanchai.com.au (no answer); https://australiannationalsurfingmuseum.com.au/ (no answer); https://allsmiles.com.au/ (no answer); https://www.brookl",
-     "broken": true
-    },
-    {
      "id": "rival-kyneton",
-     "title": "\"kyneton\": we're not in the top 10 (Search Console avg 92); evendo.com leads",
+     "title": "\"kyneton\": we're not in the top 10 (Search Console avg 91); australiaexploring.com leads",
      "severity": "low",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
       "/kyneton"
      ],
-     "detail": "Top 5: 1. evendo.com, 2. australiaexploring.com, 3. instagram.com, 4. geocountries.com, 5. tripadvisor.com.au",
+     "detail": "Top 5: 1. australiaexploring.com, 2. tripadvisor.com, 3. whereis.com, 4. citypopulation.de, 5. youtube.com",
+     "broken": false
+    },
+    {
+     "id": "rival-red-hill-barn",
+     "title": "\"red hill barn\": we're not in the top 10 (Search Console avg 70); google.com.jm leads",
+     "severity": "low",
+     "area": "rivals",
+     "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+     "pages": [
+      "/red-hill"
+     ],
+     "detail": "Top 5: 1. google.com.jm, 2. airbnb.com, 3. airbnb.co.nz, 4. airbnb.com, 5. vrbo.com",
      "broken": false
     },
     {
      "id": "rival-beechworth",
-     "title": "\"beechworth\": we're not in the top 10 (Search Console avg 96); unknown site leads",
+     "title": "\"beechworth\": we're not in the top 10 (Search Console avg 96); explorebeechworth.com.au leads",
      "severity": "low",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
       "/beechworth"
      ],
-     "detail": "Top 5: 1. unknown site, 2. unknown site, 3. smh.com.au, 4. klook.com, 5. shovelandgumby.com",
-     "broken": false
-    },
-    {
-     "id": "rival-omeo",
-     "title": "\"omeo\": we're not in the top 10 (Search Console avg 91); getoutofthehouse.com.au leads",
-     "severity": "low",
-     "area": "rivals",
-     "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
-     "pages": [
-      "/omeo"
-     ],
-     "detail": "Top 5: 1. getoutofthehouse.com.au, 2. facebook.com, 3. tripadvisor.ru, 4. tripadvisor.com, 5. nb-no.facebook.com",
+     "detail": "Top 5: 1. explorebeechworth.com.au, 2. en.wikipedia.org, 3. visitmelbourne.com, 4. visitvictoria.com, 5. beechworth.com",
      "broken": false
     },
     {
      "id": "rival-dromana",
-     "title": "\"dromana\": we're not in the top 10 (Search Console avg 94); attractions.net.au leads",
+     "title": "\"dromana\": we're not in the top 10 (Search Console avg 94); tripadvisor.nl leads",
      "severity": "low",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
       "/dromana"
      ],
-     "detail": "Top 5: 1. attractions.net.au, 2. alamy.com, 3. dromana.vic.guide, 4. tripadvisor.nl, 5. unknown site",
+     "detail": "Top 5: 1. tripadvisor.nl, 2. sandee.com, 3. facebook.com, 4. dromana.com.au, 5. exploroz.com",
+     "broken": false
+    },
+    {
+     "id": "rival-myrtleford",
+     "title": "\"myrtleford\": we're not in the top 10 (Search Console avg 81); unknown site leads",
+     "severity": "low",
+     "area": "rivals",
+     "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+     "pages": [
+      "/myrtleford"
+     ],
+     "detail": "Top 5: 1. unknown site, 2. attractions.net.au, 3. alamy.com, 4. eu-es.facebook.com, 5. facebook.com",
      "broken": false
     }
    ]
@@ -87,20 +84,30 @@
    "name": "movietrailer.channel",
    "url": "https://www.movietrailer.channel",
    "owner": "imn",
-   "scannedAt": "2026-12-09T04:16:08Z",
+   "scannedAt": "2026-12-15T14:46:19Z",
    "score": 92,
    "grade": "A",
    "change": 0,
    "first": false,
    "stage": "building",
    "cadenceDays": 7,
-   "nextDue": "2026-12-16",
-   "topFix": "2 of your top 8 pages aren't in Google's index",
+   "nextDue": "2026-12-23",
+   "topFix": "Google shows only 15 of 600 pages",
    "broken": 0,
-   "newIssues": 4,
-   "fixed": 3,
+   "newIssues": 0,
+   "fixed": 1,
    "costUsd": 0.01,
    "top": [
+    {
+     "id": "few-pages-in-google",
+     "title": "Google shows only 15 of 600 pages",
+     "severity": "medium",
+     "area": "indexing",
+     "fix": "Cut or merge weak pages (noindex the thinnest), link the best ones from the home page, and earn a few links from other sites.",
+     "pages": [],
+     "detail": "",
+     "broken": false
+    },
     {
      "id": "not-indexed",
      "title": "2 of your top 8 pages aren't in Google's index",
@@ -109,31 +116,9 @@
      "fix": "Make the page more useful than what ranks, link to it from the home page, then request indexing in Search Console.",
      "pages": [
       "/free-classic-movies",
-      "/original-films"
+      "/movies/letters-from-iwo-jima-2006"
      ],
-     "detail": "/free-classic-movies: Discovered – currently not indexed; /original-films: Crawled - currently not indexed",
-     "broken": false
-    },
-    {
-     "id": "speed-html-browse",
-     "title": "/browse: 261 KB of HTML",
-     "severity": "medium",
-     "area": "speed",
-     "fix": "Move long inlined data out of the page or load it on demand.",
-     "pages": [
-      "/browse"
-     ],
-     "detail": "",
-     "broken": false
-    },
-    {
-     "id": "few-pages-in-google",
-     "title": "Google shows only 15 of 600 pages (site is 53 days old)",
-     "severity": "low",
-     "area": "indexing",
-     "fix": "Nothing to do yet: new sites take about 2 months to show in Google. If it is still under 90 pages on 16 Dec 2026, cut or merge weak pages and earn a few links.",
-     "pages": [],
-     "detail": "",
+     "detail": "/free-classic-movies: Discovered – currently not indexed; /movies/letters-from-iwo-jima-2006: Discovered – currently not indexed",
      "broken": false
     },
     {
@@ -145,21 +130,34 @@
      "pages": [
       "/movies/the-prestige-2006"
      ],
-     "detail": "Top 5: 1. unknown site, 2. imdb.com, 3. unknown site, 4. tv.apple.com, 5. unknown site",
+     "detail": "Top 5: 1. unknown site, 2. unknown site, 3. tv.apple.com, 4. kinocheck.com, 5. unknown site",
      "broken": false
     },
     {
      "id": "seo-words",
-     "title": "3 page(s) under 250 words",
+     "title": "5 page(s) under 250 words",
      "severity": "low",
      "area": "seo",
      "fix": "Fine for tools; for guides add the answer people search for.",
      "pages": [
       "/movies/mr-irrelevant",
       "/movies/whalefall-2026",
-      "/movies/winnie-the-pooh-blood-and-honey-3-2025"
+      "/movies/winnie-the-pooh-blood-and-honey-3-2025",
+      "/movies/a-fox-under-a-pink-moon-2022"
      ],
      "detail": "",
+     "broken": false
+    },
+    {
+     "id": "rival-batman-begins-movie-trailer",
+     "title": "\"batman begins movie trailer\": we're not in the top 10 (Search Console avg 60); unknown site leads",
+     "severity": "low",
+     "area": "rivals",
+     "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+     "pages": [
+      "/movies/batman-begins-2005"
+     ],
+     "detail": "Top 5: 1. unknown site, 2. unknown site, 3. fandango.com, 4. movieinsider.com, 5. unknown site",
      "broken": false
     }
    ]
@@ -168,32 +166,20 @@
    "name": "communityhelp.com.au",
    "url": "https://communityhelp.com.au",
    "owner": "imn",
-   "scannedAt": "2026-12-08T06:31:07Z",
-   "score": 93,
+   "scannedAt": "2026-12-15T14:46:19Z",
+   "score": 95,
    "grade": "A",
-   "change": -2,
+   "change": 2,
    "first": false,
    "stage": "building",
    "cadenceDays": 7,
-   "nextDue": "2026-12-15",
-   "topFix": "\"community help\": we're not in the top 10 (Search Console avg 8); data.sa.gov.au leads",
-   "broken": 1,
-   "newIssues": 3,
+   "nextDue": "2026-12-23",
+   "topFix": "\"community services placement\": we're not in the top 10 (Search Console avg 8); au.indeed.com leads",
+   "broken": 0,
+   "newIssues": 1,
    "fixed": 2,
    "costUsd": 0.01,
    "top": [
-    {
-     "id": "rival-community-help",
-     "title": "\"community help\": we're not in the top 10 (Search Console avg 8); data.sa.gov.au leads",
-     "severity": "medium",
-     "area": "rivals",
-     "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
-     "pages": [
-      "/"
-     ],
-     "detail": "Top 5: 1. data.sa.gov.au, 2. nsw.gov.au, 3. govolunteer.com.au, 4. enablecommunityservices.com.au, 5. youtube.com",
-     "broken": false
-    },
     {
      "id": "rival-community-services-placement",
      "title": "\"community services placement\": we're not in the top 10 (Search Console avg 8); au.indeed.com leads",
@@ -203,44 +189,56 @@
      "pages": [
       "/"
      ],
-     "detail": "Top 5: 1. au.indeed.com, 2. unknown site, 3. au.indeed.com, 4. au.indeed.com, 5. au.indeed.com",
+     "detail": "Top 5: 1. au.indeed.com, 2. au.indeed.com, 3. au.indeed.com, 4. au.indeed.com, 5. au.indeed.com",
      "broken": false
     },
     {
-     "id": "rival-local-community-support",
-     "title": "\"local community support\": we're not in the top 10 (Search Console avg 4); app.etapestry.com leads",
+     "id": "rival-community-help",
+     "title": "\"community help\": we're #4 (Search Console avg 8); nsw.gov.au leads",
      "severity": "medium",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
       "/"
      ],
-     "detail": "Top 5: 1. app.etapestry.com, 2. howqua.content.vic.gov.au, 3. dcj.nsw.gov.au, 4. dhs.sa.gov.au, 5. yourlocalexaminer.com.au",
+     "detail": "Top 5: 1. nsw.gov.au, 2. communityassist.au, 3. facebook.com, 4. communityhelp.com.au, 5. mycommunitydirectory.com.au",
+     "broken": false
+    },
+    {
+     "id": "rival-local-community-support",
+     "title": "\"local community support\": we're not in the top 10 (Search Console avg 3); developmentaid.org leads",
+     "severity": "medium",
+     "area": "rivals",
+     "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+     "pages": [
+      "/"
+     ],
+     "detail": "Top 5: 1. developmentaid.org, 2. findyourlocal.io, 3. yourlocalexaminer.com.au, 4. assistsupportservices.com.au, 5. correctiveservices.dcj.nsw.gov.au",
+     "broken": false
+    },
+    {
+     "id": "rival-90-day-gratitude-journal",
+     "title": "\"90 day gratitude journal\": we're not in the top 10 (Search Console avg 8); etsy.com leads",
+     "severity": "medium",
+     "area": "rivals",
+     "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+     "pages": [
+      "/free-daily-journal"
+     ],
+     "detail": "Top 5: 1. etsy.com, 2. amazon.com.au, 3. amazon.com.au, 4. amazon.com.au, 5. amazon.com.au",
      "broken": false
     },
     {
      "id": "rival-simon-support",
-     "title": "\"simon support\": we're not in the top 10 (Search Console avg 7); simonschools.net leads",
+     "title": "\"simon support\": we're not in the top 10 (Search Console avg 8); facebook.com leads",
      "severity": "medium",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
       "/contact"
      ],
-     "detail": "Top 5: 1. simonschools.net, 2. simonschools.net, 3. thinksimon.com.au, 4. simple-simon.com, 5. simoneverywhere.com",
+     "detail": "Top 5: 1. facebook.com, 2. play.google.com, 3. pam.hfmw.simon.edu.au, 4. employ.exphub.com.au, 5. play.google.com",
      "broken": false
-    },
-    {
-     "id": "broken-outside",
-     "title": "1 outside link(s) go to a missing page",
-     "severity": "medium",
-     "area": "health",
-     "fix": "Update or remove the links (often an official website that moved).",
-     "pages": [
-      "/community-services-placement"
-     ],
-     "detail": "https://www.mackillop.org.au/careers/student-placements-at-mackillop (no answer)",
-     "broken": true
     }
    ]
   },
@@ -611,9 +609,13 @@
    ]
   }
  },
- "updated": "2026-12-14T08:41:45Z",
+ "updated": "2026-12-15T14:46:19Z",
  "lastRun": {
-  "at": "2026-12-14T08:41:45Z",
-  "scanned": []
+  "at": "2026-12-15T14:46:19Z",
+  "scanned": [
+   "vic",
+   "community-help-co",
+   "trailers"
+  ]
  }
 }
