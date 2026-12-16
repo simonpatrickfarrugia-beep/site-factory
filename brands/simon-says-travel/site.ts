@@ -44,7 +44,7 @@ export function routes(): Route[] {
     seo: { title: c.home.seoTitle, rawTitle: true, description: c.home.description },
     schema: [org, { '@context': 'https://schema.org', '@type': 'WebSite', name: brandConfig.name, url: SITE }, dataset(`Aussie Travel Pulse: ${monthLabel(month)}`, '', c.home.description)],
     lastmod: d.updated,
-    props: { trends: d, content: c, headlines: lines, month, note: c.notes[month] ?? null },
+    props: { trends: d, content: c, headlines: lines, month, note: c.notes[month] ?? null, prevMonth: archive.find((a) => a.month < month)?.month ?? null },
   });
 
   // Monthly reports: one page per month, frozen from the archive (the latest also has the full 12-month charts on the home page).

@@ -3,8 +3,8 @@ import Board from './Board.astro';
 import Signup from './Signup.astro';
 import Spark from './Spark.astro';
 import { dayLabel, indexer, monthLabel, pct, places, type Content, type Headline, type Trends } from '../../../brands/simon-says-travel/model';
-interface Props { trends: Trends; content: Content; headlines: Headline[]; month: string; note: string | null }
-const { trends: d, content: c, headlines, month, note } = Astro.props;
+interface Props { trends: Trends; content: Content; headlines: Headline[]; month: string; note: string | null; prevMonth?: string | null }
+const { trends: d, content: c, headlines, month, note, prevMonth } = Astro.props;
 const idx = indexer(d.terms);
 const ok = places(d.terms);
 const row = (t: (typeof d.terms)[number], link = true) => ({ slug: t.slug, label: t.label, idx: idx(t), yoy: t.yoy, series: t.series, link });
@@ -66,6 +66,6 @@ const icon: Record<Headline['kind'], string> = { top: '01', riser: '↑', faller
       <div><dt>vs last year</dt><dd>The last four weeks against the same stretch a year earlier.</dd></div>
       <div><dt>Status</dt><dd><b>Climbing</b> means up 5% or more on last year, <b>Cooling</b> down 5% or more, <b>Steady</b> anything in between.</dd></div>
     </dl>
-    <p><a class="sst-btn" href={`/reports/${month}`}>The full {monthLabel(month)} report</a> <a class="sst-link" href="/destinations">All destinations</a></p>
+    <p><a class="sst-btn" href={`/reports/${month}`}>The full {monthLabel(month)} report</a> <a class="sst-link" href="/destinations">All destinations</a>{prevMonth && <> <a class="sst-link" href={`/reports/${prevMonth}`}>The {monthLabel(prevMonth)} report</a></>}</p>
   </section>
 </div>
