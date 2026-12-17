@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-16T19:00:08.732Z",
+ "generatedAt": "2026-12-17T19:00:08.756Z",
  "period": {
-  "start": "2026-11-18",
-  "end": "2026-12-15"
+  "start": "2026-11-19",
+  "end": "2026-12-16"
  },
  "gscPeriod": {
-  "start": "2026-11-16",
-  "end": "2026-12-13"
+  "start": "2026-11-17",
+  "end": "2026-12-14"
  },
  "sources": {
   "ga4": true,
@@ -14,23 +14,16 @@
   "notes": []
  },
  "totals": {
-  "views": 90,
-  "prevViews": 2,
-  "users": 82,
+  "views": 93,
+  "prevViews": 7,
+  "users": 87,
   "cta": {
-   "start_hero": 3,
-   "pay_plan": 1,
-   "start_plan": 1
+   "start_hero": 2
   },
   "gscClicks": 2,
-  "gscImpressions": 1730
+  "gscImpressions": 1801
  },
  "daily": [
-  {
-   "date": "2026-11-18",
-   "views": 5,
-   "cta": 3
-  },
   {
    "date": "2026-11-19",
    "views": 1,
@@ -135,54 +128,71 @@
    "date": "2026-12-15",
    "views": 7,
    "cta": 0
+  },
+  {
+   "date": "2026-12-16",
+   "views": 8,
+   "cta": 0
   }
  ],
  "pages": [
   {
    "path": "/labs/website-check",
-   "views": 36,
+   "views": 40,
    "prevViews": 0,
-   "users": 34,
+   "users": 38,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 9,
-   "gscPosition": 42,
+   "gscImpressions": 10,
+   "gscPosition": 41,
    "topQuery": "free website checker",
-   "allViews": 36,
-   "prev7": 8,
-   "d7": 5
+   "allViews": 40,
+   "d7": 8,
+   "prev7": 5
   },
   {
    "path": "/",
-   "views": 30,
-   "prevViews": 2,
+   "views": 29,
+   "prevViews": 4,
    "users": 26,
    "cta": {
-    "start_hero": 3
+    "start_hero": 2
    },
    "gscClicks": 1,
-   "gscImpressions": 336,
-   "gscPosition": 7,
+   "gscImpressions": 348,
+   "gscPosition": 7.1,
    "topQuery": "imn",
-   "allViews": 32,
+   "allViews": 33,
    "allCta": {
     "start_hero": 3
    },
-   "d7": 8,
-   "prev7": 8
+   "prev7": 9,
+   "d7": 8
+  },
+  {
+   "path": "/our-sites",
+   "views": 5,
+   "prevViews": 0,
+   "users": 5,
+   "cta": {},
+   "gscClicks": 1,
+   "gscImpressions": 47,
+   "gscPosition": 11.8,
+   "topQuery": "mypaycalc",
+   "allViews": 5,
+   "prev7": 3,
+   "d7": 2
   },
   {
    "path": "/get-started",
-   "views": 6,
-   "prevViews": 0,
-   "users": 4,
-   "cta": {
-    "pay_plan": 1
-   },
+   "views": 4,
+   "prevViews": 2,
+   "users": 3,
+   "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 5,
-   "gscPosition": 44.6,
-   "topQuery": "imnetwork",
+   "gscImpressions": 7,
+   "gscPosition": 51.9,
+   "topQuery": "imn",
    "allViews": 6,
    "allCta": {
     "pay_plan": 1
@@ -191,41 +201,25 @@
    "d7": 1
   },
   {
-   "path": "/our-sites",
+   "path": "/example-dashboard",
    "views": 4,
    "prevViews": 0,
    "users": 4,
    "cta": {},
-   "gscClicks": 1,
-   "gscImpressions": 41,
-   "gscPosition": 12.4,
-   "topQuery": "mypaycalc",
-   "allViews": 4,
-   "prev7": 3,
-   "d7": 1
-  },
-  {
-   "path": "/example-dashboard",
-   "views": 3,
-   "prevViews": 0,
-   "users": 3,
-   "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 14,
-   "gscPosition": 12.7,
+   "gscImpressions": 15,
+   "gscPosition": 12.3,
    "topQuery": "1004 mornington-flinders road red hill",
-   "allViews": 3,
-   "d7": 2,
+   "allViews": 4,
+   "d7": 3,
    "prev7": 1
   },
   {
    "path": "/pricing",
-   "views": 3,
-   "prevViews": 0,
-   "users": 3,
-   "cta": {
-    "start_plan": 1
-   },
+   "views": 2,
+   "prevViews": 1,
+   "users": 2,
+   "cta": {},
    "gscClicks": 0,
    "gscImpressions": 8,
    "gscPosition": 52.9,
@@ -252,14 +246,28 @@
    "prev7": 1
   },
   {
+   "path": "/media-partners",
+   "views": 2,
+   "prevViews": 0,
+   "users": 2,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 2,
+   "d7": 1,
+   "prev7": 1
+  },
+  {
    "path": "/how-much-does-a-website-cost",
    "views": 1,
    "prevViews": 0,
    "users": 1,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 365,
-   "gscPosition": 88,
+   "gscImpressions": 378,
+   "gscPosition": 88.3,
    "topQuery": "how much does a website cost",
    "allViews": 1,
    "prev7": 1,
@@ -320,28 +328,14 @@
    "prev7": 0
   },
   {
-   "path": "/media-partners",
-   "views": 1,
-   "prevViews": 0,
-   "users": 1,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 1,
-   "prev7": 1,
-   "d7": 0
-  },
-  {
    "path": "/websites-for-tradies",
    "views": 0,
    "prevViews": 0,
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 848,
-   "gscPosition": 92.1,
+   "gscImpressions": 881,
+   "gscPosition": 92.2,
    "topQuery": "websites for tradies"
   },
   {
@@ -406,9 +400,9 @@
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 3,
-   "gscPosition": 5,
-   "topQuery": "google imn"
+   "gscImpressions": 5,
+   "gscPosition": 10.8,
+   "topQuery": "imn"
   },
   {
    "path": "/privacy-policy",
@@ -417,8 +411,8 @@
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 1,
-   "gscPosition": 4,
+   "gscImpressions": 2,
+   "gscPosition": 6.5,
    "topQuery": null
   }
  ],
@@ -426,29 +420,29 @@
   {
    "query": "imn",
    "clicks": 0,
-   "impressions": 292,
-   "position": 5.3,
+   "impressions": 304,
+   "position": 6.1,
    "page": "/"
   },
   {
    "query": "websites for tradies",
    "clicks": 0,
-   "impressions": 257,
-   "position": 96.1,
+   "impressions": 267,
+   "position": 96,
    "page": "/websites-for-tradies"
   },
   {
    "query": "website for tradies",
    "clicks": 0,
-   "impressions": 138,
-   "position": 95.6,
+   "impressions": 145,
+   "position": 95.7,
    "page": "/websites-for-tradies"
   },
   {
    "query": "tradie websites",
    "clicks": 0,
-   "impressions": 132,
-   "position": 95.8,
+   "impressions": 141,
+   "position": 95.9,
    "page": "/websites-for-tradies"
   },
   {
@@ -461,15 +455,15 @@
   {
    "query": "mypaycalc",
    "clicks": 1,
-   "impressions": 56,
+   "impressions": 65,
    "position": 8.7,
    "page": "/our-sites"
   },
   {
    "query": "how much does a website cost",
    "clicks": 0,
-   "impressions": 50,
-   "position": 89.3,
+   "impressions": 53,
+   "position": 89.5,
    "page": "/how-much-does-a-website-cost"
   },
   {
@@ -482,43 +476,43 @@
   {
    "query": "website cost australia",
    "clicks": 0,
-   "impressions": 33,
-   "position": 92,
+   "impressions": 34,
+   "position": 92.1,
    "page": "/how-much-does-a-website-cost"
   },
   {
    "query": "tradies website",
    "clicks": 0,
-   "impressions": 31,
-   "position": 95,
+   "impressions": 33,
+   "position": 95.1,
    "page": "/websites-for-tradies"
   },
   {
    "query": "how much does a website cost australia",
    "clicks": 0,
-   "impressions": 29,
-   "position": 91.3,
+   "impressions": 32,
+   "position": 91.8,
    "page": "/how-much-does-a-website-cost"
   },
   {
    "query": "tradies network",
    "clicks": 0,
-   "impressions": 22,
-   "position": 60.6,
+   "impressions": 23,
+   "position": 60.1,
    "page": "/websites-for-tradies"
+  },
+  {
+   "query": "how much does a website cost in australia",
+   "clicks": 0,
+   "impressions": 22,
+   "position": 93,
+   "page": "/how-much-does-a-website-cost"
   },
   {
    "query": "how much does a website cost for small business",
    "clicks": 0,
    "impressions": 21,
    "position": 92,
-   "page": "/how-much-does-a-website-cost"
-  },
-  {
-   "query": "how much does a website cost in australia",
-   "clicks": 0,
-   "impressions": 21,
-   "position": 93,
    "page": "/how-much-does-a-website-cost"
   },
   {
@@ -543,6 +537,13 @@
    "page": "/websites-for-tradies"
   },
   {
+   "query": "how much does a business website cost",
+   "clicks": 0,
+   "impressions": 14,
+   "position": 94.1,
+   "page": "/how-much-does-a-website-cost"
+  },
+  {
    "query": "tradesman websites",
    "clicks": 0,
    "impressions": 14,
@@ -550,24 +551,17 @@
    "page": "/websites-for-tradies"
   },
   {
-   "query": "how much does a business website cost",
+   "query": "website for tradie",
    "clicks": 0,
-   "impressions": 13,
-   "position": 94.4,
-   "page": "/how-much-does-a-website-cost"
+   "impressions": 14,
+   "position": 96.5,
+   "page": "/websites-for-tradies"
   },
   {
    "query": "best tradie websites",
    "clicks": 0,
    "impressions": 13,
    "position": 91.9,
-   "page": "/websites-for-tradies"
-  },
-  {
-   "query": "website for tradie",
-   "clicks": 0,
-   "impressions": 13,
-   "position": 96.9,
    "page": "/websites-for-tradies"
   },
   {
@@ -648,6 +642,20 @@
    "page": "/websites-for-tradies"
   },
   {
+   "query": "1004 mornington-flinders road red hill vic 3937",
+   "clicks": 0,
+   "impressions": 6,
+   "position": 7.8,
+   "page": "/example-dashboard"
+  },
+  {
+   "query": "website cost",
+   "clicks": 0,
+   "impressions": 6,
+   "position": 97.3,
+   "page": "/how-much-does-a-website-cost"
+  },
+  {
    "query": "tradie site",
    "clicks": 0,
    "impressions": 6,
@@ -669,24 +677,10 @@
    "page": "/electrician-websites"
   },
   {
-   "query": "1004 mornington-flinders road red hill vic 3937",
-   "clicks": 0,
-   "impressions": 5,
-   "position": 8.2,
-   "page": "/example-dashboard"
-  },
-  {
    "query": "how much does a small business website cost",
    "clicks": 0,
    "impressions": 5,
    "position": 91.8,
-   "page": "/how-much-does-a-website-cost"
-  },
-  {
-   "query": "website cost",
-   "clicks": 0,
-   "impressions": 5,
-   "position": 97.8,
    "page": "/how-much-does-a-website-cost"
   },
   {
@@ -746,6 +740,13 @@
    "page": "/pricing"
   },
   {
+   "query": "website for tradesmen",
+   "clicks": 0,
+   "impressions": 4,
+   "position": 92.8,
+   "page": "/websites-for-tradies"
+  },
+  {
    "query": "websites for tradesmen",
    "clicks": 0,
    "impressions": 4,
@@ -785,6 +786,13 @@
    "clicks": 0,
    "impressions": 3,
    "position": 88.7,
+   "page": "/how-much-does-a-website-cost"
+  },
+  {
+   "query": "how much do website cost",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 89.7,
    "page": "/how-much-does-a-website-cost"
   },
   {
@@ -872,13 +880,6 @@
    "page": "/websites-for-tradies"
   },
   {
-   "query": "website for tradesmen",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 90.7,
-   "page": "/websites-for-tradies"
-  },
-  {
    "query": "google imn",
    "clicks": 0,
    "impressions": 2,
@@ -925,13 +926,6 @@
    "clicks": 0,
    "impressions": 2,
    "position": 97,
-   "page": "/how-much-does-a-website-cost"
-  },
-  {
-   "query": "how much do website cost",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 87,
    "page": "/how-much-does-a-website-cost"
   },
   {
@@ -1026,6 +1020,13 @@
    "page": "/labs/website-check"
   },
   {
+   "query": "see their site",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 37,
+   "page": "/labs/website-check"
+  },
+  {
    "query": "site check online",
    "clicks": 0,
    "impressions": 2,
@@ -1115,21 +1116,9 @@
    "impressions": 1,
    "position": 67,
    "page": "/"
-  },
-  {
-   "query": "mni",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 69,
-   "page": "/"
   }
  ],
  "gscDaily": [
-  {
-   "date": "2026-11-16",
-   "clicks": 0,
-   "impressions": 0
-  },
   {
    "date": "2026-11-17",
    "clicks": 0,
@@ -1264,12 +1253,17 @@
    "date": "2026-12-13",
    "clicks": 0,
    "impressions": 89
+  },
+  {
+   "date": "2026-12-14",
+   "clicks": 0,
+   "impressions": 68
   }
  ],
  "allTime": {
   "start": "2026-11-17",
-  "views": 92,
-  "users": 84,
+  "views": 100,
+  "users": 92,
   "cta": {
    "start_hero": 3,
    "pay_plan": 1,
@@ -1390,6 +1384,11 @@
     "date": "2026-12-15",
     "views": 7,
     "cta": 0
+   },
+   {
+    "date": "2026-12-16",
+    "views": 8,
+    "cta": 0
    }
   ]
  },
@@ -1398,7 +1397,7 @@
    {
     "source": "(direct)",
     "medium": "(none)",
-    "sessions": 74
+    "sessions": 80
    },
    {
     "source": "google",
@@ -1417,21 +1416,11 @@
     "views": 3
    },
    {
-    "url": "android-app://com.google.android.googlequicksearchbox/",
-    "views": 1
-   },
-   {
     "url": "https://www.movietrailer.channel/",
     "views": 1
    }
   ],
   "daily": [
-   {
-    "date": "2026-12-02",
-    "source": "(direct)",
-    "medium": "(none)",
-    "sessions": 4
-   },
    {
     "date": "2026-12-03",
     "source": "(direct)",
@@ -1521,6 +1510,12 @@
     "source": "(direct)",
     "medium": "(none)",
     "sessions": 7
+   },
+   {
+    "date": "2026-12-16",
+    "source": "(direct)",
+    "medium": "(none)",
+    "sessions": 8
    }
   ]
  }
