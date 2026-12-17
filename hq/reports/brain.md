@@ -1,15 +1,15 @@
 # IMN brain
 
-Updated 2026-12-16. Every site check fix is recorded, then measured 35 days later against a control (rest of the site, or rest of the portfolio for site-wide fixes). Proven fix types climb the top-5 on every other site.
+Updated 2026-12-17. Every site check fix is recorded, then measured 35 days later against a control (rest of the site, or rest of the portfolio for site-wide fixes). Proven fix types climb the top-5 on every other site.
 
-**11 fixes recorded** · 11 measuring · 0 wins · 0 flat · 0 worse · 0 too little data
+**12 fixes recorded** · 12 measuring · 0 wins · 0 flat · 0 worse · 0 too little data
 
 ## Playbook
 
 | Fix type | Area | Wins | Flat | Worse | Measuring | Median lift | Proven |
 |---|---|---:|---:|---:|---:|---:|---|
 | broken-outside | health | 0 | 0 | 0 | 2 | — |  |
-| not-indexed | indexing | 0 | 0 | 0 | 3 | — |  |
+| not-indexed | indexing | 0 | 0 | 0 | 4 | — |  |
 | seo-desc | seo | 0 | 0 | 0 | 2 | — |  |
 | seo-og | seo | 0 | 0 | 0 | 1 | — |  |
 | seo-title | seo | 0 | 0 | 0 | 2 | — |  |
@@ -17,6 +17,7 @@ Updated 2026-12-16. Every site check fix is recorded, then measured 35 days late
 
 ## Latest fixes (IMN sites)
 
+- 2026-12-16 · simonsaystravel.com.au: 4 of your top 8 pages aren't in Google's index → measuring from 2027-01-21
 - 2026-12-15 · victours.com.au: 6 outside link(s) go to a missing page → measuring from 2027-01-20
 - 2026-12-15 · movietrailer.channel: /browse: 261 KB of HTML → measuring from 2027-01-20
 - 2026-12-10 · discountmate.com.au: 2 description outside 70–160 characters → measuring from 2027-01-14
