@@ -452,6 +452,43 @@
    },
    "status": "measuring",
    "measureFrom": "2027-01-21"
+  },
+  {
+   "site": "paycalc",
+   "owner": "imn",
+   "name": "mypaycalc.com.au",
+   "findingId": "broken-outside",
+   "area": "health",
+   "title": "1 outside link(s) go to a missing page",
+   "pages": [
+    "/how-we-calculate",
+    "/tax-brackets"
+   ],
+   "scope": "pages",
+   "fixedBy": "2026-12-17",
+   "seenFixedAfter": "2026-12-10",
+   "baseline": {
+    "target": {
+     "impr": 0,
+     "clicks": 0,
+     "views": 3,
+     "pos": null,
+     "window": "2026-12-13",
+     "pages": [
+      "/how-we-calculate",
+      "/tax-brackets"
+     ]
+    },
+    "site": {
+     "impr": 337,
+     "clicks": 0,
+     "views": 55,
+     "pos": null,
+     "window": "2026-12-13"
+    }
+   },
+   "status": "measuring",
+   "measureFrom": "2027-01-21"
   }
  ],
  "updated": "2026-12-17"
