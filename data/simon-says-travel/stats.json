@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-17T19:00:08.756Z",
+ "generatedAt": "2026-12-18T19:00:08.951Z",
  "period": {
-  "start": "2026-11-19",
-  "end": "2026-12-16"
+  "start": "2026-11-20",
+  "end": "2026-12-17"
  },
  "gscPeriod": {
-  "start": "2026-11-17",
-  "end": "2026-12-14"
+  "start": "2026-11-18",
+  "end": "2026-12-15"
  },
  "sources": {
   "ga4": true,
@@ -14,19 +14,14 @@
   "notes": []
  },
  "totals": {
-  "views": 26,
-  "prevViews": 11,
-  "users": 24,
+  "views": 24,
+  "prevViews": 14,
+  "users": 22,
   "cta": {},
   "gscClicks": 0,
-  "gscImpressions": 46
+  "gscImpressions": 49
  },
  "daily": [
-  {
-   "date": "2026-11-19",
-   "views": 4,
-   "cta": 0
-  },
   {
    "date": "2026-11-21",
    "views": 1,
@@ -101,20 +96,25 @@
    "date": "2026-12-12",
    "views": 2,
    "cta": 0
+  },
+  {
+   "date": "2026-12-17",
+   "views": 1,
+   "cta": 0
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 26,
-   "prevViews": 11,
-   "users": 24,
+   "views": 24,
+   "prevViews": 14,
+   "users": 22,
    "cta": {},
    "gscClicks": 0,
    "gscImpressions": 2,
    "gscPosition": 5,
    "topQuery": null,
-   "allViews": 37,
+   "allViews": 38,
    "prev7": 10,
    "d7": 6
   },
@@ -125,9 +125,9 @@
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 25,
-   "gscPosition": 31.6,
-   "topQuery": "plane tickets to europe"
+   "gscImpressions": 27,
+   "gscPosition": 31.5,
+   "topQuery": "flights to europe from australia"
   },
   {
    "path": "/destinations/japan",
@@ -147,8 +147,8 @@
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 6,
-   "gscPosition": 28.2,
+   "gscImpressions": 7,
+   "gscPosition": 24.3,
    "topQuery": "where to travel in december from australia"
   },
   {
@@ -165,17 +165,17 @@
  ],
  "queries": [
   {
+   "query": "flights to europe from australia",
+   "clicks": 0,
+   "impressions": 5,
+   "position": 41,
+   "page": "/destinations/europe"
+  },
+  {
    "query": "plane tickets to europe",
    "clicks": 0,
    "impressions": 4,
    "position": 36,
-   "page": "/destinations/europe"
-  },
-  {
-   "query": "flights to europe from australia",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 48,
    "page": "/destinations/europe"
   },
   {
@@ -321,11 +321,6 @@
  ],
  "gscDaily": [
   {
-   "date": "2026-11-17",
-   "clicks": 0,
-   "impressions": 0
-  },
-  {
    "date": "2026-11-18",
    "clicks": 0,
    "impressions": 1
@@ -459,12 +454,17 @@
    "date": "2026-12-14",
    "clicks": 0,
    "impressions": 3
+  },
+  {
+   "date": "2026-12-15",
+   "clicks": 0,
+   "impressions": 3
   }
  ],
  "allTime": {
   "start": "2026-11-05",
-  "views": 37,
-  "users": 35,
+  "views": 38,
+  "users": 36,
   "cta": {},
   "daily": [
    {
@@ -581,6 +581,11 @@
     "date": "2026-12-12",
     "views": 2,
     "cta": 0
+   },
+   {
+    "date": "2026-12-17",
+    "views": 1,
+    "cta": 0
    }
   ]
  },
@@ -589,27 +594,21 @@
    {
     "source": "(direct)",
     "medium": "(none)",
-    "sessions": 24
+    "sessions": 22
    },
    {
     "source": "movietrailer.channel",
     "medium": "referral",
-    "sessions": 2
+    "sessions": 1
    }
   ],
   "referrers": [
    {
     "url": "https://www.movietrailer.channel/",
-    "views": 2
+    "views": 1
    }
   ],
   "daily": [
-   {
-    "date": "2026-12-03",
-    "source": "(direct)",
-    "medium": "(none)",
-    "sessions": 1
-   },
    {
     "date": "2026-12-04",
     "source": "(direct)",
@@ -663,6 +662,12 @@
     "source": "(direct)",
     "medium": "(none)",
     "sessions": 2
+   },
+   {
+    "date": "2026-12-17",
+    "source": "(direct)",
+    "medium": "(none)",
+    "sessions": 1
    }
   ]
  }

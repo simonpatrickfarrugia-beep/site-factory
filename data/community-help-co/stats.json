@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-17T19:00:08.756Z",
+ "generatedAt": "2026-12-18T19:00:08.951Z",
  "period": {
-  "start": "2026-11-19",
-  "end": "2026-12-16"
+  "start": "2026-11-20",
+  "end": "2026-12-17"
  },
  "gscPeriod": {
-  "start": "2026-11-17",
-  "end": "2026-12-14"
+  "start": "2026-11-18",
+  "end": "2026-12-15"
  },
  "sources": {
   "ga4": true,
@@ -15,21 +15,17 @@
  },
  "totals": {
   "views": 98,
-  "prevViews": 116,
-  "users": 86,
+  "prevViews": 125,
+  "users": 87,
   "cta": {
    "journal_90": 7,
-   "google_reviews": 1
+   "google_reviews": 1,
+   "journal_1": 1
   },
-  "gscClicks": 9,
-  "gscImpressions": 437
+  "gscClicks": 10,
+  "gscImpressions": 442
  },
  "daily": [
-  {
-   "date": "2026-11-19",
-   "views": 9,
-   "cta": 1
-  },
   {
    "date": "2026-11-20",
    "views": 5,
@@ -139,46 +135,53 @@
    "date": "2026-12-16",
    "views": 12,
    "cta": 1
+  },
+  {
+   "date": "2026-12-17",
+   "views": 9,
+   "cta": 2
   }
  ],
  "pages": [
   {
    "path": "/free-daily-journal",
-   "views": 26,
-   "prevViews": 13,
-   "users": 21,
+   "views": 25,
+   "prevViews": 15,
+   "users": 20,
    "cta": {
-    "journal_90": 7
+    "journal_90": 7,
+    "journal_1": 1
    },
-   "gscClicks": 5,
-   "gscImpressions": 84,
-   "gscPosition": 11.5,
+   "gscClicks": 4,
+   "gscImpressions": 96,
+   "gscPosition": 11.3,
    "topQuery": "90 day gratitude journal",
-   "allViews": 39,
+   "allViews": 40,
    "allCta": {
-    "journal_90": 14
+    "journal_90": 15,
+    "journal_1": 1
    },
-   "d7": 12,
+   "d7": 13,
    "prev7": 4
   },
   {
    "path": "/",
-   "views": 24,
-   "prevViews": 43,
-   "users": 21,
+   "views": 21,
+   "prevViews": 47,
+   "users": 20,
    "cta": {
     "google_reviews": 1
    },
-   "gscClicks": 3,
-   "gscImpressions": 244,
-   "gscPosition": 6.8,
+   "gscClicks": 5,
+   "gscImpressions": 239,
+   "gscPosition": 6.9,
    "topQuery": "community services placement",
-   "allViews": 67,
+   "allViews": 68,
    "allCta": {
     "google_reviews": 3,
     "email_chat": 1
    },
-   "d7": 10,
+   "d7": 11,
    "prev7": 2
   },
   {
@@ -188,12 +191,12 @@
    "users": 5,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 24,
-   "gscPosition": 8.6,
+   "gscImpressions": 22,
+   "gscPosition": 8.2,
    "topQuery": "simon support",
    "allViews": 16,
    "d7": 3,
-   "prev7": 2
+   "prev7": 1
   },
   {
    "path": "/job-catalyst",
@@ -224,6 +227,20 @@
    "prev7": 1
   },
   {
+   "path": "/faq",
+   "views": 4,
+   "prevViews": 3,
+   "users": 3,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 7,
+   "gscPosition": 15.7,
+   "topQuery": "ndis mentoring",
+   "allViews": 7,
+   "d7": 3,
+   "prev7": 1
+  },
+  {
    "path": "/resume-builder",
    "views": 3,
    "prevViews": 12,
@@ -244,9 +261,9 @@
    "users": 3,
    "cta": {},
    "gscClicks": 1,
-   "gscImpressions": 21,
-   "gscPosition": 11.4,
-   "topQuery": "simon farrugia",
+   "gscImpressions": 24,
+   "gscPosition": 11.3,
+   "topQuery": "community help",
    "allViews": 7,
    "d7": 2,
    "prev7": 0
@@ -272,9 +289,9 @@
    "users": 3,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
+   "gscImpressions": 3,
+   "gscPosition": 10,
+   "topQuery": "community services placement",
    "allViews": 6,
    "d7": 1,
    "prev7": 1
@@ -308,36 +325,92 @@
    "prev7": 1
   },
   {
-   "path": "/job-finder",
+   "path": "/delivery-driver-up",
+   "views": 3,
+   "prevViews": 0,
+   "users": 3,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 3,
+   "d7": 2,
+   "prev7": 1
+  },
+  {
+   "path": "/retail-assistant-tg",
+   "views": 3,
+   "prevViews": 0,
+   "users": 3,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 3,
+   "d7": 2,
+   "prev7": 1
+  },
+  {
+   "path": "/security-officer-vic",
+   "views": 3,
+   "prevViews": 0,
+   "users": 3,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 3,
+   "d7": 2,
+   "prev7": 1
+  },
+  {
+   "path": "/customer-service-sas",
    "views": 2,
-   "prevViews": 11,
+   "prevViews": 0,
    "users": 2,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 32,
-   "gscPosition": 18.1,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 2,
+   "d7": 2,
+   "prev7": 0
+  },
+  {
+   "path": "/ndis-application-support",
+   "views": 2,
+   "prevViews": 0,
+   "users": 2,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 2,
+   "d7": 2,
+   "prev7": 0
+  },
+  {
+   "path": "/job-finder",
+   "views": 1,
+   "prevViews": 12,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 26,
+   "gscPosition": 18.4,
    "topQuery": "jobfinder",
    "allViews": 13
   },
   {
-   "path": "/faq",
-   "views": 2,
-   "prevViews": 3,
-   "users": 2,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 7,
-   "gscPosition": 15.7,
-   "topQuery": "ndis mentoring",
-   "allViews": 5,
-   "d7": 1,
-   "prev7": 1
-  },
-  {
    "path": "/cover-letter-builder",
-   "views": 2,
-   "prevViews": 2,
-   "users": 2,
+   "views": 1,
+   "prevViews": 3,
+   "users": 1,
    "cta": {},
    "gscClicks": 0,
    "gscImpressions": 0,
@@ -346,88 +419,6 @@
    "allViews": 4,
    "prev7": 1,
    "d7": 0
-  },
-  {
-   "path": "/delivery-driver-up",
-   "views": 2,
-   "prevViews": 0,
-   "users": 2,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 2,
-   "d7": 1,
-   "prev7": 1
-  },
-  {
-   "path": "/retail-assistant-tg",
-   "views": 2,
-   "prevViews": 0,
-   "users": 2,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 2,
-   "d7": 1,
-   "prev7": 1
-  },
-  {
-   "path": "/security-officer-vic",
-   "views": 2,
-   "prevViews": 0,
-   "users": 2,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 2,
-   "d7": 1,
-   "prev7": 1
-  },
-  {
-   "path": "/customer-service-sas",
-   "views": 1,
-   "prevViews": 0,
-   "users": 1,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 1,
-   "d7": 1,
-   "prev7": 0
-  },
-  {
-   "path": "/job-catalyst-clinics",
-   "views": 1,
-   "prevViews": 0,
-   "users": 1,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 1
-  },
-  {
-   "path": "/ndis-application-support",
-   "views": 1,
-   "prevViews": 0,
-   "users": 1,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 1,
-   "d7": 1,
-   "prev7": 0
   },
   {
    "path": "/Y292ZXItbG",
@@ -440,6 +431,18 @@
    "gscPosition": null,
    "topQuery": null,
    "allViews": 2
+  },
+  {
+   "path": "/job-catalyst-clinics",
+   "views": 0,
+   "prevViews": 1,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1
   },
   {
    "path": "/downloads/daily-journal-1-day.pdf",
@@ -468,29 +471,29 @@
   {
    "query": "community services placement",
    "clicks": 0,
-   "impressions": 37,
-   "position": 7.2,
+   "impressions": 41,
+   "position": 7.1,
    "page": "/"
   },
   {
    "query": "community service placement",
    "clicks": 0,
-   "impressions": 26,
-   "position": 10.4,
+   "impressions": 25,
+   "position": 10.5,
    "page": "/"
   },
   {
    "query": "community help",
    "clicks": 0,
-   "impressions": 22,
-   "position": 5.7,
+   "impressions": 23,
+   "position": 5.8,
    "page": "/"
   },
   {
    "query": "local community support",
    "clicks": 0,
-   "impressions": 16,
-   "position": 3.3,
+   "impressions": 14,
+   "position": 3.5,
    "page": "/"
   },
   {
@@ -510,8 +513,8 @@
   {
    "query": "simon support",
    "clicks": 0,
-   "impressions": 6,
-   "position": 8,
+   "impressions": 5,
+   "position": 8.4,
    "page": "/contact"
   },
   {
@@ -536,20 +539,6 @@
    "page": "/downloads/daily-journal-1-day.pdf"
   },
   {
-   "query": "part time jobs in australia",
-   "clicks": 0,
-   "impressions": 4,
-   "position": 24.3,
-   "page": "/job-finder"
-  },
-  {
-   "query": "community helping",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 14.3,
-   "page": "/"
-  },
-  {
    "query": "community service job",
    "clicks": 0,
    "impressions": 3,
@@ -569,13 +558,6 @@
    "impressions": 3,
    "position": 50,
    "page": "/about"
-  },
-  {
-   "query": "help support",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 21.3,
-   "page": "/contact"
   },
   {
    "query": "gratitude journal pdf free download",
@@ -599,11 +581,25 @@
    "page": "/"
   },
   {
+   "query": "community helping",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 15.5,
+   "page": "/"
+  },
+  {
    "query": "simon farrugia",
    "clicks": 0,
    "impressions": 2,
    "position": 7.5,
    "page": "/about"
+  },
+  {
+   "query": "help support",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 22.5,
+   "page": "/contact"
   },
   {
    "query": "ndis mentoring",
@@ -631,6 +627,13 @@
    "clicks": 0,
    "impressions": 2,
    "position": 23,
+   "page": "/job-finder"
+  },
+  {
+   "query": "part time jobs in australia",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 26.5,
    "page": "/job-finder"
   },
   {
@@ -769,11 +772,6 @@
  ],
  "gscDaily": [
   {
-   "date": "2026-11-17",
-   "clicks": 1,
-   "impressions": 24
-  },
-  {
    "date": "2026-11-18",
    "clicks": 0,
    "impressions": 17
@@ -907,16 +905,22 @@
    "date": "2026-12-14",
    "clicks": 0,
    "impressions": 17
+  },
+  {
+   "date": "2026-12-15",
+   "clicks": 2,
+   "impressions": 22
   }
  ],
  "allTime": {
   "start": "2026-10-27",
-  "views": 214,
-  "users": 178,
+  "views": 223,
+  "users": 186,
   "cta": {
-   "journal_90": 14,
+   "journal_90": 15,
    "google_reviews": 3,
-   "email_chat": 1
+   "email_chat": 1,
+   "journal_1": 1
   },
   "daily": [
    {
@@ -1128,6 +1132,11 @@
     "date": "2026-12-16",
     "views": 12,
     "cta": 1
+   },
+   {
+    "date": "2026-12-17",
+    "views": 9,
+    "cta": 2
    }
   ]
  },
@@ -1136,31 +1145,27 @@
    {
     "source": "(direct)",
     "medium": "(none)",
-    "sessions": 50
+    "sessions": 52
    },
    {
     "source": "chatgpt.com",
     "medium": "ai-assistant",
-    "sessions": 17
+    "sessions": 16
    },
    {
     "source": "google",
     "medium": "organic",
-    "sessions": 10
+    "sessions": 12
    }
   ],
   "referrers": [
    {
+    "url": "https://www.google.com/",
+    "views": 11
+   },
+   {
     "url": "https://chatgpt.com/",
     "views": 9
-   },
-   {
-    "url": "https://www.google.com/",
-    "views": 9
-   },
-   {
-    "url": "android-app://com.google.android.gm/",
-    "views": 2
    },
    {
     "url": "android-app://com.google.android.googlequicksearchbox/",
@@ -1172,12 +1177,6 @@
    }
   ],
   "daily": [
-   {
-    "date": "2026-12-03",
-    "source": "(direct)",
-    "medium": "(none)",
-    "sessions": 1
-   },
    {
     "date": "2026-12-04",
     "source": "google",
@@ -1285,6 +1284,18 @@
     "source": "(direct)",
     "medium": "(none)",
     "sessions": 1
+   },
+   {
+    "date": "2026-12-17",
+    "source": "(direct)",
+    "medium": "(none)",
+    "sessions": 5
+   },
+   {
+    "date": "2026-12-17",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2
    }
   ]
  }
