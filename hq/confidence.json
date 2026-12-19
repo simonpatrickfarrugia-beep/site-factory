@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-18T00:56:55Z",
- "day": "2026-12-18",
+ "generatedAt": "2026-12-19T00:51:18Z",
+ "day": "2026-12-19",
  "micro": {
   "items": [
    {
@@ -16,7 +16,7 @@
    {
     "key": "shipped",
     "label": "Site improvements shipped",
-    "value": 6,
+    "value": 3,
     "target": 3,
     "status": "green",
     "unit": "",
@@ -107,34 +107,27 @@
   "shipped": {
    "discountmate": [
     "DiscountMate: +5 stores, 20 new offers, 7 ended",
-    "DiscountMate: +5 stores, 8 new offers, 1 ended",
-    "DiscountMate: +0 stores, 0 new offers, 1 ended"
+    "DiscountMate: +5 stores, 8 new offers, 1 ended"
    ],
    "simon-says-travel": [
     "Simon Says Travel: auto-fix: link last month's report from the home page"
-   ],
-   "trailers": [
-    "Trailers: hand-set genres on queue items; requeue 5 review items"
-   ],
-   "vic": [
-    "Vic: publish Rosebud, Prahran, Albert Park, Seymour, Bacchus Marsh (84 towns)"
    ]
   },
   "note": "Outreach (emails sent vs warm-up, follow-ups) is added live by IMN HQ from D1."
  },
  "macro": {
   "status": "amber",
-  "summary": "1 green, 3 amber, 1 red · trend up on 3, down on 1 of 5 sites",
+  "summary": "1 green, 2 amber, 2 red · trend up on 2, down on 1 of 5 sites",
   "sites": [
    {
     "id": "trailers",
     "name": "movietrailer.channel",
-    "age": 62,
-    "status": "amber",
-    "trend": "up",
-    "views28": 77,
-    "prev28": 73,
-    "impr28": 137,
+    "age": 63,
+    "status": "red",
+    "trend": "flat",
+    "views28": 85,
+    "prev28": 69,
+    "impr28": 128,
     "clicks28": 0,
     "money28": 1,
     "target": {
@@ -142,37 +135,37 @@
      "moneyClicks": 30
     },
     "targetConfirmed": true,
-    "pace": 0.04,
-    "moneyPace": 0.16,
+    "pace": 0.05,
+    "moneyPace": 0.15,
     "growth": {
-     "views": 2.24,
-     "impressions": 0.9
+     "views": 2.58,
+     "impressions": 0.88
     },
     "imprWeeks": [
-     31,
+     18,
      11,
-     8,
-     20,
-     27,
+     9,
+     30,
+     23,
      47,
-     43,
-     20
+     36,
+     22
     ],
-    "gscDays": 60,
+    "gscDays": 61,
     "why": [
-     "77 visits vs 1,715 expected by day 62 (4% of pace)",
-     "Google impressions down 10% (last 14 days vs the 14 before, spikes smoothed)"
+     "85 visits vs 1,757 expected by day 63 (5% of pace)",
+     "Google impressions down 12% (last 14 days vs the 14 before, spikes smoothed)"
     ]
    },
    {
     "id": "vic",
     "name": "victours.com.au",
-    "age": 59,
+    "age": 60,
     "status": "amber",
     "trend": "up",
-    "views28": 107,
-    "prev28": 83,
-    "impr28": 2033,
+    "views28": 105,
+    "prev28": 86,
+    "impr28": 2030,
     "clicks28": 0,
     "money28": 0,
     "target": {
@@ -180,72 +173,72 @@
      "moneyClicks": 20
     },
     "targetConfirmed": true,
-    "pace": 0.2,
+    "pace": 0.19,
     "moneyPace": 0.0,
     "growth": {
-     "views": 2.09,
-     "impressions": 1.17
+     "views": 1.88,
+     "impressions": 1.11
     },
     "imprWeeks": [
-     2342,
-     96,
-     133,
-     249,
-     400,
-     551,
+     2353,
+     101,
+     137,
+     276,
+     394,
      579,
-     502
+     634,
+     422
     ],
-    "gscDays": 57,
+    "gscDays": 58,
     "why": [
-     "107 visits vs 531 expected by day 59 (20% of pace)",
-     "Google impressions up 17% (last 14 days vs the 14 before, spikes smoothed)"
+     "105 visits vs 544 expected by day 60 (19% of pace)",
+     "Google impressions up 11% (last 14 days vs the 14 before, spikes smoothed)"
     ]
    },
    {
     "id": "community-help-co",
     "name": "Community Help Co",
-    "age": 57,
+    "age": 58,
     "status": "green",
     "trend": "up",
     "views28": 98,
-    "prev28": 116,
-    "impr28": 437,
-    "clicks28": 9,
+    "prev28": 125,
+    "impr28": 442,
+    "clicks28": 10,
     "money28": null,
     "target": null,
     "targetConfirmed": false,
     "pace": null,
     "moneyPace": null,
     "growth": {
-     "views": 1.88,
-     "impressions": 1.11
+     "views": 2.41,
+     "impressions": 1.23
     },
     "imprWeeks": [
-     89,
-     152,
-     89,
-     127,
-     101,
-     84,
-     94,
-     112
+     122,
+     129,
+     99,
+     131,
+     92,
+     81,
+     97,
+     119
     ],
-    "gscDays": 55,
+    "gscDays": 56,
     "why": [
      "no 90-day target yet: judged on trend only",
-     "Google impressions up 11% (last 14 days vs the 14 before, spikes smoothed)"
+     "Google impressions up 23% (last 14 days vs the 14 before, spikes smoothed)"
     ]
    },
    {
     "id": "trade-admin",
     "name": "tradeadmin.com.au",
-    "age": 54,
+    "age": 55,
     "status": "amber",
     "trend": "flat",
-    "views28": 72,
-    "prev28": 39,
-    "impr28": 1572,
+    "views28": 76,
+    "prev28": 40,
+    "impr28": 1546,
     "clicks28": 4,
     "money28": 0,
     "target": {
@@ -253,32 +246,32 @@
      "moneyClicks": 5
     },
     "targetConfirmed": true,
-    "pace": 0.52,
+    "pace": 0.53,
     "moneyPace": 0.0,
     "growth": {
-     "views": 0.97,
-     "impressions": 0.89
+     "views": 1.17,
+     "impressions": 0.84
     },
     "imprWeeks": [
      0,
-     105,
-     213,
-     219,
-     341,
-     472,
-     392,
+     173,
+     192,
+     284,
+     367,
+     458,
+     360,
      332
     ],
-    "gscDays": 51,
+    "gscDays": 53,
     "why": [
-     "72 visits vs 139 expected by day 54 (52% of pace)",
-     "Google impressions down 11% (last 14 days vs the 14 before, spikes smoothed)"
+     "76 visits vs 143 expected by day 55 (53% of pace)",
+     "Google impressions down 16% (last 14 days vs the 14 before, spikes smoothed)"
     ]
    },
    {
     "id": "paycalc",
     "name": "mypaycalc.com.au",
-    "age": 50,
+    "age": 51,
     "status": "red",
     "trend": "down",
     "views28": 49,
@@ -294,7 +287,7 @@
     "pace": 0.08,
     "moneyPace": null,
     "growth": {
-     "views": 0.8,
+     "views": 0.87,
      "impressions": 0.45
     },
     "imprWeeks": [
@@ -309,7 +302,7 @@
     ],
     "gscDays": 48,
     "why": [
-     "49 visits vs 621 expected by day 50 (8% of pace)",
+     "49 visits vs 640 expected by day 51 (8% of pace)",
      "Google impressions down 55% (last 14 days vs the 14 before, spikes smoothed)"
     ]
    }
@@ -319,15 +312,15 @@
   {
    "id": "trailers",
    "name": "movietrailer.channel",
-   "monthlyGrowth": 0.97,
+   "monthlyGrowth": 0.96,
    "measured": 0.85,
    "rows": [
     {
      "horizon": "3 months",
      "visits": {
-      "low": 54,
-      "likely": 67,
-      "high": 74
+      "low": 60,
+      "likely": 73,
+      "high": 80
      },
      "money": {
       "low": 0,
@@ -338,9 +331,9 @@
     {
      "horizon": "6 months",
      "visits": {
-      "low": 48,
-      "likely": 64,
-      "high": 72
+      "low": 52,
+      "likely": 69,
+      "high": 77
      },
      "money": {
       "low": 0,
@@ -351,9 +344,9 @@
     {
      "horizon": "12 months",
      "visits": {
-      "low": 45,
-      "likely": 61,
-      "high": 69
+      "low": 49,
+      "likely": 66,
+      "high": 74
      },
      "money": {
       "low": 0,
@@ -367,46 +360,46 @@
   {
    "id": "vic",
    "name": "victours.com.au",
-   "monthlyGrowth": 1.32,
-   "measured": 1.37,
+   "monthlyGrowth": 1.24,
+   "measured": 1.23,
    "rows": [
     {
      "horizon": "3 months",
      "visits": {
-      "low": 130,
-      "likely": 210,
-      "high": 310
+      "low": 120,
+      "likely": 170,
+      "high": 240
      },
      "money": {
       "low": 0,
       "likely": 1,
-      "high": 3
+      "high": 2
      }
     },
     {
      "horizon": "6 months",
      "visits": {
-      "low": 140,
-      "likely": 310,
-      "high": 640
+      "low": 120,
+      "likely": 230,
+      "high": 420
      },
      "money": {
       "low": 0,
-      "likely": 2,
-      "high": 6
+      "likely": 1,
+      "high": 4
      }
     },
     {
      "horizon": "12 months",
      "visits": {
-      "low": 140,
-      "likely": 450,
-      "high": 1450
+      "low": 130,
+      "likely": 300,
+      "high": 790
      },
      "money": {
       "low": 0,
       "likely": 2,
-      "high": 14
+      "high": 7
      }
     }
    ],
@@ -415,31 +408,31 @@
   {
    "id": "community-help-co",
    "name": "Community Help Co",
-   "monthlyGrowth": 1.24,
-   "measured": 1.23,
+   "monthlyGrowth": 1.41,
+   "measured": 1.51,
    "rows": [
     {
      "horizon": "3 months",
      "visits": {
-      "low": 110,
-      "likely": 160,
-      "high": 220
+      "low": 120,
+      "likely": 220,
+      "high": 350
      }
     },
     {
      "horizon": "6 months",
      "visits": {
-      "low": 120,
-      "likely": 220,
-      "high": 390
+      "low": 140,
+      "likely": 370,
+      "high": 830
      }
     },
     {
      "horizon": "12 months",
      "visits": {
-      "low": 120,
-      "likely": 280,
-      "high": 740
+      "low": 140,
+      "likely": 580,
+      "high": 2290
      }
     }
    ],
@@ -454,9 +447,9 @@
     {
      "horizon": "3 months",
      "visits": {
-      "low": 50,
-      "likely": 69,
-      "high": 79
+      "low": 53,
+      "likely": 71,
+      "high": 81
      },
      "money": {
       "low": 0,
@@ -467,8 +460,8 @@
     {
      "horizon": "6 months",
      "visits": {
-      "low": 44,
-      "likely": 69,
+      "low": 47,
+      "likely": 70,
       "high": 84
      },
      "money": {
@@ -480,9 +473,9 @@
     {
      "horizon": "12 months",
      "visits": {
-      "low": 42,
-      "likely": 69,
-      "high": 90
+      "low": 44,
+      "likely": 70,
+      "high": 88
      },
      "money": {
       "low": 0,
