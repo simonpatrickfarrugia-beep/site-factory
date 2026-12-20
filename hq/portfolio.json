@@ -216,7 +216,7 @@
  "actions": [
   {
    "who": "Claude",
-   "what": "Vic towns: 84 live. 14 Dec: published Rosebud, Prahran, Albert Park, Seymour, Bacchus Marsh; held Elwood (St Kilda covers it, none to stay) and Avoca (11 places). Re-probing Werribee, Horsham, Northcote, Hastings, Euroa (Overpass failed 7 Dec) + Kilmore, Camperdown, Orbost, Leongatha, Dimboola, Corryong, Lancefield; publish the ~25+ ones next Monday",
+   "what": "Vic towns: 87 live. 21 Dec: published Werribee, Northcote, Euroa (intros from our own map data; fact-check against Wikipedia next run); held Hastings (mostly local reserves, 1 to stay), Camperdown, Orbost, Leongatha, Dimboola, Corryong, Lancefield (under 25). Probing Horsham, Kilmore (Overpass failed 13 Dec) + Korumburra, Alexandra, Romsey, Koroit, Chiltern, Mirboo North; publish the ~25+ ones next Monday. After that the towns list is used up",
    "site": "vic"
   },
   {
@@ -226,7 +226,7 @@
   },
   {
    "who": "Claude",
-   "what": "Trailers: classics stuck in review. 7 Dec: imdbIds pinned for The African Queen, Old Yeller and Freaky Friday (1976); Sunset Blvd. renamed Sunset Boulevard (OMDb's title); check they publish. Simon, 7 Dec: scrap ambiguous feed trailers rather than chase them (7 rejected).",
+   "what": "Trailers: classics stuck in review. 21 Dec: pinned 28 Days Later (tt0289043; OMDb matched the making-of); check it publishes. Still for Simon: High Life (wrong imdbId), Rabbit-Proof Fence and Goldfinger (no official trailer). Simon, 7 Dec: scrap ambiguous feed trailers rather than chase them.",
    "site": "trailers"
   },
   {
@@ -1013,23 +1013,6 @@
    "brand": "vic"
   },
   {
-   "id": "cf-disconnect-workers-builds",
-   "kind": "do",
-   "mins": 5,
-   "what": "Optional tidy-up: Cloudflare → Workers & Pages → each Worker (site-factory, victours, community-help-co, trade-admin, paycalc, simon-says-travel, imn, backyard-wild, imn-hq, imn-mail, trailer-pipeline, chc-checkin) → Settings → Build → Disconnect. GitHub now deploys everything, so this just stops 12 failed Workers Builds checks on every commit.",
-   "why": "Workers Builds has failed on every build since 25 Nov 2026; GitHub Actions took over all deploys the same night (docs/DEPLOY.md). Leaving it connected is harmless, just noisy.",
-   "link": "https://dash.cloudflare.com/bd71912d12f39531b15f3686dfc10512/workers-and-pages",
-   "linkLabel": "Workers & Pages",
-   "done": false,
-   "addedAt": "2026-11-25",
-   "brand": "imn",
-   "ready": {
-    "what": "Steps in order, for each of the 12 Workers: open https://dash.cloudflare.com/bd71912d12f39531b15f3686dfc10512/workers-and-pages → click the Worker → Settings → Build → Disconnect → confirm. Order: site-factory, victours, community-help-co, trade-admin, paycalc, simon-says-travel, imn, backyard-wild, imn-hq, imn-mail, trailer-pipeline, chc-checkin. Nothing breaks: deploys already run from GitHub.",
-    "link": "https://dash.cloudflare.com/bd71912d12f39531b15f3686dfc10512/workers-and-pages",
-    "at": "2026-11-30"
-   }
-  },
-  {
    "id": "sprint-first-dollar-extend",
    "kind": "decide",
    "sprint": true,
@@ -1149,18 +1132,18 @@
    "id": "dm-worker-approve",
    "kind": "do",
    "sprint": false,
-   "mins": 1,
-   "what": "DiscountMate worker: let its scheduled runs read web pages. In the Claude app → Scheduled tasks → the DiscountMate worker → turn on 'Automatically approve' (if your account offers it)",
-   "why": "Its last 2 runs (11 and 14 Dec) checked 0 stores because reading store pages needs an approval nobody is there to give at 5:37am. 13 stores' offers go stale until this is on. Needs your app, so Claude can't do it.",
+   "mins": 2,
+   "what": "Let 2 scheduled tasks read web pages: in the Claude app → Scheduled tasks → the DiscountMate worker, then the Weekly autopilot → turn on 'Automatically approve' in each (if your account offers it)",
+   "why": "DiscountMate worker runs on 11, 14 and 20 Dec checked 0 stores, and the 21 Dec autopilot couldn't open Wikipedia to fact-check new Vic town intros (so they were written from our own map data only). Reading pages needs an approval nobody is there to give at dawn. Needs your app, so Claude can't do it.",
    "link": "https://claude.ai/code",
    "linkLabel": "Claude scheduled tasks",
    "done": false,
    "addedAt": "2026-12-14",
    "brand": "discountmate",
    "ready": {
-    "what": "One switch: open the DiscountMate worker scheduled task's settings and turn on Automatically approve. If that option isn't there, open its latest run, reply 'run again' and tap Allow.",
+    "what": "Two switches: open each scheduled task's settings (DiscountMate worker, Weekly autopilot) and turn on Automatically approve. If the option isn't there, open its latest run, reply 'run again' and tap Allow.",
     "link": "https://claude.ai/code",
-    "at": "2026-12-14"
+    "at": "2026-12-21"
    }
   }
  ],
@@ -1211,6 +1194,23 @@
    "done": false,
    "addedAt": "2026-11-05",
    "brand": "trade-admin"
+  },
+  {
+   "id": "cf-disconnect-workers-builds",
+   "kind": "do",
+   "mins": 5,
+   "what": "Optional tidy-up: Cloudflare → Workers & Pages → each Worker (site-factory, victours, community-help-co, trade-admin, paycalc, simon-says-travel, imn, backyard-wild, imn-hq, imn-mail, trailer-pipeline, chc-checkin) → Settings → Build → Disconnect. GitHub now deploys everything, so this just stops 12 failed Workers Builds checks on every commit.",
+   "why": "Workers Builds has failed on every build since 25 Nov 2026; GitHub Actions took over all deploys the same night (docs/DEPLOY.md). Leaving it connected is harmless, just noisy. Parked 21 Dec by the autopilot: optional and harmless, keeps the list under 10.",
+   "link": "https://dash.cloudflare.com/bd71912d12f39531b15f3686dfc10512/workers-and-pages",
+   "linkLabel": "Workers & Pages",
+   "done": false,
+   "addedAt": "2026-11-25",
+   "brand": "imn",
+   "ready": {
+    "what": "Steps in order, for each of the 12 Workers: open https://dash.cloudflare.com/bd71912d12f39531b15f3686dfc10512/workers-and-pages → click the Worker → Settings → Build → Disconnect → confirm. Order: site-factory, victours, community-help-co, trade-admin, paycalc, simon-says-travel, imn, backyard-wild, imn-hq, imn-mail, trailer-pipeline, chc-checkin. Nothing breaks: deploys already run from GitHub.",
+    "link": "https://dash.cloudflare.com/bd71912d12f39531b15f3686dfc10512/workers-and-pages",
+    "at": "2026-11-30"
+   }
   }
  ],
  "sprint": null
