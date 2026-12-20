@@ -1,6 +1,6 @@
 {
  "_source": "OpenStreetMap routing (OSRM car profile, routing.openstreetmap.de). Estimates with no traffic. Data © OpenStreetMap contributors (ODbL).",
- "fetchedAt": "2026-12-12T19:53:17+00:00",
+ "fetchedAt": "2026-12-20T21:10:23+00:00",
  "from": {
   "name": "Melbourne CBD",
   "centre": [
@@ -33,9 +33,9 @@
      "mins": 38,
      "km": 36
     },
-    "sorrento": {
-     "mins": 151,
-     "km": 178
+    "werribee": {
+     "mins": 38,
+     "km": 42
     }
    }
   },
@@ -43,6 +43,10 @@
    "mins": 4,
    "km": 2,
    "near": {
+    "albert-park": {
+     "mins": 5,
+     "km": 3
+    },
     "docklands": {
      "mins": 6,
      "km": 4
@@ -62,10 +66,6 @@
     "collingwood": {
      "mins": 9,
      "km": 6
-    },
-    "richmond": {
-     "mins": 8,
-     "km": 5
     }
    }
   },
@@ -76,6 +76,10 @@
     "daylesford": {
      "mins": 39,
      "km": 43
+    },
+    "bacchus-marsh": {
+     "mins": 44,
+     "km": 57
     },
     "maryborough": {
      "mins": 60,
@@ -92,15 +96,11 @@
     "geelong": {
      "mins": 79,
      "km": 86
-    },
-    "ararat": {
-     "mins": 72,
-     "km": 93
     }
    }
   },
   "bendigo": {
-   "mins": 118,
+   "mins": 117,
    "km": 151,
    "near": {
     "castlemaine": {
@@ -123,9 +123,9 @@
      "mins": 66,
      "km": 75
     },
-    "echuca": {
-     "mins": 81,
-     "km": 92
+    "seymour": {
+     "mins": 79,
+     "km": 96
     }
    }
   },
@@ -145,6 +145,10 @@
      "mins": 39,
      "km": 43
     },
+    "bacchus-marsh": {
+     "mins": 47,
+     "km": 56
+    },
     "maryborough": {
      "mins": 56,
      "km": 62
@@ -152,10 +156,6 @@
     "bendigo": {
      "mins": 65,
      "km": 74
-    },
-    "heathcote": {
-     "mins": 76,
-     "km": 88
     }
    }
   },
@@ -179,18 +179,18 @@
      "mins": 21,
      "km": 21
     },
+    "rosebud": {
+     "mins": 23,
+     "km": 24
+    },
     "rye": {
      "mins": 34,
      "km": 36
-    },
-    "flinders": {
-     "mins": 31,
-     "km": 35
     }
    }
   },
   "bright": {
-   "mins": 242,
+   "mins": 241,
    "km": 315,
    "near": {
     "harrietville": {
@@ -253,6 +253,14 @@
    "mins": 10,
    "km": 7,
    "near": {
+    "prahran": {
+     "mins": 5,
+     "km": 3
+    },
+    "albert-park": {
+     "mins": 5,
+     "km": 3
+    },
     "south-yarra": {
      "mins": 5,
      "km": 3
@@ -268,14 +276,6 @@
     "richmond": {
      "mins": 10,
      "km": 7
-    },
-    "port-melbourne": {
-     "mins": 10,
-     "km": 7
-    },
-    "docklands": {
-     "mins": 12,
-     "km": 8
     }
    }
   },
@@ -325,6 +325,10 @@
      "mins": 7,
      "km": 4
     },
+    "albert-park": {
+     "mins": 8,
+     "km": 5
+    },
     "fitzroy": {
      "mins": 9,
      "km": 5
@@ -332,10 +336,6 @@
     "footscray": {
      "mins": 8,
      "km": 5
-    },
-    "collingwood": {
-     "mins": 10,
-     "km": 6
     }
    }
   },
@@ -370,7 +370,7 @@
    }
   },
   "mildura": {
-   "mins": 406,
+   "mins": 405,
    "km": 542,
    "near": {
     "swan-hill": {
@@ -400,7 +400,7 @@
    }
   },
   "echuca": {
-   "mins": 179,
+   "mins": 178,
    "km": 212,
    "near": {
     "shepparton": {
@@ -415,17 +415,17 @@
      "mins": 77,
      "km": 97
     },
+    "euroa": {
+     "mins": 103,
+     "km": 118
+    },
+    "seymour": {
+     "mins": 113,
+     "km": 136
+    },
     "yarrawonga": {
      "mins": 113,
      "km": 137
-    },
-    "castlemaine": {
-     "mins": 114,
-     "km": 131
-    },
-    "benalla": {
-     "mins": 115,
-     "km": 132
     }
    }
   },
@@ -433,6 +433,10 @@
    "mins": 8,
    "km": 5,
    "near": {
+    "prahran": {
+     "mins": 5,
+     "km": 2
+    },
     "richmond": {
      "mins": 6,
      "km": 3
@@ -445,23 +449,19 @@
      "mins": 5,
      "km": 3
     },
+    "albert-park": {
+     "mins": 5,
+     "km": 4
+    },
     "collingwood": {
      "mins": 7,
      "km": 4
-    },
-    "fitzroy": {
-     "mins": 9,
-     "km": 5
-    },
-    "carlton": {
-     "mins": 9,
-     "km": 6
     }
    }
   },
   "lakes-entrance": {
    "mins": 258,
-   "km": 318,
+   "km": 317,
    "near": {
     "metung": {
      "mins": 22,
@@ -501,6 +501,10 @@
      "mins": 185,
      "km": 210
     },
+    "rosebud": {
+     "mins": 23,
+     "km": 18
+    },
     "dromana": {
      "mins": 26,
      "km": 23
@@ -512,10 +516,6 @@
     "barwon-heads": {
      "mins": 173,
      "km": 199
-    },
-    "red-hill": {
-     "mins": 36,
-     "km": 31
     }
    }
   },
@@ -569,20 +569,24 @@
      "mins": 9,
      "km": 4
     },
+    "northcote": {
+     "mins": 8,
+     "km": 5
+    },
     "docklands": {
      "mins": 9,
      "km": 5
-    },
-    "brunswick": {
-     "mins": 9,
-     "km": 6
     }
    }
   },
   "shepparton": {
-   "mins": 141,
+   "mins": 140,
    "km": 178,
    "near": {
+    "euroa": {
+     "mins": 42,
+     "km": 49
+    },
     "benalla": {
      "mins": 51,
      "km": 61
@@ -595,17 +599,13 @@
      "mins": 67,
      "km": 81
     },
+    "seymour": {
+     "mins": 62,
+     "km": 81
+    },
     "wangaratta": {
      "mins": 80,
      "km": 100
-    },
-    "heathcote": {
-     "mins": 87,
-     "km": 106
-    },
-    "mansfield": {
-     "mins": 100,
-     "km": 118
     }
    }
   },
@@ -686,7 +686,7 @@
      "km": 99
     },
     "warburton": {
-     "mins": 111,
+     "mins": 112,
      "km": 134
     },
     "wonthaggi": {
@@ -723,9 +723,9 @@
      "mins": 34,
      "km": 34
     },
-    "belgrave": {
-     "mins": 40,
-     "km": 42
+    "rosebud": {
+     "mins": 31,
+     "km": 37
     }
    }
   },
@@ -733,6 +733,10 @@
    "mins": 10,
    "km": 6,
    "near": {
+    "northcote": {
+     "mins": 7,
+     "km": 4
+    },
     "carlton": {
      "mins": 8,
      "km": 5
@@ -752,10 +756,36 @@
     "southbank": {
      "mins": 13,
      "km": 7
+    }
+   }
+  },
+  "werribee": {
+   "mins": 32,
+   "km": 32,
+   "near": {
+    "williamstown": {
+     "mins": 23,
+     "km": 24
     },
     "footscray": {
-     "mins": 13,
-     "km": 9
+     "mins": 23,
+     "km": 25
+    },
+    "port-melbourne": {
+     "mins": 25,
+     "km": 28
+    },
+    "docklands": {
+     "mins": 28,
+     "km": 30
+    },
+    "albert-park": {
+     "mins": 29,
+     "km": 32
+    },
+    "southbank": {
+     "mins": 27,
+     "km": 31
     }
    }
   },
@@ -813,9 +843,9 @@
      "mins": 47,
      "km": 45
     },
-    "richmond": {
-     "mins": 62,
-     "km": 61
+    "northcote": {
+     "mins": 63,
+     "km": 60
     }
    }
   },
@@ -857,6 +887,10 @@
      "mins": 14,
      "km": 11
     },
+    "albert-park": {
+     "mins": 18,
+     "km": 14
+    },
     "docklands": {
      "mins": 17,
      "km": 13
@@ -872,10 +906,6 @@
     "st-kilda": {
      "mins": 21,
      "km": 17
-    },
-    "south-yarra": {
-     "mins": 19,
-     "km": 16
     }
    }
   },
@@ -910,7 +940,7 @@
    }
   },
   "castlemaine": {
-   "mins": 97,
+   "mins": 96,
    "km": 128,
    "near": {
     "kyneton": {
@@ -1030,7 +1060,7 @@
    }
   },
   "swan-hill": {
-   "mins": 258,
+   "mins": 257,
    "km": 335,
    "near": {
     "echuca": {
@@ -1079,13 +1109,13 @@
      "mins": 8,
      "km": 5
     },
+    "prahran": {
+     "mins": 9,
+     "km": 5
+    },
     "carlton": {
      "mins": 8,
      "km": 5
-    },
-    "st-kilda": {
-     "mins": 9,
-     "km": 7
     }
    }
   },
@@ -1127,6 +1157,10 @@
      "mins": 8,
      "km": 6
     },
+    "albert-park": {
+     "mins": 6,
+     "km": 4
+    },
     "southbank": {
      "mins": 6,
      "km": 4
@@ -1142,10 +1176,6 @@
     "carlton": {
      "mins": 12,
      "km": 8
-    },
-    "south-yarra": {
-     "mins": 10,
-     "km": 7
     }
    }
   },
@@ -1169,13 +1199,13 @@
      "mins": 176,
      "km": 205
     },
+    "rosebud": {
+     "mins": 164,
+     "km": 194
+    },
     "dromana": {
      "mins": 159,
      "km": 187
-    },
-    "geelong": {
-     "mins": 34,
-     "km": 31
     }
    }
   },
@@ -1186,6 +1216,10 @@
     "sorrento": {
      "mins": 10,
      "km": 8
+    },
+    "rosebud": {
+     "mins": 14,
+     "km": 13
     },
     "dromana": {
      "mins": 18,
@@ -1202,10 +1236,6 @@
     "flinders": {
      "mins": 24,
      "km": 27
-    },
-    "mount-martha": {
-     "mins": 28,
-     "km": 30
     }
    }
   },
@@ -1214,7 +1244,7 @@
    "km": 106,
    "near": {
     "warburton": {
-     "mins": 70,
+     "mins": 71,
      "km": 77
     },
     "traralgon": {
@@ -1259,13 +1289,43 @@
      "mins": 9,
      "km": 6
     },
+    "northcote": {
+     "mins": 7,
+     "km": 4
+    },
     "south-yarra": {
      "mins": 7,
      "km": 5
+    }
+   }
+  },
+  "northcote": {
+   "mins": 12,
+   "km": 8,
+   "near": {
+    "collingwood": {
+     "mins": 8,
+     "km": 4
     },
-    "docklands": {
+    "brunswick": {
+     "mins": 7,
+     "km": 4
+    },
+    "fitzroy": {
+     "mins": 8,
+     "km": 5
+    },
+    "carlton": {
+     "mins": 9,
+     "km": 5
+    },
+    "richmond": {
      "mins": 10,
-     "km": 6
+     "km": 7
+    },
+    "southbank": {
+     "mins": 14,
+     "km": 9
     }
    }
   },
@@ -1300,7 +1360,7 @@
    }
   },
   "yarrawonga": {
-   "mins": 206,
+   "mins": 205,
    "km": 271,
    "near": {
     "rutherglen": {
@@ -1330,8 +1390,8 @@
    }
   },
   "bairnsdale": {
-   "mins": 224,
-   "km": 281,
+   "mins": 223,
+   "km": 280,
    "near": {
     "metung": {
      "mins": 26,
@@ -1360,7 +1420,7 @@
    }
   },
   "kyneton": {
-   "mins": 68,
+   "mins": 67,
    "km": 85,
    "near": {
     "castlemaine": {
@@ -1375,6 +1435,10 @@
      "mins": 48,
      "km": 50
     },
+    "bacchus-marsh": {
+     "mins": 55,
+     "km": 65
+    },
     "bendigo": {
      "mins": 54,
      "km": 68
@@ -1382,10 +1446,6 @@
     "ballarat": {
      "mins": 75,
      "km": 77
-    },
-    "maryborough": {
-     "mins": 75,
-     "km": 92
     }
    }
   },
@@ -1431,6 +1491,10 @@
      "mins": 51,
      "km": 63
     },
+    "euroa": {
+     "mins": 58,
+     "km": 69
+    },
     "marysville": {
      "mins": 91,
      "km": 109
@@ -1442,10 +1506,6 @@
     "wangaratta": {
      "mins": 79,
      "km": 103
-    },
-    "healesville": {
-     "mins": 114,
-     "km": 138
     }
    }
   },
@@ -1476,6 +1536,36 @@
     "warragul": {
      "mins": 71,
      "km": 77
+    }
+   }
+  },
+  "rosebud": {
+   "mins": 75,
+   "km": 91,
+   "near": {
+    "dromana": {
+     "mins": 7,
+     "km": 7
+    },
+    "rye": {
+     "mins": 14,
+     "km": 13
+    },
+    "red-hill": {
+     "mins": 17,
+     "km": 16
+    },
+    "flinders": {
+     "mins": 19,
+     "km": 18
+    },
+    "sorrento": {
+     "mins": 23,
+     "km": 18
+    },
+    "mount-martha": {
+     "mins": 17,
+     "km": 18
     }
    }
   },
@@ -1517,6 +1607,10 @@
      "mins": 10,
      "km": 9
     },
+    "rosebud": {
+     "mins": 8,
+     "km": 7
+    },
     "mount-martha": {
      "mins": 12,
      "km": 12
@@ -1531,10 +1625,6 @@
     },
     "flinders": {
      "mins": 20,
-     "km": 23
-    },
-    "sorrento": {
-     "mins": 27,
      "km": 23
     }
    }
@@ -1566,6 +1656,36 @@
     "anglesea": {
      "mins": 38,
      "km": 41
+    }
+   }
+  },
+  "prahran": {
+   "mins": 11,
+   "km": 7,
+   "near": {
+    "south-yarra": {
+     "mins": 5,
+     "km": 2
+    },
+    "st-kilda": {
+     "mins": 5,
+     "km": 3
+    },
+    "richmond": {
+     "mins": 8,
+     "km": 5
+    },
+    "albert-park": {
+     "mins": 8,
+     "km": 6
+    },
+    "southbank": {
+     "mins": 9,
+     "km": 6
+    },
+    "collingwood": {
+     "mins": 11,
+     "km": 7
     }
    }
   },
@@ -1629,6 +1749,36 @@
     }
    }
   },
+  "albert-park": {
+   "mins": 7,
+   "km": 4,
+   "near": {
+    "southbank": {
+     "mins": 5,
+     "km": 3
+    },
+    "st-kilda": {
+     "mins": 5,
+     "km": 3
+    },
+    "south-yarra": {
+     "mins": 6,
+     "km": 4
+    },
+    "port-melbourne": {
+     "mins": 6,
+     "km": 4
+    },
+    "docklands": {
+     "mins": 8,
+     "km": 6
+    },
+    "prahran": {
+     "mins": 8,
+     "km": 5
+    }
+   }
+  },
   "marysville": {
    "mins": 98,
    "km": 98,
@@ -1660,7 +1810,7 @@
    }
   },
   "maryborough": {
-   "mins": 138,
+   "mins": 137,
    "km": 176,
    "near": {
     "castlemaine": {
@@ -1697,6 +1847,14 @@
      "mins": 9,
      "km": 6
     },
+    "prahran": {
+     "mins": 10,
+     "km": 7
+    },
+    "albert-park": {
+     "mins": 13,
+     "km": 9
+    },
     "south-yarra": {
      "mins": 13,
      "km": 9
@@ -1708,20 +1866,12 @@
     "richmond": {
      "mins": 17,
      "km": 12
-    },
-    "port-melbourne": {
-     "mins": 17,
-     "km": 13
-    },
-    "williamstown": {
-     "mins": 28,
-     "km": 22
     }
    }
   },
   "metung": {
    "mins": 250,
-   "km": 312,
+   "km": 311,
    "near": {
     "lakes-entrance": {
      "mins": 22,
@@ -1781,7 +1931,7 @@
   },
   "sale": {
    "mins": 170,
-   "km": 214,
+   "km": 213,
    "near": {
     "traralgon": {
      "mins": 43,
@@ -1817,6 +1967,10 @@
      "mins": 33,
      "km": 40
     },
+    "euroa": {
+     "mins": 37,
+     "km": 47
+    },
     "shepparton": {
      "mins": 50,
      "km": 61
@@ -1832,10 +1986,36 @@
     "myrtleford": {
      "mins": 65,
      "km": 84
+    }
+   }
+  },
+  "seymour": {
+   "mins": 84,
+   "km": 100,
+   "near": {
+    "heathcote": {
+     "mins": 41,
+     "km": 51
     },
-    "beechworth": {
-     "mins": 57,
-     "km": 74
+    "euroa": {
+     "mins": 41,
+     "km": 55
+    },
+    "kyneton": {
+     "mins": 86,
+     "km": 94
+    },
+    "yarra-glen": {
+     "mins": 78,
+     "km": 96
+    },
+    "shepparton": {
+     "mins": 62,
+     "km": 81
+    },
+    "marysville": {
+     "mins": 85,
+     "km": 105
     }
    }
   },
@@ -1846,6 +2026,10 @@
     "dromana": {
      "mins": 10,
      "km": 9
+    },
+    "rosebud": {
+     "mins": 17,
+     "km": 16
     },
     "mount-martha": {
      "mins": 15,
@@ -1862,10 +2046,6 @@
     "rye": {
      "mins": 28,
      "km": 26
-    },
-    "sorrento": {
-     "mins": 37,
-     "km": 32
     }
    }
   },
@@ -1915,6 +2095,10 @@
      "mins": 43,
      "km": 37
     },
+    "prahran": {
+     "mins": 40,
+     "km": 38
+    },
     "healesville": {
      "mins": 47,
      "km": 45
@@ -1922,10 +2106,6 @@
     "richmond": {
      "mins": 40,
      "km": 39
-    },
-    "frankston": {
-     "mins": 40,
-     "km": 43
     }
    }
   },
@@ -1949,13 +2129,13 @@
      "mins": 46,
      "km": 43
     },
+    "prahran": {
+     "mins": 46,
+     "km": 43
+    },
     "richmond": {
      "mins": 46,
      "km": 44
-    },
-    "south-yarra": {
-     "mins": 47,
-     "km": 46
     }
    }
   },
@@ -1990,7 +2170,7 @@
    }
   },
   "myrtleford": {
-   "mins": 215,
+   "mins": 214,
    "km": 284,
    "near": {
     "beechworth": {
@@ -2049,10 +2229,44 @@
     }
    }
   },
+  "bacchus-marsh": {
+   "mins": 51,
+   "km": 58,
+   "near": {
+    "werribee": {
+     "mins": 34,
+     "km": 38
+    },
+    "footscray": {
+     "mins": 41,
+     "km": 47
+    },
+    "williamstown": {
+     "mins": 45,
+     "km": 54
+    },
+    "daylesford": {
+     "mins": 47,
+     "km": 56
+    },
+    "port-melbourne": {
+     "mins": 44,
+     "km": 55
+    },
+    "docklands": {
+     "mins": 47,
+     "km": 56
+    }
+   }
+  },
   "heathcote": {
-   "mins": 102,
+   "mins": 101,
    "km": 115,
    "near": {
+    "seymour": {
+     "mins": 41,
+     "km": 51
+    },
     "bendigo": {
      "mins": 39,
      "km": 46
@@ -2069,13 +2283,9 @@
      "mins": 76,
      "km": 88
     },
-    "shepparton": {
-     "mins": 87,
-     "km": 106
-    },
-    "maryborough": {
-     "mins": 94,
-     "km": 107
+    "euroa": {
+     "mins": 77,
+     "km": 103
     }
    }
   },
@@ -2129,13 +2339,13 @@
      "mins": 43,
      "km": 43
     },
+    "northcote": {
+     "mins": 53,
+     "km": 51
+    },
     "marysville": {
      "mins": 47,
      "km": 48
-    },
-    "richmond": {
-     "mins": 52,
-     "km": 51
     }
    }
   },
@@ -2146,6 +2356,10 @@
     "red-hill": {
      "mins": 14,
      "km": 15
+    },
+    "rosebud": {
+     "mins": 20,
+     "km": 18
     },
     "dromana": {
      "mins": 20,
@@ -2162,10 +2376,6 @@
     "mount-martha": {
      "mins": 25,
      "km": 29
-    },
-    "sorrento": {
-     "mins": 33,
-     "km": 35
     }
    }
   },
@@ -2196,6 +2406,36 @@
     "ballarat": {
      "mins": 102,
      "km": 125
+    }
+   }
+  },
+  "euroa": {
+   "mins": 119,
+   "km": 152,
+   "near": {
+    "benalla": {
+     "mins": 36,
+     "km": 47
+    },
+    "shepparton": {
+     "mins": 42,
+     "km": 49
+    },
+    "seymour": {
+     "mins": 42,
+     "km": 55
+    },
+    "mansfield": {
+     "mins": 58,
+     "km": 69
+    },
+    "heathcote": {
+     "mins": 77,
+     "km": 103
+    },
+    "wangaratta": {
+     "mins": 65,
+     "km": 87
     }
    }
   },
@@ -2245,6 +2485,10 @@
      "mins": 15,
      "km": 15
     },
+    "rosebud": {
+     "mins": 17,
+     "km": 18
+    },
     "frankston": {
      "mins": 22,
      "km": 19
@@ -2252,10 +2496,6 @@
     "flinders": {
      "mins": 25,
      "km": 29
-    },
-    "rye": {
-     "mins": 28,
-     "km": 30
     }
    }
   },
@@ -2290,8 +2530,8 @@
    }
   },
   "omeo": {
-   "mins": 329,
-   "km": 402,
+   "mins": 328,
+   "km": 401,
    "near": {
     "mount-hotham": {
      "mins": 59,
@@ -2320,7 +2560,7 @@
    }
   },
   "harrietville": {
-   "mins": 263,
+   "mins": 262,
    "km": 339,
    "near": {
     "mount-hotham": {
