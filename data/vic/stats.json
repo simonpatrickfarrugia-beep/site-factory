@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-19T19:00:08.794Z",
+ "generatedAt": "2026-12-20T19:00:08.621Z",
  "period": {
-  "start": "2026-11-21",
-  "end": "2026-12-18"
+  "start": "2026-11-22",
+  "end": "2026-12-19"
  },
  "gscPeriod": {
-  "start": "2026-11-19",
-  "end": "2026-12-16"
+  "start": "2026-11-20",
+  "end": "2026-12-17"
  },
  "sources": {
   "ga4": true,
@@ -15,20 +15,16 @@
  },
  "totals": {
   "views": 109,
-  "prevViews": 83,
-  "users": 108,
+  "prevViews": 57,
+  "users": 107,
   "cta": {
-   "map": 1
+   "map": 1,
+   "website": 1
   },
   "gscClicks": 0,
-  "gscImpressions": 1987
+  "gscImpressions": 1943
  },
  "daily": [
-  {
-   "date": "2026-11-21",
-   "views": 2,
-   "cta": 0
-  },
   {
    "date": "2026-11-23",
    "views": 3,
@@ -138,22 +134,27 @@
    "date": "2026-12-18",
    "views": 4,
    "cta": 0
+  },
+  {
+   "date": "2026-12-19",
+   "views": 2,
+   "cta": 1
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 39,
-   "prevViews": 44,
-   "users": 38,
+   "views": 37,
+   "prevViews": 38,
+   "users": 36,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 26,
-   "gscPosition": 74.1,
+   "gscImpressions": 27,
+   "gscPosition": 74.7,
    "topQuery": "victoria tours",
    "allViews": 260,
-   "d7": 14,
-   "prev7": 9
+   "d7": 13,
+   "prev7": 7
   },
   {
    "path": "/bairnsdale/eat",
@@ -172,7 +173,7 @@
   {
    "path": "/weekends",
    "views": 4,
-   "prevViews": 2,
+   "prevViews": 0,
    "users": 4,
    "cta": {},
    "gscClicks": 0,
@@ -180,18 +181,18 @@
    "gscPosition": 7,
    "topQuery": null,
    "allViews": 6,
-   "prev7": 2,
-   "d7": 1
+   "d7": 1,
+   "prev7": 0
   },
   {
    "path": "/day-trips",
    "views": 4,
-   "prevViews": 1,
+   "prevViews": 0,
    "users": 4,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 12,
-   "gscPosition": 80.8,
+   "gscImpressions": 10,
+   "gscPosition": 82.6,
    "topQuery": "day tours victoria",
    "allViews": 5,
    "d7": 2,
@@ -200,7 +201,7 @@
   {
    "path": "/road-trips",
    "views": 2,
-   "prevViews": 1,
+   "prevViews": 0,
    "users": 2,
    "cta": {},
    "gscClicks": 0,
@@ -209,7 +210,7 @@
    "topQuery": null,
    "allViews": 3,
    "d7": 1,
-   "prev7": 1
+   "prev7": 0
   },
   {
    "path": "/mornington",
@@ -218,12 +219,31 @@
    "users": 2,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 7,
-   "gscPosition": 33.7,
+   "gscImpressions": 6,
+   "gscPosition": 27.2,
    "topQuery": "mornington attractions",
    "allViews": 2,
    "prev7": 2,
    "d7": 0
+  },
+  {
+   "path": "/sale/do",
+   "views": 2,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {
+    "website": 1
+   },
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 2,
+   "allCta": {
+    "website": 1
+   },
+   "d7": 2,
+   "prev7": 0
   },
   {
    "path": "/sorrento/eat",
@@ -256,7 +276,7 @@
   {
    "path": "/towns",
    "views": 1,
-   "prevViews": 6,
+   "prevViews": 0,
    "users": 1,
    "cta": {},
    "gscClicks": 0,
@@ -279,20 +299,6 @@
    "allCta": {
     "book_tour": 1
    },
-   "prev7": 1,
-   "d7": 0
-  },
-  {
-   "path": "/weekends/by-train",
-   "views": 1,
-   "prevViews": 1,
-   "users": 1,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 4,
-   "gscPosition": 88.5,
-   "topQuery": "best train trips from melbourne",
-   "allViews": 2,
    "prev7": 1,
    "d7": 0
   },
@@ -321,6 +327,20 @@
    "gscPosition": 87,
    "topQuery": "st kilda attractions",
    "allViews": 2
+  },
+  {
+   "path": "/weekends/by-train",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 1,
+   "gscPosition": 90,
+   "topQuery": "train trips melbourne",
+   "allViews": 2,
+   "prev7": 1,
+   "d7": 0
   },
   {
    "path": "/about",
@@ -371,8 +391,8 @@
    "users": 1,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 87,
-   "gscPosition": 84.6,
+   "gscImpressions": 91,
+   "gscPosition": 85,
    "topQuery": "dromana",
    "allViews": 1,
    "prev7": 1,
@@ -386,7 +406,7 @@
    "cta": {},
    "gscClicks": 0,
    "gscImpressions": 59,
-   "gscPosition": 88.6,
+   "gscPosition": 88.7,
    "topQuery": "beechworth",
    "allViews": 1,
    "prev7": 1,
@@ -399,7 +419,7 @@
    "users": 1,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 54,
+   "gscImpressions": 53,
    "gscPosition": 77.1,
    "topQuery": "myrtleford",
    "allViews": 1,
@@ -455,8 +475,8 @@
    "users": 1,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 16,
-   "gscPosition": 84.4,
+   "gscImpressions": 15,
+   "gscPosition": 84.5,
    "topQuery": "inverleigh",
    "allViews": 1,
    "prev7": 1,
@@ -930,7 +950,7 @@
   {
    "path": "/warburton",
    "views": 0,
-   "prevViews": 5,
+   "prevViews": 0,
    "users": 0,
    "cta": {},
    "gscClicks": 0,
@@ -970,8 +990,8 @@
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 39,
-   "gscPosition": 89.8,
+   "gscImpressions": 37,
+   "gscPosition": 89.9,
    "topQuery": "daylesford",
    "allViews": 3
   },
@@ -1002,7 +1022,7 @@
   {
    "path": "/road-trips/goldfields-road-trip",
    "views": 0,
-   "prevViews": 2,
+   "prevViews": 0,
    "users": 0,
    "cta": {},
    "gscClicks": 0,
@@ -1042,8 +1062,8 @@
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 61,
-   "gscPosition": 82,
+   "gscImpressions": 59,
+   "gscPosition": 81.6,
    "topQuery": "group activities lorne",
    "allViews": 1
   },
@@ -1054,8 +1074,8 @@
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 50,
-   "gscPosition": 85.1,
+   "gscImpressions": 48,
+   "gscPosition": 85,
    "topQuery": "port campbell",
    "allViews": 1
   },
@@ -1066,26 +1086,10 @@
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 6,
-   "gscPosition": 57.8,
+   "gscImpressions": 7,
+   "gscPosition": 49.7,
    "topQuery": "victoria drives",
    "allViews": 1
-  },
-  {
-   "path": "/ballarat",
-   "views": 0,
-   "prevViews": 1,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 1,
-   "gscPosition": 69,
-   "topQuery": "bishops palace ballarat",
-   "allViews": 1,
-   "allCta": {
-    "book_tour": 1,
-    "website": 1
-   }
   },
   {
    "path": "/melbourne-cbd",
@@ -1100,16 +1104,20 @@
    "allViews": 1
   },
   {
-   "path": "/collections/day-trips-from-melbourne",
+   "path": "/ballarat",
    "views": 0,
-   "prevViews": 1,
+   "prevViews": 0,
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 1
+   "gscImpressions": 1,
+   "gscPosition": 69,
+   "topQuery": "bishops palace ballarat",
+   "allViews": 1,
+   "allCta": {
+    "book_tour": 1,
+    "website": 1
+   }
   },
   {
    "path": "/weekends/daylesford-romantic-weekend",
@@ -1139,6 +1147,18 @@
    "path": "/weekends/warrnambool-by-train",
    "views": 0,
    "prevViews": 1,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1
+  },
+  {
+   "path": "/collections/day-trips-from-melbourne",
+   "views": 0,
+   "prevViews": 0,
    "users": 0,
    "cta": {},
    "gscClicks": 0,
@@ -1211,26 +1231,26 @@
    "allViews": 1
   },
   {
-   "path": "/kyneton",
-   "views": 0,
-   "prevViews": 0,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 164,
-   "gscPosition": 81,
-   "topQuery": "kyneton"
-  },
-  {
    "path": "/red-hill",
    "views": 0,
    "prevViews": 0,
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 158,
+   "gscImpressions": 156,
    "gscPosition": 68.7,
    "topQuery": "1004 mornington-flinders road red hill vic 3937"
+  },
+  {
+   "path": "/kyneton",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 152,
+   "gscPosition": 80.9,
+   "topQuery": "kyneton"
   },
   {
    "path": "/lakes-entrance",
@@ -1239,8 +1259,8 @@
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 148,
-   "gscPosition": 78,
+   "gscImpressions": 144,
+   "gscPosition": 78.5,
    "topQuery": "lakes entrance"
   },
   {
@@ -1250,8 +1270,8 @@
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 111,
-   "gscPosition": 78.3,
+   "gscImpressions": 110,
+   "gscPosition": 78.2,
    "topQuery": "blowhard hut"
   },
   {
@@ -1262,7 +1282,7 @@
    "cta": {},
    "gscClicks": 0,
    "gscImpressions": 58,
-   "gscPosition": 71,
+   "gscPosition": 70.8,
    "topQuery": "bright victoria"
   },
   {
@@ -1272,8 +1292,8 @@
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 52,
-   "gscPosition": 89.9,
+   "gscImpressions": 53,
+   "gscPosition": 90.5,
    "topQuery": "williamstown"
   },
   {
@@ -1283,8 +1303,8 @@
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 45,
-   "gscPosition": 81,
+   "gscImpressions": 41,
+   "gscPosition": 80.7,
    "topQuery": "110 metung road metung vic 3904"
   },
   {
@@ -1305,8 +1325,8 @@
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 37,
-   "gscPosition": 89.1,
+   "gscImpressions": 36,
+   "gscPosition": 89.4,
    "topQuery": "ocean grove"
   },
   {
@@ -1316,8 +1336,8 @@
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 34,
-   "gscPosition": 87.2,
+   "gscImpressions": 33,
+   "gscPosition": 87,
    "topQuery": "omeo"
   },
   {
@@ -1332,59 +1352,26 @@
    "topQuery": "torquay"
   },
   {
-   "path": "/flinders",
-   "views": 0,
-   "prevViews": 0,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 32,
-   "gscPosition": 81.2,
-   "topQuery": "flinders melbourne"
-  },
-  {
    "path": "/mansfield",
    "views": 0,
    "prevViews": 0,
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 32,
-   "gscPosition": 79.7,
+   "gscImpressions": 31,
+   "gscPosition": 80.2,
    "topQuery": "mansfield"
   },
   {
-   "path": "/apollo-bay",
-   "views": 0,
-   "prevViews": 0,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 31,
-   "gscPosition": 90,
-   "topQuery": "apollo bay"
-  },
-  {
-   "path": "/dunkeld",
-   "views": 0,
-   "prevViews": 0,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 30,
-   "gscPosition": 77.5,
-   "topQuery": "dunkeld"
-  },
-  {
-   "path": "/belgrave",
+   "path": "/flinders",
    "views": 0,
    "prevViews": 0,
    "users": 0,
    "cta": {},
    "gscClicks": 0,
    "gscImpressions": 29,
-   "gscPosition": 77.8,
-   "topQuery": "things to do in belgrave"
+   "gscPosition": 80.4,
+   "topQuery": "flinders australia"
   },
   {
    "path": "/castlemaine",
@@ -1393,9 +1380,42 @@
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 29,
-   "gscPosition": 66.9,
+   "gscImpressions": 28,
+   "gscPosition": 66.3,
    "topQuery": "melbourne to castlemaine"
+  },
+  {
+   "path": "/dunkeld",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 28,
+   "gscPosition": 77.4,
+   "topQuery": "dunkeld"
+  },
+  {
+   "path": "/apollo-bay",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 27,
+   "gscPosition": 89.7,
+   "topQuery": "apollo bay"
+  },
+  {
+   "path": "/belgrave",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 27,
+   "gscPosition": 78,
+   "topQuery": "belgrave australia"
   },
   {
    "path": "/road-trips/great-alpine-road",
@@ -1409,26 +1429,26 @@
    "topQuery": "great alpine rd"
   },
   {
+   "path": "/southbank",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 23,
+   "gscPosition": 74.6,
+   "topQuery": "ploughmans inn southbank"
+  },
+  {
    "path": "/omeo/stay",
    "views": 0,
    "prevViews": 0,
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 21,
-   "gscPosition": 19.4,
+   "gscImpressions": 19,
+   "gscPosition": 14.6,
    "topQuery": "486 omeo valley road omeo"
-  },
-  {
-   "path": "/bairnsdale",
-   "views": 0,
-   "prevViews": 0,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 18,
-   "gscPosition": 75.6,
-   "topQuery": "barnsdale"
   },
   {
    "path": "/barwon-heads",
@@ -1442,15 +1462,15 @@
    "topQuery": "barwon heads map"
   },
   {
-   "path": "/southbank",
+   "path": "/bairnsdale",
    "views": 0,
    "prevViews": 0,
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 18,
-   "gscPosition": 74.7,
-   "topQuery": "southbank vic"
+   "gscImpressions": 17,
+   "gscPosition": 76.3,
+   "topQuery": "barnsdale"
   },
   {
    "path": "/mansfield/eat",
@@ -1464,15 +1484,15 @@
    "topQuery": "dinner in mansfield"
   },
   {
-   "path": "/warrnambool",
+   "path": "/docklands",
    "views": 0,
    "prevViews": 0,
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 17,
-   "gscPosition": 83.2,
-   "topQuery": "victoria warrnambool"
+   "gscImpressions": 16,
+   "gscPosition": 74.3,
+   "topQuery": "docklands drive melbourne"
   },
   {
    "path": "/sorrento",
@@ -1486,15 +1506,15 @@
    "topQuery": "sorrento sorrento"
   },
   {
-   "path": "/docklands",
+   "path": "/warrnambool",
    "views": 0,
    "prevViews": 0,
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 15,
-   "gscPosition": 79.1,
-   "topQuery": "docklands drive melbourne"
+   "gscImpressions": 16,
+   "gscPosition": 82.6,
+   "topQuery": "warrnambool travel"
   },
   {
    "path": "/mildura",
@@ -1506,17 +1526,6 @@
    "gscImpressions": 14,
    "gscPosition": 65.9,
    "topQuery": "dockside mildura"
-  },
-  {
-   "path": "/road-trips/phillip-island-day-trip",
-   "views": 0,
-   "prevViews": 0,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 13,
-   "gscPosition": 81.5,
-   "topQuery": "phillip island to melbourne"
   },
   {
    "path": "/brunswick",
@@ -1541,6 +1550,17 @@
    "topQuery": "shepparton tourism"
   },
   {
+   "path": "/swan-hill",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 12,
+   "gscPosition": 84,
+   "topQuery": "swan hill"
+  },
+  {
    "path": "/road-trips/great-ocean-road-3-day-itinerary",
    "views": 0,
    "prevViews": 0,
@@ -1550,17 +1570,6 @@
    "gscImpressions": 11,
    "gscPosition": 85,
    "topQuery": "great ocean road melbourne"
-  },
-  {
-   "path": "/swan-hill",
-   "views": 0,
-   "prevViews": 0,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 11,
-   "gscPosition": 82.5,
-   "topQuery": "swan hill"
   },
   {
    "path": "/footscray",
@@ -1585,15 +1594,26 @@
    "topQuery": "geelong to halls gap"
   },
   {
-   "path": "/fitzroy",
+   "path": "/road-trips/phillip-island-day-trip",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 10,
+   "gscPosition": 83,
+   "topQuery": "phillip island to melbourne"
+  },
+  {
+   "path": "/marysville",
    "views": 0,
    "prevViews": 0,
    "users": 0,
    "cta": {},
    "gscClicks": 0,
    "gscImpressions": 9,
-   "gscPosition": 78.6,
-   "topQuery": "fitzroy victoria"
+   "gscPosition": 77.4,
+   "topQuery": "duck inn marysville"
   },
   {
    "path": "/collections/goldfields-towns",
@@ -1607,15 +1627,15 @@
    "topQuery": "the goldfields"
   },
   {
-   "path": "/marysville",
+   "path": "/fitzroy",
    "views": 0,
    "prevViews": 0,
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 7,
-   "gscPosition": 76,
-   "topQuery": "duck inn marysville"
+   "gscImpressions": 8,
+   "gscPosition": 79.1,
+   "topQuery": "fitzroy victoria australia"
   },
   {
    "path": "/port-melbourne",
@@ -1695,15 +1715,15 @@
    "topQuery": "mornington peninsula from melbourne"
   },
   {
-   "path": "/south-yarra",
+   "path": "/bendigo",
    "views": 0,
    "prevViews": 0,
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 4,
-   "gscPosition": 67,
-   "topQuery": "south yarra maps"
+   "gscImpressions": 3,
+   "gscPosition": 80,
+   "topQuery": "in bendigo"
   },
   {
    "path": "/collingwood",
@@ -1728,15 +1748,15 @@
    "topQuery": "kirks on the esplanade mornington"
   },
   {
-   "path": "/bendigo",
+   "path": "/south-yarra",
    "views": 0,
    "prevViews": 0,
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 2,
-   "gscPosition": 85,
-   "topQuery": "bendigo day trip"
+   "gscImpressions": 3,
+   "gscPosition": 64,
+   "topQuery": "south yarra victoria australia"
   },
   {
    "path": "/brighton",
@@ -1893,15 +1913,15 @@
   {
    "query": "kyneton",
    "clicks": 0,
-   "impressions": 46,
-   "position": 91.3,
+   "impressions": 45,
+   "position": 91.2,
    "page": "/kyneton"
   },
   {
    "query": "dromana",
    "clicks": 0,
-   "impressions": 36,
-   "position": 93.4,
+   "impressions": 40,
+   "position": 93.6,
    "page": "/dromana"
   },
   {
@@ -1914,16 +1934,23 @@
   {
    "query": "myrtleford",
    "clicks": 0,
-   "impressions": 33,
-   "position": 80.9,
+   "impressions": 32,
+   "position": 81.1,
    "page": "/myrtleford"
   },
   {
    "query": "red hill barn",
    "clicks": 0,
-   "impressions": 31,
-   "position": 70.2,
+   "impressions": 29,
+   "position": 69.9,
    "page": "/red-hill"
+  },
+  {
+   "query": "williamstown",
+   "clicks": 0,
+   "impressions": 26,
+   "position": 93.5,
+   "page": "/williamstown"
   },
   {
    "query": "red hill",
@@ -1935,16 +1962,9 @@
   {
    "query": "omeo",
    "clicks": 0,
-   "impressions": 24,
-   "position": 90.3,
+   "impressions": 21,
+   "position": 92.6,
    "page": "/omeo"
-  },
-  {
-   "query": "williamstown",
-   "clicks": 0,
-   "impressions": 23,
-   "position": 93.6,
-   "page": "/williamstown"
   },
   {
    "query": "ocean grove",
@@ -1956,22 +1976,22 @@
   {
    "query": "port campbell",
    "clicks": 0,
-   "impressions": 18,
-   "position": 93.7,
+   "impressions": 17,
+   "position": 93.8,
    "page": "/port-campbell"
   },
   {
    "query": "bright victoria",
    "clicks": 0,
-   "impressions": 17,
+   "impressions": 16,
    "position": 74.6,
    "page": "/bright"
   },
   {
    "query": "mansfield",
    "clicks": 0,
-   "impressions": 14,
-   "position": 80.4,
+   "impressions": 15,
+   "position": 80.1,
    "page": "/mansfield"
   },
   {
@@ -1989,6 +2009,13 @@
    "page": "/omeo/stay"
   },
   {
+   "query": "lakes entrance",
+   "clicks": 0,
+   "impressions": 11,
+   "position": 90.6,
+   "page": "/lakes-entrance"
+  },
+  {
    "query": "kyneton australia",
    "clicks": 0,
    "impressions": 10,
@@ -1996,24 +2023,10 @@
    "page": "/kyneton"
   },
   {
-   "query": "lakes entrance",
-   "clicks": 0,
-   "impressions": 10,
-   "position": 90.9,
-   "page": "/lakes-entrance"
-  },
-  {
    "query": "melbourne to castlemaine",
    "clicks": 0,
    "impressions": 9,
    "position": 49.3,
-   "page": "/castlemaine"
-  },
-  {
-   "query": "things to do in castlemaine with kids",
-   "clicks": 0,
-   "impressions": 9,
-   "position": 81.7,
    "page": "/castlemaine"
   },
   {
@@ -2024,18 +2037,25 @@
    "page": "/inverloch"
   },
   {
-   "query": "110 metung road metung vic 3904",
-   "clicks": 0,
-   "impressions": 9,
-   "position": 73.1,
-   "page": "/metung"
-  },
-  {
    "query": "blowhard hut",
    "clicks": 0,
    "impressions": 9,
    "position": 87.2,
    "page": "/mount-hotham"
+  },
+  {
+   "query": "things to do in castlemaine with kids",
+   "clicks": 0,
+   "impressions": 8,
+   "position": 81.4,
+   "page": "/castlemaine"
+  },
+  {
+   "query": "110 metung road metung vic 3904",
+   "clicks": 0,
+   "impressions": 8,
+   "position": 73.3,
+   "page": "/metung"
   },
   {
    "query": "hotham victoria",
@@ -2059,13 +2079,6 @@
    "page": "/torquay"
   },
   {
-   "query": "things to do in belgrave",
-   "clicks": 0,
-   "impressions": 7,
-   "position": 66.4,
-   "page": "/belgrave"
-  },
-  {
    "query": "daylesford",
    "clicks": 0,
    "impressions": 7,
@@ -2085,13 +2098,6 @@
    "impressions": 7,
    "position": 59.4,
    "page": "/mildura"
-  },
-  {
-   "query": "spargo's hut",
-   "clicks": 0,
-   "impressions": 7,
-   "position": 96.4,
-   "page": "/mount-hotham"
   },
   {
    "query": "1004 mornington-flinders road red hill",
@@ -2129,11 +2135,11 @@
    "page": "/lorne"
   },
   {
-   "query": "lorne vic",
+   "query": "spargo's hut",
    "clicks": 0,
    "impressions": 6,
-   "position": 90.5,
-   "page": "/lorne"
+   "position": 96.3,
+   "page": "/mount-hotham"
   },
   {
    "query": "port campbell pub",
@@ -2155,6 +2161,13 @@
    "impressions": 5,
    "position": 76,
    "page": "/bairnsdale"
+  },
+  {
+   "query": "things to do in belgrave",
+   "clicks": 0,
+   "impressions": 5,
+   "position": 63,
+   "page": "/belgrave"
   },
   {
    "query": "things to do in bright victoria",
@@ -2199,6 +2212,13 @@
    "page": "/lakes-entrance"
   },
   {
+   "query": "lorne vic",
+   "clicks": 0,
+   "impressions": 5,
+   "position": 89,
+   "page": "/lorne"
+  },
+  {
    "query": "mansfield victoria",
    "clicks": 0,
    "impressions": 5,
@@ -2211,13 +2231,6 @@
    "impressions": 5,
    "position": 57.2,
    "page": "/mansfield/eat"
-  },
-  {
-   "query": "110 metung road metung",
-   "clicks": 0,
-   "impressions": 5,
-   "position": 84.8,
-   "page": "/metung"
   },
   {
    "query": "mount hotham",
@@ -2248,11 +2261,11 @@
    "page": "/richmond"
   },
   {
-   "query": "day trips victoria",
+   "query": "ploughmans inn southbank",
    "clicks": 0,
-   "impressions": 4,
-   "position": 75.3,
-   "page": "/day-trips"
+   "impressions": 5,
+   "position": 74.4,
+   "page": "/southbank"
   },
   {
    "query": "victoria tours",
@@ -2325,24 +2338,10 @@
    "page": "/kyneton"
   },
   {
-   "query": "royal george hotel kyneton",
-   "clicks": 0,
-   "impressions": 4,
-   "position": 87,
-   "page": "/kyneton"
-  },
-  {
    "query": "lake entrance",
    "clicks": 0,
    "impressions": 4,
    "position": 94,
-   "page": "/lakes-entrance"
-  },
-  {
-   "query": "lake entrance vic",
-   "clicks": 0,
-   "impressions": 4,
-   "position": 83.3,
    "page": "/lakes-entrance"
   },
   {
@@ -2388,10 +2387,10 @@
    "page": "/mansfield/eat"
   },
   {
-   "query": "metung golf club",
+   "query": "110 metung road metung",
    "clicks": 0,
    "impressions": 4,
-   "position": 82.8,
+   "position": 84.8,
    "page": "/metung"
   },
   {
@@ -2456,6 +2455,13 @@
    "impressions": 4,
    "position": 94.3,
    "page": "/shepparton"
+  },
+  {
+   "query": "day trips victoria",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 81.3,
+   "page": "/day-trips"
   },
   {
    "query": "weekend getaways victoria",
@@ -2528,13 +2534,6 @@
    "page": "/dunkeld"
   },
   {
-   "query": "flinders melbourne",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 68,
-   "page": "/flinders"
-  },
-  {
    "query": "gin distillery kyneton",
    "clicks": 0,
    "impressions": 3,
@@ -2556,24 +2555,10 @@
    "page": "/kyneton"
   },
   {
-   "query": "kyneton map",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 67,
-   "page": "/kyneton"
-  },
-  {
    "query": "kyneton victoria australia",
    "clicks": 0,
    "impressions": 3,
    "position": 89,
-   "page": "/kyneton"
-  },
-  {
-   "query": "kyneton victoria map",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 75.7,
    "page": "/kyneton"
   },
   {
@@ -2582,14 +2567,44 @@
    "impressions": 3,
    "position": 76,
    "page": "/lakes-entrance"
+  },
+  {
+   "query": "gippsland lake entrance",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 92,
+   "page": "/lakes-entrance"
+  },
+  {
+   "query": "lake entrance vic",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 86,
+   "page": "/lakes-entrance"
+  },
+  {
+   "query": "lakes entrance australia",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 92,
+   "page": "/lakes-entrance"
+  },
+  {
+   "query": "lakes entrance to orbost",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 55.7,
+   "page": "/lakes-entrance"
+  },
+  {
+   "query": "lakes entrance victoria australia",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 92.3,
+   "page": "/lakes-entrance"
   }
  ],
  "gscDaily": [
-  {
-   "date": "2026-11-19",
-   "clicks": 0,
-   "impressions": 69
-  },
   {
    "date": "2026-11-20",
    "clicks": 0,
@@ -2724,15 +2739,20 @@
    "date": "2026-12-16",
    "clicks": 0,
    "impressions": 5
+  },
+  {
+   "date": "2026-12-17",
+   "clicks": 0,
+   "impressions": 25
   }
  ],
  "allTime": {
   "start": "2026-04-30",
-  "views": 389,
-  "users": 325,
+  "views": 391,
+  "users": 326,
   "cta": {
    "book_tour": 2,
-   "website": 1,
+   "website": 2,
    "map": 2
   },
   "daily": [
@@ -3245,6 +3265,11 @@
     "date": "2026-12-18",
     "views": 4,
     "cta": 0
+   },
+   {
+    "date": "2026-12-19",
+    "views": 2,
+    "cta": 1
    }
   ]
  },
@@ -3253,7 +3278,12 @@
    {
     "source": "(direct)",
     "medium": "(none)",
-    "sessions": 104
+    "sessions": 103
+   },
+   {
+    "source": "duckduckgo",
+    "medium": "organic",
+    "sessions": 3
    },
    {
     "source": "au.search.yahoo.com",
@@ -3264,19 +3294,13 @@
     "source": "bing",
     "medium": "organic",
     "sessions": 1
-   },
-   {
-    "source": "duckduckgo",
-    "medium": "organic",
-    "sessions": 1
-   },
-   {
-    "source": "scriblihelp.com",
-    "medium": "referral",
-    "sessions": 1
    }
   ],
   "referrers": [
+   {
+    "url": "https://duckduckgo.com/",
+    "views": 3
+   },
    {
     "url": "https://au.search.yahoo.com/",
     "views": 1
@@ -3284,23 +3308,9 @@
    {
     "url": "https://bing.com/",
     "views": 1
-   },
-   {
-    "url": "https://duckduckgo.com/",
-    "views": 1
-   },
-   {
-    "url": "https://scriblihelp.com/",
-    "views": 1
    }
   ],
   "daily": [
-   {
-    "date": "2026-12-05",
-    "source": "(direct)",
-    "medium": "(none)",
-    "sessions": 6
-   },
    {
     "date": "2026-12-06",
     "source": "(direct)",
@@ -3396,6 +3406,12 @@
     "source": "(direct)",
     "medium": "(none)",
     "sessions": 4
+   },
+   {
+    "date": "2026-12-19",
+    "source": "duckduckgo",
+    "medium": "organic",
+    "sessions": 2
    }
   ]
  }
