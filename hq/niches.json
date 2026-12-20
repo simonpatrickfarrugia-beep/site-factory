@@ -250,8 +250,8 @@
    ],
    "revenueUsd": [
     46,
-    362,
-    1571
+    360,
+    1560
    ],
    "bestPerSaleUsd": 9,
    "programs": [
@@ -816,7 +816,7 @@
    ],
    "revenueUsd": [
     11,
-    78,
+    77,
     299
    ],
    "bestPerSaleUsd": 1,
@@ -1846,7 +1846,7 @@
    ],
    "revenueUsd": [
     3,
-    21,
+    20,
     85
    ],
    "bestPerSaleUsd": 5,
@@ -2398,7 +2398,7 @@
    "revenueUsd": [
     11,
     95,
-    430
+    426
    ],
    "bestPerSaleUsd": 11.5,
    "programs": [
@@ -2932,9 +2932,9 @@
     117896
    ],
    "revenueUsd": [
-    314,
-    2470,
-    10709
+    312,
+    2456,
+    10637
    ],
    "bestPerSaleUsd": 9,
    "programs": [
@@ -3374,9 +3374,9 @@
     12717
    ],
    "revenueUsd": [
-    35,
-    314,
-    1496
+    34,
+    311,
+    1481
    ],
    "bestPerSaleUsd": 18.33,
    "programs": [
@@ -4517,7 +4517,7 @@
    "revenueUsd": [
     5,
     40,
-    166
+    165
    ],
    "bestPerSaleUsd": 0.87,
    "programs": [
@@ -5475,8 +5475,8 @@
    ],
    "revenueUsd": [
     109,
-    759,
-    2975
+    758,
+    2968
    ],
    "bestPerSaleUsd": 1.7,
    "programs": [
@@ -5833,8 +5833,8 @@
    ],
    "revenueUsd": [
     21,
-    168,
-    727
+    167,
+    722
    ],
    "bestPerSaleUsd": 1.43,
    "programs": [
@@ -6343,7 +6343,7 @@
    "revenueUsd": [
     10,
     76,
-    328
+    326
    ],
    "bestPerSaleUsd": 1.4,
    "programs": [
@@ -6883,8 +6883,8 @@
    ],
    "revenueUsd": [
     58,
-    446,
-    1896
+    444,
+    1885
    ],
    "bestPerSaleUsd": 1.17,
    "programs": [
@@ -7331,8 +7331,8 @@
    ],
    "revenueUsd": [
     194,
-    1420,
-    5798
+    1415,
+    5775
    ],
    "bestPerSaleUsd": 1.7,
    "programs": [
@@ -7801,9 +7801,9 @@
     178312
    ],
    "revenueUsd": [
-    296,
-    2545,
-    11730
+    293,
+    2524,
+    11621
    ],
    "bestPerSaleUsd": 9,
    "programs": [
@@ -8188,9 +8188,9 @@
     549040
    ],
    "revenueUsd": [
-    1403,
-    12955,
-    62296
+    1390,
+    12822,
+    61615
    ],
    "bestPerSaleUsd": 18.33,
    "programs": [
@@ -8721,7 +8721,7 @@
    "revenueUsd": [
     10,
     81,
-    352
+    350
    ],
    "bestPerSaleUsd": 1.43,
    "programs": [
@@ -9199,8 +9199,8 @@
    ],
    "revenueUsd": [
     5,
-    49,
-    238
+    48,
+    235
    ],
    "bestPerSaleUsd": 11.33,
    "programs": [
@@ -9740,9 +9740,9 @@
     7807
    ],
    "revenueUsd": [
-    16,
-    135,
-    627
+    15,
+    134,
+    621
    ],
    "bestPerSaleUsd": 11.33,
    "programs": [
@@ -10306,7 +10306,7 @@
    "revenueUsd": [
     2,
     17,
-    83
+    82
    ],
    "bestPerSaleUsd": 9,
    "programs": [
@@ -10912,7 +10912,7 @@
    "revenueUsd": [
     2,
     15,
-    65
+    64
    ],
    "bestPerSaleUsd": 3.5,
    "programs": [
@@ -15466,8 +15466,8 @@
    ],
    "revenueUsd": [
     10,
-    81,
-    354
+    80,
+    352
    ],
    "bestPerSaleUsd": 10.33,
    "programs": [
@@ -18687,7 +18687,153 @@
    "name": "United States"
   },
   "addedAt": "2026-12-19T18:00:09.308Z",
-  "status": "new"
+  "status": "scored",
+  "score": {
+   "overall": 19,
+   "demand": 0,
+   "money": 0,
+   "ease": 50,
+   "fit": 30,
+   "totalVolume": 0,
+   "keywords": 0,
+   "medianCpc": null,
+   "avgDifficulty": null,
+   "easyWins": [],
+   "topKeywords": [],
+   "judgement": {
+    "fit": 30,
+    "verdict": "The demand is real, but Puget Sound has only about 10 to 20 meaningful ferry routes, so the 'hundreds of pages' model fails and most pages would be near-duplicates. Tour bundles also rarely include the ferry fare, so the 'bundled price' is weak as a product, and at ~8% commission the earnings per visitor are small.",
+    "angle": "A single high-intent site on the Anacortes to San Juan Islands ferry, with one page per island and per sailing season, plus Seattle to Bainbridge as a secondary page. Build it as a hand-checked guide with live fares, not a mass-generated directory of routes.",
+    "dataSources": [
+     "WSDOT Washington State Ferries GTFS static schedule feed and WSDOT Ferries traveler API (free access code)",
+     "WSF published fare tables (manually verified each season; check terms before any automated scraping)",
+     "Viator Partner API (approval required; check display rules)",
+     "GetYourGuide Partner API (approval required)",
+     "Booking.com affiliate API for island lodging"
+    ],
+    "monetisation": [
+     "Viator affiliate commission on San Juan and Seattle harbour tours (~8%)",
+     "GetYourGuide affiliate commission on the same tours",
+     "Booking.com affiliate commission on island lodging (~4%)",
+     "Possibly display ads once traffic justifies them; expect low RPM on this niche"
+    ],
+    "pageTypes": [
+     "/anacortes-san-juan-ferry/ (route hub with fares, sailing times and season notes)",
+     "/san-juan-ferry-tours/[island] (e.g. Orcas, Lopez, San Juan; tours departing Anacortes or Friday Harbor)",
+     "/seattle-bainbridge-ferry-tours/ (secondary route)",
+     "/ferry-fares/[route]/[vehicle-or-passenger] (fare breakdowns only if the source supports them)"
+    ],
+    "risks": [
+     "Only about 10 to 20 real routes, so the 'hundreds of pages' target produces thin, duplicate-looking content that Google penalises",
+     "Tour bundles often do not include the ferry fare, so the 'bundled price' claim may be inaccurate or misleading",
+     "WSF fares vary by vehicle size, season and peak pricing, so static pages go stale quickly",
+     "Viator and GetYourGuide API terms may restrict caching or displaying prices, and scraping breaks terms",
+     "The WSDOT data licence and the WSF name and logo may carry usage restrictions",
+     "Affiliate commission of about 8% on a $100 tour yields roughly $8 per booking, so traffic must be very high to pay",
+     "Tour operators and lodging change often, which creates broken links and inaccurate listings",
+     "Ferry schedule and fare changes can break the generator silently unless monitored"
+    ]
+   },
+   "costUsd": 0.09
+  },
+  "scoredAt": "2026-12-20T18:00:11.190Z",
+  "location": "United States",
+  "error": null,
+  "categories": [
+   "travel-tours",
+   "travel-stays"
+  ],
+  "money": {
+   "categories": [
+    "travel-tours",
+    "travel-stays"
+   ],
+   "visits": [
+    0,
+    0,
+    0
+   ],
+   "revenueUsd": [
+    0,
+    0,
+    0
+   ],
+   "bestPerSaleUsd": 9,
+   "programs": [
+    {
+     "id": "booking",
+     "name": "Booking.com Affiliate Partner",
+     "commission": "Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay)",
+     "approval": "moderate",
+     "requirements": "Content site about travel; tax form + payment details (W-8BEN-E for AU companies)",
+     "status": "approved",
+     "verified": true
+    },
+    {
+     "id": "hotelgroups",
+     "name": "Hotel groups (Marriott, Hilton, IHG)",
+     "commission": "~3–7%",
+     "approval": "moderate",
+     "requirements": "check",
+     "status": "not applied",
+     "verified": true
+    },
+    {
+     "id": "expedia",
+     "name": "Expedia Group Affiliate",
+     "commission": "~2–6% by product",
+     "approval": "moderate",
+     "requirements": "Travel content site",
+     "status": "approved",
+     "verified": true
+    },
+    {
+     "id": "viator",
+     "name": "Viator Partner Program",
+     "commission": "~8% of booking value",
+     "approval": "easy",
+     "requirements": "Website with travel content",
+     "status": "approved",
+     "verified": true
+    },
+    {
+     "id": "getyourguide",
+     "name": "GetYourGuide Partner Program",
+     "commission": "~8% baseline, tiered up for volume",
+     "approval": "easy",
+     "requirements": "Website with travel content",
+     "status": "approved",
+     "verified": true
+    },
+    {
+     "id": "klook",
+     "name": "Klook Affiliate",
+     "commission": "2–5% per booking",
+     "approval": "easy",
+     "requirements": "Application via CJ with site + audience details; $50 payout threshold",
+     "status": "approved",
+     "verified": true
+    },
+    {
+     "id": "impact",
+     "name": "Impact (affiliate network)",
+     "commission": "varies by brand",
+     "approval": "moderate",
+     "requirements": "Publisher account; verify site by meta tag; then apply to each brand",
+     "status": "applying",
+     "verified": true
+    },
+    {
+     "id": "agoda",
+     "name": "Agoda Partners",
+     "commission": "~4–7% on completed stays",
+     "approval": "moderate",
+     "requirements": "Travel content site",
+     "status": "approved",
+     "verified": true
+    }
+   ]
+  }
  },
  {
   "idea": "Whale and dolphin tours by US port",
@@ -18702,7 +18848,152 @@
    "name": "United States"
   },
   "addedAt": "2026-12-19T18:00:09.308Z",
-  "status": "new"
+  "status": "scored",
+  "score": {
+   "overall": 21,
+   "demand": 0,
+   "money": 0,
+   "ease": 50,
+   "fit": 40,
+   "totalVolume": 0,
+   "keywords": 0,
+   "medianCpc": null,
+   "avgDifficulty": null,
+   "easyWins": [],
+   "topKeywords": [],
+   "judgement": {
+    "fit": 40,
+    "verdict": "The demand is real, but the data gap is wide. NOAA and OBIS give cetacean occurrence records, not operator listings or a per-port 'sighting rate', so the core metric has to be defined carefully or it becomes invented precision. Viator and GetYourGuide pay about 8% on tours that cost roughly $50 to $150, so each booking earns only about $4 to $12, and big travel publishers already dominate these SERPs.",
+    "angle": "cetaceanguide.com as a narrow US Pacific and Atlantic port guide. Each port page shows the cetacean species recorded there from OBIS occurrence data, a clearly labelled seasonal pattern from NOAA/NMFS stock reports, and a few real operators from a partner feed. Launch only the 20 to 40 ports with enough records and at least three operators, and noindex the rest.",
+    "dataSources": [
+     "OBIS (Ocean Biodiversity Information System) cetacean occurrence records, open access with attribution",
+     "GBIF cetacean occurrence records as a cross-check",
+     "NOAA NMFS stock assessment reports and marine mammal distribution maps for seasonal and range context",
+     "Viator Partner API and GetYourGuide Partner API for operator names, tour titles, prices and affiliate deep links (apply for access; do not scrape)"
+    ],
+    "monetisation": [
+     "Viator affiliate links on port pages (about 8% of ticket)",
+     "GetYourGuide affiliate links on port pages (about 8% of ticket)",
+     "Display ads, low priority because travel-niche RPM is modest and the pages are thin"
+    ],
+    "pageTypes": [
+     "/whale-watching/[port-city]/ listing species seen, season months from NMFS reports and operator links",
+     "/dolphin-tours/[port-city]/ with the same structure for dolphin species",
+     "/[port-city]/whale-season/ as a short season explainer built from the same data",
+     "/[species]/[port-city]/ only where occurrence counts are high enough to be meaningful"
+    ],
+    "risks": [
+     "'Sighting rate' has no clean source. OBIS and NOAA records reflect survey effort and reporting bias, so a rate must be labelled as record counts, not probability of a sighting, or it misleads buyers.",
+     "Operator and price data from partner APIs needs approval and can change; stale prices on pages hurt trust and may break affiliate terms.",
+     "Viator and GetYourGuide terms restrict scraping and some content reuse, so the feed must be the only source of operator data.",
+     "Many ports will have few operators and sparse records, creating the thin, mass-produced pages Google penalises unless they are noindexed.",
+     "The top searches sit in SERPs dominated by Viator, GetYourGuide, TripAdvisor and destination sites. The SEO difficulty score of 25 or below probably understates this.",
+     "Wildlife viewing guidance (NOAA approach distances, MMPA rules) must be correct in the copy, or the site could promote unsafe or illegal approach.",
+     "Affiliate income depends on click volume and conversion on low-ticket tours, so the revenue ceiling for a small site is likely low."
+    ]
+   },
+   "costUsd": 0.09
+  },
+  "scoredAt": "2026-12-20T18:00:11.190Z",
+  "location": "United States",
+  "error": null,
+  "categories": [
+   "travel-tours",
+   "travel-stays",
+   "outdoors"
+  ],
+  "money": {
+   "categories": [
+    "travel-tours",
+    "travel-stays",
+    "outdoors"
+   ],
+   "visits": [
+    0,
+    0,
+    0
+   ],
+   "revenueUsd": [
+    0,
+    0,
+    0
+   ],
+   "bestPerSaleUsd": 9,
+   "programs": [
+    {
+     "id": "booking",
+     "name": "Booking.com Affiliate Partner",
+     "commission": "Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay)",
+     "approval": "moderate",
+     "requirements": "Content site about travel; tax form + payment details (W-8BEN-E for AU companies)",
+     "status": "approved",
+     "verified": true
+    },
+    {
+     "id": "hotelgroups",
+     "name": "Hotel groups (Marriott, Hilton, IHG)",
+     "commission": "~3–7%",
+     "approval": "moderate",
+     "requirements": "check",
+     "status": "not applied",
+     "verified": true
+    },
+    {
+     "id": "expedia",
+     "name": "Expedia Group Affiliate",
+     "commission": "~2–6% by product",
+     "approval": "moderate",
+     "requirements": "Travel content site",
+     "status": "approved",
+     "verified": true
+    },
+    {
+     "id": "viator",
+     "name": "Viator Partner Program",
+     "commission": "~8% of booking value",
+     "approval": "easy",
+     "requirements": "Website with travel content",
+     "status": "approved",
+     "verified": true
+    },
+    {
+     "id": "getyourguide",
+     "name": "GetYourGuide Partner Program",
+     "commission": "~8% baseline, tiered up for volume",
+     "approval": "easy",
+     "requirements": "Website with travel content",
+     "status": "approved",
+     "verified": true
+    },
+    {
+     "id": "ruffwear",
+     "name": "Ruffwear (dog gear)",
+     "commission": "~8%",
+     "approval": "easy",
+     "requirements": "check",
+     "status": "not applied",
+     "verified": true
+    },
+    {
+     "id": "rei",
+     "name": "REI",
+     "commission": "5% per sale",
+     "approval": "moderate",
+     "requirements": "Apply via AvantLink with site + audience details; $50 payout threshold",
+     "status": "not applied",
+     "verified": true
+    },
+    {
+     "id": "klook",
+     "name": "Klook Affiliate",
+     "commission": "2–5% per booking",
+     "approval": "easy",
+     "requirements": "Application via CJ with site + audience details; $50 payout threshold",
+     "status": "approved",
+     "verified": true
+    }
+   ]
+  }
  },
  {
   "idea": "Florida spring and cave dive tours",
@@ -18717,6 +19008,157 @@
    "name": "United States"
   },
   "addedAt": "2026-12-19T18:00:09.308Z",
-  "status": "new"
+  "status": "scored",
+  "score": {
+   "overall": 24,
+   "demand": 0,
+   "money": 0,
+   "ease": 50,
+   "fit": 55,
+   "totalVolume": 0,
+   "keywords": 0,
+   "medianCpc": null,
+   "avgDifficulty": null,
+   "easyWins": [],
+   "topKeywords": [],
+   "judgement": {
+    "fit": 55,
+    "verdict": "Real structured data exists (state park and USGS spring-flow records), but many Florida springs have no tour operator, so most pages would be thin unless they are built as a spring database rather than a tour directory. Cave diving adds safety and liability exposure that a mass-generated site would handle poorly.",
+    "angle": "A Florida springs database at springroster.com: one page per named spring with park admission, hours, season, live USGS flow where a gauge exists, swim/tube/dive rules, and a 'tours and stays nearby' block that shows Viator/GetYourGuide listings only where they exist. Cave diving is a filtered section with certification requirements and warnings, not the core product.",
+    "dataSources": [
+     "Florida State Parks and Florida DEP park/spring pages and rules (check terms and attribution)",
+     "USGS National Water Information System (NWIS) instantaneous and daily streamflow for gauged springs (public domain)",
+     "Florida Geological Survey springs inventory and spring-vent location data",
+     "Viator Partner API and GetYourGuide Partner API for operator tours, prices, and availability (within their caching and display terms)",
+     "Booking.com affiliate API for nearby lodging"
+    ],
+    "monetisation": [
+     "Viator affiliate program (~8% per the founder's notes; verify current rate)",
+     "GetYourGuide Partner program",
+     "Booking.com affiliate program for stays",
+     "Amazon Associates for snorkel, mask, and cave-dive gear",
+     "Display ads only after traffic is large enough for Mediavine or Ezoic thresholds"
+    ],
+    "pageTypes": [
+     "/springs/[spring-slug] (one per named spring with admission, season, rules, and flow where gauged)",
+     "/springs/county/[county] (hub pages linking all springs in a county)",
+     "/springs/[spring-slug]/flow (live USGS flow chart and history, only for gauged springs)",
+     "/springs/[spring-slug]/tours (operator listings only where Viator/GYG returns results; otherwise omit the page)",
+     "/cave-diving/[spring-slug] (certification requirements, site rules, and safety info, only for springs where cave diving is legal and permitted)",
+     "/springs/near/[town] (proximity hubs for stays and tours)"
+    ],
+    "risks": [
+     "Thin-page risk: many springs will have no tour operator and no gauge, so those pages need real park or geology content or they should not be indexed",
+     "Affiliate API terms may restrict caching, price display, and use of operator data; check before building",
+     "Cave diving is dangerous: wrong or outdated certification, depth, or access information could cause injury and create liability and YMYL-style exposure; needs expert review and strong disclaimers",
+     "Access rules change (park closures, cave-diving bans, swimming restrictions, hurricane damage); stale pages could mislead visitors",
+     "USGS gauges cover only a small subset of springs, so flow data cannot be assumed for every page",
+     "Low SEO difficulty may mean low commercial intent; the 85,530/mo figure is summed across close variants that Google Ads groups together",
+     "Airbnb's affiliate status is uncertain (verify before relying on the 3-4% figure)",
+     "Competition from state park sites, Visit Florida, and established springs guides, and possible state or local data licensing limits"
+    ]
+   },
+   "costUsd": 0.09
+  },
+  "scoredAt": "2026-12-20T18:00:11.190Z",
+  "location": "United States",
+  "error": null,
+  "categories": [
+   "travel-tours",
+   "travel-stays",
+   "outdoors"
+  ],
+  "money": {
+   "categories": [
+    "travel-tours",
+    "travel-stays",
+    "outdoors"
+   ],
+   "visits": [
+    0,
+    0,
+    0
+   ],
+   "revenueUsd": [
+    0,
+    0,
+    0
+   ],
+   "bestPerSaleUsd": 9,
+   "programs": [
+    {
+     "id": "booking",
+     "name": "Booking.com Affiliate Partner",
+     "commission": "Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay)",
+     "approval": "moderate",
+     "requirements": "Content site about travel; tax form + payment details (W-8BEN-E for AU companies)",
+     "status": "approved",
+     "verified": true
+    },
+    {
+     "id": "hotelgroups",
+     "name": "Hotel groups (Marriott, Hilton, IHG)",
+     "commission": "~3–7%",
+     "approval": "moderate",
+     "requirements": "check",
+     "status": "not applied",
+     "verified": true
+    },
+    {
+     "id": "expedia",
+     "name": "Expedia Group Affiliate",
+     "commission": "~2–6% by product",
+     "approval": "moderate",
+     "requirements": "Travel content site",
+     "status": "approved",
+     "verified": true
+    },
+    {
+     "id": "viator",
+     "name": "Viator Partner Program",
+     "commission": "~8% of booking value",
+     "approval": "easy",
+     "requirements": "Website with travel content",
+     "status": "approved",
+     "verified": true
+    },
+    {
+     "id": "getyourguide",
+     "name": "GetYourGuide Partner Program",
+     "commission": "~8% baseline, tiered up for volume",
+     "approval": "easy",
+     "requirements": "Website with travel content",
+     "status": "approved",
+     "verified": true
+    },
+    {
+     "id": "ruffwear",
+     "name": "Ruffwear (dog gear)",
+     "commission": "~8%",
+     "approval": "easy",
+     "requirements": "check",
+     "status": "not applied",
+     "verified": true
+    },
+    {
+     "id": "rei",
+     "name": "REI",
+     "commission": "5% per sale",
+     "approval": "moderate",
+     "requirements": "Apply via AvantLink with site + audience details; $50 payout threshold",
+     "status": "not applied",
+     "verified": true
+    },
+    {
+     "id": "klook",
+     "name": "Klook Affiliate",
+     "commission": "2–5% per booking",
+     "approval": "easy",
+     "requirements": "Application via CJ with site + audience details; $50 payout threshold",
+     "status": "approved",
+     "verified": true
+    }
+   ]
+  }
  }
 ]

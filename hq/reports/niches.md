@@ -1,6 +1,6 @@
 # Niche finder
 
-Updated 2026-12-13. Google searches in the United States unless an idea says otherwise (Market column). Score = 30% demand + 25% money (CPC) + 25% ease (SEO difficulty) + 20% fit (Claude: data source, automation, monetisation, risk).
+Updated 2026-12-20. Google searches in the United States unless an idea says otherwise (Market column). Score = 30% demand + 25% money (CPC) + 25% ease (SEO difficulty) + 20% fit (Claude: data source, automation, monetisation, risk).
 
 Add ideas by chat: "score these niches: …". Rules: launch at most one new site a month, only while the last one is on track.
 
@@ -48,11 +48,14 @@ Add ideas by chat: "score these niches: …". Rules: launch at most one new site
 | 38 | US airport runway and elevation facts | United States | **33** | 0 | 0 | 100 | 42 | 730 | — | 0 |
 | 39 | US school district enrollment by county | United States | **31** | 0 | 0 | 95 | 38 | 20 | — | 5 |
 | 40 | Freshwater fish species by state | United States | **28** | 0 | 0 | 94 | 22 | 650 | $0.03 | 6 |
-| 41 | Whole-home water filter and softener cost by water quality | United States | **22** | 0 | 0 | 50 | 45 | 0 | — | — |
-| 42 | Rail travel times between NSW stations | Australia | **21** | 0 | 0 | 50 | 44 | 0 | — | — |
-| 43 | Dog walking and boarding rates by city | United States | **21** | 0 | 0 | 50 | 42 | 0 | — | — |
-| 44 | Hunting and fishing licence prices by US state | United States | **21** | 0 | 0 | 50 | 42 | 0 | — | — |
-| 45 | Wedding venue and caterer prices by US metro | United States | **17** | 0 | 0 | 50 | 20 | 0 | — | — |
+| 41 | Florida spring and cave dive tours | United States | **24** | 0 | 0 | 50 | 55 | 0 | — | — |
+| 42 | Whole-home water filter and softener cost by water quality | United States | **22** | 0 | 0 | 50 | 45 | 0 | — | — |
+| 43 | Rail travel times between NSW stations | Australia | **21** | 0 | 0 | 50 | 44 | 0 | — | — |
+| 44 | Dog walking and boarding rates by city | United States | **21** | 0 | 0 | 50 | 42 | 0 | — | — |
+| 45 | Hunting and fishing licence prices by US state | United States | **21** | 0 | 0 | 50 | 42 | 0 | — | — |
+| 46 | Whale and dolphin tours by US port | United States | **21** | 0 | 0 | 50 | 40 | 0 | — | — |
+| 47 | Ferry and island day tour prices by Puget Sound port | United States | **19** | 0 | 0 | 50 | 30 | 0 | — | — |
+| 48 | Wedding venue and caterer prices by US metro | United States | **17** | 0 | 0 | 50 | 20 | 0 | — | — |
 
 ## US take-home pay by salary and state: 77/100
 
@@ -1891,6 +1894,27 @@ _Seeds: school enrollment in harris county, how many students in austin isd, lar
 
 _Seeds: freshwater fish in ohio, what fish live in lake michigan, invasive fish species in texas. Data cost: US$0.103._
 
+## Florida spring and cave dive tours: 24/100
+
+**Verdict:** Real structured data exists (state park and USGS spring-flow records), but many Florida springs have no tour operator, so most pages would be thin unless they are built as a spring database rather than a tour directory. Cave diving adds safety and liability exposure that a mass-generated site would handle poorly.
+
+**Site angle:** A Florida springs database at springroster.com: one page per named spring with park admission, hours, season, live USGS flow where a gauge exists, swim/tube/dive rules, and a 'tours and stays nearby' block that shows Viator/GetYourGuide listings only where they exist. Cave diving is a filtered section with certification requirements and warnings, not the core product.
+
+**Data sources:** Florida State Parks and Florida DEP park/spring pages and rules (check terms and attribution); USGS National Water Information System (NWIS) instantaneous and daily streamflow for gauged springs (public domain); Florida Geological Survey springs inventory and spring-vent location data; Viator Partner API and GetYourGuide Partner API for operator tours, prices, and availability (within their caching and display terms); Booking.com affiliate API for nearby lodging
+
+**Money:** Viator affiliate program (~8% per the founder's notes; verify current rate); GetYourGuide Partner program; Booking.com affiliate program for stays; Amazon Associates for snorkel, mask, and cave-dive gear; Display ads only after traffic is large enough for Mediavine or Ezoic thresholds
+
+**Page types:** /springs/[spring-slug] (one per named spring with admission, season, rules, and flow where gauged); /springs/county/[county] (hub pages linking all springs in a county); /springs/[spring-slug]/flow (live USGS flow chart and history, only for gauged springs); /springs/[spring-slug]/tours (operator listings only where Viator/GYG returns results; otherwise omit the page); /cave-diving/[spring-slug] (certification requirements, site rules, and safety info, only for springs where cave diving is legal and permitted); /springs/near/[town] (proximity hubs for stays and tours)
+
+**Risks:** Thin-page risk: many springs will have no tour operator and no gauge, so those pages need real park or geology content or they should not be indexed; Affiliate API terms may restrict caching, price display, and use of operator data; check before building; Cave diving is dangerous: wrong or outdated certification, depth, or access information could cause injury and create liability and YMYL-style exposure; needs expert review and strong disclaimers; Access rules change (park closures, cave-diving bans, swimming restrictions, hurricane damage); stale pages could mislead visitors; USGS gauges cover only a small subset of springs, so flow data cannot be assumed for every page; Low SEO difficulty may mean low commercial intent; the 85,530/mo figure is summed across close variants that Google Ads groups together; Airbnb's affiliate status is uncertain (verify before relying on the 3-4% figure); Competition from state park sites, Visit Florida, and established springs guides, and possible state or local data licensing limits
+
+**Biggest searches:**
+
+| Search | /mo | Difficulty | CPC |
+|---|---:|---:|---:|
+
+_Seeds: how much does a ginnie springs tour cost, kayak tour prices at rainbow springs florida, manatee tour cost in crystal river. Data cost: US$0.09._
+
 ## Whole-home water filter and softener cost by water quality: 22/100
 
 **Verdict:** The data is real and free for public water systems (hardness, nitrate, lead, PFAS results are published per system), so pages can be genuinely useful. The problem is that the money is thin and fragile: affiliate commissions on $300-1,000 filters are small, the installer-lead market is crowded and regulated, and the 534k/mo figure is inflated because Google groups close variants. Private wells, which often have the worst water, are mostly not covered by the free sources.
@@ -1975,6 +1999,48 @@ _Seeds: dog boarding cost in portland oregon, dog daycare prices near seattle, h
 
 _Seeds: fishing license cost Michigan 7 day, deer tag price Pennsylvania resident, nonresident hunting license cost Utah. Data cost: US$0.09._
 
+## Whale and dolphin tours by US port: 21/100
+
+**Verdict:** The demand is real, but the data gap is wide. NOAA and OBIS give cetacean occurrence records, not operator listings or a per-port 'sighting rate', so the core metric has to be defined carefully or it becomes invented precision. Viator and GetYourGuide pay about 8% on tours that cost roughly $50 to $150, so each booking earns only about $4 to $12, and big travel publishers already dominate these SERPs.
+
+**Site angle:** cetaceanguide.com as a narrow US Pacific and Atlantic port guide. Each port page shows the cetacean species recorded there from OBIS occurrence data, a clearly labelled seasonal pattern from NOAA/NMFS stock reports, and a few real operators from a partner feed. Launch only the 20 to 40 ports with enough records and at least three operators, and noindex the rest.
+
+**Data sources:** OBIS (Ocean Biodiversity Information System) cetacean occurrence records, open access with attribution; GBIF cetacean occurrence records as a cross-check; NOAA NMFS stock assessment reports and marine mammal distribution maps for seasonal and range context; Viator Partner API and GetYourGuide Partner API for operator names, tour titles, prices and affiliate deep links (apply for access; do not scrape)
+
+**Money:** Viator affiliate links on port pages (about 8% of ticket); GetYourGuide affiliate links on port pages (about 8% of ticket); Display ads, low priority because travel-niche RPM is modest and the pages are thin
+
+**Page types:** /whale-watching/[port-city]/ listing species seen, season months from NMFS reports and operator links; /dolphin-tours/[port-city]/ with the same structure for dolphin species; /[port-city]/whale-season/ as a short season explainer built from the same data; /[species]/[port-city]/ only where occurrence counts are high enough to be meaningful
+
+**Risks:** 'Sighting rate' has no clean source. OBIS and NOAA records reflect survey effort and reporting bias, so a rate must be labelled as record counts, not probability of a sighting, or it misleads buyers.; Operator and price data from partner APIs needs approval and can change; stale prices on pages hurt trust and may break affiliate terms.; Viator and GetYourGuide terms restrict scraping and some content reuse, so the feed must be the only source of operator data.; Many ports will have few operators and sparse records, creating the thin, mass-produced pages Google penalises unless they are noindexed.; The top searches sit in SERPs dominated by Viator, GetYourGuide, TripAdvisor and destination sites. The SEO difficulty score of 25 or below probably understates this.; Wildlife viewing guidance (NOAA approach distances, MMPA rules) must be correct in the copy, or the site could promote unsafe or illegal approach.; Affiliate income depends on click volume and conversion on low-ticket tours, so the revenue ceiling for a small site is likely low.
+
+**Biggest searches:**
+
+| Search | /mo | Difficulty | CPC |
+|---|---:|---:|---:|
+
+_Seeds: how much is a whale watching tour in monterey, dolphin cruise prices in outer banks, whale watching season and tour cost in maine. Data cost: US$0.09._
+
+## Ferry and island day tour prices by Puget Sound port: 19/100
+
+**Verdict:** The demand is real, but Puget Sound has only about 10 to 20 meaningful ferry routes, so the 'hundreds of pages' model fails and most pages would be near-duplicates. Tour bundles also rarely include the ferry fare, so the 'bundled price' is weak as a product, and at ~8% commission the earnings per visitor are small.
+
+**Site angle:** A single high-intent site on the Anacortes to San Juan Islands ferry, with one page per island and per sailing season, plus Seattle to Bainbridge as a secondary page. Build it as a hand-checked guide with live fares, not a mass-generated directory of routes.
+
+**Data sources:** WSDOT Washington State Ferries GTFS static schedule feed and WSDOT Ferries traveler API (free access code); WSF published fare tables (manually verified each season; check terms before any automated scraping); Viator Partner API (approval required; check display rules); GetYourGuide Partner API (approval required); Booking.com affiliate API for island lodging
+
+**Money:** Viator affiliate commission on San Juan and Seattle harbour tours (~8%); GetYourGuide affiliate commission on the same tours; Booking.com affiliate commission on island lodging (~4%); Possibly display ads once traffic justifies them; expect low RPM on this niche
+
+**Page types:** /anacortes-san-juan-ferry/ (route hub with fares, sailing times and season notes); /san-juan-ferry-tours/[island] (e.g. Orcas, Lopez, San Juan; tours departing Anacortes or Friday Harbor); /seattle-bainbridge-ferry-tours/ (secondary route); /ferry-fares/[route]/[vehicle-or-passenger] (fare breakdowns only if the source supports them)
+
+**Risks:** Only about 10 to 20 real routes, so the 'hundreds of pages' target produces thin, duplicate-looking content that Google penalises; Tour bundles often do not include the ferry fare, so the 'bundled price' claim may be inaccurate or misleading; WSF fares vary by vehicle size, season and peak pricing, so static pages go stale quickly; Viator and GetYourGuide API terms may restrict caching or displaying prices, and scraping breaks terms; The WSDOT data licence and the WSF name and logo may carry usage restrictions; Affiliate commission of about 8% on a $100 tour yields roughly $8 per booking, so traffic must be very high to pay; Tour operators and lodging change often, which creates broken links and inaccurate listings; Ferry schedule and fare changes can break the generator silently unless monitored
+
+**Biggest searches:**
+
+| Search | /mo | Difficulty | CPC |
+|---|---:|---:|---:|
+
+_Seeds: how much is the ferry to san juan island, ferry and whale tour price from anacortes, bainbridge island ferry tickets cost per person. Data cost: US$0.09._
+
 ## Wedding venue and caterer prices by US metro: 17/100
 
 **Verdict:** The keyword demand is real, but there is no free or cheap source of per-venue, per-metro pricing, and scraping The Knot or WeddingWire breaks their terms and copyright. Without actual price data, the AI-written 'average cost in [city]' pages would be fabricated or generic, which is exactly the thin content Google penalises. Only a narrow, data-backed version is worth testing.
@@ -2000,31 +2066,31 @@ _Seeds: wedding venues in Austin under 10000, average caterer cost per guest Den
 
 Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits × affiliate clicks × conversion × payout (average of the top 3 matching programmes), plus display ads. These numbers rank ideas against each other; they are not forecasts. They get replaced by our own measured rates as our sites earn.
 
-**Model:** Calibrated from 526 page views, 1 affiliate clicks and 0 reported sales (trailers, vic, community-help-co, trade-admin, paycalc, simon-says-travel, imn, discountmate): click rate 4.0% (assumed 5.0%), conversion 5.0% (assumed 5.0%). The assumption weighs as much as 2,000 views / 200 clicks, so real data takes over as it grows.
+**Model:** Calibrated from 560 page views, 1 affiliate clicks and 0 reported sales (trailers, vic, community-help-co, trade-admin, paycalc, simon-says-travel, imn, discountmate): click rate 3.9% (assumed 5.0%), conversion 5.0% (assumed 5.0%). The assumption weighs as much as 2,000 views / 200 clicks, so real data takes over as it grows.
 
 | Idea | Market | Visits/mo (mid) | Est. revenue/mo (low · mid · high) | Avg payout per sale | Score |
 |---|---|---:|---|---:|---:|
-| Dog breeds | United States | 274,520 | $1,403 · **$12,955** · $62,296 | $18.33 | 75 |
-| US national parks and hiking trails | United States | 89,156 | $296 · **$2,545** · $11,730 | $9 | 74 |
-| US take-home pay by salary and state | United States | 58,948 | $314 · **$2,470** · $10,709 | $9 | 77 |
-| Anime: where to watch and watch order | United States | 102,419 | $194 · **$1,420** · $5,798 | $1.7 | 70 |
-| TV shows: where to watch | United States | 27,719 | $109 · **$759** · $2,975 | $1.7 | 73 |
-| Video games: release dates and trailers | United States | 70,520 | $58 · **$446** · $1,896 | $1.17 | 62 |
-| AU pay and tax calculators (take-home pay by salary) | Australia | 8,647 | $46 · **$362** · $1,571 | $9 | 76 |
-| US cost of living by city | United States | 6,358 | $35 · **$314** · $1,496 | $18.33 | 66 |
-| Book series in reading order | United States | 24,564 | $21 · **$168** · $727 | $1.43 | 53 |
-| Victoria: where to stay by town | Australia | 3,903 | $16 · **$135** · $627 | $11.33 | 66 |
-| AU electric car running costs vs petrol by model | Australia | 2,312 | $11 · **$95** · $430 | $11.5 | 69 |
-| Movie soundtracks and film music | United States | 11,888 | $10 · **$81** · $352 | $1.43 | 53 |
-| Car rental cost by airport and car type | United States | 1,815 | $10 · **$81** · $354 | $10.33 | 69 |
-| AU stamp duty and home buying costs by state | Australia | 2,985 | $11 · **$78** · $299 | $1 | 64 |
-| Board games | United States | 11,226 | $10 · **$76** · $328 | $1.4 | 61 |
-| Victoria: things to do by town | Australia | 1,769 | $5 · **$49** · $238 | $11.33 | 60 |
-| Retro game finder: where to play classic games today (US) | United States | 6,967 | $5 · **$40** · $166 | $0.87 | 58 |
-| AU electricity prices by postcode and retailer | Australia | 604 | $3 · **$21** · $85 | $5 | 61 |
+| Dog breeds | United States | 274,520 | $1,390 · **$12,822** · $61,615 | $18.33 | 75 |
+| US national parks and hiking trails | United States | 89,156 | $293 · **$2,524** · $11,621 | $9 | 74 |
+| US take-home pay by salary and state | United States | 58,948 | $312 · **$2,456** · $10,637 | $9 | 77 |
+| Anime: where to watch and watch order | United States | 102,419 | $194 · **$1,415** · $5,775 | $1.7 | 70 |
+| TV shows: where to watch | United States | 27,719 | $109 · **$758** · $2,968 | $1.7 | 73 |
+| Video games: release dates and trailers | United States | 70,520 | $58 · **$444** · $1,885 | $1.17 | 62 |
+| AU pay and tax calculators (take-home pay by salary) | Australia | 8,647 | $46 · **$360** · $1,560 | $9 | 76 |
+| US cost of living by city | United States | 6,358 | $34 · **$311** · $1,481 | $18.33 | 66 |
+| Book series in reading order | United States | 24,564 | $21 · **$167** · $722 | $1.43 | 53 |
+| Victoria: where to stay by town | Australia | 3,903 | $15 · **$134** · $621 | $11.33 | 66 |
+| AU electric car running costs vs petrol by model | Australia | 2,312 | $11 · **$95** · $426 | $11.5 | 69 |
+| Movie soundtracks and film music | United States | 11,888 | $10 · **$81** · $350 | $1.43 | 53 |
+| Car rental cost by airport and car type | United States | 1,815 | $10 · **$80** · $352 | $10.33 | 69 |
+| AU stamp duty and home buying costs by state | Australia | 2,985 | $11 · **$77** · $299 | $1 | 64 |
+| Board games | United States | 11,226 | $10 · **$76** · $326 | $1.4 | 61 |
+| Victoria: things to do by town | Australia | 1,769 | $5 · **$48** · $235 | $11.33 | 60 |
+| Retro game finder: where to play classic games today (US) | United States | 6,967 | $5 · **$40** · $165 | $0.87 | 58 |
+| AU electricity prices by postcode and retailer | Australia | 604 | $3 · **$20** · $85 | $5 | 61 |
 | AU solar and home battery payback by postcode | Australia | 624 | $3 · **$19** · $78 | $3.5 | 66 |
-| Victoria: where to eat by town | Australia | 779 | $2 · **$17** · $83 | $9 | 51 |
-| Australian clothing brands directory (beason.com.au) | Australia | 949 | $2 · **$15** · $65 | $3.5 | 50 |
+| Victoria: where to eat by town | Australia | 779 | $2 · **$17** · $82 | $9 | 51 |
+| Australian clothing brands directory (beason.com.au) | Australia | 949 | $2 · **$15** · $64 | $3.5 | 50 |
 | Amusement and water park ticket cost by region | United States | 318 | $1 · **$8** · $37 | $9 | 52 |
 | AU suburb profiles: prices, rent and demographics | Australia | 134 | $1 · **$5** · $22 | $9 | 55 |
 | Pet-friendly RV and campground by park | United States | 86 | $0 · **$4** · $19 | $18.33 | 52 |
@@ -2049,6 +2115,9 @@ Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits �
 | Hiking boot and trail shoe fit by brand and foot width | United States | 3 | $0 · **$0** · $0 | $4.27 | 49 |
 | Whole-home water filter and softener cost by water quality | United States | 0 | $0 · **$0** · $0 | $4.27 | 22 |
 | Wine tasting room fees by US wine region | United States | 2 | $0 · **$0** · $0 | $9 | 41 |
+| Ferry and island day tour prices by Puget Sound port | United States | 0 | $0 · **$0** · $0 | $9 | 19 |
+| Whale and dolphin tours by US port | United States | 0 | $0 · **$0** · $0 | $9 | 21 |
+| Florida spring and cave dive tours | United States | 0 | $0 · **$0** · $0 | $9 | 24 |
 
 ## Programmes to consider, by idea
 
@@ -2540,6 +2609,45 @@ Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits �
 | Klook Affiliate | 2–5% per booking | easy | Application via CJ with site + audience details; $50 payout threshold | approved |
 | Impact (affiliate network) | varies by brand | moderate | Publisher account; verify site by meta tag; then apply to each brand | applying |
 | Agoda Partners | ~4–7% on completed stays | moderate | Travel content site | approved |
+
+### Ferry and island day tour prices by Puget Sound port
+
+| Programme | Pays | Approval | To qualify | Status |
+|---|---|---|---|---|
+| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | approved |
+| Hotel groups (Marriott, Hilton, IHG) | ~3–7% | moderate | check | not applied |
+| Expedia Group Affiliate | ~2–6% by product | moderate | Travel content site | approved |
+| Viator Partner Program | ~8% of booking value | easy | Website with travel content | approved |
+| GetYourGuide Partner Program | ~8% baseline, tiered up for volume | easy | Website with travel content | approved |
+| Klook Affiliate | 2–5% per booking | easy | Application via CJ with site + audience details; $50 payout threshold | approved |
+| Impact (affiliate network) | varies by brand | moderate | Publisher account; verify site by meta tag; then apply to each brand | applying |
+| Agoda Partners | ~4–7% on completed stays | moderate | Travel content site | approved |
+
+### Whale and dolphin tours by US port
+
+| Programme | Pays | Approval | To qualify | Status |
+|---|---|---|---|---|
+| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | approved |
+| Hotel groups (Marriott, Hilton, IHG) | ~3–7% | moderate | check | not applied |
+| Expedia Group Affiliate | ~2–6% by product | moderate | Travel content site | approved |
+| Viator Partner Program | ~8% of booking value | easy | Website with travel content | approved |
+| GetYourGuide Partner Program | ~8% baseline, tiered up for volume | easy | Website with travel content | approved |
+| Ruffwear (dog gear) | ~8% | easy | check | not applied |
+| REI | 5% per sale | moderate | Apply via AvantLink with site + audience details; $50 payout threshold | not applied |
+| Klook Affiliate | 2–5% per booking | easy | Application via CJ with site + audience details; $50 payout threshold | approved |
+
+### Florida spring and cave dive tours
+
+| Programme | Pays | Approval | To qualify | Status |
+|---|---|---|---|---|
+| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | approved |
+| Hotel groups (Marriott, Hilton, IHG) | ~3–7% | moderate | check | not applied |
+| Expedia Group Affiliate | ~2–6% by product | moderate | Travel content site | approved |
+| Viator Partner Program | ~8% of booking value | easy | Website with travel content | approved |
+| GetYourGuide Partner Program | ~8% baseline, tiered up for volume | easy | Website with travel content | approved |
+| Ruffwear (dog gear) | ~8% | easy | check | not applied |
+| REI | 5% per sale | moderate | Apply via AvantLink with site + audience details; $50 payout threshold | not applied |
+| Klook Affiliate | 2–5% per booking | easy | Application via CJ with site + audience details; $50 payout threshold | approved |
 
 ## Ad networks (when traffic qualifies)
 
