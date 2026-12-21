@@ -111,3 +111,27 @@ indexed, self-canonical. So it's ranking, not de-indexing. Vic 26/34 indexed (4 
 MyPayCalc 25/34 (9 unknown: newer mortgage pages, a few salary pages). Key detail: Google last crawled /sorrento/eat on 22 Oct,
 /daylesford/eat and /ballarat/do on 21 Oct, /salary/25000-after-tax on 29 Oct, so it hasn't seen the 12 Nov titles or the 16 Nov Sorrento rewrite yet.
 Re-check results for those pages are not a verdict on the changes. Reports: reports/vic/index-status.md, reports/paycalc/index-status.md.
+
+## 2026-12-22 (scheduled run)
+
+Data: Search Console 21 Nov–18 Dec 2026 (both sites). No DataForSEO spend (top searches already have volumes).
+
+**Re-checks:**
+- 18 Nov hub title ("Things to Do in <Town>: …"): hub impressions 769 → 1,757 (+128%), avg position 62.7 → 78.8, still 0 clicks.
+  Google recrawled the hubs 4–11 Dec, so it has seen that title. More searches now reach the hubs, but lower down: mostly bare town names.
+- Daylesford junk filter (24 Nov): /daylesford/do has 0 impressions; "things to do in daylesford" no longer appears. No read (Google last crawled it 22 Oct).
+  "daylesford" itself lands on the hub at 106.6.
+- MyPayCalc: all 227 impressions are on the home page (position 51.7); every inner page is at 0. Same shift as 15 Dec.
+
+**Fixed (live after "Check build"):** Vic town hub titles now name the state: "Things to Do in Bright, Victoria: Stay & Eat | Vic Tours"
+(", Melbourne" for suburbs, e.g. Williamstown; names that already say Melbourne unchanged). 86 of 87 hubs (Melbourne CBD unchanged).
+Why: the held 8 Dec pattern. Hub searches are "<town> victoria/vic" ("bright victoria" 2,900/mo, "lorne victoria", "lorne vic", "belgrave vic",
+"hotham victoria", "kyneton australia") or bare names shared with places overseas ("torquay", "williamstown", "rye"). Lead words from 18 Nov kept.
+
+**Drafted:** nothing. Simon's list has 11 open items, 6 of them opportunity drafts not yet published. Same bottleneck as 8 and 15 Dec.
+
+**Skipped on judgement:** "salary calculator australia" (301,000/mo head term), "gross pay estimator 2019" / "pay calculator 2024" (1 impression each),
+"dockside mildura" and the address searches ("1004 mornington-flinders road red hill", "486 omeo valley road omeo", position 3 on /omeo/stay):
+single venues with no data in the repo. "daylesford" (drafted 24 Nov). Day trips hub and Phillip Island stay first in line once drafts clear.
+
+**Re-check on 2027-01-19:** hub impressions, position and clicks vs 1,757 / 78.8 / 0, and "bright victoria" (73.8), "lorne victoria" (91.3), "torquay" (90.0), "williamstown" (93.4).
