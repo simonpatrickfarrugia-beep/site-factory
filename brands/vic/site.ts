@@ -291,7 +291,12 @@ export function routes(): Route[] {
       lastmod: townsUpdated,
       seo: {
         // Leads with the words people search ("things to do in queenscliff", "activities lorne victoria"); autopilot, 18 Nov 2026.
-        title: within65(`Things to Do in ${t.name}: Where to Stay & Eat` + SUFFIX, `Things to Do in ${t.name}: Where to Stay & Eat`, `${t.name}: Things to Do, Where to Stay & Eat`),
+        // Adds the state (or Melbourne for suburbs): searches are now mostly "<town> victoria/vic" or the bare, often ambiguous,
+        // town name ("torquay", "williamstown", "rye"); opportunity engine, 22 Dec 2026.
+        title: (() => {
+          const where = isNeighbourhood(t) ? (/melbourne/i.test(t.name) ? t.name : `${t.name}, Melbourne`) : `${t.name}, Victoria`;
+          return within65(`Things to Do in ${where}: Stay & Eat` + SUFFIX, `Things to Do in ${where}: Stay & Eat`, `Things to Do in ${where}`, `Things to Do in ${t.name}: Stay & Eat`);
+        })(),
         rawTitle: true,
         image: photoUrl(t.slug),
         description: desc160(
