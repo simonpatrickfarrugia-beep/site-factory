@@ -1,10 +1,11 @@
 # Competition check
 
-Updated 2026-12-14. Google top 10 for each niche's best keywords. A slot is **beatable** when a forum (Reddit, Quora, Fandom...) or a small site (under 30k est. search visits/month) holds it. **Openness** 0-100 weights the top 3 positions most. Rough guide: 40+ open, 20-40 possible with a strong angle, under 20 owned by big brands.
+Updated 2026-12-21. Google top 10 for each niche's best keywords. A slot is **beatable** when a forum (Reddit, Quora, Fandom...) or a small site (under 30k est. search visits/month) holds it. **Openness** 0-100 weights the top 3 positions most. Rough guide: 40+ open, 20-40 possible with a strong angle, under 20 owned by big brands.
 
 | Idea | Openness | Keywords checked | Biggest players |
 |---|---:|---:|---|
 | Mattress and sleep product buyer guides by size and firmness | **79** | 6 | youtube.com (614.6M), walmart.com (103.5M), amazon.com (214.4M), ebay.com (57.4M) |
+| Cruise line port guide: ship itineraries by port with shore excursion booking | **70** | 3 | tripadvisor.com (109.1M), thepointsguy.com (892k), royalcaribbean.com (1.5M) |
 | Heat pump and furnace installer cost by state | **69** | 5 | ny.gov (11.3M), nyseg.com (156k), psegliny.com (102k), cbs6albany.com (114k) |
 | Pet insurance quotes by breed and state | **68** | 6 | pawlicy.com (493k), petinsurance.com (168k), pumpkin.care (66k), usnews.com (23.2M) |
 | AU suburb profiles: prices, rent and demographics | **64** | 6 | google.com (33.2M), domain.com.au (1.8M), realestate.com.au (8.6M), cotality.com (50k) |
@@ -40,6 +41,7 @@ Updated 2026-12-14. Google top 10 for each niche's best keywords. A slot is **be
 | US airport runway and elevation facts | **0** | 2 | google.com (566.1M) |
 | US public library branches by city | **0** | 6 | google.com (566.1M) |
 | Dog walking and boarding rates by city | **0** | 0 | — |
+| Wedding venue and caterer prices by US metro | **0** | 0 | — |
 
 ## Mattress and sleep product buyer guides by size and firmness (openness 79)
 
@@ -51,6 +53,14 @@ Updated 2026-12-14. Google top 10 for each niche's best keywords. A slot is **be
 | best mattresses for big guys | 110 | 89 | #1 redditrecs.com, #2 puffy.com, #3 unknown site, #4 mattressnut.com, #5 mattressnut.com, #6 yawnder.com, #7 reddit.com (forum), #8 compare-usa.com | redditrecs.com, puffy.com, unknown site |
 | best memory foam mattress for heavy people | 110 | 79 | #1 wikirelax.org, #3 winstonsbeds.com, #4 mybestmattress.com, #5 mattressnut.com, #6 consumervoice.org, #7 sleeplabhq.com, #8 mattressnut.com, #9 puffy.com | wikirelax.org, sleepdoctorcom-prod.mystagingwebsite.com, winstonsbeds.com |
 | allswell side sleeper memory foam pillow standard queen | 20 | 16 | #4 unknown site, #7 unknown site | amazon.com, walmart.com, target.com |
+
+## Cruise line port guide: ship itineraries by port with shore excursion booking (openness 70)
+
+| Keyword | /mo | Openness | Beatable slots | Top 3 |
+|---|---:|---:|---|---|
+| things to do in cozumel cruise port | 1,000 | 68 | #1 unknown site, #2 unknown site, #4 alwayspacktissues.com, #6 unknown site, #7 jetskicozumel.com, #9 unknown site, #10 cozumelcruisetours.com | unknown site, unknown site, royalcaribbean.com |
+| cozumel mexico port things to do | 390 | 68 | #1 unknown site, #2 alwayspacktissues.com, #5 jetskicozumel.com, #6 unknown site, #8 cozumelcruisetours.com, #9 unknown site, #10 unknown site | unknown site, alwayspacktissues.com, thepointsguy.com |
+| things to do in cozumel from cruise ship | 320 | 79 | #1 unknown site, #2 unknown site, #3 cozumelcruisetours.com, #6 unknown site, #7 cozumelcruiseexcursions.com, #8 unknown site, #9 alwayspacktissues.com, #10 jetskicozumel.com | unknown site, unknown site, cozumelcruisetours.com |
 
 ## Heat pump and furnace installer cost by state (openness 69)
 
@@ -402,6 +412,11 @@ Updated 2026-12-14. Google top 10 for each niche's best keywords. A slot is **be
 | hardesty library tulsa | 480 | 0 | — | google.com, google.com, google.com |
 
 ## Dog walking and boarding rates by city (openness 0)
+
+| Keyword | /mo | Openness | Beatable slots | Top 3 |
+|---|---:|---:|---|---|
+
+## Wedding venue and caterer prices by US metro (openness 0)
 
 | Keyword | /mo | Openness | Beatable slots | Top 3 |
 |---|---:|---:|---|---|
