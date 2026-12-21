@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-20T19:00:08.621Z",
+ "generatedAt": "2026-12-21T19:00:08.746Z",
  "period": {
-  "start": "2026-11-22",
-  "end": "2026-12-19"
+  "start": "2026-11-23",
+  "end": "2026-12-20"
  },
  "gscPeriod": {
-  "start": "2026-11-20",
-  "end": "2026-12-17"
+  "start": "2026-11-21",
+  "end": "2026-12-18"
  },
  "sources": {
   "ga4": true,
@@ -14,22 +14,18 @@
   "notes": []
  },
  "totals": {
-  "views": 99,
-  "prevViews": 130,
-  "users": 87,
+  "views": 105,
+  "prevViews": 132,
+  "users": 93,
   "cta": {
    "journal_90": 6,
+   "google_reviews": 1,
    "journal_1": 1
   },
   "gscClicks": 11,
-  "gscImpressions": 445
+  "gscImpressions": 463
  },
  "daily": [
-  {
-   "date": "2026-11-22",
-   "views": 2,
-   "cta": 0
-  },
   {
    "date": "2026-11-23",
    "views": 11,
@@ -144,9 +140,34 @@
    "date": "2026-12-19",
    "views": 1,
    "cta": 0
+  },
+  {
+   "date": "2026-12-20",
+   "views": 8,
+   "cta": 1
   }
  ],
  "pages": [
+  {
+   "path": "/",
+   "views": 25,
+   "prevViews": 50,
+   "users": 24,
+   "cta": {
+    "google_reviews": 1
+   },
+   "gscClicks": 5,
+   "gscImpressions": 243,
+   "gscPosition": 7.1,
+   "topQuery": "community services placement",
+   "allViews": 75,
+   "allCta": {
+    "google_reviews": 4,
+    "email_chat": 1
+   },
+   "d7": 13,
+   "prev7": 6
+  },
   {
    "path": "/free-daily-journal",
    "views": 23,
@@ -157,8 +178,8 @@
     "journal_1": 1
    },
    "gscClicks": 5,
-   "gscImpressions": 105,
-   "gscPosition": 11.4,
+   "gscImpressions": 109,
+   "gscPosition": 11.2,
    "topQuery": "90 day gratitude journal",
    "allViews": 40,
    "allCta": {
@@ -166,25 +187,7 @@
     "journal_1": 1
    },
    "d7": 13,
-   "prev7": 2
-  },
-  {
-   "path": "/",
-   "views": 19,
-   "prevViews": 49,
-   "users": 18,
-   "cta": {},
-   "gscClicks": 5,
-   "gscImpressions": 243,
-   "gscPosition": 7,
-   "topQuery": "community services placement",
-   "allViews": 68,
-   "allCta": {
-    "google_reviews": 3,
-    "email_chat": 1
-   },
-   "d7": 9,
-   "prev7": 4
+   "prev7": 1
   },
   {
    "path": "/contact",
@@ -193,8 +196,8 @@
    "users": 6,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 16,
-   "gscPosition": 8.2,
+   "gscImpressions": 17,
+   "gscPosition": 8,
    "topQuery": "simon support",
    "allViews": 18,
    "d7": 3,
@@ -211,8 +214,22 @@
    "gscPosition": 7.3,
    "topQuery": null,
    "allViews": 8,
+   "prev7": 2,
+   "d7": 1
+  },
+  {
+   "path": "/resume-builder",
+   "views": 4,
+   "prevViews": 13,
+   "users": 4,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 8,
+   "gscPosition": 19.6,
+   "topQuery": "easy resume builder",
+   "allViews": 17,
    "d7": 2,
-   "prev7": 1
+   "prev7": 0
   },
   {
    "path": "/life-goals-mentoring",
@@ -229,45 +246,31 @@
    "prev7": 1
   },
   {
-   "path": "/faq",
-   "views": 4,
-   "prevViews": 3,
-   "users": 3,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 6,
-   "gscPosition": 17.5,
-   "topQuery": "ndis mentoring",
-   "allViews": 7,
-   "d7": 2,
-   "prev7": 2
-  },
-  {
    "path": "/how-it-works",
    "views": 4,
    "prevViews": 3,
    "users": 4,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 3,
-   "gscPosition": 10,
-   "topQuery": "community services placement",
+   "gscImpressions": 8,
+   "gscPosition": 39.1,
+   "topQuery": "support community",
    "allViews": 7,
    "d7": 2,
    "prev7": 1
   },
   {
-   "path": "/resume-builder",
-   "views": 3,
-   "prevViews": 13,
+   "path": "/faq",
+   "views": 4,
+   "prevViews": 3,
    "users": 3,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 4,
-   "gscPosition": 15,
-   "topQuery": "easy resume builder",
-   "allViews": 16,
-   "d7": 1,
+   "gscImpressions": 7,
+   "gscPosition": 16,
+   "topQuery": "ndis mentoring",
+   "allViews": 7,
+   "d7": 2,
    "prev7": 1
   },
   {
@@ -277,12 +280,12 @@
    "users": 3,
    "cta": {},
    "gscClicks": 1,
-   "gscImpressions": 22,
-   "gscPosition": 12.1,
+   "gscImpressions": 23,
+   "gscPosition": 11.7,
    "topQuery": "community help",
    "allViews": 7,
-   "d7": 1,
-   "prev7": 1
+   "prev7": 2,
+   "d7": 0
   },
   {
    "path": "/affiliate-disclosure",
@@ -292,11 +295,9 @@
    "cta": {},
    "gscClicks": 0,
    "gscImpressions": 4,
-   "gscPosition": 9.5,
+   "gscPosition": 8.3,
    "topQuery": null,
-   "allViews": 7,
-   "prev7": 1,
-   "d7": 0
+   "allViews": 7
   },
   {
    "path": "/cover-letter-builder",
@@ -319,26 +320,12 @@
    "users": 2,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 5,
-   "gscPosition": 19.8,
+   "gscImpressions": 6,
+   "gscPosition": 18.2,
    "topQuery": "community advocacy",
    "allViews": 5,
    "d7": 2,
    "prev7": 0
-  },
-  {
-   "path": "/community-services-placement",
-   "views": 3,
-   "prevViews": 0,
-   "users": 3,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 3,
-   "d7": 1,
-   "prev7": 1
   },
   {
    "path": "/delivery-driver-up",
@@ -379,8 +366,22 @@
    "gscPosition": null,
    "topQuery": null,
    "allViews": 3,
-   "d7": 2,
-   "prev7": 1
+   "prev7": 2,
+   "d7": 1
+  },
+  {
+   "path": "/community-services-placement",
+   "views": 2,
+   "prevViews": 1,
+   "users": 2,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 3,
+   "prev7": 1,
+   "d7": 0
   },
   {
    "path": "/customer-service-sas",
@@ -417,8 +418,8 @@
    "users": 1,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 23,
-   "gscPosition": 18.2,
+   "gscImpressions": 24,
+   "gscPosition": 17.6,
    "topQuery": "jobfinder",
    "allViews": 13
   },
@@ -473,29 +474,36 @@
   {
    "query": "community services placement",
    "clicks": 0,
-   "impressions": 42,
+   "impressions": 41,
    "position": 7.1,
    "page": "/"
   },
   {
    "query": "community help",
    "clicks": 0,
-   "impressions": 27,
+   "impressions": 29,
    "position": 6.6,
    "page": "/"
   },
   {
    "query": "community service placement",
    "clicks": 0,
-   "impressions": 24,
-   "position": 10.4,
+   "impressions": 23,
+   "position": 10.3,
+   "page": "/"
+  },
+  {
+   "query": "support community",
+   "clicks": 0,
+   "impressions": 12,
+   "position": 42.4,
    "page": "/"
   },
   {
    "query": "local community support",
    "clicks": 0,
-   "impressions": 15,
-   "position": 3.5,
+   "impressions": 11,
+   "position": 3.4,
    "page": "/"
   },
   {
@@ -510,13 +518,6 @@
    "clicks": 1,
    "impressions": 6,
    "position": 2.8,
-   "page": "/"
-  },
-  {
-   "query": "support community",
-   "clicks": 0,
-   "impressions": 5,
-   "position": 36,
    "page": "/"
   },
   {
@@ -629,13 +630,6 @@
    "clicks": 0,
    "impressions": 1,
    "position": 4,
-   "page": "/"
-  },
-  {
-   "query": "community services job",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 9,
    "page": "/"
   },
   {
@@ -772,6 +766,20 @@
    "page": "/resume-builder"
   },
   {
+   "query": "free resume builder online",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 9,
+   "page": "/resume-builder"
+  },
+  {
+   "query": "free resume writing services",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 61,
+   "page": "/resume-builder"
+  },
+  {
    "query": "freeresume",
    "clicks": 0,
    "impressions": 1,
@@ -784,14 +792,16 @@
    "impressions": 1,
    "position": 9,
    "page": "/resume-builder"
+  },
+  {
+   "query": "resume help com",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 25,
+   "page": "/resume-builder"
   }
  ],
  "gscDaily": [
-  {
-   "date": "2026-11-20",
-   "clicks": 0,
-   "impressions": 9
-  },
   {
    "date": "2026-11-21",
    "clicks": 0,
@@ -926,15 +936,20 @@
    "date": "2026-12-17",
    "clicks": 0,
    "impressions": 23
+  },
+  {
+   "date": "2026-12-18",
+   "clicks": 0,
+   "impressions": 19
   }
  ],
  "allTime": {
   "start": "2026-10-27",
-  "views": 229,
-  "users": 191,
+  "views": 237,
+  "users": 199,
   "cta": {
    "journal_90": 15,
-   "google_reviews": 3,
+   "google_reviews": 4,
    "email_chat": 1,
    "journal_1": 1
   },
@@ -1163,6 +1178,11 @@
     "date": "2026-12-19",
     "views": 1,
     "cta": 0
+   },
+   {
+    "date": "2026-12-20",
+    "views": 8,
+    "cta": 1
    }
   ]
  },
@@ -1171,7 +1191,7 @@
    {
     "source": "(direct)",
     "medium": "(none)",
-    "sessions": 50
+    "sessions": 55
    },
    {
     "source": "chatgpt.com",
@@ -1186,7 +1206,7 @@
    {
     "source": "gemini.google.com",
     "medium": "ai-assistant",
-    "sessions": 3
+    "sessions": 4
    },
    {
     "source": "bing",
@@ -1205,7 +1225,7 @@
    },
    {
     "url": "https://gemini.google.com/",
-    "views": 3
+    "views": 4
    },
    {
     "url": "https://www.bing.com/",
@@ -1221,24 +1241,6 @@
    }
   ],
   "daily": [
-   {
-    "date": "2026-12-06",
-    "source": "(direct)",
-    "medium": "(none)",
-    "sessions": 4
-   },
-   {
-    "date": "2026-12-06",
-    "source": "chatgpt.com",
-    "medium": "ai-assistant",
-    "sessions": 1
-   },
-   {
-    "date": "2026-12-06",
-    "source": "google",
-    "medium": "organic",
-    "sessions": 1
-   },
    {
     "date": "2026-12-07",
     "source": "(direct)",
@@ -1343,6 +1345,18 @@
    },
    {
     "date": "2026-12-19",
+    "source": "gemini.google.com",
+    "medium": "ai-assistant",
+    "sessions": 1
+   },
+   {
+    "date": "2026-12-20",
+    "source": "(direct)",
+    "medium": "(none)",
+    "sessions": 7
+   },
+   {
+    "date": "2026-12-20",
     "source": "gemini.google.com",
     "medium": "ai-assistant",
     "sessions": 1

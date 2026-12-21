@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-20T19:00:08.621Z",
+ "generatedAt": "2026-12-21T19:00:08.746Z",
  "period": {
-  "start": "2026-11-22",
-  "end": "2026-12-19"
+  "start": "2026-11-23",
+  "end": "2026-12-20"
  },
  "gscPeriod": {
-  "start": "2026-11-20",
-  "end": "2026-12-17"
+  "start": "2026-11-21",
+  "end": "2026-12-18"
  },
  "sources": {
   "ga4": true,
@@ -14,22 +14,17 @@
   "notes": []
  },
  "totals": {
-  "views": 83,
-  "prevViews": 68,
-  "users": 77,
+  "views": 77,
+  "prevViews": 77,
+  "users": 70,
   "cta": {
    "disc": 1,
    "watch_more": 1
   },
   "gscClicks": 0,
-  "gscImpressions": 126
+  "gscImpressions": 124
  },
  "daily": [
-  {
-   "date": "2026-11-22",
-   "views": 9,
-   "cta": 0
-  },
   {
    "date": "2026-11-24",
    "views": 1,
@@ -129,25 +124,30 @@
    "date": "2026-12-19",
    "views": 1,
    "cta": 0
+  },
+  {
+   "date": "2026-12-20",
+   "views": 3,
+   "cta": 0
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 40,
-   "prevViews": 23,
-   "users": 39,
+   "views": 38,
+   "prevViews": 28,
+   "users": 36,
    "cta": {},
    "gscClicks": 0,
    "gscImpressions": 3,
    "gscPosition": 66.7,
    "topQuery": "site:www.moviestrailerswatch.com",
-   "allViews": 231,
+   "allViews": 234,
    "allCta": {
     "films_banner": 2
    },
-   "d7": 11,
-   "prev7": 11
+   "d7": 12,
+   "prev7": 12
   },
   {
    "path": "/browse",
@@ -184,9 +184,9 @@
   },
   {
    "path": "/free-classic-movies",
-   "views": 5,
-   "prevViews": 2,
-   "users": 5,
+   "views": 4,
+   "prevViews": 3,
+   "users": 4,
    "cta": {},
    "gscClicks": 0,
    "gscImpressions": 0,
@@ -194,20 +194,6 @@
    "topQuery": null,
    "allViews": 7,
    "prev7": 3,
-   "d7": 0
-  },
-  {
-   "path": "/original-films",
-   "views": 3,
-   "prevViews": 3,
-   "users": 3,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 6,
-   "prev7": 1,
    "d7": 0
   },
   {
@@ -249,6 +235,20 @@
    "gscPosition": null,
    "topQuery": null,
    "allViews": 7,
+   "prev7": 1,
+   "d7": 0
+  },
+  {
+   "path": "/original-films",
+   "views": 1,
+   "prevViews": 5,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 6,
    "prev7": 1,
    "d7": 0
   },
@@ -305,18 +305,6 @@
    "allViews": 3,
    "prev7": 1,
    "d7": 0
-  },
-  {
-   "path": "/movies/weird-science-1985",
-   "views": 1,
-   "prevViews": 2,
-   "users": 1,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 3
   },
   {
    "path": "/movies/the-fugitive-1993",
@@ -544,6 +532,18 @@
    "gscPosition": null,
    "topQuery": null,
    "allViews": 4
+  },
+  {
+   "path": "/movies/weird-science-1985",
+   "views": 0,
+   "prevViews": 3,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 3
   },
   {
    "path": "/movies/jurassic-park-1993",
@@ -1431,8 +1431,8 @@
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 18,
-   "gscPosition": 69.3,
+   "gscImpressions": 17,
+   "gscPosition": 68.6,
    "topQuery": "1999 box office"
   },
   {
@@ -1442,8 +1442,8 @@
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 10,
-   "gscPosition": 71,
+   "gscImpressions": 9,
+   "gscPosition": 71.2,
    "topQuery": "insomnia film trailer"
   },
   {
@@ -1595,13 +1595,6 @@
    "page": "/movies/batman-begins-2005"
   },
   {
-   "query": "insomnia trailer",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 68,
-   "page": "/movies/insomnia-2002"
-  },
-  {
    "query": "trailer channel",
    "clicks": 0,
    "impressions": 2,
@@ -1648,6 +1641,13 @@
    "clicks": 0,
    "impressions": 1,
    "position": 66,
+   "page": "/movies/insomnia-2002"
+  },
+  {
+   "query": "insomnia trailer",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 67,
    "page": "/movies/insomnia-2002"
   },
   {
@@ -1863,11 +1863,6 @@
  ],
  "gscDaily": [
   {
-   "date": "2026-11-20",
-   "clicks": 0,
-   "impressions": 2
-  },
-  {
    "date": "2026-11-21",
    "clicks": 0,
    "impressions": 4
@@ -2001,12 +1996,17 @@
    "date": "2026-12-17",
    "clicks": 0,
    "impressions": 1
+  },
+  {
+   "date": "2026-12-18",
+   "clicks": 0,
+   "impressions": 0
   }
  ],
  "allTime": {
   "start": "2026-09-13",
-  "views": 493,
-  "users": 321,
+  "views": 496,
+  "users": 323,
   "cta": {
    "films_banner": 2,
    "disc": 1,
@@ -2389,6 +2389,11 @@
     "date": "2026-12-19",
     "views": 1,
     "cta": 0
+   },
+   {
+    "date": "2026-12-20",
+    "views": 3,
+    "cta": 0
    }
   ]
  },
@@ -2397,7 +2402,7 @@
    {
     "source": "(direct)",
     "medium": "(none)",
-    "sessions": 66
+    "sessions": 59
    },
    {
     "source": "bing",
@@ -2407,7 +2412,7 @@
    {
     "source": "chatgpt.com",
     "medium": "ai-assistant",
-    "sessions": 1
+    "sessions": 2
    },
    {
     "source": "google",
@@ -2431,12 +2436,6 @@
    }
   ],
   "daily": [
-   {
-    "date": "2026-12-06",
-    "source": "(direct)",
-    "medium": "(none)",
-    "sessions": 1
-   },
    {
     "date": "2026-12-07",
     "source": "(direct)",
@@ -2525,6 +2524,18 @@
     "date": "2026-12-19",
     "source": "(direct)",
     "medium": "(none)",
+    "sessions": 1
+   },
+   {
+    "date": "2026-12-20",
+    "source": "(direct)",
+    "medium": "(none)",
+    "sessions": 2
+   },
+   {
+    "date": "2026-12-20",
+    "source": "chatgpt.com",
+    "medium": "ai-assistant",
     "sessions": 1
    }
   ]
