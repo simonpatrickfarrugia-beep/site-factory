@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-18",
+  "checked": "2026-12-23",
   "note": "Every offer comes from the store's own website, with the page and the date we saw it. Codes go to history when they end; they're never shown as live after that.",
   "stores": [
     {
@@ -439,7 +439,7 @@
       "url": "https://www.rebelsport.com.au/",
       "category": "Sport",
       "facts": [
-        { "k": "Free delivery", "v": "On orders over $150", "source": "https://www.rebelsport.com.au/", "checked": "2026-12-09" },
+        { "k": "Free delivery", "v": "On orders over $150", "source": "https://www.rebelsport.com.au/help-centre/promotions", "checked": "2026-12-23" },
         { "k": "Loyalty program", "v": "rebel active: 100 points gives you $5 to spend", "source": "https://www.rebelsport.com.au/", "way": "loyalty", "checked": "2026-12-09" },
         { "k": "Price Match Guarantee", "v": "rebel says it will match a better price on an identical, in-stock item from an Australian retailer, counting delivery and fees. Not for clearance items, gift cards or marketplace sellers.", "source": "https://www.rebelsport.com.au/help-centre/price-match", "way": "price-match", "checked": "2026-12-09" },
         { "k": "Gift cards", "v": "Gift cards from $20 to $500, usable online and in store, and they don't expire.", "source": "https://giftcards.rebelsport.com.au/", "way": "gift-card", "checked": "2026-12-18" }
@@ -457,7 +457,7 @@
           "firstSeen": "2026-12-07",
           "lastSeen": "2026-12-07",
           "ends": null,
-          "status": "live"
+          "status": "ended"
         }
       ],
       "history": []
@@ -577,8 +577,8 @@
       "path": "hungry-jacks-vouchers",
       "term": "vouchers",
       "facts": [
-        { "k": "App deals", "v": "Jack's App Deals and weekly reward vouchers are exclusive to the Hungry Jack's app", "source": "https://www.hungryjacks.com.au/vouchers", "way": "app", "checked": "2026-12-09" },
-        { "k": "Shake & Win", "v": "Two shakes a day in the app to win a prize", "source": "https://www.hungryjacks.com.au/vouchers", "way": "app", "checked": "2026-12-09" }
+        { "k": "App deals", "v": "Jack's App Deals and weekly reward vouchers are exclusive to the Hungry Jack's app", "source": "https://www.hungryjacks.com.au/vouchers", "way": "app", "checked": "2026-12-23" },
+        { "k": "Shake & Win", "v": "Two shakes a day in the app to win a prize", "source": "https://www.hungryjacks.com.au/vouchers", "way": "app", "checked": "2026-12-23" }
       ],
       "offers": [
         {
@@ -591,7 +591,7 @@
           "terms": "Scan your Jack's Café digital loyalty card (in the Hungry Jack's app) in store or drive-thru. Conditions apply.",
           "source": "https://www.hungryjacks.com.au/download",
           "firstSeen": "2026-12-04",
-          "lastSeen": "2026-12-09",
+          "lastSeen": "2026-12-23",
           "ends": null,
           "status": "live"
         },
@@ -605,7 +605,7 @@
           "terms": "Join My HJ's to receive vouchers to redeem in restaurant or online. The page doesn't list amounts.",
           "source": "https://www.hungryjacks.com.au/vouchers",
           "firstSeen": "2026-12-04",
-          "lastSeen": "2026-12-09",
+          "lastSeen": "2026-12-23",
           "ends": null,
           "status": "live"
         }
@@ -649,7 +649,7 @@
       "url": "https://www.woolworths.com.au/",
       "category": "Groceries",
       "facts": [
-        { "k": "Everyday Rewards", "v": "Free to join: 1 point per dollar, and every 2,000 points gives you $10 off a future shop (or 1,000 Qantas points). Spend $30+ at Woolworths Supermarkets and save 4c per litre on fuel at participating Ampol Foodary, U-GO and EG Ampol sites.", "source": "https://www.woolworths.com.au/shop/everyday", "way": "loyalty", "checked": "2026-12-07" },
+        { "k": "Everyday Rewards", "v": "Free to join: 1 point per dollar, and every 2,000 points gives you $10 off a future shop (or 1,000 Qantas points). Spend $30+ at Woolworths Supermarkets and save 4c per litre on fuel at participating Ampol Foodary, U-GO and EG Ampol sites.", "source": "https://www.woolworths.com.au/shop/everyday", "way": "loyalty", "checked": "2026-12-23" },
         { "k": "Online shopping", "v": "Woolworths says its website and app are temporarily unavailable after a cyber attack. Its stores are open.", "source": "https://www.woolworths.com.au/shop/explore/christmas", "checked": "2026-12-16" }
       ],
       "offers": [
@@ -1012,7 +1012,7 @@
           "terms": "New customers only, one use, on the website or app. Taken off before shipping and taxes; the store says exclusions apply.",
           "source": "https://information.iherb.com/hc/en-us/articles/40675330600724-New-Customer-Discount-Information",
           "firstSeen": "2026-12-09",
-          "lastSeen": "2026-12-09",
+          "lastSeen": "2026-12-23",
           "ends": null,
           "status": "live"
         }
@@ -1273,6 +1273,152 @@
         { "k": "Shipping", "v": "Standard shipping is $22.99, free on orders over $120 after discounts.", "source": "https://www.asos.com/au/customer-care/delivery/how-does-your-delivery-service-to-australia-work/", "checked": "2026-12-18" }
       ],
       "offers": [],
+      "history": []
+    },
+    {
+      "slug": "dyson",
+      "name": "Dyson",
+      "url": "https://www.dyson.com.au/",
+      "category": "Tech & home",
+      "path": "dyson-discount-code",
+      "facts": [
+        { "k": "Price match", "v": "Dyson says \"prices matched daily\" and links its price match policy in the site footer.", "source": "https://www.dyson.com.au/deals", "way": "price-match", "checked": "2026-12-23" },
+        { "k": "Free delivery", "v": "Free delivery when you spend $99.", "source": "https://www.dyson.com.au/direct-benefits", "checked": "2026-12-23" },
+        { "k": "Returns", "v": "Free 45-day return policy on machines bought direct.", "source": "https://www.dyson.com.au/direct-benefits", "checked": "2026-12-23" },
+        { "k": "Interest-free instalments", "v": "Zip and Afterpay interest-free instalments are offered at checkout.", "source": "https://www.dyson.com.au/deals", "checked": "2026-12-23" }
+      ],
+      "offers": [
+        {
+          "id": "savepiston",
+          "kind": "code",
+          "code": "SAVEPISTON",
+          "title": "V16 Piston Animal (Dry) for $860 with code",
+          "value": null,
+          "minSpend": null,
+          "terms": "Final price $860 with code SAVEPISTON at checkout (listed at $885, was $1,349), with a complimentary deep cleaning kit worth $64. The page gives no end date.",
+          "source": "https://www.dyson.com.au/deals",
+          "firstSeen": "2026-12-23",
+          "lastSeen": "2026-12-23",
+          "ends": null,
+          "status": "live"
+        },
+        {
+          "id": "boxing-day-range",
+          "kind": "sale",
+          "code": null,
+          "title": "Boxing Day prices on vacuums, Airwrap and purifiers",
+          "value": null,
+          "minSpend": null,
+          "terms": "Prices marked down on selected machines, e.g. V8 Cyclone $289 (was $649) and V15 Detect Absolute + Dok $795 (was $1,299). No code needed; the page gives no end date.",
+          "source": "https://www.dyson.com.au/deals",
+          "firstSeen": "2026-12-23",
+          "lastSeen": "2026-12-23",
+          "ends": null,
+          "status": "live"
+        }
+      ],
+      "history": []
+    },
+    {
+      "slug": "chemist-warehouse",
+      "name": "Chemist Warehouse",
+      "url": "https://www.chemistwarehouse.com.au/",
+      "category": "Health",
+      "path": "chemist-warehouse-discount-code",
+      "facts": [
+        { "k": "Lowest Price Guarantee", "v": "Chemist Warehouse says it will match a cheaper price from an Australian pharmacy or retailer in the same state and take 10% off the difference. In store only, not online; excludes clearance, short-dated and promotional items.", "source": "https://www.chemistwarehouse.com.au/help-centre/products-pricing-and-promotions", "way": "price-match", "checked": "2026-12-23" },
+        { "k": "Click & Collect", "v": "Click & Collect is free of charge.", "source": "https://www.chemistwarehouse.com.au/help-centre/terms-and-policies/shipping-terms-and-conditions", "checked": "2026-12-23" },
+        { "k": "Returns", "v": "Change-of-mind returns on its own online orders within 7 days of delivery. Some items, such as vitamin supplements and gift cards, are excluded.", "source": "https://www.chemistwarehouse.com.au/help-centre/terms-and-policies/returns-policy", "checked": "2026-12-23" }
+      ],
+      "offers": [
+        {
+          "id": "free-fast-delivery-30",
+          "kind": "sale",
+          "code": null,
+          "title": "Free Fast Delivery when you spend $30",
+          "value": null,
+          "minSpend": 30,
+          "terms": "Banner reads \"Get Free Fast Delivery* when you spend $30. Limited time only.\" Terms and exclusions apply and the banner gives no end date.",
+          "source": "https://www.chemistwarehouse.com.au/help-centre/products-pricing-and-promotions",
+          "firstSeen": "2026-12-23",
+          "lastSeen": "2026-12-23",
+          "ends": null,
+          "status": "live"
+        }
+      ],
+      "history": []
+    },
+    {
+      "slug": "koala",
+      "name": "Koala",
+      "url": "https://au.koala.com/",
+      "category": "Home",
+      "path": "koala-discount-code",
+      "facts": [
+        { "k": "120-day trial", "v": "Take 120 days to try a Koala item for a full refund of the purchase price (delivery fees excluded). Free metro pickup for large items; regional customers pay their own return shipping.", "source": "https://au.koala.com/pages/120-day-trial", "checked": "2026-12-23" },
+        { "k": "Free delivery", "v": "All mattresses are delivered free Australia-wide, and an order that includes a mattress gets free standard delivery on the whole order.", "source": "https://au.koala.com/pages/120-day-trial", "checked": "2026-12-23" },
+        { "k": "Clearance", "v": "Koala has Clearance, Clearance Bedroom and Clearance Living sections, plus a Koala Second Home factory outlet for returned furniture.", "source": "https://au.koala.com/collections/boxing-day-sale", "way": "sale", "checked": "2026-12-23" },
+        { "k": "Afterpay", "v": "Afterpay lets you pay in 4 fortnightly payments with no interest.", "source": "https://au.koala.com/collections/boxing-day-sale", "checked": "2026-12-23" }
+      ],
+      "offers": [
+        {
+          "id": "boxing-day-2026",
+          "kind": "sale",
+          "code": null,
+          "title": "Boxing Day Sale: up to 30% off",
+          "value": null,
+          "minSpend": null,
+          "terms": "Up to 30% off sofa beds and mattresses, up to 25% off sofas, couches, bed bases and frames, and up to 15% off outdoor furniture. Runs from Friday 18 December to 4 January 2027. Discount codes can't be combined with Boxing Day sale prices.",
+          "source": "https://au.koala.com/collections/boxing-day-sale",
+          "firstSeen": "2026-12-23",
+          "lastSeen": "2026-12-23",
+          "ends": "2027-01-04",
+          "status": "live"
+        }
+      ],
+      "history": []
+    },
+    {
+      "slug": "target",
+      "name": "Target",
+      "url": "https://www.target.com.au/",
+      "category": "Department store",
+      "path": "target-discount-code",
+      "facts": [
+        { "k": "OnePass", "v": "From $4 a month (30-day free trial): free standard delivery on eligible items with no minimum spend, 5x Flybuys points in store, and 365-day change-of-mind returns. Large items and clearance are excluded.", "source": "https://www.target.com.au/OnePass/learn-more", "way": "subscribe", "checked": "2026-12-23" },
+        { "k": "Free delivery", "v": "Free delivery over $60, and 2-hour Click & Collect over $20.", "source": "https://www.target.com.au/deals", "checked": "2026-12-23" },
+        { "k": "Returns", "v": "Free 60-day returns.", "source": "https://www.target.com.au/deals", "checked": "2026-12-23" }
+      ],
+      "offers": [
+        {
+          "id": "enews-10-off-50",
+          "kind": "signup",
+          "code": null,
+          "title": "$10 off your first online order of $50",
+          "value": null,
+          "minSpend": 50,
+          "terms": "New marketing subscribers get a single-use eVoucher by welcome email. Can't be combined with other eVouchers or promo codes; excludes delivery charges and clearance. Expires 30 days after it is issued.",
+          "source": "https://www.target.com.au/enews-signup-promo-app",
+          "firstSeen": "2026-12-23",
+          "lastSeen": "2026-12-23",
+          "ends": null,
+          "status": "live"
+        },
+        {
+          "id": "bonds-40",
+          "kind": "sale",
+          "code": null,
+          "title": "40% off Bonds for the Family",
+          "value": null,
+          "minSpend": null,
+          "terms": "Ends 11:59pm AEDT Monday 28 December 2026. No rainchecks; excludes clearance.",
+          "source": "https://www.target.com.au/deals",
+          "firstSeen": "2026-12-23",
+          "lastSeen": "2026-12-23",
+          "ends": "2026-12-28",
+          "status": "live"
+        }
+      ],
       "history": []
     }
   ]
