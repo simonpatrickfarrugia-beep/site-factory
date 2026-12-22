@@ -1,8 +1,8 @@
 # Trailer channel catalogue candidates
 
-Updated 2026-12-15. Monthly Google searches in United States for "<film> movie" + "<film> trailer". Any year; films still in cinemas wait until they can be rented or streamed.
+Updated 2026-12-22. Monthly Google searches in United States for "<film> movie" + "<film> trailer". Any year; films still in cinemas wait until they can be rented or streamed.
 
-56 waiting · 350 sent to the pipeline · 1 already on the site · 0 skipped.
+26 waiting · 380 sent to the pipeline · 1 already on the site · 0 skipped.
 
 Add films by chat: "add candidates: <theme or list>". The weekly run queues the most-searched ones.
 
@@ -34,36 +34,6 @@ Add films by chat: "add candidates: <theme or list>". The weekly run queues the 
 
 | Film | Searches/mo | Theme |
 |---|---:|---|
-| Real Genius (1985) | 27,310 | 80s comedy |
-| Iron Eagle (1986) | 23,080 | 80s action |
-| Ransom (1996) | 22,290 | 90s thrillers |
-| The Big Sleep (1946) | 22,250 | Classic Hollywood |
-| Paranormal Activity (2007) | 18,820 | 2000s horror |
-| While You Were Sleeping (1995) | 18,690 | Romantic comedies |
-| Kate & Leopold (2001) | 18,270 | Romantic comedies |
-| Spies Like Us (1985) | 18,210 | 80s comedy |
-| Beverly Hills Cop II (1987) | 18,110 | 80s action |
-| Pinocchio (1940) | 15,520 | Family classics |
-| Notorious (1946) | 14,910 | Classic Hollywood |
-| Hard to Kill (1990) | 14,890 | 80s action |
-| The Adventures of Robin Hood (1938) | 12,130 | Classic Hollywood |
-| Mr. & Mrs. Smith (2005) | 10,620 | 2000s crowd-pleasers |
-| Top Secret! (1984) | 10,160 | 80s comedy |
-| Half Baked (1998) | 8,420 | 90s comedy |
-| Dragnet (1987) | 8,150 | 80s comedy |
-| Bridget Jones's Diary (2001) | 5,790 | Romantic comedies |
-| Dumbo (1941) | 5,660 | Family classics |
-| The Net (1995) | 5,570 | 90s thrillers |
-| The Lady Eve (1941) | 5,440 | Classic Hollywood |
-| The Grudge (2004) | 5,120 | 2000s horror |
-| Brainstorm (1983) | 4,510 | 80s sci-fi & fantasy |
-| Get Shorty (1995) | 3,740 | 90s comedy |
-| Kickboxer (1989) | 3,640 | 80s action |
-| Can't Hardly Wait (1998) | 3,220 | 90s comedy |
-| Once Upon a Time in China (1991) | 2,970 | Hong Kong action |
-| Dragonslayer (1981) | 2,610 | 80s sci-fi & fantasy |
-| Breaker Morant (1980) | 2,430 | Australian classics |
-| Raising Arizona (1987) | 2,380 | 80s comedy |
 | Indiana Jones and the Last Crusade (1989) | 2,070 | 80s action |
 | Dreamscape (1984) | 1,740 | 80s sci-fi & fantasy |
 | Raw Deal (1986) | 1,690 | 80s action |
