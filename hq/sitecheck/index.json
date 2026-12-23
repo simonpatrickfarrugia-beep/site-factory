@@ -242,19 +242,19 @@
    "name": "tradeadmin.com.au",
    "url": "https://tradeadmin.com.au",
    "owner": "imn",
-   "scannedAt": "2026-12-16T08:58:22Z",
+   "scannedAt": "2026-12-22T23:56:01Z",
    "score": 93,
    "grade": "A",
    "change": 0,
    "first": false,
    "stage": "building",
    "cadenceDays": 7,
-   "nextDue": "2026-12-23",
+   "nextDue": "2026-12-30",
    "topFix": "1 of your top 8 pages aren't in Google's index",
    "broken": 0,
-   "newIssues": 1,
-   "fixed": 1,
-   "costUsd": 0.01,
+   "newIssues": 0,
+   "fixed": 0,
+   "costUsd": 0.02,
    "top": [
     {
      "id": "not-indexed",
@@ -270,50 +270,50 @@
     },
     {
      "id": "rival-job-management-app-australia",
-     "title": "\"job management app australia\": we're not in the top 10 (Search Console avg 67); capterra.com.au leads",
+     "title": "\"job management app australia\": we're not in the top 10 (Search Console avg 66); flowody.com leads",
      "severity": "low",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
       "/which-job-app"
      ],
-     "detail": "Top 5: 1. capterra.com.au, 2. source-digital.com.au, 3. tradifyhq.com, 4. kynection.com.au, 5. soleapp.com.au",
+     "detail": "Top 5: 1. flowody.com, 2. tradiepad.com.au, 3. tradifyhq.com, 4. apps.xero.com, 5. officeshed.com.au",
      "broken": false
     },
     {
      "id": "rival-tradify-vs-fergus",
-     "title": "\"tradify vs fergus\": we're not in the top 10 (Search Console avg 56); aroflo.com leads",
+     "title": "\"tradify vs fergus\": we're not in the top 10 (Search Console avg 56); unknown site leads",
      "severity": "low",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
       "/which-job-app"
      ],
-     "detail": "Top 5: 1. aroflo.com, 2. facebook.com, 3. tradieaitools.com.au, 4. myjobmate.com.au, 5. besttradiesoftware.com",
+     "detail": "Top 5: 1. unknown site, 2. tradifyhq.com, 3. fergus.com, 4. softwareadvice.com, 5. unknown site",
      "broken": false
     },
     {
      "id": "rival-servicem8-vs-tradify",
-     "title": "\"servicem8 vs tradify\": we're not in the top 10 (Search Console avg 64); tradifyhq.com leads",
+     "title": "\"servicem8 vs tradify\": we're not in the top 10 (Search Console avg 64); itrade.net leads",
      "severity": "low",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
       "/tradify-vs-servicem8"
      ],
-     "detail": "Top 5: 1. tradifyhq.com, 2. ctrlshift.au, 3. kindraai.dev, 4. chanautomation.com, 5. gladstonedigital.com.au",
+     "detail": "Top 5: 1. itrade.net, 2. servicem8.com, 3. unknown site, 4. servicescale.com.au, 5. unknown site",
      "broken": false
     },
     {
      "id": "rival-servicem8-pricing",
-     "title": "\"servicem8 pricing\": we're not in the top 10 (Search Console avg 72); servicem8.com leads",
+     "title": "\"servicem8 pricing\": we're not in the top 10 (Search Console avg 75); servicem8.com leads",
      "severity": "low",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
       "/servicem8-pricing"
      ],
-     "detail": "Top 5: 1. servicem8.com, 2. servicem8.com, 3. servicem8.com, 4. servicem8.com, 5. servicem8.com",
+     "detail": "Top 5: 1. servicem8.com, 2. servicem8.com, 3. servicem8.com, 4. servicem8.com, 5. support.servicem8.com",
      "broken": false
     }
    ]
@@ -402,20 +402,83 @@
    "name": "simonsaystravel.com.au",
    "url": "https://simonsaystravel.com.au",
    "owner": "imn",
-   "scannedAt": "2026-12-16T23:59:54Z",
-   "score": 100,
+   "scannedAt": "2026-12-22T23:56:01Z",
+   "score": 92,
    "grade": "A",
-   "change": 8,
+   "change": -8,
    "first": false,
    "stage": "building",
    "cadenceDays": 7,
-   "nextDue": "2026-12-23",
-   "topFix": null,
+   "nextDue": "2026-12-30",
+   "topFix": "3 of your top 8 pages aren't in Google's index",
    "broken": 0,
-   "newIssues": 0,
-   "fixed": 7,
-   "costUsd": 0,
-   "top": []
+   "newIssues": 6,
+   "fixed": 0,
+   "costUsd": 0.02,
+   "top": [
+    {
+     "id": "not-indexed",
+     "title": "3 of your top 8 pages aren't in Google's index",
+     "severity": "high",
+     "area": "indexing",
+     "fix": "Make the page more useful than what ranks, link to it from the home page, then request indexing in Search Console.",
+     "pages": [
+      "/reports",
+      "/reports/2026-11",
+      "/destinations"
+     ],
+     "detail": "/reports: Discovered – currently not indexed; /reports/2026-11: URL is unknown to Google; /destinations: Discovered – currently not indexed",
+     "broken": false
+    },
+    {
+     "id": "rival-europe-trip-from-sydney",
+     "title": "\"europe trip from sydney\": we're not in the top 10 (Search Console avg 6); tripadeal.com.au leads",
+     "severity": "medium",
+     "area": "rivals",
+     "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+     "pages": [
+      "/destinations/europe"
+     ],
+     "detail": "Top 5: 1. tripadeal.com.au, 2. deals.flightcentre.com.au, 3. travelrite.com.au, 4. flightcentre.com.au, 5. costsavertour.com",
+     "broken": false
+    },
+    {
+     "id": "rival-airline-deals-to-europe",
+     "title": "\"airline deals to europe\": we're not in the top 10 (Search Console avg 6); flightcentre.com.au leads",
+     "severity": "medium",
+     "area": "rivals",
+     "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+     "pages": [
+      "/destinations/europe"
+     ],
+     "detail": "Top 5: 1. flightcentre.com.au, 2. singaporeair.com, 3. etihad.com, 4. iknowthepilot.com.au, 5. momondo.com.au",
+     "broken": false
+    },
+    {
+     "id": "rival-flight-deals-europe",
+     "title": "\"flight deals europe\": we're not in the top 10 (Search Console avg 4); etihad.com leads",
+     "severity": "medium",
+     "area": "rivals",
+     "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+     "pages": [
+      "/destinations/europe"
+     ],
+     "detail": "Top 5: 1. etihad.com, 2. flightcentre.com.au, 3. iknowthepilot.com.au, 4. cheapflights.com.au, 5. momondo.com.au",
+     "broken": false
+    },
+    {
+     "id": "rival-flights-to-europe-from-australia",
+     "title": "\"flights to europe from australia\": we're not in the top 10 (Search Console avg 38); singaporeair.com leads",
+     "severity": "low",
+     "area": "rivals",
+     "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+     "pages": [
+      "/destinations/europe"
+     ],
+     "detail": "Top 5: 1. singaporeair.com, 2. cheapflights.com.au, 3. iknowthepilot.com.au, 4. flightcentre.com.au, 5. kayak.com.au",
+     "broken": false
+    }
+   ]
   },
   "imnetwork": {
    "name": "imnetwork.com.au",
@@ -578,13 +641,12 @@
    ]
   }
  },
- "updated": "2026-12-22T01:44:47Z",
+ "updated": "2026-12-22T23:56:01Z",
  "lastRun": {
-  "at": "2026-12-22T01:44:47Z",
+  "at": "2026-12-22T23:56:01Z",
   "scanned": [
-   "trailers",
-   "vic",
-   "community-help-co"
+   "trade-admin",
+   "simon-says-travel"
   ]
  }
 }

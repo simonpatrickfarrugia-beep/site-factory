@@ -3,12 +3,12 @@
  "name": "simonsaystravel.com.au",
  "url": "https://simonsaystravel.com.au",
  "owner": "imn",
- "scannedAt": "2026-12-16T23:59:54Z",
+ "scannedAt": "2026-12-22T23:56:01Z",
  "stage": "building",
  "stageWhy": "no revenue in the last 60 days",
  "cadenceDays": 7,
- "nextDue": "2026-12-24",
- "score": 100,
+ "nextDue": "2026-12-30",
+ "score": 92,
  "grade": "A",
  "areas": {
   "health": {
@@ -22,8 +22,8 @@
    "label": "Tracking & money links"
   },
   "indexing": {
-   "score": 100,
-   "grade": "A",
+   "score": 80,
+   "grade": "B",
    "label": "Sitemap & indexing"
   },
   "seo": {
@@ -47,36 +47,128 @@
    "label": "Google trend"
   },
   "rivals": {
-   "score": null,
-   "grade": null,
+   "score": 35,
+   "grade": "F",
    "label": "Competitors"
   }
  },
  "pages": 28,
- "findings": [],
+ "findings": [
+  {
+   "id": "not-indexed",
+   "area": "indexing",
+   "severity": "high",
+   "title": "3 of your top 8 pages aren't in Google's index",
+   "fix": "Make the page more useful than what ranks, link to it from the home page, then request indexing in Search Console.",
+   "pages": [
+    "/reports",
+    "/reports/2026-11",
+    "/destinations"
+   ],
+   "count": 3,
+   "detail": "/reports: Discovered – currently not indexed; /reports/2026-11: URL is unknown to Google; /destinations: Discovered – currently not indexed",
+   "impact": 5.0,
+   "broken": false
+  },
+  {
+   "id": "rival-europe-trip-from-sydney",
+   "area": "rivals",
+   "severity": "medium",
+   "title": "\"europe trip from sydney\": we're not in the top 10 (Search Console avg 6); tripadeal.com.au leads",
+   "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+   "pages": [
+    "/destinations/europe"
+   ],
+   "count": 1,
+   "detail": "Top 5: 1. tripadeal.com.au, 2. deals.flightcentre.com.au, 3. travelrite.com.au, 4. flightcentre.com.au, 5. costsavertour.com",
+   "impact": 3.2,
+   "broken": false
+  },
+  {
+   "id": "rival-airline-deals-to-europe",
+   "area": "rivals",
+   "severity": "medium",
+   "title": "\"airline deals to europe\": we're not in the top 10 (Search Console avg 6); flightcentre.com.au leads",
+   "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+   "pages": [
+    "/destinations/europe"
+   ],
+   "count": 1,
+   "detail": "Top 5: 1. flightcentre.com.au, 2. singaporeair.com, 3. etihad.com, 4. iknowthepilot.com.au, 5. momondo.com.au",
+   "impact": 3.2,
+   "broken": false
+  },
+  {
+   "id": "rival-flight-deals-europe",
+   "area": "rivals",
+   "severity": "medium",
+   "title": "\"flight deals europe\": we're not in the top 10 (Search Console avg 4); etihad.com leads",
+   "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+   "pages": [
+    "/destinations/europe"
+   ],
+   "count": 1,
+   "detail": "Top 5: 1. etihad.com, 2. flightcentre.com.au, 3. iknowthepilot.com.au, 4. cheapflights.com.au, 5. momondo.com.au",
+   "impact": 3.2,
+   "broken": false
+  },
+  {
+   "id": "rival-flights-to-europe-from-australia",
+   "area": "rivals",
+   "severity": "low",
+   "title": "\"flights to europe from australia\": we're not in the top 10 (Search Console avg 38); singaporeair.com leads",
+   "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+   "pages": [
+    "/destinations/europe"
+   ],
+   "count": 1,
+   "detail": "Top 5: 1. singaporeair.com, 2. cheapflights.com.au, 3. iknowthepilot.com.au, 4. flightcentre.com.au, 5. kayak.com.au",
+   "impact": 1.3,
+   "broken": false
+  },
+  {
+   "id": "rival-plane-tickets-to-europe",
+   "area": "rivals",
+   "severity": "low",
+   "title": "\"plane tickets to europe\": we're not in the top 10 (Search Console avg 36); flightcentre.com.au leads",
+   "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+   "pages": [
+    "/destinations/europe"
+   ],
+   "count": 1,
+   "detail": "Top 5: 1. flightcentre.com.au, 2. skyscanner.com.au, 3. webjet.com.au, 4. etihad.com, 5. iknowthepilot.com.au",
+   "impact": 1.3,
+   "broken": false
+  }
+ ],
  "google": {
-  "impr7": 31,
-  "imprPrev7": 5,
+  "impr7": 25,
+  "imprPrev7": 23,
   "clicks7": 0,
   "clicksPrev7": 0,
-  "impr28": 43,
+  "impr28": 59,
   "clicks28": 0,
-  "views28": 27,
-  "viewsPrev28": 10,
-  "recentViews": 6,
-  "lastGa4Day": "2026-12-12",
-  "gscTo": "2026-12-13"
+  "views28": 23,
+  "viewsPrev28": 16,
+  "recentViews": 4,
+  "lastGa4Day": "2026-12-18",
+  "gscTo": "2026-12-19"
  },
  "queries": [
+  {
+   "query": "flights to europe from australia",
+   "position": 38.3,
+   "impressions": 7
+  },
+  {
+   "query": "europe trip from sydney",
+   "position": 6.3,
+   "impressions": 4
+  },
   {
    "query": "plane tickets to europe",
    "position": 36,
    "impressions": 4
-  },
-  {
-   "query": "flights to europe from australia",
-   "position": 48,
-   "impressions": 3
   },
   {
    "query": "airline deals to europe",
@@ -94,6 +186,11 @@
    "impressions": 1
   },
   {
+   "query": "cheap flights to europe",
+   "position": 7,
+   "impressions": 1
+  },
+  {
    "query": "europe flights sale",
    "position": 69,
    "impressions": 1
@@ -106,6 +203,16 @@
   {
    "query": "flight deals to europe",
    "position": 6,
+   "impressions": 1
+  },
+  {
+   "query": "flight tickets europe",
+   "position": 7,
+   "impressions": 1
+  },
+  {
+   "query": "flight to europe from australia",
+   "position": 46,
    "impressions": 1
   },
   {
@@ -169,13 +276,436 @@
    "impressions": 1
   }
  ],
- "live": null,
- "costUsd": 0,
+ "live": {
+  "serps": [
+   {
+    "keyword": "flights to europe from australia",
+    "top": [
+     {
+      "rank": 1,
+      "domain": "singaporeair.com",
+      "url": "https://google.com/goto?url=CAESjAEBxCJF1zAITyUdHs3WQhjh-z7K1i1W4winXx9u8pA18ZZA9r3k3HihZdq5eSb0uIBvLQsnOvzmBUbrGBdkgEp1fRUBo9wy5CrrOS-aP2VHq51TJhYRoXgw-ogyW6lWfK0lnaR_a5UaiD4esP23Sh4iqcqPpbU4x0HNdsc73G8H2RcqLSvOsquRSiPlfQ&gsessionid=pvNxxnyJ1iXsJ14XJsFnW-ocXKAQ8GH8uMyqgg95aF1hUVFRDlp92g",
+      "title": "Flights from Australia to Europe"
+     },
+     {
+      "rank": 2,
+      "domain": "cheapflights.com.au",
+      "url": "https://google.com/goto?url=CAESegHEIkXX6wUKdb4YO4tZ4jcwpb87F30JIkZzZNghx6s2dVLAG1LVOVptXELiwVanXHV2ueSbdF1da9_LMv4KlToXfLUVf9cSHpPTqQ1DXIXSw-OYXZL3voS7wd-xp83q6x7pjs68tEGwsdVVBzHQ0Nk0_pHGdLTi5wrZ&gsessionid=pvNxxnyJ1iXsJ14XJsFnW-ocXKAQ8GH8uMyqgg95aF1hUVFRDlp92g",
+      "title": "Cheap flight deals from Australia to Europe"
+     },
+     {
+      "rank": 3,
+      "domain": "iknowthepilot.com.au",
+      "url": "https://google.com/goto?url=CAESbwHEIkXXqeq7cNITn5TErwiqMQmSj7t6Vuav5BMvHTykIAsAzew0h2zZAE_exgwU1z8edGxLhVE_1ZKWU66WOWlhzt2-5KMc91D3A5Av_fXX1J5bxP3QM_EwLIR7zqeN90hrWcv6HBxzsdjawKCCeA&gsessionid=pvNxxnyJ1iXsJ14XJsFnW-ocXKAQ8GH8uMyqgg95aF1hUVFRDlp92g",
+      "title": "Cheap Flights To Europe From Australia"
+     },
+     {
+      "rank": 4,
+      "domain": "flightcentre.com.au",
+      "url": "https://google.com/goto?url=CAESbwHEIkXX6basE8VB5eEMnYQWM4kzWny5ouzi9jjWp3Zy3SHPEw3A5jX947GRqV7VdojsWm21Tk0MNWUl3-iuKdd0HR796Ryr6_mODXeXtUz080JLJ5SHZ9fxeArXA4QQltDW8Fp8cqaRS242vN1Nxw&gsessionid=pvNxxnyJ1iXsJ14XJsFnW-ocXKAQ8GH8uMyqgg95aF1hUVFRDlp92g",
+      "title": "Cheap Flights to Europe"
+     },
+     {
+      "rank": 5,
+      "domain": "kayak.com.au",
+      "url": "https://google.com/goto?url=CAESfQHEIkXXvFVMSWDI9tBx58pZqYzNI-JIoG7CP79uRW35ulTaG9XkHF1YJFa5K0dWqlqsvG2WnjRRlvC_JqxMKpBkcEwbGXtNfiTdQ3ZrYUZnF7rqprVqXUfmujOEq-RvnZcJpatgGfxGiIlhQft-oG3JgAKoRHgndqBsiihJ&gsessionid=pvNxxnyJ1iXsJ14XJsFnW-ocXKAQ8GH8uMyqgg95aF1hUVFRDlp92g",
+      "title": "Cheap Flights to Europe"
+     },
+     {
+      "rank": 6,
+      "domain": "wwws.airfrance.com.au",
+      "url": "https://google.com/goto?url=CAESXAHEIkXX9GMrG04gnsMDL-BMlL-xOabTsqDY4Ql6Km1NuAZmf5rezbpI3HZt8MBzvJ1QPxYVJ1Le-jPw2o1nzkJaHIq4faDT2ZCtBHllWhBVDCCGGzNDGlG2MEVm&gsessionid=pvNxxnyJ1iXsJ14XJsFnW-ocXKAQ8GH8uMyqgg95aF1hUVFRDlp92g",
+      "title": "Flights to Europe with Air France Australia"
+     },
+     {
+      "rank": 7,
+      "domain": "momondo.com.au",
+      "url": "https://google.com/goto?url=CAEScQHEIkXXU3nL6BeB8W8X6QvPfOx45DQC1QuoCpRDx31wqLeIqIeKLBf1gyz0_-dv2M18Lud-qlNM1SeG0rwdteLbkJqgpd3noNZ3e70J_h8p6XVL2THgMs_G6Cm4mjpcn_QmZ52QzsuTmQ9up1i9BDyI&gsessionid=pvNxxnyJ1iXsJ14XJsFnW-ocXKAQ8GH8uMyqgg95aF1hUVFRDlp92g",
+      "title": "Cheap flights from Australia to Europe ..."
+     },
+     {
+      "rank": 8,
+      "domain": "webjet.com.au",
+      "url": "https://google.com/goto?url=CAESqAEBxCJF13okdDgqU-QYU1I8_PZ46gWue6s32dRl2INIeRsQNXdJ1IZ5DIAAgNBAndcLBt6FUbG2mcX55YaxD2IDh5XSSvztg9s2GfBh2JW1uXG_9povTYHT__aZDkgF_P6rWwkd5qDvIny6KlP-zRosx6CaFZj1WtGMGfvnfhEGLn0x_FVL7JM_hSf6rC3_vNPTHDKlyloWCZC9x_ox5crlVQWwhBAr4R4&gsessionid=pvNxxnyJ1iXsJ14XJsFnW-ocXKAQ8GH8uMyqgg95aF1hUVFRDlp92g",
+      "title": "Cheap Flights to Europe"
+     },
+     {
+      "rank": 9,
+      "domain": "skyscanner.com.au",
+      "url": "https://google.com/goto?url=CAEShQEBxCJF15A_gPZAm9TeIZi1LsMEiFX6d4kM95ZgFlmVcaMcLhglYZ9-uqW0J8VO7a1fIViJSqt-voliv1RiAkCTJrByE9YvRqU7yS5hfRgAJ16Wgq75j55GQ6muS6tFzgB274qP0A8Vruj8NZYejA72pATh-OhRHGi4x3mcux8DOA7HINvs&gsessionid=pvNxxnyJ1iXsJ14XJsFnW-ocXKAQ8GH8uMyqgg95aF1hUVFRDlp92g",
+      "title": "Cheap flights to Europe - Skyscanner"
+     },
+     {
+      "rank": 10,
+      "domain": "etihad.com",
+      "url": "https://google.com/goto?url=CAESdAHEIkXXRJ8LLTCXmPe2ks4zbgBK-_1-kWxzVTQxAQSw178EjXqi4dFXmm8W8pnDal7VN9URl-lKU5LE8kbalmIcmnr15UH5HnMn-j9WG_G6LW_W9iG5BWbCnQ7DytZHNxQNtadtX7IP63LY3CE8suvqPkwG&gsessionid=pvNxxnyJ1iXsJ14XJsFnW-ocXKAQ8GH8uMyqgg95aF1hUVFRDlp92g",
+      "title": "Flights to Europe - Book direct for the best flight deals"
+     }
+    ],
+    "impressions": 7,
+    "gscPosition": 38.3,
+    "ourPage": "/destinations/europe",
+    "ourRank": null
+   },
+   {
+    "keyword": "europe trip from sydney",
+    "top": [
+     {
+      "rank": 1,
+      "domain": "tripadeal.com.au",
+      "url": "https://google.com/goto?url=CAESbQHEIkXXgS14miCVL-foA0oA95opUYM2Oijde4Je1voinqQCdaYmL5SJIbbJlAoa0_mjgCZambiXYc8WjEija7uA8TVyuJ0zgiJsxpf8QY6JmRcXOz5um7uYDschHl33NA4mHWHwQPXInuAspcI&gsessionid=OdDoxvSAwExMm6b-vkDSt45UHWwRFvDBG6sw3PoniEfl_aePUc_4Yw",
+      "title": "Europe 2027 & 2028 Tours, Holiday Packages and Travel ..."
+     },
+     {
+      "rank": 2,
+      "domain": "deals.flightcentre.com.au",
+      "url": "https://google.com/goto?url=CAEShgEBxCJF16KLs_qkTeD11AvHgS3rCJ2WRF4S_PtDivG3_WqkqjMdzMsc8HVB3Vpolj6T6L0YnXjNAKyh9OPqbAoN6q85BPO3t8zX6O7F01MeEFszJeh88S2DSt6n-skT6E1Nnw9P_ija2ZCU2L7XIPP3jkDeolej7RzO1PQo4WRnvRRiN88GEw&gsessionid=OdDoxvSAwExMm6b-vkDSt45UHWwRFvDBG6sw3PoniEfl_aePUc_4Yw",
+      "title": "All Packages in Europe"
+     },
+     {
+      "rank": 3,
+      "domain": "travelrite.com.au",
+      "url": "https://google.com/goto?url=CAESawHEIkXX9b1QixVnxzRd9ytBVvcorHFTUkvjYyUTgZ0hBd6ziOiS8f-JzW8R6dkB1hcJsuP4sOU39n2qfODL2y7xgAmrHzDYS5ejDDvg_IhMWa3proIustuS03xzxwTGqzr8Pb9ox1lsJdXW&gsessionid=OdDoxvSAwExMm6b-vkDSt45UHWwRFvDBG6sw3PoniEfl_aePUc_4Yw",
+      "title": "Europe Tour Packages from Australia - European Holiday ..."
+     },
+     {
+      "rank": 4,
+      "domain": "flightcentre.com.au",
+      "url": "https://google.com/goto?url=CAESjAEBxCJF1-WD42zpboeneASd5ChobS5uAGX-RlmJcozvr4DhlV_7fIqhsL8-PqU1FVoJhWAJgeNFK1m4rFu2cX0WoxprMAzxoitE64L7YGphflcwSUULcpg9zIMVf5q6rnW5AzzJjpk1bsf22QzuXLtVCQbUP17WbQZc7OXqsmHBCGBv4KQ0QLDsRVcfaA&gsessionid=OdDoxvSAwExMm6b-vkDSt45UHWwRFvDBG6sw3PoniEfl_aePUc_4Yw",
+      "title": "How To Plan A 3-Week Europe Trip From Australia"
+     },
+     {
+      "rank": 5,
+      "domain": "costsavertour.com",
+      "url": "https://google.com/goto?url=CAESewHEIkXXR5XGM6DGs1QqcW79eJQhsuiDgsgcL0e65yflEUHumDsfVZpRWSDkkGRbpUmhlmigbWHAxRsU-vvTM8AEF6QqDsTxpvpcDfFrotTTcVu83mW9t47wfzmeyE7OQJPJ2_ycEVEIT166Fu_u5tqXrubhD1hVlFOgQg&gsessionid=OdDoxvSAwExMm6b-vkDSt45UHWwRFvDBG6sw3PoniEfl_aePUc_4Yw",
+      "title": "Europe Tours | Trips & Holiday Packages"
+     },
+     {
+      "rank": 6,
+      "domain": "pht.com.au",
+      "url": "https://google.com/goto?url=CAESaAHEIkXXekmX9UzBEabIdYj3x1FD286FQNcptVb4tFcob_q3SwtiOdgD88TFl4y7PAk_pa4qcBDR1WwnHXUWM-HhjZPn2w45-9BAzHP8mJdtVli6cv-ddcJw5udSyxHQ2z92saZbd9M9&gsessionid=OdDoxvSAwExMm6b-vkDSt45UHWwRFvDBG6sw3PoniEfl_aePUc_4Yw",
+      "title": "Europe Holiday Packages 2027/2028"
+     },
+     {
+      "rank": 7,
+      "domain": "happytravels.com.au",
+      "url": "https://google.com/goto?url=CAESbQHEIkXXZFie-FtZlbFoy2HMzYQTvPsz1_6pzyTRBP3wHRuO6Lsq9Tp6MOdVaLGhdzW25QfwDUME7MOie1G0_p_rBvg0Kt-JOk7tbmS0YRboiSCnNcGMN0U0MWOyHGvB9E7Gm31pay53YYStTBc&gsessionid=OdDoxvSAwExMm6b-vkDSt45UHWwRFvDBG6sw3PoniEfl_aePUc_4Yw",
+      "title": "Europe"
+     },
+     {
+      "rank": 8,
+      "domain": "expedia.com.au",
+      "url": "https://google.com/goto?url=CAESggEBxCJF13v1HXwPZhwFX19PMRXz7pcbtEMyuOzwiMtIZXhkKpJCBL3uWm4EkhJX9SAeYPpvZeWS4Ipo1bhss4fvx56YO1eyfviNTlcUwTbM1JxekXT4b9FgOmiIWYFkc1gDo5CgEt8XXz48pfTQa3kTVSUg4hWDvWpAfZas9LidDLly&gsessionid=OdDoxvSAwExMm6b-vkDSt45UHWwRFvDBG6sw3PoniEfl_aePUc_4Yw",
+      "title": "Europe Holidays & Package Deals 2027"
+     },
+     {
+      "rank": 9,
+      "domain": "intrepidtravel.com",
+      "url": "https://google.com/goto?url=CAESfQHEIkXXiRx_SR5cdV_RUZp5j4-winKs5p6AqMRSNtOPBDXF1w5WzH6jQW8WtHDMr_s6nbevR4XTTF42lIDq7oI0NnltpHfdzKfW9baem8Sc323y49U3dlYTUGj-yJPZcNct02GXS2Ch10YvAMP5LKRfZ0w0m-AyT9Bjaw8I&gsessionid=OdDoxvSAwExMm6b-vkDSt45UHWwRFvDBG6sw3PoniEfl_aePUc_4Yw",
+      "title": "Europe Explorer"
+     },
+     {
+      "rank": 10,
+      "domain": "cosmostours.com.au",
+      "url": "https://google.com/goto?url=CAESegHEIkXXzFL20VDduQt2W1NWX9gPeg9tZYm8w7-VIy144YNthRKHSXJvMtSIZAoHAnfaKdno_Oq2RnVTQSCjheMP9T2Rr2gG5waLxjXQkgnLXi00rgJU6c4TIsKNKfBIU1fIPi4Bv5upy42EULzwbj9oRb0V2ySAi90y&gsessionid=zwKcVODjmnvct--ZsmDMIxzKTk1d1Lf1HPM_j-3UBYuk8exCZbQ7zw",
+      "title": "The Best of Europe"
+     }
+    ],
+    "impressions": 4,
+    "gscPosition": 6.3,
+    "ourPage": "/destinations/europe",
+    "ourRank": null
+   },
+   {
+    "keyword": "plane tickets to europe",
+    "top": [
+     {
+      "rank": 1,
+      "domain": "flightcentre.com.au",
+      "url": "https://google.com/goto?url=CAESbwHEIkXXJ4rbrUJosj7n9TlvoffW1vP1zerb4-SofjfMFGP56WKU9J5scsfIGKeRo_c2ZRmQhlZt4VYu6zWTYybg08sedB4yur9GSBtFQzoix0No2M0QsZwdTZUt-1t3wxo4ghiourpOkZ26AscOWA&gsessionid=CTCcQpFxzEdojYUNJhmBhlawefD9ZCM8nhQm-feSrc_K7xcy9PCnUA",
+      "title": "Cheap Flights to Europe"
+     },
+     {
+      "rank": 2,
+      "domain": "skyscanner.com.au",
+      "url": "https://google.com/goto?url=CAEShQEBxCJF182rjz7e1XdTqebg-ycdVW30hhmJYGY-GuPTWhhMV1iza0Z9kf4XfngOIy2t86w-mW5oR7XpSV2hn3J00y-ILZVpVzEIBMedqqR7SWy3BrAlol-fXae3WBSiK01Hpa2ISR7H8qyN0CDBsU8LwZqCqv4otQLbFqw1yma_cR3c6PbJ&gsessionid=CTCcQpFxzEdojYUNJhmBhlawefD9ZCM8nhQm-feSrc_K7xcy9PCnUA",
+      "title": "Cheap flights to Europe - Skyscanner"
+     },
+     {
+      "rank": 3,
+      "domain": "webjet.com.au",
+      "url": "https://google.com/goto?url=CAESqAEBxCJF113qMtkJCIEfV5-fp5perKseRdnljCxqi3y43mRZ95aOiHVX798lsAJQfjIxsRLywGE7CssMnJAgri8oeXKbHnZ2CEAhxexg9tKFi2PIbo95XvyLuavJ3RwvvfHUsp_uqcVpFbS9LHNQvIRiIf7Vy3-24138NjoDYbXv5kAsBDo7PdHlh_H819ZeblC1Ng3GsDwDRnd8G7crt5hf3nQDLYhqiOk&gsessionid=CTCcQpFxzEdojYUNJhmBhlawefD9ZCM8nhQm-feSrc_K7xcy9PCnUA",
+      "title": "Cheap Flights to Europe"
+     },
+     {
+      "rank": 4,
+      "domain": "etihad.com",
+      "url": "https://google.com/goto?url=CAESdAHEIkXXiyZldHS4vECZhWK-pKVMVQjKXyFLtaaWYkBZMD7es2ugJDh2I4oofF9WsCNBso9ikgZpSKLLHUYqk4yVYHmpVhtWtCXpzCJvl6qxGn5Vumjymaq_X9KIeXEusBUymUYdbnAtRRcYuJQBfMxr802j&gsessionid=CTCcQpFxzEdojYUNJhmBhlawefD9ZCM8nhQm-feSrc_K7xcy9PCnUA",
+      "title": "Flights to Europe - Book direct for the best flight deals"
+     },
+     {
+      "rank": 5,
+      "domain": "iknowthepilot.com.au",
+      "url": "https://google.com/goto?url=CAESbwHEIkXXXcLeIVlezpyH5bBzyVlavv1sZvM7jhSNW1cxZgqpYOBG_O6G8Gj96gbQ3AHwKJH4PdtPPkTiklFnHtP2a979VsT2YTY1xcJIk1z-lGuswtcOkarm0PBT-ZICsObTn9UUmzaB19zOqGWvSA&gsessionid=CTCcQpFxzEdojYUNJhmBhlawefD9ZCM8nhQm-feSrc_K7xcy9PCnUA",
+      "title": "Cheap Flights To Europe From Australia"
+     },
+     {
+      "rank": 6,
+      "domain": "singaporeair.com",
+      "url": "https://google.com/goto?url=CAESjAEBxCJF1-6K_0eSQrbs1y6mfSnuai4TeK78PkuFipialUwoxtTnFfqg5cvnLjRBiz-OStH__1z8-k1TGOfhrIQ4WwQ5wv-Gvl3mfI93qQPBmhPKHvAYFxKTvvrS875bxMssMiUNcU22PnyzRPRKe82ibx7ikn1mBRdgkM4fYG2cKL4tj6zxcRXJdzh6hQ&gsessionid=CTCcQpFxzEdojYUNJhmBhlawefD9ZCM8nhQm-feSrc_K7xcy9PCnUA",
+      "title": "Flights from Australia to Europe"
+     },
+     {
+      "rank": 7,
+      "domain": "momondo.com.au",
+      "url": "https://google.com/goto?url=CAESZwHEIkXXZiCR76gt8i93eODaRMeOt8AfuKxo7GE4wCk7kgg1KN_enZnVKNsXke-EMrYkpB3JNrAq9UVdqyX8ID0opcr31ZELYNFzVnvfFh9VLFZfsCwye0r67af5es_PUo0clT-_OlQ&gsessionid=CTCcQpFxzEdojYUNJhmBhlawefD9ZCM8nhQm-feSrc_K7xcy9PCnUA",
+      "title": "Cheap flights to Europe - momondo"
+     },
+     {
+      "rank": 8,
+      "domain": "wwws.airfrance.com.au",
+      "url": "https://google.com/goto?url=CAESXAHEIkXXaschbSBryfFyTDEdT7Q80X4f-7Zbn0xTBDTSRStDYn3kFSud6aDhhEpAwTE0bMnyVQ_eByRMnOT7Ae1VI8PNiLM-4dGpUTIe49tXpTEMnJTI4_713JCu&gsessionid=CTCcQpFxzEdojYUNJhmBhlawefD9ZCM8nhQm-feSrc_K7xcy9PCnUA",
+      "title": "Flights to Europe with Air France Australia"
+     },
+     {
+      "rank": 9,
+      "domain": "kayak.com.au",
+      "url": "https://google.com/goto?url=CAESfQHEIkXXnu0oiG19wya9eji-6ENanqcfsTr9Y6uL7rtnIk76xzVObjC-GAoWu0yZpsTWjzgCbHNztUHPweTl62WXez2H1cW9FGfX6zLmqxvjmkDCwu4Pyyc0PcOyy3iY_eWgCRESHTGaID9aDBC7TSfHZfJXC0o0-ETuilVc&gsessionid=CTCcQpFxzEdojYUNJhmBhlawefD9ZCM8nhQm-feSrc_K7xcy9PCnUA",
+      "title": "Cheap Flights from Melbourne to Europe"
+     },
+     {
+      "rank": 10,
+      "domain": "expedia.com.au",
+      "url": "https://google.com/goto?url=CAESjAEBxCJF13KPJKCga-wXnaGoAeLfPKYBcUJbMAk1eWTH0w_B_PGWgw2kSEDoK38uhJJZ5CwYcZ-0phFsw5nY3l8t6z2KCQihMFhoVr6JxZM_uw4PjKc2J98Eb2fsAngdFll4o4Ns8HG-HlhoHsB0B5KoaMj64xL49XgTPl8J34ghenc_fh6wOnOPbJbIVg&gsessionid=CTCcQpFxzEdojYUNJhmBhlawefD9ZCM8nhQm-feSrc_K7xcy9PCnUA",
+      "title": "Cheap Flights to Europe: Get Deals on Airline Tickets & ..."
+     }
+    ],
+    "impressions": 4,
+    "gscPosition": 36,
+    "ourPage": "/destinations/europe",
+    "ourRank": null
+   },
+   {
+    "keyword": "airline deals to europe",
+    "top": [
+     {
+      "rank": 1,
+      "domain": "flightcentre.com.au",
+      "url": "https://google.com/goto?url=CAESbwHEIkXXszgCu42YFXipvLpIRWbkaDoFnQmDQYaQscAOpZ1ULY0aQh9XyHoDeL6AGC0Sb34V1qMKrJW40w6JULugVaxOkOxgoZ1qy4tS7nHWahXV6DEX0qKVBmo7YIEuaBVOowzCiOi7jJgXkQtxMA&gsessionid=HpXqGddM1eme5fbxgyrsA0y1wTbDkpEslQPk8Kx4GweRrf2EmEL9eQ",
+      "title": "Cheap Flights to Europe"
+     },
+     {
+      "rank": 2,
+      "domain": "singaporeair.com",
+      "url": "https://google.com/goto?url=CAESjAEBxCJF1-eJqYMDuuNmpHko_N_F3m0vwxa6UzyAYh61SSqC0fmfxy2ehqW6H3dD187_1BROpmI1jdMDvzuzhuVTsJ5aZKIHS7W8DA8BnTMxG78P8zU2PxsvM-BoPx_RLgTZUiRgBZauIpQTDKZChOlsC5q5yG8ZFx_ql2kI6voSifTHfnFAFFddJeUKwQ&gsessionid=HpXqGddM1eme5fbxgyrsA0y1wTbDkpEslQPk8Kx4GweRrf2EmEL9eQ",
+      "title": "Flights from Australia to Europe"
+     },
+     {
+      "rank": 3,
+      "domain": "etihad.com",
+      "url": "https://google.com/goto?url=CAESdAHEIkXXzlpQZza06FUSSK-XoTNVGmhWV98DdH5mVY0ZAS1ZLgVEwyU14DeSJC4jfr4n49TAFKoF8cLQozhHN981vubdKF8hkv_Mie-ZaGdiKU8xNnGMAbX3D-WQM3KYk_PmzLnZeQZw4w8t0jpKe-ph17pB&gsessionid=HpXqGddM1eme5fbxgyrsA0y1wTbDkpEslQPk8Kx4GweRrf2EmEL9eQ",
+      "title": "Flights to Europe - Book direct for the best flight deals"
+     },
+     {
+      "rank": 4,
+      "domain": "iknowthepilot.com.au",
+      "url": "https://google.com/goto?url=CAESbwHEIkXXeFar5GZoOn9CYMlIM0C-1uxm16snjHbjT9ZtkjRxotVOqadcfNx2prKTeCvsxPqZhqjhk0bqPYmv6k_1wW6LLghqMsjDLCh7J1rJ5182QgBLNgt4UVmPcAdFMnQ79PJsRw4RCHLXAOsHfg&gsessionid=HpXqGddM1eme5fbxgyrsA0y1wTbDkpEslQPk8Kx4GweRrf2EmEL9eQ",
+      "title": "Cheap Flights To Europe From Australia"
+     },
+     {
+      "rank": 5,
+      "domain": "momondo.com.au",
+      "url": "https://google.com/goto?url=CAESZwHEIkXXOnwSZ7xK5Iqb8otXpaLQm__wBoZjwod4Lui2_JXlwZ1QPCr1QgOOv5uAGtanpyahz60TFcamuildQNOucUktfIVuq1I5JeKFVNvQA1HVqBEIltEzG5KEWpSgzL27VTYrJBk&gsessionid=HpXqGddM1eme5fbxgyrsA0y1wTbDkpEslQPk8Kx4GweRrf2EmEL9eQ",
+      "title": "Cheap flights to Europe - momondo"
+     },
+     {
+      "rank": 6,
+      "domain": "skyscanner.com.au",
+      "url": "https://google.com/goto?url=CAEShQEBxCJF10jwhaC1mME8s5pJMqsljm3vs9SAdojBAMoN3G119DLV5WdHCGBA1V2ZsS50JJayvKa8DQMSLHZtuEOz6uRTTEyasvItxGL5JPF-65087P1lFBaP840590Uhk2VBKSKqiuD8-aWgCWcUU_9Qo83wciRlsccmd2RjyFIXS9JBJr8A&gsessionid=HpXqGddM1eme5fbxgyrsA0y1wTbDkpEslQPk8Kx4GweRrf2EmEL9eQ",
+      "title": "Cheap flights to Europe - Skyscanner"
+     },
+     {
+      "rank": 7,
+      "domain": "wwws.airfrance.com.au",
+      "url": "https://google.com/goto?url=CAESXAHEIkXX6RNbrP1-GHAggOObbR_WAyy95BAQ_bZ5qPHe1hRp0e16oLw-NkWdpJBzf_16PhwrTxNdupl_6YjPJZSCi4J1AKmEGuRCw127y6sAKtlNkSqsEh9_yZny&gsessionid=HpXqGddM1eme5fbxgyrsA0y1wTbDkpEslQPk8Kx4GweRrf2EmEL9eQ",
+      "title": "Flights to Europe with Air France Australia"
+     },
+     {
+      "rank": 8,
+      "domain": "kayak.com.au",
+      "url": "https://google.com/goto?url=CAESfQHEIkXX4M2905EgQUltpGIvQxh7pJAE-E8nk70CroeZlyIEKJvVOaQNvHwXtwufgkmv6B0-sL7T82ix9GCjw1PjW9hg0hOmxCunFh36qBS3nPJAjxVnsbWYtkpSwHoqhqIPe-mlBFIHMjmO0R1Qvi1gRKm6_XkXz8fSGseF&gsessionid=HpXqGddM1eme5fbxgyrsA0y1wTbDkpEslQPk8Kx4GweRrf2EmEL9eQ",
+      "title": "Cheap Flights to Europe"
+     },
+     {
+      "rank": 9,
+      "domain": "webjet.com.au",
+      "url": "https://google.com/goto?url=CAESqAEBxCJF16A-X26HdYh-jj6_QkMzaVbA0Dp79zEAeCwyOoduKL8zkdc6Y_xPq_HScxmVn5gXa_KKAQ3WZ5UN1qkUQ24tMNtMU6EJtlV6jcA9behVc6x_ENdyT8qKZhztB1HA6XsEjqNTNayjuwpp8MfYvOjYSSzlzzWYEJGO1XGj9_hOhnnxNgtgyQx1GU23qoIddSAiAZCwY7TxXRi_e-BQBn7PbPNFfKk&gsessionid=HpXqGddM1eme5fbxgyrsA0y1wTbDkpEslQPk8Kx4GweRrf2EmEL9eQ",
+      "title": "Cheap Flights to Europe"
+     },
+     {
+      "rank": 10,
+      "domain": "virginaustralia.com",
+      "url": "https://google.com/goto?url=CAESeQHEIkXXR-Dk_xUJ1dXSSEi2SeQ4AEtW4HseXf0ZW8wob8J-GgXG9bKglUbLvh6k_pZm96GG_No_LYjxE1o_g1tOo2yT-AMqiELwesYpdCz8LFe1WApp9WjD-vX7B_H37pFkXqISwat9Xh2lI52Nu_6cfG-77rlOYRw&gsessionid=HpXqGddM1eme5fbxgyrsA0y1wTbDkpEslQPk8Kx4GweRrf2EmEL9eQ",
+      "title": "Cheap international flights from Australia"
+     }
+    ],
+    "impressions": 2,
+    "gscPosition": 6,
+    "ourPage": "/destinations/europe",
+    "ourRank": null
+   },
+   {
+    "keyword": "flight deals europe",
+    "top": [
+     {
+      "rank": 1,
+      "domain": "etihad.com",
+      "url": "https://google.com/goto?url=CAESdAHEIkXXbawQjJUJDBKVFWr96_NO3TFg-cUN8g5KApE7c57WBkyqkOQZI5rP7LL-jqApONUPVkbFk7syvNCglX3hYyRVMBBX9gNfB-uLzSWWXotD8FBEWRKp7kJdEXUnSV0KBP5T7qfhnsVU7wYPNp9yckFF&gsessionid=tJWFAlEP0jqjdFq6vqQ6mFTkMPp8tBB0akQ2UML-R2gYTk8ytltcnw",
+      "title": "Flights to Europe - Book direct for the best flight deals"
+     },
+     {
+      "rank": 2,
+      "domain": "flightcentre.com.au",
+      "url": "https://google.com/goto?url=CAESbwHEIkXXc6N0A8AFEMrWnxtXd44D8wzRawWA8F7-TmgzEFeeSH0MORJtDQ2dARj6PHEEtCsvvxukrjcXl0BRLwxpaxnVME3RFWgAyN9opp1yJ7XHHxNoCI3pT35Ht780NYw_hyFU-fRoZHtMJbPwpg&gsessionid=tJWFAlEP0jqjdFq6vqQ6mFTkMPp8tBB0akQ2UML-R2gYTk8ytltcnw",
+      "title": "Cheap Flights to Europe"
+     },
+     {
+      "rank": 3,
+      "domain": "iknowthepilot.com.au",
+      "url": "https://google.com/goto?url=CAESbwHEIkXXtah6PtOC6Gf8UEH5uesuVGMpG_WabFOOC2dkyG9E4PDf5zNsBzN8Fo9Rw7-HOa2hCEuqRzhoBO701R6OntvSYbQ5ISAmexDuZ7aiWccOkqoX2RAyvDmRDLUHPUlM-1wHsg67X_eY_cOnIA&gsessionid=tJWFAlEP0jqjdFq6vqQ6mFTkMPp8tBB0akQ2UML-R2gYTk8ytltcnw",
+      "title": "Cheap Flights To Europe From Australia"
+     },
+     {
+      "rank": 4,
+      "domain": "cheapflights.com.au",
+      "url": "https://google.com/goto?url=CAEScAHEIkXXpS2nPhneqK-2DoipK91G1Fk5qIe8KjXOXVSWdXu1HqWBbYOC-ktIJK6UEpcfql3PI4ByrbUj28EYKzw3b306l4PdKCDKF_NPtSbbMv_3Gx8hqOQIsiJrJJrSu1iQBThaMd0Z8JpHX_UZEJ8&gsessionid=tJWFAlEP0jqjdFq6vqQ6mFTkMPp8tBB0akQ2UML-R2gYTk8ytltcnw",
+      "title": "Flights to Europe in 2026 - Cheap Flights"
+     },
+     {
+      "rank": 5,
+      "domain": "momondo.com.au",
+      "url": "https://google.com/goto?url=CAESZwHEIkXXrhWwDZUXpQNU_rJYbBoPCiNaboxKcf8UQ_oAgqC1qGoWmDNKWUaTiezMYNOhKpWVZToIoh4KPc9LxPLTR8fy_GKuMxE4prjVDanAX8B0Np5yohOManiTk5KQxTS1QhKjnRE&gsessionid=tJWFAlEP0jqjdFq6vqQ6mFTkMPp8tBB0akQ2UML-R2gYTk8ytltcnw",
+      "title": "Cheap flights to Europe - momondo"
+     },
+     {
+      "rank": 6,
+      "domain": "kayak.com.au",
+      "url": "https://google.com/goto?url=CAESigEBxCJF10qBXiA9ps-I5VtVeZbp70DA1wR1IkTNlFfAJvrTM1Xe15d7dM5X77LUgR_r02Rd5xIspDzy55hAet5G8hQp7jZ-E0PPY0aECOKC1kGZnLn1kRnpwiR8_iGhPeo270ANtYO5OZ8qOr2n8nRJj7woD8ZUC_PmF5wV-tzTdZ8NLaanQe_EaKQ&gsessionid=tJWFAlEP0jqjdFq6vqQ6mFTkMPp8tBB0akQ2UML-R2gYTk8ytltcnw",
+      "title": "Cheap Flights from Sydney to Europe"
+     },
+     {
+      "rank": 7,
+      "domain": "singaporeair.com",
+      "url": "https://google.com/goto?url=CAESjAEBxCJF1yzQJyHIbpBQPzpRL3h-Qr_A7_fldWsSLWNlfaK61oNRkmXIbx7CtOs_fZjNFVoKIO7I8jy9HAQDkMsRD369rxDOCp1mv0sziSISFYfnzlhwp3OokGBYPXsinAi9EM_FGe9SyzlQOox1wnbcQMoEUrdogdQdEw5eyz2nX0Y7JAp3obbv_SZYlg&gsessionid=tJWFAlEP0jqjdFq6vqQ6mFTkMPp8tBB0akQ2UML-R2gYTk8ytltcnw",
+      "title": "Flights from Australia to Europe"
+     },
+     {
+      "rank": 8,
+      "domain": "skyscanner.com.au",
+      "url": "https://google.com/goto?url=CAEShQEBxCJF105O153_R4pNwBmLOqS1mlplluFf2EzIXfFWeSE7WRonhVIoBzT5DLaPWAn-l_uePABZyDJ3dtj-Ipmy_FGTfphaxmAz4iGXVcgZCHl55pwtB-HBUrY_ZFJLfOUbyo5CSyqqhh_uF2bos4-Nks1cx5_o4t_sqy3JUOlLVsYwjWug&gsessionid=tJWFAlEP0jqjdFq6vqQ6mFTkMPp8tBB0akQ2UML-R2gYTk8ytltcnw",
+      "title": "Cheap flights to Europe - Skyscanner"
+     },
+     {
+      "rank": 9,
+      "domain": "webjet.com.au",
+      "url": "https://google.com/goto?url=CAESqAEBxCJF16Z6u6V7iTXwwp8m8eYgwrBzjK1okxbPkSanRYb2obFrW42mPslaEJlFrcu8P8viWNPR7wsQcA0ZuqGF9l_gItwth8F8-0LsT837I2PgbFnp5E7JPnkSHb0e1SAy3Zqbo_dZSxhGAkxN2ymDXW0NM_Vaak0d4RQiEEGMnm-vM7Reh2Tl2zgWxj_RgseL2KlATyEo-cldciwXj5pspEo_F518wws&gsessionid=tJWFAlEP0jqjdFq6vqQ6mFTkMPp8tBB0akQ2UML-R2gYTk8ytltcnw",
+      "title": "Cheap Flights to Europe"
+     },
+     {
+      "rank": 10,
+      "domain": "wwws.airfrance.com.au",
+      "url": "https://google.com/goto?url=CAESXAHEIkXXPslF9oXUXFjeTeDqxpdDzp3y8j6CWf9-IKTpWItl4uXvAMH0OsjthLWehR_av2fw0S2zZBQ-8aAOcbVJkOXsXTNKwNibvTPuVb4kG5Paa5rqH76JlFYk&gsessionid=oPRQgOqFTtjE_dUptraFFtuUhQNd1M6zEcA6uHrGYFfUStegKQniEg",
+      "title": "Flights to Europe with Air France Australia"
+     }
+    ],
+    "impressions": 2,
+    "gscPosition": 4,
+    "ourPage": "/destinations/europe",
+    "ourRank": null
+   }
+  ],
+  "index": [
+   {
+    "url": "https://simonsaystravel.com.au/",
+    "verdict": "PASS",
+    "coverage": "Submitted and indexed",
+    "lastCrawl": "2026-12-13T05:34:38Z",
+    "googleCanonical": "https://simonsaystravel.com.au/",
+    "robots": "ALLOWED",
+    "fetch": "SUCCESSFUL"
+   },
+   {
+    "url": "https://simonsaystravel.com.au/destinations/europe",
+    "verdict": "PASS",
+    "coverage": "Submitted and indexed",
+    "lastCrawl": "2026-12-12T23:24:04Z",
+    "googleCanonical": "https://simonsaystravel.com.au/destinations/europe",
+    "robots": "ALLOWED",
+    "fetch": "SUCCESSFUL"
+   },
+   {
+    "url": "https://simonsaystravel.com.au/destinations/japan",
+    "verdict": "PASS",
+    "coverage": "Submitted and indexed",
+    "lastCrawl": "2026-12-21T14:46:10Z",
+    "googleCanonical": "https://simonsaystravel.com.au/destinations/japan",
+    "robots": "ALLOWED",
+    "fetch": "SUCCESSFUL"
+   },
+   {
+    "url": "https://simonsaystravel.com.au/reports/2026-12",
+    "verdict": "PASS",
+    "coverage": "Submitted and indexed",
+    "lastCrawl": "2026-12-10T19:23:03Z",
+    "googleCanonical": "https://simonsaystravel.com.au/reports/2026-12",
+    "robots": "ALLOWED",
+    "fetch": "SUCCESSFUL"
+   },
+   {
+    "url": "https://simonsaystravel.com.au/destinations/melbourne",
+    "verdict": "PASS",
+    "coverage": "Submitted and indexed",
+    "lastCrawl": "2026-12-13T17:13:05Z",
+    "googleCanonical": "https://simonsaystravel.com.au/destinations/melbourne",
+    "robots": "ALLOWED",
+    "fetch": "SUCCESSFUL"
+   },
+   {
+    "url": "https://simonsaystravel.com.au/reports",
+    "verdict": "NEUTRAL",
+    "coverage": "Discovered – currently not indexed",
+    "lastCrawl": null,
+    "googleCanonical": null,
+    "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "fetch": "PAGE_FETCH_STATE_UNSPECIFIED"
+   },
+   {
+    "url": "https://simonsaystravel.com.au/reports/2026-11",
+    "verdict": "NEUTRAL",
+    "coverage": "URL is unknown to Google",
+    "lastCrawl": null,
+    "googleCanonical": null,
+    "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "fetch": "PAGE_FETCH_STATE_UNSPECIFIED"
+   },
+   {
+    "url": "https://simonsaystravel.com.au/destinations",
+    "verdict": "NEUTRAL",
+    "coverage": "Discovered – currently not indexed",
+    "lastCrawl": null,
+    "googleCanonical": null,
+    "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "fetch": "PAGE_FETCH_STATE_UNSPECIFIED"
+   }
+  ],
+  "error": null
+ },
+ "costUsd": 0.02,
  "speed": [
   {
    "url": "https://simonsaystravel.com.au/",
    "lite": true,
-   "serverSecs": 0.13,
+   "serverSecs": 0.12,
    "htmlKb": 39,
    "blocking": 1,
    "images": 1,
@@ -186,7 +716,7 @@
   {
    "url": "https://simonsaystravel.com.au/destinations/europe",
    "lite": true,
-   "serverSecs": 0.12,
+   "serverSecs": 0.15,
    "htmlKb": 18,
    "blocking": 1,
    "images": 1,
@@ -207,30 +737,29 @@
   "unsureOutside": 0
  },
  "affiliateOk": 57,
- "secs": 124,
+ "secs": 151,
  "change": {
   "first": false,
-  "since": "2026-12-10T08:30:46Z",
-  "score": 8,
-  "newIssues": [],
-  "fixed": [
-   "4 of your top 8 pages aren't in Google's index",
-   "Google shows only 4 of 28 pages (site is 35 days old)",
-   "\"when should australians book japan flights in 2026\": we're not in the top 10 (Search Console avg 10); travelandtourworld.com leads",
-   "\"flights to japan 2026\": we're not in the top 10 (Search Console avg 11); sa.wego.com leads",
-   "\"flights to japan 2027\": we're not in the top 10 (Search Console avg 51); wegotravel.jp leads",
-   "\"best time to fly to japan\": we're not in the top 10 (Search Console avg 92); intrepidtravel.com leads",
-   "\"flights to europe 2027\": we're not in the top 10 (Search Console avg 55); unknown site leads"
+  "since": "2026-12-16T23:59:54Z",
+  "score": -8,
+  "newIssues": [
+   "3 of your top 8 pages aren't in Google's index",
+   "\"europe trip from sydney\": we're not in the top 10 (Search Console avg 6); tripadeal.com.au leads",
+   "\"airline deals to europe\": we're not in the top 10 (Search Console avg 6); flightcentre.com.au leads",
+   "\"flight deals europe\": we're not in the top 10 (Search Console avg 4); etihad.com leads",
+   "\"flights to europe from australia\": we're not in the top 10 (Search Console avg 38); singaporeair.com leads",
+   "\"plane tickets to europe\": we're not in the top 10 (Search Console avg 36); flightcentre.com.au leads"
   ],
-  "impr28": 21,
+  "fixed": [],
+  "impr28": 16,
   "clicks28": 0,
-  "views28": 0,
+  "views28": -4,
   "rivals": [],
   "positions": [
    {
-    "query": "flights to japan 2027",
-    "was": 51,
-    "now": 8
+    "query": "flights to europe from australia",
+    "was": 48,
+    "now": 38.3
    }
   ]
  },
@@ -303,6 +832,13 @@
    "score": 92,
    "grade": "A",
    "impr28": 22,
+   "clicks28": 0
+  },
+  {
+   "at": "2026-12-16T23:59:54Z",
+   "score": 100,
+   "grade": "A",
+   "impr28": 43,
    "clicks28": 0
   }
  ],
