@@ -3,16 +3,16 @@
  "name": "discountmate.com.au",
  "url": "https://discountmate.com.au",
  "owner": "imn",
- "scannedAt": "2026-12-17T00:59:40Z",
+ "scannedAt": "2026-12-23T23:48:50Z",
  "stage": "building",
  "stageWhy": "no revenue in the last 60 days",
  "cadenceDays": 7,
- "nextDue": "2026-12-24",
- "score": 91,
- "grade": "A",
+ "nextDue": "2026-12-31",
+ "score": 89,
+ "grade": "B",
  "areas": {
   "health": {
-   "score": 92,
+   "score": 90,
    "grade": "A",
    "label": "Broken pages & links"
   },
@@ -42,8 +42,8 @@
    "label": "Speed"
   },
   "google": {
-   "score": 100,
-   "grade": "A",
+   "score": 84,
+   "grade": "B",
    "label": "Google trend"
   },
   "rivals": {
@@ -52,20 +52,32 @@
    "label": "Competitors"
   }
  },
- "pages": 20,
+ "pages": 23,
  "findings": [
+  {
+   "id": "impressions-drop",
+   "area": "google",
+   "severity": "high",
+   "title": "Google impressions down 35% week on week",
+   "fix": "Check Search Console → Pages for dropped pages, and whether a recent change touched titles.",
+   "pages": [],
+   "count": 1,
+   "detail": "",
+   "impact": 15,
+   "broken": false
+  },
   {
    "id": "rival-which-online-retailers-offer-the-best-available-coupons-for-fashion-purchases-in-australia",
    "area": "rivals",
    "severity": "medium",
-   "title": "\"which online retailers offer the best available coupons for fashion purchases in australia?\": we're not in the top 10 (Search Console avg 6); topbargains.com.au leads",
+   "title": "\"which online retailers offer the best available coupons for fashion purchases in australia?\": we're not in the top 10 (Search Console avg 6); groupon.com.au leads",
    "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
    "pages": [
     "/"
    ],
    "count": 1,
-   "detail": "Top 5: 1. topbargains.com.au, 2. cuponation.com.au, 3. au.copacoupona.com, 4. topbargains.com.au, 5. offers.quickpages.com.au",
-   "impact": 6.1,
+   "detail": "Top 5: 1. groupon.com.au, 2. thenewdaily.com.au, 3. elle.com.au, 4. getprice.com.au, 5. clickfrenzy.com.au",
+   "impact": 5.8,
    "broken": false
   },
   {
@@ -75,67 +87,69 @@
    "title": "1 of your top 8 pages aren't in Google's index",
    "fix": "Make the page more useful than what ranks, link to it from the home page, then request indexing in Search Console.",
    "pages": [
-    "/hungry-jacks-vouchers"
+    "/the-iconic-discount-code"
    ],
    "count": 1,
-   "detail": "/hungry-jacks-vouchers: Excluded by ‘noindex’ tag",
-   "impact": 5.3,
+   "detail": "/the-iconic-discount-code: Excluded by ‘noindex’ tag",
+   "impact": 5.4,
    "broken": false
   },
   {
    "id": "broken-outside",
    "area": "health",
    "severity": "medium",
-   "title": "1 outside link(s) go to a missing page",
+   "title": "3 outside link(s) go to a missing page",
    "fix": "Update or remove the links (often an official website that moved).",
    "pages": [
+    "/princess-polly-discount-code",
+    "/rebel-sport-discount-code",
     "/sales/boxing-day"
    ],
-   "count": 1,
-   "detail": "https://www.fairwork.gov.au/employment-conditions/public-holidays/2026-public-holidays (no answer)",
-   "impact": 4.0,
+   "count": 3,
+   "detail": "https://support.princesspolly.com.au/en-US/how-does-the-refer-a-friend-program-work-145482 (404); https://giftcards.rebelsport.com.au/ (no answer); https://www.fairwork.gov.au/employment-conditions/public-holidays/2026-public-holidays (no answer)",
+   "impact": 4.3,
    "broken": true
   },
   {
    "id": "rival-myer-discount-code",
    "area": "rivals",
    "severity": "low",
-   "title": "\"myer discount code\": we're not in the top 10 (Search Console avg 52); 1688.com.au leads",
+   "title": "\"myer discount code\": we're not in the top 10 (Search Console avg 56); myer.com.au leads",
    "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
    "pages": [
     "/myer-discount-code"
    ],
    "count": 1,
-   "detail": "Top 5: 1. 1688.com.au, 2. dealdrop.com, 3. au.couponbind.com, 4. promo.orangearmy.com.au, 5. cuponism.com.au",
-   "impact": 1.7,
+   "detail": "Top 5: 1. myer.com.au, 2. instagram.com, 3. shopback.com.au, 4. couponfollow.com, 5. unknown site",
+   "impact": 1.8,
    "broken": false
   },
   {
    "id": "rival-myer-coupon-code",
    "area": "rivals",
    "severity": "low",
-   "title": "\"myer coupon code\": we're not in the top 10 (Search Console avg 66); 1688.com.au leads",
+   "title": "\"myer coupon code\": we're not in the top 10 (Search Console avg 67); myer.com.au leads",
    "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
    "pages": [
     "/myer-discount-code"
    ],
    "count": 1,
-   "detail": "Top 5: 1. 1688.com.au, 2. dealdrop.com, 3. cuponism.com.au, 4. topbargains.com.au, 5. au.promosgo.com",
-   "impact": 1.7,
+   "detail": "Top 5: 1. myer.com.au, 2. instagram.com, 3. marieclaire.com.au, 4. couponfollow.com, 5. ozbargain.com.au",
+   "impact": 1.8,
    "broken": false
   },
   {
    "id": "rival-myer-promo-code",
    "area": "rivals",
    "severity": "low",
-   "title": "\"myer promo code\": we're not in the top 10 (Search Console avg 67); facebook.com leads",
+   "title": "\"myer promo code\": we're not in the top 10 (Search Console avg 66); myer.com.au leads",
    "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
    "pages": [
     "/myer-discount-code"
    ],
    "count": 1,
-   "detail": "Top 5: 1. facebook.com, 2. myer.com.au, 3. myer.worthepenny.com, 4. gedd.it, 5. gedd.it",
-   "impact": 1.7,
+   "detail": "Top 5: 1. myer.com.au, 2. instagram.com, 3. marieclaire.com.au, 4. shopback.com.au, 5. couponfollow.com",
+   "impact": 1.8,
    "broken": false
   },
   {
@@ -149,21 +163,21 @@
    ],
    "count": 1,
    "detail": "",
-   "impact": 1.6,
+   "impact": 1.7,
    "broken": false
   },
   {
    "id": "rival-cotton-on-discount-code",
    "area": "rivals",
    "severity": "low",
-   "title": "\"cotton on discount code\": we're not in the top 10 (Search Console avg 58); cottonon.com leads",
+   "title": "\"cotton on discount code\": we're not in the top 10 (Search Console avg 54); cottonon.com leads",
    "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
    "pages": [
     "/cotton-on-discount-code"
    ],
    "count": 1,
-   "detail": "Top 5: 1. cottonon.com, 2. myunidays.com, 3. marieclaire.com.au, 4. cottonon.worthepenny.com, 5. womensweekly.com.au",
-   "impact": 1.4,
+   "detail": "Top 5: 1. cottonon.com, 2. myunidays.com, 3. studentbeans.com, 4. retailmenot.com, 5. womensweekly.com.au",
+   "impact": 1.5,
    "broken": false
   },
   {
@@ -179,83 +193,83 @@
    ],
    "count": 3,
    "detail": "",
-   "impact": 1.2,
+   "impact": 1.1,
    "broken": false
   }
  ],
  "google": {
-  "impr7": 530,
-  "imprPrev7": 209,
+  "impr7": 344,
+  "imprPrev7": 530,
   "clicks7": 0,
-  "clicksPrev7": 1,
-  "impr28": 740,
+  "clicksPrev7": 0,
+  "impr28": 1084,
   "clicks28": 1,
-  "views28": 32,
+  "views28": 35,
   "viewsPrev28": 0,
-  "recentViews": 13,
-  "lastGa4Day": "2026-12-11",
-  "gscTo": "2026-12-13"
+  "recentViews": 5,
+  "lastGa4Day": "2026-12-22",
+  "gscTo": "2026-12-20"
  },
  "queries": [
   {
    "query": "myer discount code",
-   "position": 51.5,
-   "impressions": 84
-  },
-  {
-   "query": "which online retailers offer the best available coupons for fashion purchases in australia?",
-   "position": 6.1,
-   "impressions": 68
+   "position": 55.6,
+   "impressions": 134
   },
   {
    "query": "cotton on discount code",
-   "position": 57.7,
-   "impressions": 55
+   "position": 54.5,
+   "impressions": 93
   },
   {
    "query": "myer coupon code",
-   "position": 66.2,
-   "impressions": 51
+   "position": 67.3,
+   "impressions": 81
+  },
+  {
+   "query": "which online retailers offer the best available coupons for fashion purchases in australia?",
+   "position": 6.2,
+   "impressions": 72
   },
   {
    "query": "myer promo code",
-   "position": 67.2,
-   "impressions": 34
+   "position": 65.6,
+   "impressions": 59
   },
   {
    "query": "cotton on promo code",
-   "position": 74.7,
-   "impressions": 31
+   "position": 75.1,
+   "impressions": 52
   },
   {
    "query": "boxing day sales australia",
-   "position": 79.9,
-   "impressions": 23
-  },
-  {
-   "query": "cotton on coupon code",
-   "position": 71.6,
-   "impressions": 17
-  },
-  {
-   "query": "boxing day sales",
-   "position": 76.8,
-   "impressions": 17
-  },
-  {
-   "query": "myer coupon",
-   "position": 62.2,
-   "impressions": 12
+   "position": 81.2,
+   "impressions": 41
   },
   {
    "query": "boxing day sale australia",
-   "position": 89.1,
-   "impressions": 12
+   "position": 88.3,
+   "impressions": 26
+  },
+  {
+   "query": "cotton on coupon code",
+   "position": 73.3,
+   "impressions": 25
+  },
+  {
+   "query": "boxing day sales",
+   "position": 77.7,
+   "impressions": 21
+  },
+  {
+   "query": "myer coupon",
+   "position": 64.5,
+   "impressions": 19
   },
   {
    "query": "what coupon codes are available for clothing and fashion purchases?",
-   "position": 5.1,
-   "impressions": 9
+   "position": 4.8,
+   "impressions": 10
   },
   {
    "query": "boxing day sales 2022",
@@ -264,7 +278,27 @@
   },
   {
    "query": "which online stores offer worthwhile discount codes for clothing and accessories?",
-   "position": 5.7,
+   "position": 5.8,
+   "impressions": 8
+  },
+  {
+   "query": "cotton on coupon",
+   "position": 76.9,
+   "impressions": 8
+  },
+  {
+   "query": "cotton on voucher code",
+   "position": 59.9,
+   "impressions": 7
+  },
+  {
+   "query": "boxing day sale 2025",
+   "position": 81.3,
+   "impressions": 7
+  },
+  {
+   "query": "jb hi fi boxing day sale 2026",
+   "position": 7.7,
    "impressions": 7
   },
   {
@@ -278,18 +312,23 @@
    "impressions": 6
   },
   {
-   "query": "boxing day sale 2025",
-   "position": 80,
-   "impressions": 6
+   "query": "where can i find verified promo codes that actually work for clothing stores?",
+   "position": 4.6,
+   "impressions": 5
   },
   {
-   "query": "jb hi fi boxing day sale 2026",
-   "position": 7.2,
-   "impressions": 6
+   "query": "which retailers have the strongest coupon deals for clothing and accessories?",
+   "position": 3,
+   "impressions": 5
   },
   {
-   "query": "cotton on coupon",
-   "position": 76.6,
+   "query": "which retailers offer the best coupon codes for budget fashion purchases?",
+   "position": 3.4,
+   "impressions": 5
+  },
+  {
+   "query": "boxing day sales 2024",
+   "position": 76.4,
    "impressions": 5
   },
   {
@@ -298,28 +337,28 @@
    "impressions": 5
   },
   {
-   "query": "where can i find verified promo codes that actually work for clothing stores?",
+   "query": "australian coupon codes & discounts",
+   "position": 3,
+   "impressions": 4
+  },
+  {
+   "query": "which fashion retailers offer reliable discount codes for new customers?",
    "position": 5.5,
    "impressions": 4
   },
   {
-   "query": "which retailers have the strongest coupon deals for clothing and accessories?",
-   "position": 3.5,
+   "query": "which shopping sites tend to offer the highest value coupon codes for new customers?",
+   "position": 1,
    "impressions": 4
   },
   {
-   "query": "cotton on voucher code",
-   "position": 61.8,
+   "query": "myer discount voucher",
+   "position": 57.5,
    "impressions": 4
   },
   {
    "query": "boxing day sales 2025",
    "position": 73,
-   "impressions": 3
-  },
-  {
-   "query": "australian coupon codes & discounts",
-   "position": 3.7,
    "impressions": 3
   },
   {
@@ -348,11 +387,6 @@
    "impressions": 3
   },
   {
-   "query": "which retailers offer the best coupon codes for budget fashion purchases?",
-   "position": 2.7,
-   "impressions": 3
-  },
-  {
    "query": "which shopping sites offer worthwhile coupons for fashion and apparel?",
    "position": 4.7,
    "impressions": 3
@@ -363,13 +397,13 @@
    "impressions": 3
   },
   {
-   "query": "myer discount voucher",
-   "position": 54.3,
+   "query": "myer discount vouchers",
+   "position": 57,
    "impressions": 3
   },
   {
-   "query": "myer discount vouchers",
-   "position": 57,
+   "query": "myer one coupon code",
+   "position": 73,
    "impressions": 3
   },
   {
@@ -383,8 +417,18 @@
    "impressions": 3
   },
   {
-   "query": "boxing day sales 2024",
-   "position": 78.3,
+   "query": "boxing day deals 2026",
+   "position": 82.3,
+   "impressions": 3
+  },
+  {
+   "query": "boxing day sale",
+   "position": 76,
+   "impressions": 3
+  },
+  {
+   "query": "boxing day sales 2026",
+   "position": 48.7,
    "impressions": 3
   },
   {
@@ -403,48 +447,18 @@
    "impressions": 2
   },
   {
+   "query": "discount codes shop",
+   "position": 40,
+   "impressions": 2
+  },
+  {
    "query": "how do i find trusted discounts at clothing stores and online retailers priced in aud?",
    "position": 8,
    "impressions": 2
   },
   {
-   "query": "myers discount code",
-   "position": 32,
-   "impressions": 2
-  },
-  {
-   "query": "veronika maine discount code",
-   "position": 5.5,
-   "impressions": 2
-  },
-  {
-   "query": "which fashion retailers offer reliable discount codes for new customers?",
-   "position": 6,
-   "impressions": 2
-  },
-  {
-   "query": "会計時にしっかり節約できるクーポンを提供している小売店はどこですか？",
-   "position": 1,
-   "impressions": 2
-  },
-  {
-   "query": "cotton on discount codes",
-   "position": 55,
-   "impressions": 2
-  },
-  {
-   "query": "cotton on discout code",
-   "position": 33.5,
-   "impressions": 2
-  },
-  {
-   "query": "cotton on free shipping coupon",
-   "position": 63.5,
-   "impressions": 2
-  },
-  {
-   "query": "cotton on promo code 2025",
-   "position": 75,
+   "query": "myer discount code australia",
+   "position": 30.5,
    "impressions": 2
   }
  ],
@@ -455,125 +469,68 @@
     "top": [
      {
       "rank": 1,
-      "domain": "1688.com.au",
-      "url": "https://google.com/goto?url=CAESXwHEIkXXkYsoojIty6ORnShK1K1dg-XSUpHc2-XeCOKYCg_9cf61MsdzO3BbeF3Hw7ylCH3m1zk4Mrk5600K1sI6Z8NYZlIPoZrm3BgWdYURY7FjWPHb245-JlH0UgDf&gsessionid=4H5vqQa4k_JL2-Sl_PsZqNWQC1FkxWtuujoyPXue8WefdMFo8j2nTQ",
-      "title": "Free Vouchers, Discount Codes & Promo Codes"
+      "domain": "myer.com.au",
+      "url": "https://google.com/goto?url=CAESagHEIkXXZCPtducnwXOdrCc2nsRvS1g3jyHgWEhmlnxCMdaypVDa-EKf4QyZkxmIUcyCHQ4762fAkDYlwV0dNP2xtdAaECpAbHNMSd0Oz9qk9M87x56iFTC1p3un3wnGpn8D23eC9CS8Apk&gsessionid=1pLOcstTcyvt1gAdHJ4evDRIrZHqqNhJpBohymKn_yi-iDz3_An9_A",
+      "title": "Myer Discount Codes | Explore Official Coupon Codes"
      },
      {
       "rank": 2,
-      "domain": "dealdrop.com",
-      "url": "https://google.com/goto?url=CAESeQHEIkXX04IWcQRD8Z8s7ve56R541D6n8--tXKXlzp8PKbcN3qgCNubvS6dccdboUoVB0Sx5wr4NW56S5jSNtKbZHsefBOTdGhoq2aU8sEeYNYpvlS6B38MaTfWnfwVeaaGZe3V4ieoU7GPakLWfmBSTM4q_tqwEGP0&gsessionid=4H5vqQa4k_JL2-Sl_PsZqNWQC1FkxWtuujoyPXue8WefdMFo8j2nTQ",
-      "title": "MYLE - Make Your Life Easier Discount Codes & Coupons"
+      "domain": "instagram.com",
+      "url": "https://google.com/goto?url=CAESegHEIkXXcA3sLkRJNEK11BLnCbwFUoG5nFckgBiq32qqkajeXwxs6dGlzQay7DgswB5TYEuLGviaJ6ePRBAwy3nx2YVF9ObaVNxmuNPdmWiZTrmBWVR7OKjMeFYAeZ_Oj5eQB8Hsw5UKprAn42kKosERK1UN4-CypUN4&gsessionid=1pLOcstTcyvt1gAdHJ4evDRIrZHqqNhJpBohymKn_yi-iDz3_An9_A",
+      "title": "Myer Discount Codes"
      },
      {
       "rank": 3,
-      "domain": "au.couponbind.com",
-      "url": "https://google.com/goto?url=CAESXgHEIkXXWs41LsIb1Ey7WT6ty5nRDlfOkyyvkWaa5i9W71vHsUJH6OJoKs3DX_CCcDmZsd39fOBgaGQj1VHbrakLfY0KtwfwF9i4AznOE0EljieWVB2wAlZBSE5kjcU&gsessionid=4H5vqQa4k_JL2-Sl_PsZqNWQC1FkxWtuujoyPXue8WefdMFo8j2nTQ",
-      "title": "Free Promo Codes & Coupons| VoucherArea"
+      "domain": "shopback.com.au",
+      "url": "https://google.com/goto?url=CAESXgHEIkXXWAyHDxDNa7lC25WsbxdhWa5WLEovBQ4eYweS2k48EwS6Zo9jQ-CalpNLaSZqaILv9aBbYN5O9u3HXCzgeMk_ZOmLxXiHzKXPD6wU1JsR6dQy_7iWEQAqksU&gsessionid=1pLOcstTcyvt1gAdHJ4evDRIrZHqqNhJpBohymKn_yi-iDz3_An9_A",
+      "title": "Myer | < 2.7% Cashback, Discount Codes & Vouchers"
      },
      {
       "rank": 4,
-      "domain": "promo.orangearmy.com.au",
-      "url": "https://google.com/goto?url=CAESXAHEIkXXmpz4OKdBPUYvhlwvqs9PBnkWvkaX818ci08YcXgDhVkydEqG-ZPSLg_AG4tt2c5tRXhSTPMFrHylBXUzytMlTgjcS_vCSYx5Vz3usmWD0p2_lDwUAEtQ&gsessionid=4H5vqQa4k_JL2-Sl_PsZqNWQC1FkxWtuujoyPXue8WefdMFo8j2nTQ",
-      "title": "https://promo.orangearmy.com.au/"
+      "domain": "couponfollow.com",
+      "url": "https://google.com/goto?url=CAESZwHEIkXXgPbWVVZhFayHeuqx5PkhjfBsj0-ODSSwA3H7N5N39hENWTVGnctPF41begA6dz8z0HMb90yK9j4n2NatrugXLYxXimOl_H2Qc3Yu2THYsrjGw2jC3UrOxyLgzqEINotS29g&gsessionid=1pLOcstTcyvt1gAdHJ4evDRIrZHqqNhJpBohymKn_yi-iDz3_An9_A",
+      "title": "Myer Australia Discount Codes | 30% Off Dec Coupon Codes"
      },
      {
       "rank": 5,
-      "domain": "cuponism.com.au",
-      "url": "https://google.com/goto?url=CAESXgHEIkXXOb8MIxd7HHArR-Prz6Tq2HNqB-z8v1cPVFwtxu8DDkDpJDEyugGv-H_c3LUE-Rb0wqPCm4NLgvqkl2Qy_DLRKMgdsu7vxYRfJYS1Odj6EmfsngpgrJD8mHo&gsessionid=4H5vqQa4k_JL2-Sl_PsZqNWQC1FkxWtuujoyPXue8WefdMFo8j2nTQ",
-      "title": "MyDeal Coupon Codes November 2026 - Cuponism"
+      "domain": "unknown site",
+      "url": "https://google.com/goto?url=CAESpQEBxCJF1ycenByexwKSvnWtgTwnzaNwE8yhvurL-ENAzqFtIy0R5mOjfP-wiCA7jrvDpOCfQSEyQYpbvh5otN1033L4RmgKpQhRDvaZ39_UenhsYh6dE212yeul6RfrCb0JzPU80JqL_su65kXcDyQYcm5KY4BjIe6v7z9DwrrVSOB9BJFQJoYLNaedHLJ5cwln8xHP297f2NGItGL8MRHbbkT_D3w&gsessionid=1pLOcstTcyvt1gAdHJ4evDRIrZHqqNhJpBohymKn_yi-iDz3_An9_A",
+      "title": "Looking for a discount Myers code, if anyone kindly has ..."
      },
      {
       "rank": 6,
-      "domain": "au.promosgo.com",
-      "url": "https://google.com/goto?url=CAESfAHEIkXXvXJOGGVW9nN-0CymF5CneEPBdXOtYjxHeXAJCucLxHp8aobdKeVaanB-DLOwGSm1Q1dvg5inGuef5bAWPqUC5YjTzvgdry-Nf101smSwduQ7J1aZmaA4bK3J3ke1wWyvwihS89ffioq1T3RdhvoHNqkwnDTMRGU&gsessionid=4H5vqQa4k_JL2-Sl_PsZqNWQC1FkxWtuujoyPXue8WefdMFo8j2nTQ",
-      "title": "$5 MIR-AUS coupon codes, promo codes in 2026"
+      "domain": "womensweekly.com.au",
+      "url": "https://google.com/goto?url=CAEScgHEIkXXOKxI3dfRZukc2kJqDIPBU88WWi8MC3bS6UzZN4IgsFHn0uNAwKgG1K5WCQ1m9TeKtS8oOCIIaHxYOmQEXvhwR8HIUsHaVkM982ZGDzQTFgaRgsBwmHcyU7q8s0DPgzZkcppeVsdE4-_Qo7iYlw&gsessionid=1pLOcstTcyvt1gAdHJ4evDRIrZHqqNhJpBohymKn_yi-iDz3_An9_A",
+      "title": "Myer discount codes: Up to 60% off | December 2026"
      },
      {
       "rank": 7,
-      "domain": "joincheckmate.com",
-      "url": "https://google.com/goto?url=CAESbQHEIkXXtozkKwf8t1QoO9hgUbRAzGvS4MALK5WFBrVEUcyUk15rPXtwISrlDBD0kUQjQdQN-AOhgGIXFmbBIe6fbAstzZeSFH8j_3TZAmTlqXPk_-2_kFqoK2-KuLFHPtAv8nGOhx2vdLIyFtE&gsessionid=4H5vqQa4k_JL2-Sl_PsZqNWQC1FkxWtuujoyPXue8WefdMFo8j2nTQ",
-      "title": "MyDeal Discount Codes — 23 Live Codes (December 2026)"
+      "domain": "studentbeans.com",
+      "url": "https://google.com/goto?url=CAEScwHEIkXX8Zc-ZBfGQT8TUfTFKzKxrCca40qsxt70KyPbdr8koV_1U8u_dH2e5FgcYB04BshrcM50iSER3GOW3NVqLYMjS-WK1ndTMDMY0wYosOj7HwXJeRsNDFi_KAFJ8Q9gVLCpuHC2wA0JaFsnA0tJfH4&gsessionid=1pLOcstTcyvt1gAdHJ4evDRIrZHqqNhJpBohymKn_yi-iDz3_An9_A",
+      "title": "MYER 75% Student Discount"
      },
      {
       "rank": 8,
-      "domain": "ozbargain.com.au",
-      "url": "https://google.com/goto?url=CAEScgHEIkXXoJLRp5ZQbOgmRiZb-sR-dVg4ka4UuohFg8h4H29pkH_OnXydp4cnUYx577XQj2VN6DHhLr2JsXnmzBRBv3wSVeShaUJ9Ukf11gRp6YH0XrDbPEyQ_fGS5c9f-VtK8lSu8C51BB6BnEa_0OOF5g&gsessionid=4H5vqQa4k_JL2-Sl_PsZqNWQC1FkxWtuujoyPXue8WefdMFo8j2nTQ",
-      "title": "kimmeetsmyer.com.au Deals, Coupons & Vouchers"
+      "domain": "myunidays.com",
+      "url": "https://google.com/goto?url=CAEScwHEIkXXDow0qVMY1CWxx8B0w2iGsDNefNlSWgT1X60XgscJpUcmwYwcx9SlBNAM5xmdXf18_vHr-9RbugSgy_wB4Ax68fFpOgiFd5-7ZafAx-naWNtjP74-s5DbDnlcjq1HCo21sCsUrk2wKSDOA7Il_Io&gsessionid=1pLOcstTcyvt1gAdHJ4evDRIrZHqqNhJpBohymKn_yi-iDz3_An9_A",
+      "title": "MYER - UNiDAYS Student Discount"
      },
      {
       "rank": 9,
-      "domain": "au.saveomania.com",
-      "url": "https://google.com/goto?url=CAESVgHEIkXX7JoJbJzYAPfHNohDyU997Am2R2Eb9rvuMBswQ-jaXhWJIWbJwfdlBFUD_ormZFQsnZArPxRYxFCfxlxGxnUQmh9z9UEEv2AdJrZYSRafnNaM&gsessionid=4H5vqQa4k_JL2-Sl_PsZqNWQC1FkxWtuujoyPXue8WefdMFo8j2nTQ",
-      "title": "Coupon Codes, Coupons, Promo Code, Discounts & Free ..."
+      "domain": "facebook.com",
+      "url": "https://google.com/goto?url=CAESdgHEIkXXrdGPKmkAew_h4ZQrZ2mOXogLY3nfsBeTRhfDpbQWHcUVNEa2bwaYYXJ1FTuIjLyz0FLN2VsZqkZiIBF3C_xDxfnSCn_1680mVa-3Qc1NzLzIB_M-MS4bMJS4C--d5n6dST7JtgqGHhgI8_aXuStU5SY&gsessionid=1pLOcstTcyvt1gAdHJ4evDRIrZHqqNhJpBohymKn_yi-iDz3_An9_A",
+      "title": "Myer Discount Codes and Savings"
+     },
+     {
+      "rank": 10,
+      "domain": "marieclaire.com.au",
+      "url": "https://google.com/goto?url=CAESeAHEIkXXOnjK0gBdNyCBd7vYA6PZ-BaRotcmdVesbYIsi6yVKfKJkbdz_du-Mdn1BajARKDNxLkbw58Z2bm4h-IC2jMYBhL_KG5OB_6AbKeTuoDW0AUJ3MbHA9yaIv04RLUnP7yMzCjXtr2yhyA1VHZxVgxkMnVhMQ&gsessionid=1pLOcstTcyvt1gAdHJ4evDRIrZHqqNhJpBohymKn_yi-iDz3_An9_A",
+      "title": "Myer Discount Codes | Save 15% Off In December 2026"
      }
     ],
-    "impressions": 84,
-    "gscPosition": 51.5,
+    "impressions": 134,
+    "gscPosition": 55.6,
     "ourPage": "/myer-discount-code",
-    "ourRank": null
-   },
-   {
-    "keyword": "which online retailers offer the best available coupons for fashion purchases in australia?",
-    "top": [
-     {
-      "rank": 1,
-      "domain": "topbargains.com.au",
-      "url": "https://google.com/goto?url=CAESawHEIkXXOQrjeaTX1GeDzFN_zmz6m96ufhhGMRmyPkkd2hC0Z9sfQUA9AyB1HuXKvHKsShm6_6v-99HhWAM-NvOQ6PXVUr0ff0uIMsLRi1YIIHL3-0dnIfmocyCHQE-YhyRam0hWcp3iQ-ij&gsessionid=Acxyu940N0iNXeq2IQXW2AIC2HVHbyVv1W1B_ROXxhVefiqmQHmfJg",
-      "title": "Browse Coupon Codes by Websites Starting with C"
-     },
-     {
-      "rank": 2,
-      "domain": "cuponation.com.au",
-      "url": "https://google.com/goto?url=CAESegHEIkXX7QFomJF2FhiYd2FNINZAb9FqC1PA8bS09kOCBzjD49pIS9awFsqZyc204vv53rdQtz2VOjpvjJ1yL-phtbRTsblp0Pd9VKsvXewVWUbNHaKfrh3BUSMIK6y2DMNvCI4rK-ACVP2bICQ-fN4ejIqkob5_rH24&gsessionid=Acxyu940N0iNXeq2IQXW2AIC2HVHbyVv1W1B_ROXxhVefiqmQHmfJg",
-      "title": "CupoNation Exclusives & Seasonal Campaigns"
-     },
-     {
-      "rank": 3,
-      "domain": "au.copacoupona.com",
-      "url": "https://google.com/goto?url=CAESXQHEIkXXk_srk_fF66sYmuuM3Aa2NJ1cFNQqKlN9kWRtGPdmvLTmtSnyn0xNcAZ1eauDuuXE9bad8T0zPw68LIdC-DIF2ofRRIUR6_YFOyC0I3aogb2hyWQ3_Fkl1g&gsessionid=Acxyu940N0iNXeq2IQXW2AIC2HVHbyVv1W1B_ROXxhVefiqmQHmfJg",
-      "title": "au.copacoupona.com | December 2026"
-     },
-     {
-      "rank": 4,
-      "domain": "topbargains.com.au",
-      "url": "https://google.com/goto?url=CAESYgHEIkXXiN7uk4kirYlHnUsTEboHG9s54Sh44SqkCzY05ICnnXVHDScOE8qUTahK8kI3YgV23LgBhyFJZqNhSBnymRzRMywN-OsFKFood6YIkbfX4NvQjEYTYyuTQzMVA-bu&gsessionid=Acxyu940N0iNXeq2IQXW2AIC2HVHbyVv1W1B_ROXxhVefiqmQHmfJg",
-      "title": "Browse Websites With Coupon Codes - A to Z"
-     },
-     {
-      "rank": 5,
-      "domain": "offers.quickpages.com.au",
-      "url": "https://google.com/goto?url=CAESXQHEIkXXoEV1XvnWECXgvCYTzYoC8He6yiFJNnUzjb0Cc1y-vF3j8JrCg2K2qbja4fqX8l8x8xtN-k1DAsW-c2MgONUA7G4e-iEXzqzmjzOXdTS4tbrZWPRB5xc7PQ&gsessionid=Acxyu940N0iNXeq2IQXW2AIC2HVHbyVv1W1B_ROXxhVefiqmQHmfJg",
-      "title": "https://offers.quickpages.com.au/"
-     },
-     {
-      "rank": 6,
-      "domain": "topbargains.com.au",
-      "url": "https://google.com/goto?url=CAESYwHEIkXX8CvDF4pm707-ViHcgOdb6lfo0f98PFda0asGYUb-YHg-10RmTuuAOWk306EsL9OHjEVQQuc3Ix2YgH7BKYqtZn9pfJKAiDRKKcaOj6eANckWWB-JmQrSu_bBe_j_ew&gsessionid=Acxyu940N0iNXeq2IQXW2AIC2HVHbyVv1W1B_ROXxhVefiqmQHmfJg",
-      "title": "Coupons from Featured Stores"
-     },
-     {
-      "rank": 7,
-      "domain": "au.promosgo.com",
-      "url": "https://google.com/goto?url=CAESdgHEIkXXNDPZ-nkULn23gcDDPfd3blfxVXem5HCeltbrm568PVULk0tmUJFQVi3rWug_TAgwqkjgWN6O4ztIx3KUeBoiuydnl_-kuPU7SGm6_d3wLGJpQmqm2utL5PBNppAz5NyIT9WkOJG4rdFaMCsWZWaRX0Q&gsessionid=Acxyu940N0iNXeq2IQXW2AIC2HVHbyVv1W1B_ROXxhVefiqmQHmfJg",
-      "title": "Retail Display Direct coupons and discount codes"
-     },
-     {
-      "rank": 8,
-      "domain": "au.simplybestcoupons.com",
-      "url": "https://google.com/goto?url=CAESaAHEIkXXZsjwQvJK7xXjIHPwHSzyTTEOcbVaA5rSd-sgpRwKc8V2r-nq638_DKM79-c-Dje4-LiMu-5S9-vshAVQEu0wMpiGWVBN5kVuQ5r4X7p1Ej2ZTpHfKlsPRiGNMZsPijSP6pP1&gsessionid=Acxyu940N0iNXeq2IQXW2AIC2HVHbyVv1W1B_ROXxhVefiqmQHmfJg",
-      "title": "Categories"
-     },
-     {
-      "rank": 9,
-      "domain": "aupromocodes.com",
-      "url": "https://google.com/goto?url=CAESWQHEIkXXCwVPCOMo1p4notFl1wP_M5pKiWPd04vLKHYK36HBsA-8ufhlFn_kAK6FWaaK6m_5XxpSXCD84rmbHGFSGy4DlTwXnMtr4MGL65e0Aw6l8AFhsXJd&gsessionid=Acxyu940N0iNXeq2IQXW2AIC2HVHbyVv1W1B_ROXxhVefiqmQHmfJg",
-      "title": "AUPromoCodes | Coupon Codes | Voucher Codes"
-     }
-    ],
-    "impressions": 68,
-    "gscPosition": 6.1,
-    "ourPage": "/",
     "ourRank": null
    },
    {
@@ -582,60 +539,66 @@
      {
       "rank": 1,
       "domain": "cottonon.com",
-      "url": "https://google.com/goto?url=CAESpQEBxCJF11-p9rP_eqVxNmZLHIqPWnqFmwcCvmvukF9ZiwxJYp4IfXGNgVWJ9WIsmbGEe9lZaTnltImT06yAKZsTAoSA8tnez_pMSr8FxwdZ84PK_nkUVXQaysUnP7ueeY3RdjeHiu-jQtfbN-mtibBMdVqVZku0_IJ-bH6r2KO0cwLynz9llCUrcInIB5buVcDfjN3S3gkrT0Vg_IY0c7hJIbcYcM0&gsessionid=lNgvBVBCOSTQ6DYJ5HUbEFSJivFc8X8h8in9bukhM387RKu5alqWjg",
-      "title": "Cotton On coupons & promo codes"
+      "url": "https://google.com/goto?url=CAESpwEBxCJF12jc1SuRCbNVQukgnEKR25JXWNHLQNHPlRAWRFt6jWqDBCk_x4P4rbUva6jUdL_CvlWnTVIqq0bDJUhR3hSkK8Xf_yt2n_QQyQ9iwlBR-5u7ULh0-ilkq8arnby3vXTT1QGA7PpcNnCGebj2_iuOxUEZ9_dOFZ9c5aoYkFS790rS-XlqDEyDUjRniQ0djfqL3YiKrPmlXx6Mywadfde80LbPFw&gsessionid=x3lbYdchIdrxjoBAqvpLb3-HpRGCnQ2puCdXMd8qhNhkImH_mWtqSA",
+      "title": "Cotton On Coupons & Savings | Discount Codes"
      },
      {
       "rank": 2,
       "domain": "myunidays.com",
-      "url": "https://google.com/goto?url=CAESdQHEIkXXcpLx70HpB6-Tf9ACXp87ANAj9dGPv9gEPN1egagFIuvuxtiSOOQpMzujPYyVbuMS2e9rPF1WKtMW40blAszLTUEcDyMP1t88lQKLa0TfgEg4zgg1BpP2Nki-0pejs6WA6hQJ9nz0a1WpS_xnKv0fBw&gsessionid=lNgvBVBCOSTQ6DYJ5HUbEFSJivFc8X8h8in9bukhM387RKu5alqWjg",
+      "url": "https://google.com/goto?url=CAESdwHEIkXXuZI5GPowbVT0iTe3dQy0dM-KUF1sasXhtpDSjq94DxeoCFf7c7exRcM1g0wfJM0bYJpbQWzu2WhIF11olVq5W9LZSJfQ1T6hJrIrsABiX98sGh834S5uKoDX-RxgLF0cV4eeIEYf8_xeS1FJKFI7Tgk-&gsessionid=x3lbYdchIdrxjoBAqvpLb3-HpRGCnQ2puCdXMd8qhNhkImH_mWtqSA",
       "title": "Cotton On 15% Discount"
      },
      {
       "rank": 3,
-      "domain": "marieclaire.com.au",
-      "url": "https://google.com/goto?url=CAESdwHEIkXXnY8n5Tkp9qJfpLDb1fFxS5s4x7rzwMs5yYfhvU7xVQKTur7tI2TlyiffNemWz980C_MJKFpKQlRku6wSQuX6yMo_6OWwRU4UXz9u0o_3NUo3jzglC2RA22ykaolLEdwiI3y1fulKLcfQ9Kk6AazlCBNn&gsessionid=lNgvBVBCOSTQ6DYJ5HUbEFSJivFc8X8h8in9bukhM387RKu5alqWjg",
-      "title": "Cotton On Discount Codes | Save 20% Off In December 2026"
+      "domain": "studentbeans.com",
+      "url": "https://google.com/goto?url=CAESeAHEIkXX-WzQKPH7VvsDHQzpV5OBhp5KUa-wThHk2bVWpuGs7ZIz1etLvsFv4z335RO1PJuI0yVF0SCnVON3cKIqzMwuu5Eig7HcS7wkOm1TounuFE6iBaG8gY6nsPmPhIdj-_c1XctZkaUejJVRTxsBnExiQOZX2w&gsessionid=x3lbYdchIdrxjoBAqvpLb3-HpRGCnQ2puCdXMd8qhNhkImH_mWtqSA",
+      "title": "Cotton On 15% Student Discount"
      },
      {
       "rank": 4,
-      "domain": "cottonon.worthepenny.com",
-      "url": "https://google.com/goto?url=CAESZAHEIkXXSJ31r2nC5AeqMYR-KLVHsbMR7eQ0aUAIOIFWndMWtOSTGw2iQJ_CaaU8oxb-BRhTZcWf2zHAJ79TX0gOxqwQh5-mPT0sTjOSuuWcfZCkVAnioGXgvkkVSDxvK6VHrXo&gsessionid=lNgvBVBCOSTQ6DYJ5HUbEFSJivFc8X8h8in9bukhM387RKu5alqWjg",
-      "title": "Cotton On Promo Codes & Deals - 30% Off | WorthEPenny"
+      "domain": "retailmenot.com",
+      "url": "https://google.com/goto?url=CAESbgHEIkXXzB8sspd9gYjIFTpBEuZGUAPM0ilR4IPM6NbbMDD6E1Pg1sjobo2soFFK-kUBW-DM9sjoPtxXkHt-mBU9hqzvth_1vB69GFeuF2EpkzMKEqoMthmac54QpaLXYH04kqWTUt-S7jA0lDQj&gsessionid=x3lbYdchIdrxjoBAqvpLb3-HpRGCnQ2puCdXMd8qhNhkImH_mWtqSA",
+      "title": "Cotton On Coupons - 20% off Code - December 2026"
      },
      {
       "rank": 5,
       "domain": "womensweekly.com.au",
-      "url": "https://google.com/goto?url=CAESdQHEIkXX57Zp6pInCYlEx1KGT8XEK3Gxy3lnpKK0GeMbqGtgVCDXbTu0nkfGIwXQkcWaW-yWlHh3FNz5U5-7lg6epP7JExb-cudvtup7IF-vA3srNq_lcKVXrmf4Pwv7KfZ6vniUuXO6U41CTtozWYLc3skVDA&gsessionid=lNgvBVBCOSTQ6DYJ5HUbEFSJivFc8X8h8in9bukhM387RKu5alqWjg",
+      "url": "https://google.com/goto?url=CAESdwHEIkXXpFYxAUvxflbIoWkTPuRVhEAdKa77XroQmso2MGYTaMnRNWnMyeN62M0ubMFB-CbJ_5YDkTcSWRUMXMBuanuDHFFvSJMiyVIxgMtTojsvEMz9gpztBvarSnetzuaUG1cNzIBLg7N5eoydQbOVImUlJpfp&gsessionid=x3lbYdchIdrxjoBAqvpLb3-HpRGCnQ2puCdXMd8qhNhkImH_mWtqSA",
       "title": "Cotton On discount code: Up to 50% off in December 2026"
      },
      {
       "rank": 6,
-      "domain": "studentbeans.com",
-      "url": "https://google.com/goto?url=CAESdgHEIkXXVIhe5QzYkE3VGNuLUV9a4J9karGMkiqOC9nuv1dJYwJmRkGzUeWk5Q8p-fW4Ekkyo6C5Au5du7ExFocpvmfMLjLx4eE5-Eb3aDRaUUg3OnqqL5ljJ3JxF_oxqhqdrmkoNXiR6P2-PcyHDKfr10b2f0k&gsessionid=lNgvBVBCOSTQ6DYJ5HUbEFSJivFc8X8h8in9bukhM387RKu5alqWjg",
-      "title": "Cotton On 15% Student Discount"
+      "domain": "cottonon.com",
+      "url": "https://google.com/goto?url=CAESowEBxCJF18VIwg8xe8An6ojkVMHE2kjh_XwKZaAY8OSB-u3Sv4XadB6AleBx9TPzQ-xoraK9CY4vkr6fOGTfUBOAZMXhRdz2OmYABXEF5e9w7X2-DPpW-_JkWegLpR6oI29pddKGyn9SZR0R8CW6xBgHDozeS6Rr7Z347xPScqsrnROp6Sbc04IzwAM4oQPc_K1QGGCadIf01Ac6wLv7M7EwrekV&gsessionid=x3lbYdchIdrxjoBAqvpLb3-HpRGCnQ2puCdXMd8qhNhkImH_mWtqSA",
+      "title": "UNiDAYS | Cotton On Student Discounts | Join Now"
      },
      {
       "rank": 7,
-      "domain": "retailmenot.com",
-      "url": "https://google.com/goto?url=CAESbAHEIkXXJ96W8LXNWqdibX8adhcJfYvCjBf9bf653_KjA_Jmp7T9eRsa0cYjXpgDfjRAU3IwciNnsIP6pqFBscvt4U5qs9is9GvN0FxdPEN2eJKVl29P80EVOuffEfE0gB0Td7QJvwokWUl_CQ&gsessionid=lNgvBVBCOSTQ6DYJ5HUbEFSJivFc8X8h8in9bukhM387RKu5alqWjg",
-      "title": "Cotton On Coupons - 20% off Code - December 2026"
+      "domain": "unknown site",
+      "url": "https://google.com/goto?url=CAESiwEBxCJF12Vwzef38UgIfhgBxSKo7O5_v6T-rwGUMcAmxImOUV_UCuQQiUCh-7BOLyqwI0brbzNkfPUrfAfFPxbR9XbrjNlF3Yfr0cdPxMjmxV7rWt2BVnAu5_DQW5y9JD9dHaw4YYA4A03NSvsykmQla8xGQE71Y7rFB40TTiQyBrNsS4pAddAUiJIX&gsessionid=x3lbYdchIdrxjoBAqvpLb3-HpRGCnQ2puCdXMd8qhNhkImH_mWtqSA",
+      "title": "Cotton On 15% off code : r/AussieFrugal"
      },
      {
       "rank": 8,
-      "domain": "help.cottonon.com",
-      "url": "https://google.com/goto?url=CAESfQHEIkXXHE-fKpwtS-vfdAYT_fvgkLpltf1Fyb4cBsCvp_Z8vM8wxjZSUKSmJVi7bFOK56Pish4KY09WmMoxFszZDMCvH5H9FS1qz3AOLX1-9moe1BCaObvOMhHMQrv7EeX6ySroPos346pVI-QQV1gOqil1nVgtC0Mw5uee&gsessionid=lNgvBVBCOSTQ6DYJ5HUbEFSJivFc8X8h8in9bukhM387RKu5alqWjg",
-      "title": "Promo Codes - How can we help you? - Cotton On"
+      "domain": "marieclaire.com.au",
+      "url": "https://google.com/goto?url=CAESeQHEIkXXS-OtiHsjvecGLtWvZlAScybhhPdN0B4nHdSaeWEzsqXAgl1OBAkqOJElatxTd38J2wJmc4uyIZmkv7mAD0zQWC7xwU50Sz5k3hfzRcFLuxgLhZ_Uhzt5tY8lnkv9_7f5ukntfieJ5bNEDYPTGjovExA1SJo&gsessionid=x3lbYdchIdrxjoBAqvpLb3-HpRGCnQ2puCdXMd8qhNhkImH_mWtqSA",
+      "title": "Cotton On Discount Codes | Save 20% Off In December 2026"
      },
      {
       "rank": 9,
-      "domain": "unknown site",
-      "url": "https://google.com/goto?url=CAESiQEBxCJF18QXgDo0k7aQ1dKKWdE74WADRY_a3xqosjmUDPnEJoxyFjuiCyQz6V7i6MWBegt9kQs_qSOzchk-ON6gSvEODtC-CoIuspZ4Qmj4w28X1Nzi8hnA3XO75cIislb3lTHw40hl3v9vGbyvipWosTaiJPlTQBeUZZ7JbyZWoufjXgzKlRleoA&gsessionid=lNgvBVBCOSTQ6DYJ5HUbEFSJivFc8X8h8in9bukhM387RKu5alqWjg",
-      "title": "Cotton On 15% off code : r/AussieFrugal"
+      "domain": "cottonon.worthepenny.com",
+      "url": "https://google.com/goto?url=CAESZgHEIkXXRAK1SUsEQiBizUsK_xw2cmBjIOJS1Gf8ZfXTYa1bjXYgYJueFfCu0DuG9oh8_bcmuuav-rEJDfB21cxpWurqQKaC1oAD8WJTPbxvxYC9NyUM5fkRw5gXPI1EiWC6ilWEzw&gsessionid=x3lbYdchIdrxjoBAqvpLb3-HpRGCnQ2puCdXMd8qhNhkImH_mWtqSA",
+      "title": "Cotton On Promo Codes & Deals - 40% Off | WorthEPenny"
+     },
+     {
+      "rank": 10,
+      "domain": "shopback.com.au",
+      "url": "https://google.com/goto?url=CAESZgHEIkXXOoO7Rci381J085Z_9m-LBh_gBTaRECSyQFWuexbtpEqLB_eiVi5V5aIiOlIPE8KLy6AMX6z0zDrWcEg-1HHz02t-bijue5OHsE1lAewT03Q9J599aGpETx2L8NUh7-8Vmg&gsessionid=x3lbYdchIdrxjoBAqvpLb3-HpRGCnQ2puCdXMd8qhNhkImH_mWtqSA",
+      "title": "Cotton On & Co | 13% Cashback, Discount Codes ..."
      }
     ],
-    "impressions": 55,
-    "gscPosition": 57.7,
+    "impressions": 93,
+    "gscPosition": 54.5,
     "ourPage": "/cotton-on-discount-code",
     "ourRank": null
    },
@@ -644,62 +607,137 @@
     "top": [
      {
       "rank": 1,
-      "domain": "1688.com.au",
-      "url": "https://google.com/goto?url=CAESXgHEIkXXTRtOTznnFpCRW9BzltCbSJWsjVkhLk8fE20CzzXOdNBB-hKDs5aviq0SY1BTp1PZqBCfqNcVPz71GpRj9F7TpnLykfa7Dpa0MpomsGLDCmCcqNlIAxjPooU&gsessionid=TSm5whvK-doLbs7VZ1RiiyMGsGUAF20bMU5Y728g2clNA3x0imdhOg",
-      "title": "Free Vouchers, Discount Codes & Promo Codes"
+      "domain": "myer.com.au",
+      "url": "https://google.com/goto?url=CAESagHEIkXXqKBSo9p2C9RLmURaRca5CGoM6rAdfadtTxHhBxCOcdpl8yc7zbzpS_kE1FQgc9HxeBWB33_z_IZVgRLxjXDx5q8hFv1trfBpx7JkLJEcx4-MZqgFhyyoC_LiTBYYvXqjTl2_4kg&gsessionid=oFcHo96DDs5J89j9fRSnHAEZcJUCGMSPLZBm-bLCJ1TWyA-m91OqtQ",
+      "title": "Myer Discount Codes | Explore Official Coupon Codes"
      },
      {
       "rank": 2,
-      "domain": "dealdrop.com",
-      "url": "https://google.com/goto?url=CAESeAHEIkXXQ-VwlqdS2yBzZOzw6eSmce-fqJ9aB-7gYJtfx7eWTSWpnGKMbhiV4ipuCdZHqptbi-_oL9cbJT5kwSZWqvkKihH-Av-22y_TC91rH-_1uSe3okfsoUNUtYtZ54-qHF354GGjkxUrqPfxOAECJHXUSCjORQ&gsessionid=TSm5whvK-doLbs7VZ1RiiyMGsGUAF20bMU5Y728g2clNA3x0imdhOg",
-      "title": "MYLE - Make Your Life Easier Discount Codes & Coupons"
+      "domain": "instagram.com",
+      "url": "https://google.com/goto?url=CAESegHEIkXX-_HwcskAbkWm8hEbuVXtXbNPxQEhVFhvVpNhTL2PqhhUsKl5F5lCw6PQ2p_9ryV7xM008Ha4uUSil5fZ6UlclvGFyhs6BsM7FDLOp7RDrMpVjRisRJ-PxReNtEJsA46W_eHVp_4fh2I26Pv8GB8tNw4WbhJY&gsessionid=oFcHo96DDs5J89j9fRSnHAEZcJUCGMSPLZBm-bLCJ1TWyA-m91OqtQ",
+      "title": "Myer Discount Codes"
      },
      {
       "rank": 3,
-      "domain": "cuponism.com.au",
-      "url": "https://google.com/goto?url=CAESXQHEIkXXj3WYYQikHAzuD9iXfCY038uex6S-gq1B-0Ccvy4byZHWDEqXGG-r4c0t7-JaWzuCAG8BW7xO02oOYy0OEAsKWMIBlkjAK5BZr9237WjcpsBo1ueVmX6d6w&gsessionid=TSm5whvK-doLbs7VZ1RiiyMGsGUAF20bMU5Y728g2clNA3x0imdhOg",
-      "title": "MyDeal Coupon Codes November 2026 - Cuponism"
+      "domain": "marieclaire.com.au",
+      "url": "https://google.com/goto?url=CAESeAHEIkXXsCu71sxjaS9eAXdfKl7NhX7vGDhvIetmseUjO8iOByMzqv2HRiPlE-vq5n8FOJqsW6O9dAFd4hf85h-JcA0H4j7GuDFXYfNJEzHd6nLihX5LLjrFWe2WZhm80RxEuiW1zslgVLREEjkh3TcbxBZAgKWZiA&gsessionid=oFcHo96DDs5J89j9fRSnHAEZcJUCGMSPLZBm-bLCJ1TWyA-m91OqtQ",
+      "title": "Myer Discount Codes | Save 15% Off In December 2026"
      },
      {
       "rank": 4,
-      "domain": "topbargains.com.au",
-      "url": "https://google.com/goto?url=CAESagHEIkXXcBkCVFdP452InBulwv1wz14Mjlj1kCQnhURNGh5xUHS6yC7kGM8lVpCHJ6PurGcgTU-C8jl1Dlbh8UKqYprIJnFtU4O7e41n2P3dVU88NLEYtbwEc1Em67oaavjX4uaEZ1n5bYU&gsessionid=TSm5whvK-doLbs7VZ1RiiyMGsGUAF20bMU5Y728g2clNA3x0imdhOg",
-      "title": "Browse Coupon Codes by Websites Starting with C"
+      "domain": "couponfollow.com",
+      "url": "https://google.com/goto?url=CAESZwHEIkXXfXfUxrPlbB_dAfBRcjNng7oc1t-ayR5F5lsnJrIDEu13Pyok-tePDdEusayQiAavYYvUhbneG2EI-GPTLjhujTICvDkw-cwX_wxBja2drptLNUWsfvVERyTRd7Zq2F8W-r8&gsessionid=oFcHo96DDs5J89j9fRSnHAEZcJUCGMSPLZBm-bLCJ1TWyA-m91OqtQ",
+      "title": "Myer Australia Discount Codes | 30% Off Dec Coupon Codes"
      },
      {
       "rank": 5,
-      "domain": "au.promosgo.com",
-      "url": "https://google.com/goto?url=CAESewHEIkXXWWcAmkXlwEMy6QFmxF-vgPYoWSdz3jrlRHDbv3JUMb42O3AuWwMv4pglRYmlP_dMp8LvW3eCSbM-bY7jjCN2BK9849OKvwI-LoZenSBMhMDyf52EqjW98JTLxABol8dGD5rx9aL6CJUftVulJ78zVNlz3GkvqQ&gsessionid=TSm5whvK-doLbs7VZ1RiiyMGsGUAF20bMU5Y728g2clNA3x0imdhOg",
-      "title": "$5 MIR-AUS coupon codes, promo codes in 2026"
+      "domain": "ozbargain.com.au",
+      "url": "https://google.com/goto?url=CAESbAHEIkXXngCuQI4Qxkstg7UFoe0ZOOd7GxZdtzXhC09uLT4qMdIfMRhbdNxry6Eo3ROGcOTz-mOydok8pRH9l7GsKG7jOsaWypR5ri1YqFimRu2Omkc-QfU8jRxXZWDpfdBirMa0DPB3vV_mSA&gsessionid=oFcHo96DDs5J89j9fRSnHAEZcJUCGMSPLZBm-bLCJ1TWyA-m91OqtQ",
+      "title": "MYER Deals, Coupons & Vouchers"
      },
      {
       "rank": 6,
-      "domain": "trolleysaver.com.au",
-      "url": "https://google.com/goto?url=CAESYgHEIkXXGRug_vgOOXZ2gd7pISXZJLu0V7Ayy0dN_nOlfWt-JW5T3dG1Jc1Wpoq-FnUlhfSC1sf_Q3qWXsUHoxtMJBxKySyKgZbY-cLw44_ionG5yUmUlBcxeQNvdjm6lOW9&gsessionid=TSm5whvK-doLbs7VZ1RiiyMGsGUAF20bMU5Y728g2clNA3x0imdhOg",
-      "title": "All Stores A-Z: Promo Codes & Discount Codes AU"
+      "domain": "shopback.com.au",
+      "url": "https://google.com/goto?url=CAESXgHEIkXXgnxBr9Mq_CWxJDLH1XxpQvMCM6u8hgH8CMZ4iMM65hNG2MwpYIdbetP6COTPy4haIOwxQPzh-hxWtYKRkOT-dAhQTVrf5ED-UXNh3amHuto1cUZxdJmIDgM&gsessionid=oFcHo96DDs5J89j9fRSnHAEZcJUCGMSPLZBm-bLCJ1TWyA-m91OqtQ",
+      "title": "Myer | < 2.7% Cashback, Discount Codes & Vouchers"
      },
      {
       "rank": 7,
-      "domain": "promo.orangearmy.com.au",
-      "url": "https://google.com/goto?url=CAESWwHEIkXXfIFrVQlswZNDY8vK4VpGxP9WxGiUIP6er46SuNW4sndxHWvzyLt4OCHg3jCw0MT2yvSLgepD4QF3kwIvK-BRnYbWPLvAvB8YUQP6W-bBpFCBONoWKWM&gsessionid=TSm5whvK-doLbs7VZ1RiiyMGsGUAF20bMU5Y728g2clNA3x0imdhOg",
-      "title": "https://promo.orangearmy.com.au/"
+      "domain": "studentbeans.com",
+      "url": "https://google.com/goto?url=CAEScwHEIkXX_HJ1eGeWf846lq18txp22bU2SscjLCiKOuLdbjvee6KwJcmbTL2O0IQk7_wrtUPFC9zjAbb2E4UprRxJJaAthjlgXlZOoUAS26oqXvfPdSCmn7NvJVfa9DXhRPZqT4TQssP-8935jeviSJvJXeQ&gsessionid=oFcHo96DDs5J89j9fRSnHAEZcJUCGMSPLZBm-bLCJ1TWyA-m91OqtQ",
+      "title": "MYER 75% Student Discount"
      },
      {
       "rank": 8,
-      "domain": "au.couponbind.com",
-      "url": "https://google.com/goto?url=CAESXQHEIkXXw_M-k7J__T4FxJb_bpiFV1tPWc7ik1eeE3ItliOiSQzFbZ-sDj3wBw6-wBNth5rNPFmiwBEnJ58Scbm-l9cNvNelX695Aw_UKUb3qtc_gLpcgOxRtbgIIA&gsessionid=TSm5whvK-doLbs7VZ1RiiyMGsGUAF20bMU5Y728g2clNA3x0imdhOg",
-      "title": "Free Promo Codes & Coupons| VoucherArea"
+      "domain": "unknown site",
+      "url": "https://google.com/goto?url=CAESpQEBxCJF1_QGxzWn2e76YZeng1VlkGxxtEgeGXVrfKlK3bh__U_B8aQIZpPqkqYdXU95uEnQaoRqE3XmTg7FetX_0hC3RY_Hiq0BtuymQs8_Xd2ONyz_FKQQp0Qq5TcENs2iwTdbmrBOH39aNwhFHyBLzDksOymcslkTvHYwC8V_Ct_9p-Xnizpfiq4y5iBxNce032vg_tWYpUY1KnumqeaY2t3XcOo&gsessionid=oFcHo96DDs5J89j9fRSnHAEZcJUCGMSPLZBm-bLCJ1TWyA-m91OqtQ",
+      "title": "Looking for a discount Myers code, if anyone kindly has ..."
      },
      {
       "rank": 9,
-      "domain": "couponchief.com",
-      "url": "https://google.com/goto?url=CAESZAHEIkXX9Ew_4ALc8utlAKKnWu__OYNrCCNbTMe4mvOxQ6lssZKehZFYSlFSpt36X9xW9dBenFelhgAYwILfS79raHdhG3cpqoy4NHwWppV1Eyos0KsTbK4YQ1LxK4eqHPGmtjA&gsessionid=TSm5whvK-doLbs7VZ1RiiyMGsGUAF20bMU5Y728g2clNA3x0imdhOg",
-      "title": "MyDeal Promos - Save using Nov. 2026 Discount Codes ..."
+      "domain": "womensweekly.com.au",
+      "url": "https://google.com/goto?url=CAEScgHEIkXXdcpjUDBBKx6vBCygpP1rBJvcf7lY9XZtp76ZC6vCFjnHmWYlnoLp4qfGzF8nj1dGrAZuupdHxAT0HI-NarnE68q4BRNsrFM-fEZDc0dgI-ApBNr94QHQOpVZzVf3bMdvegG7JcDuyf4kh28gMw&gsessionid=oFcHo96DDs5J89j9fRSnHAEZcJUCGMSPLZBm-bLCJ1TWyA-m91OqtQ",
+      "title": "Myer discount codes: Up to 60% off | December 2026"
+     },
+     {
+      "rank": 10,
+      "domain": "facebook.com",
+      "url": "https://google.com/goto?url=CAESdgHEIkXXnUHC9nhr8_7WAM2EwpMGRiI4-s-QFHHUVoLCEi9enPaoIbQRT94XJVqtulEF58CoWbzLvGgF12BmIB_BvsnMjpb0HuJm6UYudmfWklo8ksSQe646hqFeBp0_3uEiSVZZdoi0dWddQ2yxRUUzMA7UJ5s&gsessionid=oFcHo96DDs5J89j9fRSnHAEZcJUCGMSPLZBm-bLCJ1TWyA-m91OqtQ",
+      "title": "Myer Discount Codes and Savings"
      }
     ],
-    "impressions": 51,
-    "gscPosition": 66.2,
+    "impressions": 81,
+    "gscPosition": 67.3,
     "ourPage": "/myer-discount-code",
+    "ourRank": null
+   },
+   {
+    "keyword": "which online retailers offer the best available coupons for fashion purchases in australia?",
+    "top": [
+     {
+      "rank": 1,
+      "domain": "groupon.com.au",
+      "url": "https://google.com/goto?url=CAESYQHEIkXXfcH2LmFVuRL4Uo8biGrA-qhZH3f9C_2v9iXbrD0YzQWpOTk6TfVY5sI22H6vMN-htrcHuy5ut4IG8IBwhnuqmDsaDNkY9NFfqstKgzHpc7K13hRG0xCmhOdsOwQ&gsessionid=hWc1sfwYEIoD6mub7FFkzOQuQnNSFtAkgEcl-XArpBdEa-BEmdyhIw",
+      "title": "Promo Codes & Discount Codes for Australia December ..."
+     },
+     {
+      "rank": 2,
+      "domain": "thenewdaily.com.au",
+      "url": "https://google.com/goto?url=CAESZAHEIkXXQflELvLJCOV1SVr5ziCMmWzUC7foIaFFtWnxb8fmetCoZSv8oiDOLTkVOQGxjdlY6rTezUKfP1hDpGOokhczFxqkUFfMJVxHv28b-v_f9cTqJ-IpAb1tBiNH5fDgELY&gsessionid=hWc1sfwYEIoD6mub7FFkzOQuQnNSFtAkgEcl-XArpBdEa-BEmdyhIw",
+      "title": "Find Coupon Codes and Discounts at The ..."
+     },
+     {
+      "rank": 3,
+      "domain": "elle.com.au",
+      "url": "https://google.com/goto?url=CAESZQHEIkXXcS3hZkIrh3f4-ZCi7yktKD7-lmaGQKhPTDkoloFi45eYsXU9wqLvWfY3O-O7IJMr-wQ7XcjIe59AaDttFA4cqwX6PDtmN6aUGYaOrBLS6Hu62ez8siJpk1MG4FGUkU06&gsessionid=hWc1sfwYEIoD6mub7FFkzOQuQnNSFtAkgEcl-XArpBdEa-BEmdyhIw",
+      "title": "Discount Codes & Deals: Save On Fashion, Beauty & More"
+     },
+     {
+      "rank": 4,
+      "domain": "getprice.com.au",
+      "url": "https://google.com/goto?url=CAESYQHEIkXX7dVGJB2wiKJKMPptvoEIYEkhA1zy44k6aKK04yHLw02yYySzq-nMZ3MQROQDFt_xqiDkc2Aga7WVKlScujoYXFHyZXnVfGhkAk9CraphEaj9CEdbS1RHmIfUorQ&gsessionid=hWc1sfwYEIoD6mub7FFkzOQuQnNSFtAkgEcl-XArpBdEa-BEmdyhIw",
+      "title": "The best discount codes, coupons and vouchers in Australia"
+     },
+     {
+      "rank": 5,
+      "domain": "clickfrenzy.com.au",
+      "url": "https://google.com/goto?url=CAESZAHEIkXXV6KwyKcYxkW7EYx0K61kDEf6Jar5t1DkudsalqW9IPvOt55J3VSLM6zJz8WBK1K7LqlJLwnYtBPVfQqLoU0QBiZWkrkitxOSJGG-5Gbww7mazJFHiIXIdK3FUYRgjnM&gsessionid=hWc1sfwYEIoD6mub7FFkzOQuQnNSFtAkgEcl-XArpBdEa-BEmdyhIw",
+      "title": "Live Codes from Australian Stores"
+     },
+     {
+      "rank": 6,
+      "domain": "couponfollow.com",
+      "url": "https://google.com/goto?url=CAESWQHEIkXXlafU2AX1_pYiXbBQVJ7bJ8eqqaxQz7y4xewgT6CT8cdMyFEwMVo8A_JO6ZLAuhHvV6vAgK8tlQJlKpzNc7Ujl25yRFJxHMJbQ8bY1d28oLpO_07k&gsessionid=hWc1sfwYEIoD6mub7FFkzOQuQnNSFtAkgEcl-XArpBdEa-BEmdyhIw",
+      "title": "Today's Top Australia Coupons"
+     },
+     {
+      "rank": 7,
+      "domain": "couponshub.com.au",
+      "url": "https://google.com/goto?url=CAESXAHEIkXXpsuCSTwpN_YvVjnjOtv7WCSzthBnCpzzDTvDEW4P8fzLbTp1DNFiD1gOL7SobCZTVlA1VmsBOsO_nqSqH46ho52pgjz9Tq8qzAGh70qucnJDgRpd_69x&gsessionid=hWc1sfwYEIoD6mub7FFkzOQuQnNSFtAkgEcl-XArpBdEa-BEmdyhIw",
+      "title": "CouponsHub Australia - Coupons, Deals, Discounts ..."
+     },
+     {
+      "rank": 8,
+      "domain": "marieclaire.com.au",
+      "url": "https://google.com/goto?url=CAESbAHEIkXXBH9Rj-5HwMRgQR3lWsqi4SWtI8TSxmjMn1cp_WUOkbCGLgIUy0uHsrJSUOHRib22MWMAMcZUIRE21wBwV0Q5Oetd45oEXYt34O90VXmOYfWFn7ckUZTrxICSzFXwr2B87ygSVCtuRQ&gsessionid=hWc1sfwYEIoD6mub7FFkzOQuQnNSFtAkgEcl-XArpBdEa-BEmdyhIw",
+      "title": "Top Discount Codes, Coupons & Sales - marie claire"
+     },
+     {
+      "rank": 9,
+      "domain": "couponstea.com",
+      "url": "https://google.com/goto?url=CAESbAHEIkXXDV4ZJWV10Dk2f50npSk1zBmjuZeyc-0jKB-DiE5TSgLZRDxSIY6NpQrDYsEjSd1-ucd5JB1ZCV-b1jQCa0s16md3yXjiKRQHuEiIGOkeFbrcbmMLLqv1atG0P6Hi7kANhDMwN0bzUg&gsessionid=hWc1sfwYEIoD6mub7FFkzOQuQnNSFtAkgEcl-XArpBdEa-BEmdyhIw",
+      "title": "Fashion Coupons | Discount Codes for Clothing & ..."
+     },
+     {
+      "rank": 10,
+      "domain": "aussiediscount.com.au",
+      "url": "https://google.com/goto?url=CAESXAHEIkXXt2APbtKZ6IhPi6UNwUGbC6gU5JX1AEiwByC359JazJQpskz2d4JvWiiT9yBiGarSQR_aS220mnrZhWK1l57wr6aT1avseY53yDnQwiXK9b57FJ3E9D5X&gsessionid=hWc1sfwYEIoD6mub7FFkzOQuQnNSFtAkgEcl-XArpBdEa-BEmdyhIw",
+      "title": "The #1 Australian Discount, Coupon & Promo Codes."
+     }
+    ],
+    "impressions": 72,
+    "gscPosition": 6.2,
+    "ourPage": "/",
     "ourRank": null
    },
    {
@@ -707,61 +745,67 @@
     "top": [
      {
       "rank": 1,
-      "domain": "facebook.com",
-      "url": "https://google.com/goto?url=CAESjAEBxCJF18KQyMB9VhK_2eNq2wccIuoYm04N7niFjwaGkHw-UX5Ab1B1EQ6f2Ut4OJhgHMqbkTMP0pr2p9eup_E97x9dxxH9BJXeThFIZ67RhT8fV3oXg0hJ20KbH3DOJ6KZeCBp5inNF843XeDco_nAXtyzY4G57I014b5p17tuufRKAoKq_L1YVBweoA&gsessionid=9my3dUehaHnKL-O-obAT9TmMTYci21i3mFk4dsVMJwjk4i8XBIzjvg",
-      "title": "Myer Australia Discount Code September 2026"
+      "domain": "myer.com.au",
+      "url": "https://google.com/goto?url=CAESagHEIkXXwoz3AcqR-ddX2Ew05SG6a5RwzTrn_W_D8iYvYy3EW7q5aZusUpwEQDZbfslKG1WCReAXZ-ZqIB4q5ahrC2I5tFQ7agMTfIG_lkp-Sd72Sr22ZCmvBsQzr6XL99pCMp12OJqYnvQ&gsessionid=dq-omANZbM_aAE8SmGwphk0wsmF_i06mbLBYK8jk27tbgTe5xO5-9w",
+      "title": "Myer Discount Codes | Explore Official Coupon Codes"
      },
      {
       "rank": 2,
-      "domain": "myer.com.au",
-      "url": "https://google.com/goto?url=CAESuAEBxCJF13KK52aPSq9Xl0S2Q_VLnlwvHNVr_6jbANSIU_3FVeGiiE6ZtolUuqSsuwDyboY30EhYYOXv7Y2lH5tS-ox8TqjrIMwAgC2-c8wU5n5OM3MdVhVUCKLHHbDpQudHmonKQci_aeNaNxvCE3VG603HoY_fhCNnodgeLgipj4cCXMUNvASqRUhtSKm9VPW0kbXeci7V5GzklD07I25B4kRpXXN5dTQ_udzWm3N1kWJr2F25Pk9o&gsessionid=9my3dUehaHnKL-O-obAT9TmMTYci21i3mFk4dsVMJwjk4i8XBIzjvg",
-      "title": "Take a further 30% off"
+      "domain": "instagram.com",
+      "url": "https://google.com/goto?url=CAESegHEIkXX0n0VUNF_w4BP2c3phWcUHeLAQ-4ywgTG651B4_zuRaezEVz10uFDI6RNattS7F2IiP5TNctsADNdLF5vFuHbxRCHA-9VIASgTiay_oNp-9Ek5ozpXpBaW4fHgbHVZjlt2rfyTuDxIZE9LNl9vcpjs9P623AC&gsessionid=dq-omANZbM_aAE8SmGwphk0wsmF_i06mbLBYK8jk27tbgTe5xO5-9w",
+      "title": "Myer Discount Codes"
      },
      {
       "rank": 3,
-      "domain": "myer.worthepenny.com",
-      "url": "https://google.com/goto?url=CAESWQHEIkXXxXB8YqwY8UPNZcDSohO0i_nD-DGSDFWMBfzh0mqe2aYAWNS_Phgb2nPjhLEubbjF1hGVGqoJSlEk0Go9pS0aQCLA_esUr-F2StrpTtWLgJ0ppSZq&gsessionid=9my3dUehaHnKL-O-obAT9TmMTYci21i3mFk4dsVMJwjk4i8XBIzjvg",
-      "title": "Check MYER Ratings & Customer Reviews"
+      "domain": "marieclaire.com.au",
+      "url": "https://google.com/goto?url=CAESeAHEIkXXjKd7IeH-rxQd0UVxqItmRO-9OYk0g6smbrAFtHu_86iNHZpwV5rdFZNm4Gjdlz_GQfNoaxKbj38WZkIt5ECo2-8kink5_J0prhh8rZdH7FZVrYhZzQPcjqOc03RPg7V_7GJfcnl-WFk27HrqkhUCUnhzyQ&gsessionid=dq-omANZbM_aAE8SmGwphk0wsmF_i06mbLBYK8jk27tbgTe5xO5-9w",
+      "title": "Myer Discount Codes | Save 15% Off In December 2026"
      },
      {
       "rank": 4,
-      "domain": "gedd.it",
-      "url": "https://google.com/goto?url=CAESYgHEIkXXwNbPCzoRzsR7yLPKLr01-O_3EmGpcc-GWINg4kaDMcA5Y3N9ARy6oh1g3fYAmTMIkLjALy4r1DG1IhhjSRIPjh8eQpUCxwJd1jy4p6HZHZFqDXGOfkxz4Ki6v6bm&gsessionid=9my3dUehaHnKL-O-obAT9TmMTYci21i3mFk4dsVMJwjk4i8XBIzjvg",
-      "title": "Myer Discount & Promo Codes (November 2026)"
+      "domain": "shopback.com.au",
+      "url": "https://google.com/goto?url=CAESXgHEIkXXGlUVWXmMdFWF8pr5L6UkQHbBSWn4sBSYxe63stOvLhXvZREAGJ9ac0ovZSv2FLvgoj4gGJSVD2pb8pSTgqKgktt3EbL79fPuvK3HLctnDznOWhgJgJLJOjw&gsessionid=dq-omANZbM_aAE8SmGwphk0wsmF_i06mbLBYK8jk27tbgTe5xO5-9w",
+      "title": "Myer | < 2.7% Cashback, Discount Codes & Vouchers"
      },
      {
       "rank": 5,
-      "domain": "gedd.it",
-      "url": "https://google.com/goto?url=CAESYgHEIkXXqbSl7eSHWKjGVI_z7iAmqiZQ9LbbTi7-K9_7CpZnM6hRs5vUYdATJImkD_NzazzWS-Z8M1Zs_3A202IkZFhRS857yjIcIEW-TH2hh4EmOqf8cEBTS2h68Mr4zQD0&gsessionid=9my3dUehaHnKL-O-obAT9TmMTYci21i3mFk4dsVMJwjk4i8XBIzjvg",
-      "title": "Myer Discount Codes – 2 Verified Working"
+      "domain": "couponfollow.com",
+      "url": "https://google.com/goto?url=CAESZwHEIkXX9Ym2nn9gPXq3YDGfClrz7WRt751wfp5XogJwrYawRlSYTxU-fiCB8oKuzkVlBoiNkvnrSgm3bpLWtMDIvUM9OGPsAy7w14p2U69gYcVPVpeUmHp_yFhirnLxL6eyj1G89X4&gsessionid=dq-omANZbM_aAE8SmGwphk0wsmF_i06mbLBYK8jk27tbgTe5xO5-9w",
+      "title": "Myer Australia Discount Codes | 30% Off Dec Coupon Codes"
      },
      {
       "rank": 6,
-      "domain": "gedd.it",
-      "url": "https://google.com/goto?url=CAESYgHEIkXXeGJYeqZuspd1ffCaZhqyh2HZtWsYvAl-Oj5NdHSnn5YIcX2C_CzsoOKri2GD14hz2kqG4tw-EPOO2p2PYQy_k5IsXVQ8di6nByJhg4RCU1TlOAzYgOcBo76OCNT5&gsessionid=9my3dUehaHnKL-O-obAT9TmMTYci21i3mFk4dsVMJwjk4i8XBIzjvg",
-      "title": "Myer Discount Codes – 2 Verified Working"
+      "domain": "unknown site",
+      "url": "https://google.com/goto?url=CAESpQEBxCJF1ykCt7uz6CC5N55cHBkPxVvDaPCp4KWQ4e-5D29ZWcmiwpxIu1CtBySfwN-mo11GZj2a78ASZZC3i_S_Bbll7GDJcnif-ftxZFfSHCxaFl1QZMHIHRW4NAm0dbS0ShL8OlbcjHtUdDpKJIbOhO2zTr5z3TBNfQ921cveTzIsPvLh7Bf9eOv99mBdPhG1EtPGXMfDyyCpc2tTo7uLlICclZU&gsessionid=dq-omANZbM_aAE8SmGwphk0wsmF_i06mbLBYK8jk27tbgTe5xO5-9w",
+      "title": "Looking for a discount Myers code, if anyone kindly has ..."
      },
      {
       "rank": 7,
-      "domain": "ozbargain.com.au",
-      "url": "https://google.com/goto?url=CAESagHEIkXXmEd-3tkPP4VtAOnYtedmOGc4p9mOh2ECmXqOPDXTmbMf2o3HAENxpbuVUQ23laWcrYfXQ9kmd3t8jceiOvjKKnzaN8EhHbhUSJ8Ebyug3g63XIBCTi3XGetwxn1L5d0YIzp1cD8&gsessionid=9my3dUehaHnKL-O-obAT9TmMTYci21i3mFk4dsVMJwjk4i8XBIzjvg",
-      "title": "MYER Products - Deals, Coupons & Reviews (Page 3)"
+      "domain": "studentbeans.com",
+      "url": "https://google.com/goto?url=CAEScwHEIkXXQva2oODfI8R2uSV08pMcF9zJ1s2Xx3S8R39rAkSrecWAPU5ICe40tSVfANkfKpglMpHlOu0aFDiItdei9BFqw1PFmUZKHdyke59oqPtPInDDSfUZoKNIBnntqrfS-7doLou9AD54FhynFjo3msU&gsessionid=dq-omANZbM_aAE8SmGwphk0wsmF_i06mbLBYK8jk27tbgTe5xO5-9w",
+      "title": "MYER 75% Student Discount"
      },
      {
       "rank": 8,
-      "domain": "gedd.it",
-      "url": "https://google.com/goto?url=CAESYgHEIkXXCQcZxmQvptsWFoKVCPiYUSHcM9SpXFgNuHYRp7lejRaeiv1h7xsQThRv7O2X0fTQEvtTFksnMARqx1tj-wbe3IjgKAcF_VAjT3m271JxNEHzDXgVU73oilTTWucO&gsessionid=9my3dUehaHnKL-O-obAT9TmMTYci21i3mFk4dsVMJwjk4i8XBIzjvg",
-      "title": "Myer Discount & Promo Codes (November 2026)"
+      "domain": "facebook.com",
+      "url": "https://google.com/goto?url=CAESdgHEIkXXbifYWR_oJxFUkJXdzVJJ26OPNkyrf4QPe6lXUJueWLo7AQ15M_i2JmEVruPkfxvzZup_YkVTgLKwCUirVGq0eBU5mSV81bvrXomBKd9i2ZKFNHRt5Li0fMDQblpD4OGuw0UOGFvoKAhCGAaFc60Pvrs&gsessionid=dq-omANZbM_aAE8SmGwphk0wsmF_i06mbLBYK8jk27tbgTe5xO5-9w",
+      "title": "Myer Discount Codes and Savings"
      },
      {
       "rank": 9,
-      "domain": "gedd.it",
-      "url": "https://google.com/goto?url=CAESYgHEIkXXGMgKxsl5Oe0yC49ZJNxbzwOW1wJiH_1i46EnA7DSvQQ8bGODnF5qlHu_YXKK-QiLHgtjdXnDQeVaUtkV0B3TxpwhO5Jhe0l35qNfd1j_X8lKjycq8UWaAX7_Gnu2&gsessionid=9my3dUehaHnKL-O-obAT9TmMTYci21i3mFk4dsVMJwjk4i8XBIzjvg",
-      "title": "Myer Discount Codes – 7 Verified Working"
+      "domain": "womensweekly.com.au",
+      "url": "https://google.com/goto?url=CAEScgHEIkXX6wa9qAWfpT5CDUWJEt_2h1AxKTkKBQDfsXlP8rf_sb9nDlonzKpBB9pjnsmkztjZqS5jB1tJMe5lE67tNmRL8tKaHqT5dHigCqwdC2N_kCBaOmzceTA6yi1jyckRGNMjrwGzwBwuDyC9icTwGA&gsessionid=dq-omANZbM_aAE8SmGwphk0wsmF_i06mbLBYK8jk27tbgTe5xO5-9w",
+      "title": "Myer discount codes: Up to 60% off | December 2026"
+     },
+     {
+      "rank": 10,
+      "domain": "ozbargain.com.au",
+      "url": "https://google.com/goto?url=CAESbAHEIkXX_PFDHxZu1BuzcMu6ACwZaDdG36TuUfyyxWC4CEmY18Mb04uVCijM6nM4nEDGO-LYWvAAYAOevBrJrcORkomh0m3tCrUdU-1IV7ZChOSgRMTjSlDgVKO1p-pPTCX9zosmQc5JvOncRg&gsessionid=dq-omANZbM_aAE8SmGwphk0wsmF_i06mbLBYK8jk27tbgTe5xO5-9w",
+      "title": "MYER Deals, Coupons & Vouchers"
      }
     ],
-    "impressions": 34,
-    "gscPosition": 67.2,
+    "impressions": 59,
+    "gscPosition": 65.6,
     "ourPage": "/myer-discount-code",
     "ourRank": null
    }
@@ -780,7 +824,7 @@
     "url": "https://discountmate.com.au/myer-discount-code",
     "verdict": "PASS",
     "coverage": "Submitted and indexed",
-    "lastCrawl": "2026-12-10T07:46:53Z",
+    "lastCrawl": "2026-12-18T23:50:12Z",
     "googleCanonical": "https://discountmate.com.au/myer-discount-code",
     "robots": "ALLOWED",
     "fetch": "SUCCESSFUL"
@@ -807,7 +851,7 @@
     "url": "https://discountmate.com.au/stores",
     "verdict": "PASS",
     "coverage": "Submitted and indexed",
-    "lastCrawl": "2026-12-02T02:27:44Z",
+    "lastCrawl": "2026-12-19T10:00:46Z",
     "googleCanonical": "https://discountmate.com.au/stores",
     "robots": "ALLOWED",
     "fetch": "SUCCESSFUL"
@@ -822,6 +866,15 @@
     "fetch": "SUCCESSFUL"
    },
    {
+    "url": "https://discountmate.com.au/the-iconic-discount-code",
+    "verdict": "NEUTRAL",
+    "coverage": "Excluded by ‘noindex’ tag",
+    "lastCrawl": "2026-12-01T17:40:59Z",
+    "googleCanonical": "https://discountmate.com.au/the-iconic-discount-code",
+    "robots": "ALLOWED",
+    "fetch": "SUCCESSFUL"
+   },
+   {
     "url": "https://discountmate.com.au/about",
     "verdict": "PASS",
     "coverage": "Submitted and indexed",
@@ -829,26 +882,17 @@
     "googleCanonical": "https://discountmate.com.au/about",
     "robots": "ALLOWED",
     "fetch": "SUCCESSFUL"
-   },
-   {
-    "url": "https://discountmate.com.au/hungry-jacks-vouchers",
-    "verdict": "NEUTRAL",
-    "coverage": "Excluded by ‘noindex’ tag",
-    "lastCrawl": "2026-12-05T06:46:45Z",
-    "googleCanonical": "https://discountmate.com.au/hungry-jacks-vouchers",
-    "robots": "ALLOWED",
-    "fetch": "SUCCESSFUL"
    }
   ],
   "error": null
  },
- "costUsd": 0.01,
+ "costUsd": 0.02,
  "speed": [
   {
    "url": "https://discountmate.com.au/",
    "lite": true,
-   "serverSecs": 0.1,
-   "htmlKb": 17,
+   "serverSecs": 0.11,
+   "htmlKb": 19,
    "blocking": 1,
    "images": 1,
    "noDims": 0,
@@ -858,8 +902,8 @@
   {
    "url": "https://discountmate.com.au/myer-discount-code",
    "lite": true,
-   "serverSecs": 0.19,
-   "htmlKb": 24,
+   "serverSecs": 0.09,
+   "htmlKb": 32,
    "blocking": 1,
    "images": 1,
    "noDims": 0,
@@ -868,56 +912,128 @@
   }
  ],
  "quality": {
-  "summary": "20 indexable pages · average 315 words of their own per page · 0 thin · 0 near-duplicate pairs · 0 hard fails",
+  "summary": "23 indexable pages · average 347 words of their own per page · 0 thin · 0 near-duplicate pairs · 0 hard fails",
   "thin": 0,
   "near": 0
  },
  "links": {
-  "internal": 33,
-  "outside": 45,
-  "checkedOutside": 45,
-  "unsureOutside": 11
+  "internal": 42,
+  "outside": 72,
+  "checkedOutside": 72,
+  "unsureOutside": 18
  },
  "affiliateOk": 0,
- "secs": 201,
+ "secs": 202,
  "change": {
   "first": false,
-  "since": "2026-12-10T00:01:48Z",
-  "score": -7,
+  "since": "2026-12-17T00:59:40Z",
+  "score": -2,
   "newIssues": [
-   "\"which online retailers offer the best available coupons for fashion purchases in australia?\": we're not in the top 10 (Search Console avg 6); topbargains.com.au leads",
-   "1 of your top 8 pages aren't in Google's index",
-   "\"myer discount code\": we're not in the top 10 (Search Console avg 52); 1688.com.au leads",
-   "\"myer coupon code\": we're not in the top 10 (Search Console avg 66); 1688.com.au leads",
-   "\"myer promo code\": we're not in the top 10 (Search Console avg 67); facebook.com leads",
-   "1 description outside 70–160 characters",
-   "\"cotton on discount code\": we're not in the top 10 (Search Console avg 58); cottonon.com leads"
+   "Google impressions down 35% week on week"
   ],
   "fixed": [],
-  "impr28": 530,
+  "impr28": 344,
   "clicks28": 0,
-  "views28": 8,
-  "rivals": [],
+  "views28": 3,
+  "rivals": [
+   {
+    "keyword": "myer discount code",
+    "new": [
+     "myer.com.au",
+     "instagram.com",
+     "shopback.com.au",
+     "couponfollow.com",
+     "unknown site"
+    ],
+    "dropped": [
+     "1688.com.au",
+     "dealdrop.com",
+     "au.couponbind.com",
+     "promo.orangearmy.com.au",
+     "cuponism.com.au"
+    ],
+    "ours": null
+   },
+   {
+    "keyword": "cotton on discount code",
+    "new": [
+     "studentbeans.com",
+     "retailmenot.com"
+    ],
+    "dropped": [
+     "marieclaire.com.au",
+     "cottonon.worthepenny.com"
+    ],
+    "ours": null
+   },
+   {
+    "keyword": "myer coupon code",
+    "new": [
+     "myer.com.au",
+     "instagram.com",
+     "marieclaire.com.au",
+     "couponfollow.com",
+     "ozbargain.com.au"
+    ],
+    "dropped": [
+     "1688.com.au",
+     "dealdrop.com",
+     "cuponism.com.au",
+     "topbargains.com.au",
+     "au.promosgo.com"
+    ],
+    "ours": null
+   },
+   {
+    "keyword": "which online retailers offer the best available coupons for fashion purchases in australia?",
+    "new": [
+     "groupon.com.au",
+     "thenewdaily.com.au",
+     "elle.com.au",
+     "getprice.com.au",
+     "clickfrenzy.com.au"
+    ],
+    "dropped": [
+     "topbargains.com.au",
+     "cuponation.com.au",
+     "au.copacoupona.com",
+     "topbargains.com.au",
+     "offers.quickpages.com.au"
+    ],
+    "ours": null
+   },
+   {
+    "keyword": "myer promo code",
+    "new": [
+     "instagram.com",
+     "marieclaire.com.au",
+     "shopback.com.au",
+     "couponfollow.com"
+    ],
+    "dropped": [
+     "facebook.com",
+     "myer.worthepenny.com",
+     "gedd.it",
+     "gedd.it"
+    ],
+    "ours": null
+   }
+  ],
   "positions": [
    {
-    "query": "myer coupon",
-    "was": 68.1,
-    "now": 62.2
+    "query": "cotton on discount code",
+    "was": 57.7,
+    "now": 54.5
    },
    {
-    "query": "coupon codes australia",
-    "was": 12,
-    "now": 8.2
+    "query": "myer discount voucher",
+    "was": 54.3,
+    "now": 57.5
    },
    {
-    "query": "what retailers provide the best savings for first time online customers?",
-    "was": 1,
-    "now": 5.3
-   },
-   {
-    "query": "myers discount code",
-    "was": 9,
-    "now": 32
+    "query": "myer discount code",
+    "was": 51.5,
+    "now": 55.6
    }
   ]
  },
@@ -955,6 +1071,13 @@
    "score": 98,
    "grade": "A",
    "impr28": 210,
+   "clicks28": 1
+  },
+  {
+   "at": "2026-12-17T00:59:40Z",
+   "score": 91,
+   "grade": "A",
+   "impr28": 740,
    "clicks28": 1
   }
  ],

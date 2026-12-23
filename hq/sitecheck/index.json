@@ -249,7 +249,7 @@
    "first": false,
    "stage": "building",
    "cadenceDays": 7,
-   "nextDue": "2026-12-30",
+   "nextDue": "2026-12-29",
    "topFix": "1 of your top 8 pages aren't in Google's index",
    "broken": 0,
    "newIssues": 0,
@@ -322,30 +322,40 @@
    "name": "mypaycalc.com.au",
    "url": "https://mypaycalc.com.au",
    "owner": "imn",
-   "scannedAt": "2026-12-17T00:59:40Z",
-   "score": 93,
+   "scannedAt": "2026-12-23T23:48:50Z",
+   "score": 92,
    "grade": "A",
-   "change": 1,
+   "change": -1,
    "first": false,
    "stage": "building",
    "cadenceDays": 7,
-   "nextDue": "2026-12-24",
-   "topFix": "\"mypaycalc\": we're not in the top 10 (Search Console avg 4); salaryadviser.com leads",
+   "nextDue": "2026-12-31",
+   "topFix": "Google impressions down 53% week on week",
    "broken": 0,
-   "newIssues": 4,
-   "fixed": 4,
-   "costUsd": 0.01,
+   "newIssues": 3,
+   "fixed": 2,
+   "costUsd": 0.02,
    "top": [
     {
+     "id": "impressions-drop",
+     "title": "Google impressions down 53% week on week",
+     "severity": "high",
+     "area": "google",
+     "fix": "Check Search Console → Pages for dropped pages, and whether a recent change touched titles.",
+     "pages": [],
+     "detail": "",
+     "broken": false
+    },
+    {
      "id": "rival-mypaycalc",
-     "title": "\"mypaycalc\": we're not in the top 10 (Search Console avg 4); salaryadviser.com leads",
+     "title": "\"mypaycalc\": we're not in the top 10 (Search Console avg 4); paycalculator.com.au leads",
      "severity": "medium",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
       "/"
      ],
-     "detail": "Top 5: 1. salaryadviser.com, 2. trolleysaver.com.au, 3. calcbucks.com, 4. mymoneyplan.info, 5. posapt.au",
+     "detail": "Top 5: 1. paycalculator.com.au, 2. moneysmart.gov.au, 3. ato.gov.au, 4. newcastlepermanent.com.au, 5. industrysuper.com",
      "broken": false
     },
     {
@@ -361,39 +371,27 @@
      "broken": false
     },
     {
-     "id": "rival-australian-pay-calculator",
-     "title": "\"australian pay calculator\": we're not in the top 10 (Search Console avg 68); nativeteams.com leads",
-     "severity": "low",
-     "area": "rivals",
-     "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
-     "pages": [
-      "/"
-     ],
-     "detail": "Top 5: 1. nativeteams.com, 2. salarycalculators.com.au, 3. takehomepaycalculator.com.au, 4. mydailycalc.com, 5. calqwise.com",
-     "broken": false
-    },
-    {
      "id": "rival-salary-calculator-australia",
-     "title": "\"salary calculator australia\": we're not in the top 10 (Search Console avg 68); netpaymate.com leads",
+     "title": "\"salary calculator australia\": we're not in the top 10 (Search Console avg 68); paycalculator.com.au leads",
      "severity": "low",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
       "/"
      ],
-     "detail": "Top 5: 1. netpaymate.com, 2. nativeteams.com, 3. salaryadviser.com, 4. yourincomecalculator.com, 5. countworkhours.com",
+     "detail": "Top 5: 1. paycalculator.com.au, 2. au.seek.com, 3. salary.calculatorsaustralia.com.au, 4. emumoney.com.au, 5. moneysmart.gov.au",
      "broken": false
     },
     {
-     "id": "rival-free-pay-calculator-australia",
-     "title": "\"free pay calculator australia\": we're not in the top 10 (Search Console avg 74); paycalculator.com.au leads",
+     "id": "rival-australian-pay-calculator",
+     "title": "\"australian pay calculator\": we're not in the top 10 (Search Console avg 71); paycalculator.com.au leads",
      "severity": "low",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
       "/"
      ],
-     "detail": "Top 5: 1. paycalculator.com.au, 2. calculate.fairwork.gov.au, 3. moneysmart.gov.au, 4. industrysuper.com, 5. ato.gov.au",
+     "detail": "Top 5: 1. paycalculator.com.au, 2. calculate.fairwork.gov.au, 3. emumoney.com.au, 4. moneysmart.gov.au, 5. au.seek.com",
      "broken": false
     }
    ]
@@ -409,7 +407,7 @@
    "first": false,
    "stage": "building",
    "cadenceDays": 7,
-   "nextDue": "2026-12-30",
+   "nextDue": "2026-12-29",
    "topFix": "3 of your top 8 pages aren't in Google's index",
    "broken": 0,
    "newIssues": 6,
@@ -484,42 +482,42 @@
    "name": "imnetwork.com.au",
    "url": "https://imnetwork.com.au",
    "owner": "imn",
-   "scannedAt": "2026-12-17T00:59:40Z",
+   "scannedAt": "2026-12-23T23:48:50Z",
    "score": 93,
    "grade": "A",
-   "change": -2,
+   "change": 0,
    "first": false,
    "stage": "building",
    "cadenceDays": 7,
-   "nextDue": "2026-12-24",
-   "topFix": "\"imn\": we're not in the top 10 (Search Console avg 5); unknown site leads",
+   "nextDue": "2026-12-31",
+   "topFix": "\"imn\": we're not in the top 10 (Search Console avg 6); unknown site leads",
    "broken": 1,
    "newIssues": 1,
-   "fixed": 0,
-   "costUsd": 0.01,
+   "fixed": 1,
+   "costUsd": 0.02,
    "top": [
     {
      "id": "rival-imn",
-     "title": "\"imn\": we're not in the top 10 (Search Console avg 5); unknown site leads",
+     "title": "\"imn\": we're not in the top 10 (Search Console avg 6); unknown site leads",
      "severity": "medium",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
       "/"
      ],
-     "detail": "Top 5: 1. unknown site, 2. impnsw.online, 3. barchart.com, 4. msn.com, 5. ibsnsw.org.au",
+     "detail": "Top 5: 1. unknown site, 2. imb.com.au, 3. unknown site, 4. hospitalitynet.org, 5. en.wikipedia.org",
      "broken": false
     },
     {
      "id": "rival-mypaycalc",
-     "title": "\"mypaycalc\": we're not in the top 10 (Search Console avg 9); salaryadviser.com leads",
+     "title": "\"mypaycalc\": we're #7 (Search Console avg 9); paycalculator.com.au leads",
      "severity": "medium",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
       "/our-sites"
      ],
-     "detail": "Top 5: 1. salaryadviser.com, 2. trolleysaver.com.au, 3. mymoneyplan.info, 4. taxcalc.com.au, 5. posapt.au",
+     "detail": "Top 5: 1. paycalculator.com.au, 2. mypaycalc.com, 3. mypaycalc.com.au, 4. mypaycalculator.co.uk, 5. mytechnologies.co.in",
      "broken": false
     },
     {
@@ -536,26 +534,26 @@
     },
     {
      "id": "rival-websites-for-tradies",
-     "title": "\"websites for tradies\": we're not in the top 10 (Search Console avg 96); when.com.au leads",
+     "title": "\"websites for tradies\": we're not in the top 10 (Search Console avg 96); websitesfortradies.net.au leads",
      "severity": "low",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
       "/websites-for-tradies"
      ],
-     "detail": "Top 5: 1. when.com.au, 2. tradieweb.com, 3. medium.com, 4. realweb.com.au, 5. differ.blog",
+     "detail": "Top 5: 1. websitesfortradies.net.au, 2. built4tradies.com.au, 3. servicescale.com.au, 4. maloocreative.au, 5. mytradiesite.com.au",
      "broken": false
     },
     {
      "id": "rival-how-much-does-a-website-cost",
-     "title": "\"how much does a website cost\": we're not in the top 10 (Search Console avg 89); makemywebsite.com.au leads",
+     "title": "\"how much does a website cost\": we're not in the top 10 (Search Console avg 92); forbes.com leads",
      "severity": "low",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
       "/how-much-does-a-website-cost"
      ],
-     "detail": "Top 5: 1. makemywebsite.com.au, 2. tradiemate.ai, 3. sallisdigital.com.au, 4. crazydomains.com.au, 5. chrisandcode.com.au",
+     "detail": "Top 5: 1. forbes.com, 2. wpcreative.com.au, 3. dd-design.com.au, 4. exiq.com.au, 5. unknown site",
      "broken": false
     }
    ]
@@ -564,30 +562,40 @@
    "name": "discountmate.com.au",
    "url": "https://discountmate.com.au",
    "owner": "imn",
-   "scannedAt": "2026-12-17T00:59:40Z",
-   "score": 91,
-   "grade": "A",
-   "change": -7,
+   "scannedAt": "2026-12-23T23:48:50Z",
+   "score": 89,
+   "grade": "B",
+   "change": -2,
    "first": false,
    "stage": "building",
    "cadenceDays": 7,
-   "nextDue": "2026-12-24",
-   "topFix": "\"which online retailers offer the best available coupons for fashion purchases in australia?\": we're not in the top 10 (Search Console avg 6); topbargains.com.au leads",
+   "nextDue": "2026-12-31",
+   "topFix": "Google impressions down 35% week on week",
    "broken": 1,
-   "newIssues": 7,
+   "newIssues": 1,
    "fixed": 0,
-   "costUsd": 0.01,
+   "costUsd": 0.02,
    "top": [
     {
+     "id": "impressions-drop",
+     "title": "Google impressions down 35% week on week",
+     "severity": "high",
+     "area": "google",
+     "fix": "Check Search Console → Pages for dropped pages, and whether a recent change touched titles.",
+     "pages": [],
+     "detail": "",
+     "broken": false
+    },
+    {
      "id": "rival-which-online-retailers-offer-the-best-available-coupons-for-fashion-purchases-in-australia",
-     "title": "\"which online retailers offer the best available coupons for fashion purchases in australia?\": we're not in the top 10 (Search Console avg 6); topbargains.com.au leads",
+     "title": "\"which online retailers offer the best available coupons for fashion purchases in australia?\": we're not in the top 10 (Search Console avg 6); groupon.com.au leads",
      "severity": "medium",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
       "/"
      ],
-     "detail": "Top 5: 1. topbargains.com.au, 2. cuponation.com.au, 3. au.copacoupona.com, 4. topbargains.com.au, 5. offers.quickpages.com.au",
+     "detail": "Top 5: 1. groupon.com.au, 2. thenewdaily.com.au, 3. elle.com.au, 4. getprice.com.au, 5. clickfrenzy.com.au",
      "broken": false
     },
     {
@@ -597,56 +605,47 @@
      "area": "indexing",
      "fix": "Make the page more useful than what ranks, link to it from the home page, then request indexing in Search Console.",
      "pages": [
-      "/hungry-jacks-vouchers"
+      "/the-iconic-discount-code"
      ],
-     "detail": "/hungry-jacks-vouchers: Excluded by ‘noindex’ tag",
+     "detail": "/the-iconic-discount-code: Excluded by ‘noindex’ tag",
      "broken": false
     },
     {
      "id": "broken-outside",
-     "title": "1 outside link(s) go to a missing page",
+     "title": "3 outside link(s) go to a missing page",
      "severity": "medium",
      "area": "health",
      "fix": "Update or remove the links (often an official website that moved).",
      "pages": [
+      "/princess-polly-discount-code",
+      "/rebel-sport-discount-code",
       "/sales/boxing-day"
      ],
-     "detail": "https://www.fairwork.gov.au/employment-conditions/public-holidays/2026-public-holidays (no answer)",
+     "detail": "https://support.princesspolly.com.au/en-US/how-does-the-refer-a-friend-program-work-145482 (404); https://giftcards.rebelsport.com.au/ (no answer); https://www.fairwork.gov.au/employment-conditions/pu",
      "broken": true
     },
     {
      "id": "rival-myer-discount-code",
-     "title": "\"myer discount code\": we're not in the top 10 (Search Console avg 52); 1688.com.au leads",
+     "title": "\"myer discount code\": we're not in the top 10 (Search Console avg 56); myer.com.au leads",
      "severity": "low",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
       "/myer-discount-code"
      ],
-     "detail": "Top 5: 1. 1688.com.au, 2. dealdrop.com, 3. au.couponbind.com, 4. promo.orangearmy.com.au, 5. cuponism.com.au",
-     "broken": false
-    },
-    {
-     "id": "rival-myer-coupon-code",
-     "title": "\"myer coupon code\": we're not in the top 10 (Search Console avg 66); 1688.com.au leads",
-     "severity": "low",
-     "area": "rivals",
-     "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
-     "pages": [
-      "/myer-discount-code"
-     ],
-     "detail": "Top 5: 1. 1688.com.au, 2. dealdrop.com, 3. cuponism.com.au, 4. topbargains.com.au, 5. au.promosgo.com",
+     "detail": "Top 5: 1. myer.com.au, 2. instagram.com, 3. shopback.com.au, 4. couponfollow.com, 5. unknown site",
      "broken": false
     }
    ]
   }
  },
- "updated": "2026-12-22T23:56:01Z",
+ "updated": "2026-12-23T23:48:50Z",
  "lastRun": {
-  "at": "2026-12-22T23:56:01Z",
+  "at": "2026-12-23T23:48:50Z",
   "scanned": [
-   "trade-admin",
-   "simon-says-travel"
+   "paycalc",
+   "discountmate",
+   "imnetwork"
   ]
  }
 }
