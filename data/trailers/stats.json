@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-23T19:00:09.053Z",
+ "generatedAt": "2026-12-24T19:00:08.934Z",
  "period": {
-  "start": "2026-11-25",
-  "end": "2026-12-22"
+  "start": "2026-11-26",
+  "end": "2026-12-23"
  },
  "gscPeriod": {
-  "start": "2026-11-23",
-  "end": "2026-12-20"
+  "start": "2026-11-24",
+  "end": "2026-12-21"
  },
  "sources": {
   "ga4": true,
@@ -14,22 +14,18 @@
   "notes": []
  },
  "totals": {
-  "views": 89,
-  "prevViews": 71,
-  "users": 82,
+  "views": 100,
+  "prevViews": 70,
+  "users": 91,
   "cta": {
-   "disc": 1,
-   "watch_more": 1
+   "watch_more": 3,
+   "swipe_film": 1,
+   "disc": 1
   },
   "gscClicks": 0,
-  "gscImpressions": 120
+  "gscImpressions": 116
  },
  "daily": [
-  {
-   "date": "2026-11-25",
-   "views": 2,
-   "cta": 0
-  },
   {
    "date": "2026-11-26",
    "views": 1,
@@ -134,57 +130,62 @@
    "date": "2026-12-22",
    "views": 3,
    "cta": 0
+  },
+  {
+   "date": "2026-12-23",
+   "views": 13,
+   "cta": 3
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 43,
-   "prevViews": 24,
-   "users": 41,
+   "views": 46,
+   "prevViews": 23,
+   "users": 43,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 5,
-   "gscPosition": 42,
+   "gscImpressions": 6,
+   "gscPosition": 35.8,
    "topQuery": "site:www.moviestrailerswatch.com",
-   "allViews": 240,
+   "allViews": 244,
    "allCta": {
     "films_banner": 2
    },
-   "d7": 16,
-   "prev7": 10
+   "d7": 17,
+   "prev7": 12
   },
   {
    "path": "/browse",
    "views": 8,
-   "prevViews": 28,
+   "prevViews": 29,
    "users": 5,
    "cta": {},
    "gscClicks": 0,
    "gscImpressions": 4,
    "gscPosition": 61.5,
    "topQuery": "free trailer",
-   "allViews": 48,
+   "allViews": 49,
    "prev7": 4,
-   "d7": 1
+   "d7": 2
   },
   {
    "path": "/watch",
-   "views": 6,
+   "views": 8,
    "prevViews": 0,
-   "users": 4,
+   "users": 5,
    "cta": {
-    "watch_more": 1
+    "watch_more": 3
    },
    "gscClicks": 0,
    "gscImpressions": 0,
    "gscPosition": null,
    "topQuery": null,
-   "allViews": 6,
+   "allViews": 8,
    "allCta": {
-    "watch_more": 1
+    "watch_more": 3
    },
-   "d7": 3,
+   "d7": 5,
    "prev7": 1
   },
   {
@@ -226,7 +227,35 @@
    "gscPosition": null,
    "topQuery": null,
    "allViews": 4,
-   "d7": 2,
+   "prev7": 2,
+   "d7": 1
+  },
+  {
+   "path": "/movies/the-incredible-hulk-2008",
+   "views": 2,
+   "prevViews": 0,
+   "users": 2,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 3,
+   "d7": 1,
+   "prev7": 1
+  },
+  {
+   "path": "/movies/crouching-tiger-hidden-dragon-2001",
+   "views": 2,
+   "prevViews": 0,
+   "users": 2,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 2,
+   "d7": 1,
    "prev7": 1
   },
   {
@@ -340,7 +369,7 @@
    "d7": 0
   },
   {
-   "path": "/movies/the-incredible-hulk-2008",
+   "path": "/actors/chris-hemsworth",
    "views": 1,
    "prevViews": 0,
    "users": 1,
@@ -349,9 +378,9 @@
    "gscImpressions": 0,
    "gscPosition": null,
    "topQuery": null,
-   "allViews": 2,
-   "prev7": 1,
-   "d7": 0
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
   },
   {
    "path": "/actors/harrison-ford",
@@ -380,6 +409,25 @@
    "allViews": 1,
    "prev7": 1,
    "d7": 0
+  },
+  {
+   "path": "/movies/alien-1979",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {
+    "swipe_film": 1
+   },
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "allCta": {
+    "swipe_film": 1
+   },
+   "d7": 1,
+   "prev7": 0
   },
   {
    "path": "/movies/black-panther-2018",
@@ -413,7 +461,7 @@
    }
   },
   {
-   "path": "/movies/crouching-tiger-hidden-dragon-2001",
+   "path": "/movies/gladiator-2000",
    "views": 1,
    "prevViews": 0,
    "users": 1,
@@ -423,8 +471,8 @@
    "gscPosition": null,
    "topQuery": null,
    "allViews": 1,
-   "prev7": 1,
-   "d7": 0
+   "d7": 1,
+   "prev7": 0
   },
   {
    "path": "/movies/mad-max-2-the-road-warrior-1981",
@@ -442,6 +490,20 @@
   },
   {
    "path": "/movies/oceans-twelve-2004",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/movies/the-avengers-2012",
    "views": 1,
    "prevViews": 0,
    "users": 1,
@@ -635,8 +697,8 @@
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 32,
-   "gscPosition": 64.3,
+   "gscImpressions": 31,
+   "gscPosition": 64.2,
    "topQuery": "the prestige trailer",
    "allViews": 2
   },
@@ -1049,18 +1111,6 @@
    "allViews": 1
   },
   {
-   "path": "/movies/interstellar-2014",
-   "views": 0,
-   "prevViews": 1,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 1
-  },
-  {
    "path": "/movies/the-rocky-horror-picture-show-1975",
    "views": 0,
    "prevViews": 1,
@@ -1210,6 +1260,18 @@
   },
   {
    "path": "/movies/inglourious-basterds-2009",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1
+  },
+  {
+   "path": "/movies/interstellar-2014",
    "views": 0,
    "prevViews": 0,
    "users": 0,
@@ -1477,8 +1539,8 @@
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 7,
-   "gscPosition": 72.7,
+   "gscImpressions": 4,
+   "gscPosition": 67.3,
    "topQuery": "insomnia film trailer"
   },
   {
@@ -1513,25 +1575,14 @@
    "gscImpressions": 1,
    "gscPosition": 79,
    "topQuery": "quentin tarantino tv shows"
-  },
-  {
-   "path": "/movies/the-phoenician-scheme-2025",
-   "views": 0,
-   "prevViews": 0,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 1,
-   "gscPosition": 75,
-   "topQuery": "the phoenician scheme 2025 movie"
   }
  ],
  "queries": [
   {
    "query": "the prestige trailer",
    "clicks": 0,
-   "impressions": 14,
-   "position": 63.1,
+   "impressions": 13,
+   "position": 62.8,
    "page": "/movies/the-prestige-2006"
   },
   {
@@ -1568,13 +1619,6 @@
    "impressions": 5,
    "position": 62.4,
    "page": "/movies/the-prestige-2006"
-  },
-  {
-   "query": "insomnia film trailer",
-   "clicks": 0,
-   "impressions": 4,
-   "position": 75.5,
-   "page": "/movies/insomnia-2002"
   },
   {
    "query": "batman 2005 trailer",
@@ -1652,6 +1696,13 @@
    "impressions": 2,
    "position": 70.5,
    "page": "/movies/the-prestige-2006"
+  },
+  {
+   "query": "insomnia film trailer",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 62,
+   "page": "/movies/insomnia-2002"
   },
   {
    "query": "insomnia movie trailer",
@@ -1862,21 +1913,9 @@
    "impressions": 1,
    "position": 77,
    "page": "/movies/the-departed-2006"
-  },
-  {
-   "query": "the phoenician scheme 2025 movie",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 75,
-   "page": "/movies/the-phoenician-scheme-2025"
   }
  ],
  "gscDaily": [
-  {
-   "date": "2026-11-23",
-   "clicks": 0,
-   "impressions": 5
-  },
   {
    "date": "2026-11-24",
    "clicks": 0,
@@ -2011,18 +2050,24 @@
    "date": "2026-12-20",
    "clicks": 0,
    "impressions": 1
+  },
+  {
+   "date": "2026-12-21",
+   "clicks": 0,
+   "impressions": 1
   }
  ],
  "allTime": {
   "start": "2026-09-13",
-  "views": 509,
-  "users": 336,
+  "views": 522,
+  "users": 347,
   "cta": {
+   "watch_more": 3,
    "films_banner": 2,
+   "swipe_film": 1,
    "disc": 1,
    "justwatch": 1,
-   "prime": 1,
-   "watch_more": 1
+   "prime": 1
   },
   "daily": [
    {
@@ -2414,6 +2459,11 @@
     "date": "2026-12-22",
     "views": 3,
     "cta": 0
+   },
+   {
+    "date": "2026-12-23",
+    "views": 13,
+    "cta": 3
    }
   ]
  },
@@ -2422,12 +2472,12 @@
    {
     "source": "(direct)",
     "medium": "(none)",
-    "sessions": 70
+    "sessions": 72
    },
    {
     "source": "chatgpt.com",
     "medium": "ai-assistant",
-    "sessions": 3
+    "sessions": 5
    },
    {
     "source": "bing",
@@ -2465,12 +2515,6 @@
    }
   ],
   "daily": [
-   {
-    "date": "2026-12-09",
-    "source": "(direct)",
-    "medium": "(none)",
-    "sessions": 1
-   },
    {
     "date": "2026-12-10",
     "source": "(direct)",
@@ -2578,6 +2622,18 @@
     "source": "(direct)",
     "medium": "(none)",
     "sessions": 3
+   },
+   {
+    "date": "2026-12-23",
+    "source": "(direct)",
+    "medium": "(none)",
+    "sessions": 4
+   },
+   {
+    "date": "2026-12-23",
+    "source": "chatgpt.com",
+    "medium": "ai-assistant",
+    "sessions": 2
    }
   ]
  }
