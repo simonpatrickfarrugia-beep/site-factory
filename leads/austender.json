@@ -1,7 +1,83 @@
 {
- "generatedAt": "2026-12-24T00:30:01+00:00",
+ "generatedAt": "2026-12-25T00:22:39+00:00",
  "days": 7,
  "suppliers": [
+  {
+   "name": "Amnesium Pty Ltd",
+   "abn": "",
+   "locality": "Weston Creek",
+   "state": "ACT",
+   "contracts": [
+    {
+     "value": 19721.2,
+     "buyer": "Australian Prudential Regulation Authority",
+     "buyerState": null,
+     "desc": "IT Maintenance",
+     "category": "",
+     "start": "2026-12-01",
+     "end": "2027-11-30",
+     "id": "CN4298218"
+    },
+    {
+     "value": 109001.0,
+     "buyer": "Australian Prudential Regulation Authority",
+     "buyerState": null,
+     "desc": "Cisco ISE Renewal - 2026-2029",
+     "category": "",
+     "start": "2026-12-13",
+     "end": "2029-12-12",
+     "id": "CN4298209"
+    },
+    {
+     "value": 45469.15,
+     "buyer": "Australian Prudential Regulation Authority",
+     "buyerState": null,
+     "desc": "Branch WAN Redundancy Solution",
+     "category": "",
+     "start": "2026-12-21",
+     "end": "2027-12-20",
+     "id": "CN4298201"
+    },
+    {
+     "value": 76851.49,
+     "buyer": "Department of Veterans' Affairs",
+     "buyerState": null,
+     "desc": "Open-Source Intelligence",
+     "category": "",
+     "start": "2027-01-10",
+     "end": "2028-01-09",
+     "id": "CN4298173"
+    },
+    {
+     "value": 90306.15,
+     "buyer": "Bureau of Meteorology",
+     "buyerState": null,
+     "desc": "AvePoint Cloud Governance Licensing",
+     "category": "",
+     "start": "2027-01-07",
+     "end": "2027-12-06",
+     "id": "CN4296707"
+    },
+    {
+     "value": 14008.63,
+     "buyer": "Australian Bureau of Statistics",
+     "buyerState": null,
+     "desc": "Citrix Services and Support",
+     "category": "",
+     "start": "2026-12-15",
+     "end": "2029-12-30",
+     "id": "CN4296923"
+    }
+   ],
+   "total": 355358,
+   "score": 8.0,
+   "interstate": false,
+   "why": [
+    "6 new government contracts in the last 7 days",
+    "work runs 37 months"
+   ],
+   "seenBefore": false
+  },
   {
    "name": "KONNEXUS PTY LTD",
    "abn": "",
@@ -137,30 +213,41 @@
    "seenBefore": true
   },
   {
-   "name": "Experian Australia Operations Pty Ltd",
+   "name": "Carbon Media Pty Ltd",
    "abn": "",
-   "locality": "Southbank (Efte)",
-   "state": "VIC",
+   "locality": "Bowen Hill",
+   "state": "QLD",
    "contracts": [
     {
-     "value": 151129.73,
-     "buyer": "Australian Taxation Office",
-     "buyerState": "NSW",
-     "desc": "Provision of electronic commercial information sources and services",
+     "value": 39468.0,
+     "buyer": "Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+     "buyerState": null,
+     "desc": "First Nations version of the Australian Air Passenger Travel Guide",
      "category": "",
-     "start": "2026-11-30",
-     "end": "2029-11-29",
-     "id": "CN4298021"
+     "start": "2026-11-22",
+     "end": "2026-12-30",
+     "id": "CN4298260"
+    },
+    {
+     "value": 329981.5,
+     "buyer": "Department of Home Affairs",
+     "buyerState": "ACT",
+     "desc": "First Nations Communication Services",
+     "category": "",
+     "start": "2027-01-03",
+     "end": "2027-09-29",
+     "id": "CN4297787"
     }
    ],
-   "total": 151130,
+   "total": 369450,
    "score": 7.0,
    "interstate": true,
    "why": [
-    "based in Southbank (Efte) VIC, delivering for Australian Taxation Office (NSW)",
-    "work runs 36 months"
+    "based in Bowen Hill QLD, delivering for Department of Home Affairs (Canberra)",
+    "2 new government contracts in the last 7 days",
+    "work runs 9 months"
    ],
-   "seenBefore": false
+   "seenBefore": true
   },
   {
    "name": "WORMALD AUSTRALIA PTY LTD",
@@ -198,32 +285,6 @@
     "work runs 6 months"
    ],
    "seenBefore": true
-  },
-  {
-   "name": "Sentinel Northern Australia Investm Pty Ltd ATF Sentinel Northern Austr",
-   "abn": "",
-   "locality": "Brisbane City",
-   "state": "QLD",
-   "contracts": [
-    {
-     "value": 109441.33,
-     "buyer": "Austrade",
-     "buyerState": "ACT",
-     "desc": "Austrade Adelaide needed to extend the office space to meet with the demands. Approached current landlord for more space",
-     "category": "",
-     "start": "2026-10-31",
-     "end": "2028-06-29",
-     "id": "CN4298142"
-    }
-   ],
-   "total": 109441,
-   "score": 7.0,
-   "interstate": true,
-   "why": [
-    "based in Brisbane City QLD, delivering for Austrade (Canberra)",
-    "work runs 20 months"
-   ],
-   "seenBefore": false
   },
   {
    "name": "CUSHMAN & WAKEFIELD PTY LTD",
@@ -330,6 +391,43 @@
    "seenBefore": true
   },
   {
+   "name": "CULTURAL PERSPECTIVES PTY LTD",
+   "abn": "",
+   "locality": "Redfern",
+   "state": "NSW",
+   "contracts": [
+    {
+     "value": 931700.0,
+     "buyer": "Australian Electoral Commission",
+     "buyerState": null,
+     "desc": "Specialist advice and services for CALD audiences",
+     "category": "",
+     "start": "2026-12-21",
+     "end": "2028-12-21",
+     "id": "CN4298244"
+    },
+    {
+     "value": 329923.45,
+     "buyer": "Department of Home Affairs",
+     "buyerState": "ACT",
+     "desc": "Multicultural Communication Services",
+     "category": "",
+     "start": "2027-01-03",
+     "end": "2027-09-29",
+     "id": "CN4297782"
+    }
+   ],
+   "total": 1261623,
+   "score": 5.0,
+   "interstate": true,
+   "why": [
+    "based in Redfern NSW, delivering for Department of Home Affairs (Canberra)",
+    "2 new government contracts in the last 7 days",
+    "work runs 24 months"
+   ],
+   "seenBefore": true
+  },
+  {
    "name": "NOUS GROUP PTY LTD",
    "abn": "",
    "locality": "Melbourne Law Courts",
@@ -344,52 +442,16 @@
      "start": "2027-01-10",
      "end": "2028-01-10",
      "id": "CN4297712"
-    },
-    {
-     "value": 220000.0,
-     "buyer": "Federal Court of Australia",
-     "buyerState": null,
-     "desc": "ABC Modelling and Charging Services",
-     "category": "",
-     "start": "2026-12-15",
-     "end": "2027-01-30",
-     "id": "CN4296542"
     }
    ],
-   "total": 2219000,
-   "score": 5.0,
+   "total": 1999000,
+   "score": 4.0,
    "interstate": true,
    "why": [
     "based in Melbourne Law Courts VIC, delivering for Department of Industry, Science and Resources (Canberra)",
-    "2 new government contracts in the last 7 days",
     "work runs 12 months"
    ],
    "seenBefore": true
-  },
-  {
-   "name": "O'CONNOR MARSDEN & ASSOCIATES (OCM)",
-   "abn": "",
-   "locality": "Sydney",
-   "state": "NSW",
-   "contracts": [
-    {
-     "value": 188123.4,
-     "buyer": "Digital Transformation Agency",
-     "buyerState": null,
-     "desc": "Internal Audit Services",
-     "category": "",
-     "start": "2026-12-20",
-     "end": "2027-12-23",
-     "id": "CN4297942"
-    }
-   ],
-   "total": 188123,
-   "score": 5.0,
-   "interstate": false,
-   "why": [
-    "work runs 12 months"
-   ],
-   "seenBefore": false
   },
   {
    "name": "LINDA WYSE & ASSOCIATES PTY. LTD.",
@@ -496,77 +558,48 @@
    "seenBefore": true
   },
   {
-   "name": "O'CONNOR MARSDEN and ASSOCIATES PTY LTD",
+   "name": "Charterpoint Pty Ltd",
    "abn": "",
-   "locality": "Canberra City",
+   "locality": "Manuka",
    "state": "ACT",
    "contracts": [
     {
-     "value": 373678.0,
-     "buyer": "Department of Veterans' Affairs",
+     "value": 33000.0,
+     "buyer": "Australian Federal Police",
      "buyerState": null,
-     "desc": "Financial Audit and Advisory Services",
+     "desc": "Provision of management advisory services",
      "category": "",
-     "start": "2026-10-15",
-     "end": "2027-02-15",
-     "id": "CN4298191"
+     "start": "2026-12-20",
+     "end": "2028-12-19",
+     "id": "CN4298282"
+    },
+    {
+     "value": 268225.0,
+     "buyer": "Australian National Audit Office",
+     "buyerState": null,
+     "desc": "Financial Statement Audit Services - Geoscience",
+     "category": "",
+     "start": "2026-12-13",
+     "end": "2029-10-30",
+     "id": "CN4296816"
+    },
+    {
+     "value": 32844.0,
+     "buyer": "Australian National Audit Office",
+     "buyerState": null,
+     "desc": "Financial Statement Audit Services 2026-29 - RAAF WRC",
+     "category": "",
+     "start": "2026-12-08",
+     "end": "2029-10-30",
+     "id": "CN4296814"
     }
    ],
-   "total": 373678,
+   "total": 334069,
    "score": 4.0,
    "interstate": false,
-   "why": [],
-   "seenBefore": false
-  },
-  {
-   "name": "CARBON MEDIA PTY LTD",
-   "abn": "",
-   "locality": "Fortitude Valley",
-   "state": "QLD",
-   "contracts": [
-    {
-     "value": 329981.5,
-     "buyer": "Department of Home Affairs",
-     "buyerState": "ACT",
-     "desc": "First Nations Communication Services",
-     "category": "",
-     "start": "2027-01-03",
-     "end": "2027-09-29",
-     "id": "CN4297787"
-    }
-   ],
-   "total": 329982,
-   "score": 4.0,
-   "interstate": true,
    "why": [
-    "based in Fortitude Valley QLD, delivering for Department of Home Affairs (Canberra)",
-    "work runs 9 months"
-   ],
-   "seenBefore": true
-  },
-  {
-   "name": "CULTURAL PERSPECTIVES PTY LTD",
-   "abn": "",
-   "locality": "Redfern",
-   "state": "NSW",
-   "contracts": [
-    {
-     "value": 329923.45,
-     "buyer": "Department of Home Affairs",
-     "buyerState": "ACT",
-     "desc": "Multicultural Communication Services",
-     "category": "",
-     "start": "2027-01-03",
-     "end": "2027-09-29",
-     "id": "CN4297782"
-    }
-   ],
-   "total": 329923,
-   "score": 4.0,
-   "interstate": true,
-   "why": [
-    "based in Redfern NSW, delivering for Department of Home Affairs (Canberra)",
-    "work runs 9 months"
+    "3 new government contracts in the last 7 days",
+    "work runs 35 months"
    ],
    "seenBefore": true
   },
@@ -617,27 +650,56 @@
    "seenBefore": true
   },
   {
-   "name": "THE SYDNEY INTERNATIONAL AIRPORT HOTEL OPERATIONS UNIT TRUST [774]",
+   "name": "Experian Australia Operations Pty Ltd",
    "abn": "",
-   "locality": "Mascot",
-   "state": "NSW",
+   "locality": "Southbank (Efte)",
+   "state": "VIC",
    "contracts": [
     {
-     "value": 124620.0,
-     "buyer": "Department of Climate Change, Energy, the Environment and Water",
-     "buyerState": null,
-     "desc": "2027/28 Expeditioner Assessment Centre Venue (Sydney) - Australian Antarctic Division",
+     "value": 151129.73,
+     "buyer": "Australian Taxation Office",
+     "buyerState": "NSW",
+     "desc": "Provision of electronic commercial information sources and services",
      "category": "",
-     "start": "2027-04-04",
-     "end": "2027-05-13",
-     "id": "CN4298107"
+     "start": "2026-11-30",
+     "end": "2029-11-29",
+     "id": "CN4298021"
     }
    ],
-   "total": 124620,
+   "total": 151130,
    "score": 4.0,
-   "interstate": false,
-   "why": [],
-   "seenBefore": false
+   "interstate": true,
+   "why": [
+    "based in Southbank (Efte) VIC, delivering for Australian Taxation Office (NSW)",
+    "work runs 36 months"
+   ],
+   "seenBefore": true
+  },
+  {
+   "name": "Sentinel Northern Australia Investm Pty Ltd ATF Sentinel Northern Austr",
+   "abn": "",
+   "locality": "Brisbane City",
+   "state": "QLD",
+   "contracts": [
+    {
+     "value": 109441.33,
+     "buyer": "Austrade",
+     "buyerState": "ACT",
+     "desc": "Austrade Adelaide needed to extend the office space to meet with the demands. Approached current landlord for more space",
+     "category": "",
+     "start": "2026-10-31",
+     "end": "2028-06-29",
+     "id": "CN4298142"
+    }
+   ],
+   "total": 109441,
+   "score": 4.0,
+   "interstate": true,
+   "why": [
+    "based in Brisbane City QLD, delivering for Austrade (Canberra)",
+    "work runs 20 months"
+   ],
+   "seenBefore": true
   },
   {
    "name": "WAIDT SERVICES AUSTRALIA PTY LTD",
@@ -676,42 +738,6 @@
    "seenBefore": true
   },
   {
-   "name": "Morpht Pty Ltd",
-   "abn": "",
-   "locality": "Sydney",
-   "state": "NSW",
-   "contracts": [
-    {
-     "value": 176054.91,
-     "buyer": "Australian Centre for Disease Control",
-     "buyerState": null,
-     "desc": "Maintenance of CDC.gov site",
-     "category": "",
-     "start": "2026-10-20",
-     "end": "2027-06-29",
-     "id": "CN4296608"
-    },
-    {
-     "value": 237820.0,
-     "buyer": "Australian Centre for Disease Control",
-     "buyerState": null,
-     "desc": "Support and maintenance services for the Australian Immunisation Handbook and NICC",
-     "category": "",
-     "start": "2026-11-30",
-     "end": "2028-06-29",
-     "id": "CN4296584"
-    }
-   ],
-   "total": 413875,
-   "score": 3.0,
-   "interstate": false,
-   "why": [
-    "2 new government contracts in the last 7 days",
-    "work runs 19 months"
-   ],
-   "seenBefore": true
-  },
-  {
    "name": "TERRACE SERVICES PTY LTD",
    "abn": "",
    "locality": "Barton",
@@ -744,87 +770,6 @@
    "why": [
     "2 new government contracts in the last 7 days",
     "work runs 12 months"
-   ],
-   "seenBefore": true
-  },
-  {
-   "name": "Charterpoint Pty Ltd",
-   "abn": "",
-   "locality": "Manuka",
-   "state": "ACT",
-   "contracts": [
-    {
-     "value": 268225.0,
-     "buyer": "Australian National Audit Office",
-     "buyerState": null,
-     "desc": "Financial Statement Audit Services - Geoscience",
-     "category": "",
-     "start": "2026-12-13",
-     "end": "2029-10-30",
-     "id": "CN4296816"
-    },
-    {
-     "value": 32844.0,
-     "buyer": "Australian National Audit Office",
-     "buyerState": null,
-     "desc": "Financial Statement Audit Services 2026-29 - RAAF WRC",
-     "category": "",
-     "start": "2026-12-08",
-     "end": "2029-10-30",
-     "id": "CN4296814"
-    }
-   ],
-   "total": 301069,
-   "score": 3.0,
-   "interstate": false,
-   "why": [
-    "2 new government contracts in the last 7 days",
-    "work runs 35 months"
-   ],
-   "seenBefore": true
-  },
-  {
-   "name": "Zephyr Environmental Pty Ltd",
-   "abn": "",
-   "locality": "Rozelle",
-   "state": "NSW",
-   "contracts": [
-    {
-     "value": 31566.7,
-     "buyer": "Clean Energy Regulator",
-     "buyerState": null,
-     "desc": "CER Greenhouse and Energy Audit Program 2026-27",
-     "category": "",
-     "start": "2026-12-13",
-     "end": "2027-05-13",
-     "id": "CN4296511"
-    },
-    {
-     "value": 45466.0,
-     "buyer": "Clean Energy Regulator",
-     "buyerState": null,
-     "desc": "CER Greenhouse and Energy Audit Program 2026-27",
-     "category": "",
-     "start": "2026-12-08",
-     "end": "2027-05-06",
-     "id": "CN4296500"
-    },
-    {
-     "value": 45466.0,
-     "buyer": "Clean Energy Regulator",
-     "buyerState": null,
-     "desc": "CER Greenhouse and Energy Audit Program 2026-27",
-     "category": "",
-     "start": "2026-12-08",
-     "end": "2027-05-06",
-     "id": "CN4296499"
-    }
-   ],
-   "total": 122499,
-   "score": 3.0,
-   "interstate": false,
-   "why": [
-    "3 new government contracts in the last 7 days"
    ],
    "seenBefore": true
   },
@@ -907,29 +852,6 @@
    "seenBefore": true
   },
   {
-   "name": "Sullivan, Sean James [165]",
-   "abn": "",
-   "locality": "Canberra City",
-   "state": "ACT",
-   "contracts": [
-    {
-     "value": 60902.0,
-     "buyer": "Department of Climate Change, Energy, the Environment and Water",
-     "buyerState": null,
-     "desc": "Independent Review Panel Member: BoM Strategic Review",
-     "category": "",
-     "start": "2027-01-03",
-     "end": "2027-05-30",
-     "id": "CN4298108"
-    }
-   ],
-   "total": 60902,
-   "score": 3.0,
-   "interstate": false,
-   "why": [],
-   "seenBefore": false
-  },
-  {
    "name": "Control and Electric Pty Ltd",
    "abn": "",
    "locality": "Fyshwick",
@@ -951,81 +873,6 @@
    "interstate": false,
    "why": [
     "work runs 49 months"
-   ],
-   "seenBefore": true
-  },
-  {
-   "name": "Cobalt Consulting Services Pty Limited",
-   "abn": "",
-   "locality": "Canberra",
-   "state": "ACT",
-   "contracts": [
-    {
-     "value": 900000.0,
-     "buyer": "Australian Financial Security Authority",
-     "buyerState": null,
-     "desc": "Advisory Services",
-     "category": "",
-     "start": "2026-12-31",
-     "end": "2029-12-29",
-     "id": "CN4296686"
-    }
-   ],
-   "total": 900000,
-   "score": 2.0,
-   "interstate": false,
-   "why": [
-    "work runs 36 months"
-   ],
-   "seenBefore": true
-  },
-  {
-   "name": "Circle T Industries Pty Ltd",
-   "abn": "",
-   "locality": "Port Melbourne",
-   "state": "VIC",
-   "contracts": [
-    {
-     "value": 874121.6,
-     "buyer": "Fair Work Commission",
-     "buyerState": null,
-     "desc": "Maintenance and support",
-     "category": "",
-     "start": "2026-12-02",
-     "end": "2027-12-14",
-     "id": "CN4296624"
-    }
-   ],
-   "total": 874122,
-   "score": 2.0,
-   "interstate": false,
-   "why": [
-    "work runs 13 months"
-   ],
-   "seenBefore": true
-  },
-  {
-   "name": "Whereto Research Based Consulting Pty Ltd",
-   "abn": "",
-   "locality": "Southbank",
-   "state": "VIC",
-   "contracts": [
-    {
-     "value": 649770.0,
-     "buyer": "Australian Digital Health Agency",
-     "buyerState": null,
-     "desc": "Research Program",
-     "category": "",
-     "start": "2026-12-06",
-     "end": "2027-07-05",
-     "id": "CN4296585"
-    }
-   ],
-   "total": 649770,
-   "score": 2.0,
-   "interstate": false,
-   "why": [
-    "work runs 7 months"
    ],
    "seenBefore": true
   },
@@ -1080,31 +927,6 @@
    "seenBefore": true
   },
   {
-   "name": "J P CONSULTING (AUST) PTY LTD",
-   "abn": "",
-   "locality": "Albion",
-   "state": "QLD",
-   "contracts": [
-    {
-     "value": 487872.0,
-     "buyer": "Australian Digital Health Agency",
-     "buyerState": null,
-     "desc": "Strategic and Technical Advisory Services",
-     "category": "",
-     "start": "2026-12-15",
-     "end": "2027-12-14",
-     "id": "CN4296579"
-    }
-   ],
-   "total": 487872,
-   "score": 2.0,
-   "interstate": false,
-   "why": [
-    "work runs 12 months"
-   ],
-   "seenBefore": true
-  },
-  {
    "name": "MINTERELLISON CONSULTING PTY LIMITE",
    "abn": "",
    "locality": "Canberra",
@@ -1155,27 +977,27 @@
    "seenBefore": true
   },
   {
-   "name": "Brown James (NSW) Pty Ltd",
+   "name": "O'CONNOR MARSDEN & ASSOCIATES (OCM)",
    "abn": "",
    "locality": "Sydney",
    "state": "NSW",
    "contracts": [
     {
-     "value": 179597.0,
-     "buyer": "Australian Digital Health Agency",
+     "value": 188123.4,
+     "buyer": "Digital Transformation Agency",
      "buyerState": null,
-     "desc": "Project Management Services",
+     "desc": "Internal Audit Services",
      "category": "",
-     "start": "2026-12-10",
-     "end": "2027-06-29",
-     "id": "CN4296592"
+     "start": "2026-12-20",
+     "end": "2027-12-23",
+     "id": "CN4297942"
     }
    ],
-   "total": 179597,
+   "total": 188123,
    "score": 2.0,
    "interstate": false,
    "why": [
-    "work runs 7 months"
+    "work runs 12 months"
    ],
    "seenBefore": true
   },
@@ -1378,6 +1200,52 @@
    "seenBefore": true
   },
   {
+   "name": "O'CONNOR MARSDEN and ASSOCIATES PTY LTD",
+   "abn": "",
+   "locality": "Canberra City",
+   "state": "ACT",
+   "contracts": [
+    {
+     "value": 373678.0,
+     "buyer": "Department of Veterans' Affairs",
+     "buyerState": null,
+     "desc": "Financial Audit and Advisory Services",
+     "category": "",
+     "start": "2026-10-15",
+     "end": "2027-02-15",
+     "id": "CN4298191"
+    }
+   ],
+   "total": 373678,
+   "score": 1.0,
+   "interstate": false,
+   "why": [],
+   "seenBefore": true
+  },
+  {
+   "name": "THE SYDNEY INTERNATIONAL AIRPORT HOTEL OPERATIONS UNIT TRUST [774]",
+   "abn": "",
+   "locality": "Mascot",
+   "state": "NSW",
+   "contracts": [
+    {
+     "value": 124620.0,
+     "buyer": "Department of Climate Change, Energy, the Environment and Water",
+     "buyerState": null,
+     "desc": "2027/28 Expeditioner Assessment Centre Venue (Sydney) - Australian Antarctic Division",
+     "category": "",
+     "start": "2027-04-04",
+     "end": "2027-05-13",
+     "id": "CN4298107"
+    }
+   ],
+   "total": 124620,
+   "score": 1.0,
+   "interstate": false,
+   "why": [],
+   "seenBefore": true
+  },
+  {
    "name": "The Institute of Veterans' Advocacy",
    "abn": "",
    "locality": "Canberra",
@@ -1398,31 +1266,6 @@
    "score": 1.0,
    "interstate": false,
    "why": [],
-   "seenBefore": true
-  },
-  {
-   "name": "CUBESYS PTY LTD",
-   "abn": "",
-   "locality": "Sydney",
-   "state": "NSW",
-   "contracts": [
-    {
-     "value": 71425.26,
-     "buyer": "Australian Centre for Disease Control",
-     "buyerState": null,
-     "desc": "Contact Cubesys for the Azure Managed Services for the National Alert System for Critical Antimicrobial Resistances (CARAlert) platform",
-     "category": "",
-     "start": "2026-12-31",
-     "end": "2028-06-29",
-     "id": "CN4296581"
-    }
-   ],
-   "total": 71425,
-   "score": 1.0,
-   "interstate": false,
-   "why": [
-    "work runs 18 months"
-   ],
    "seenBefore": true
   },
   {
@@ -1536,29 +1379,6 @@
    "seenBefore": true
   },
   {
-   "name": "RSM Australia Pty Ltd as Trustee for Birdanco Practice tust trading as RMS",
-   "abn": "",
-   "locality": "Sydeny",
-   "state": "NSW",
-   "contracts": [
-    {
-     "value": 76698.33,
-     "buyer": "Clean Energy Regulator",
-     "buyerState": null,
-     "desc": "CER Greenhouse and Energy Audit Program 2026-27",
-     "category": "",
-     "start": "2026-12-08",
-     "end": "2027-05-06",
-     "id": "CN4296498"
-    }
-   ],
-   "total": 76698,
-   "score": 0.0,
-   "interstate": false,
-   "why": [],
-   "seenBefore": true
-  },
-  {
    "name": "Connect Services NT",
    "abn": "",
    "locality": "Howard Springs",
@@ -1576,6 +1396,29 @@
     }
    ],
    "total": 63648,
+   "score": 0.0,
+   "interstate": false,
+   "why": [],
+   "seenBefore": true
+  },
+  {
+   "name": "Sullivan, Sean James [165]",
+   "abn": "",
+   "locality": "Canberra City",
+   "state": "ACT",
+   "contracts": [
+    {
+     "value": 60902.0,
+     "buyer": "Department of Climate Change, Energy, the Environment and Water",
+     "buyerState": null,
+     "desc": "Independent Review Panel Member: BoM Strategic Review",
+     "category": "",
+     "start": "2027-01-03",
+     "end": "2027-05-30",
+     "id": "CN4298108"
+    }
+   ],
+   "total": 60902,
    "score": 0.0,
    "interstate": false,
    "why": [],
