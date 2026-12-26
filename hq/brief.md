@@ -1,40 +1,40 @@
-# Site Factory brief — Fri 25 Dec 2026 (generated 01:41 UTC)
+# Site Factory brief — Sat 26 Dec 2026 (generated 01:35 UTC)
 
 _Auto-written daily by scripts/hq/brief.py. Read this first in any new chat. Refresh: scripts/claude/brief.sh_
 
 ## Headline
 
-Revenue to date **A$0.00** · sprint "First $1" ends in 17 days · Simon has **11** open items (~100 min)
+Revenue to date **A$0.00** · sprint "First $1" ends in 16 days · Simon has **11** open items (~100 min)
 
 ## Traffic (last 28 days)
 
 | Site | Station | Views (prev) | Last 7 days | CTA clicks | Google clicks / impressions |
 |---|---|---|---|---|---|
-| movietrailer.channel | Measure | 100 (70) | 4 8 1 3 10 3 13 | watch_more 3, swipe_film 1, disc 1 | 0 / 116 |
-| victours.com.au | Launch | 144 (50) | 1 4 2 7 18 3 19 | map 1, website 1 | 0 / 1873 |
-| Community Help Co | Launch | 107 (142) | 12 9 5 1 8 5 8 | journal_90 6, google_reviews 1, journal_1 1 | 10 / 498 |
+| movietrailer.channel | Measure | 109 (71) | 8 1 3 10 3 13 10 | watch_more 3, swipe_film 1, disc 1 | 0 / 112 |
+| victours.com.au | Launch | 198 (45) | 4 2 7 18 3 19 54 | map 1, website 1 | 0 / 1875 |
+| Community Help Co | Launch | 109 (137) | 5 1 8 5 8 3 2 | journal_90 6, google_reviews 1, journal_1 1 | 12 / 521 |
 | tradeadmin.com.au | Launch | 78 (50) | 4 1 2 3 1 9 8 | 0 | 4 / 1457 |
 
-- **movietrailer.channel** (stats 7h ago) — top pages: / 46, /browse 8, /watch 8, /free-classic-movies 5, /discover 4
-  - Google: "the prestige trailer" 31 impr, pos 64.2; "wes anderson movies" 22 impr, pos 84.8; "batman begins movie trailer" 17 impr, pos 56.6; "1999 box office" 17 impr, pos 68.6; "trailer for the last jedi" 8 impr, pos 92.5
-- **victours.com.au** (stats 7h ago) — top pages: / 34, /bairnsdale/eat 8, /weekends 3, /day-trips 3, /road-trips 2
-  - Google: "lakes entrance" 143 impr, pos 78.3; "1004 mornington-flinders road red hill vic 3937" 140 impr, pos 69; "kyneton" 137 impr, pos 79.7; "blowhard hut" 97 impr, pos 79.2; "dromana" 97 impr, pos 85.7
-- **Community Help Co** (stats 31h ago) — top pages: / 27, /free-daily-journal 23, /contact 7, /job-catalyst 5, /resume-builder 4
-  - Google: "community services placement" 235 impr, pos 7.2; "90 day gratitude journal" 124 impr, pos 11.5; "resume help com" 33 impr, pos 23.2; "simon farrugia" 25 impr, pos 11.3; "jobfinder" 25 impr, pos 17.8
-- **tradeadmin.com.au** (stats 7h ago) — top pages: /quote-builder 23, / 15, /job-management-software 9, /electrician-quote-template 5, /which-job-app 3
+- **movietrailer.channel** (stats 7h ago) — top pages: / 49, /browse 8, /watch 8, /free-classic-movies 5, /discover 4
+  - Google: "the prestige trailer" 27 impr, pos 64; "wes anderson movies" 22 impr, pos 84.8; "batman begins movie trailer" 17 impr, pos 56.6; "1999 box office" 15 impr, pos 68.1; "trailer for the last jedi" 8 impr, pos 92.5
+- **victours.com.au** (stats 7h ago) — top pages: / 36, /bairnsdale/eat 9, /weekends 3, /day-trips 3, /about 2
+  - Google: "lakes entrance" 143 impr, pos 78.4; "kyneton" 136 impr, pos 79.6; "1004 mornington-flinders road red hill vic 3937" 135 impr, pos 69.3; "dromana" 101 impr, pos 85.6; "blowhard hut" 97 impr, pos 79.2
+- **Community Help Co** (stats 7h ago) — top pages: / 27, /free-daily-journal 24, /contact 7, /resume-builder 5, /job-catalyst 5
+  - Google: "community services placement" 230 impr, pos 7.3; "90 day gratitude journal" 146 impr, pos 11.2; "resume help com" 40 impr, pos 23.2; "simon farrugia" 26 impr, pos 10.8; "jobfinder" 23 impr, pos 17.7
+- **tradeadmin.com.au** (stats 31h ago) — top pages: /quote-builder 23, / 15, /job-management-software 9, /electrician-quote-template 5, /which-job-app 3
   - Google: "servicem8 vs tradify" 329 impr, pos 68.7; "job management app australia" 322 impr, pos 71.5; "tradesman quote template" 106 impr, pos 78.7; "best invoice app for tradesmen" 91 impr, pos 75; "servicem8 pricing" 88 impr, pos 54.2
 
-Latest milestones: 2026-12-13 backyard-wild: YouTube channel views crossed 5,000 (5,133); 2026-12-15 trade-admin: Best day ever: 25 visits (13 Dec); 2026-12-18 backyard-wild: YouTube channel views crossed 10,000 (11,435)
+Latest milestones: 2026-12-15 trade-admin: Best day ever: 25 visits (13 Dec); 2026-12-18 backyard-wild: YouTube channel views crossed 10,000 (11,435); 2026-12-26 vic: Best day ever: 54 visits (24 Dec), 53 direct, likely automated; also daily visits crossed 50
 
 ## Confidence
 
-90 days: **red** (1 green, 0 amber, 4 red · trend up on 1, down on 1 of 5 sites). This week (repo work): site check fixes cleared 5/3 green, site improvements shipped 3/3 green, your to-dos done 0/3 red. Outreach and the top line: IMN HQ Home.
+90 days: **red** (1 green, 0 amber, 4 red · trend up on 1, down on 0 of 5 sites). This week (repo work): site check fixes cleared 5/3 green, site improvements shipped 2/3 amber, your to-dos done 0/3 red. Outreach and the top line: IMN HQ Home.
 
-- movietrailer.channel: red, trend flat — 100 visits vs 2,014 expected by day 69 (5% of pace)
-- victours.com.au: red, trend flat — 144 visits vs 628 expected by day 66 (23% of pace)
+- movietrailer.channel: red, trend flat — 109 visits vs 2,058 expected by day 70 (5% of pace)
+- victours.com.au: red, trend flat — 198 visits vs 642 expected by day 67 (31% of pace)
 - Community Help Co: green, trend up — no 90-day target yet: judged on trend only
-- tradeadmin.com.au: red, trend flat — 78 visits vs 167 expected by day 61 (47% of pace)
-- mypaycalc.com.au: red, trend down — 32 visits vs 756 expected by day 57 (4% of pace)
+- tradeadmin.com.au: red, trend flat — 78 visits vs 172 expected by day 62 (45% of pace)
+- mypaycalc.com.au: red, trend flat — 33 visits vs 776 expected by day 58 (4% of pace)
 
 ## Site check
 
@@ -56,28 +56,28 @@ Portfolio A$0–0 · profit A$-23.90/month (12-month average) · IMN HQ → Valu
 
 ## Health
 
-- AI worker `discountmate-worker` reported a problem 0.3 days ago: no changes: direct store fetches were blocked by a permission gate (PROVENANCE_REQUIRED, 33 URLs); search-then-fetch worked but returned an undated stored copy, so nothing was verified as of 2026-12-2
+- AI worker `discountmate-worker` reported a problem 1.3 days ago: no changes: direct store fetches were blocked by a permission gate (PROVENANCE_REQUIRED, 33 URLs); search-then-fetch worked but returned an undated stored copy, so nothing was verified as of 2026-12-2
 
 ## Pipeline jobs (last run)
 
 - ✅ `intake` 2h ago: Intake: 0 new trailer(s) queued.
-- ✅ `enrich` 5h ago: Enrich: looked at 5, published 5 (Can't Hardly Wait (1998) → /movies/cant-hardly-wait-1998; Once Upon a Time in China (1991) → /movies/once-
-- ✅ `stats` 7h ago: vic: 144 views, 2 CTA clicks, 0 Google clicks. | trailers: 100 views, 5 CTA clicks, 0 Google clicks. | discountmate: 35 views, 3 CTA clicks,
-- ✅ `catalogue` 2d ago: Catalogue: queued 30 film(s): Real Genius (1985): 27310/mo, Iron Eagle (1986): 23080/mo, Ransom (1996): 22290/mo, The Big Sleep (1946): 2225
-- ✅ `competition` 3d ago: Competition: checked 4; 13 still to check (run again). | Rail travel times between NSW stations: openness 0/100; big players none (US$0). | 
-- ✅ `niches` 4d ago: Niches: scored 0 of 0. | Calibrated from 552 page views, 1 affiliate clicks and 0 reported sales (trailers, vic, community-help-co, trade-ad
-- ✅ `discover` 5d ago: Discover: screened 13 new ideas for US$0.21; 3 promoted to scoring: Ferry and island day tour prices by Puget Sound port (1 free domains), W
-- ✅ `indexcheck-paycalc` 10d ago: MyPayCalc: 34 of 34 pages inspected. Submitted and indexed: 25 · URL is unknown to Google: 9
-- ✅ `indexcheck-vic` 10d ago: Vic Tours: 34 of 34 pages inspected. Submitted and indexed: 26 · Discovered – currently not indexed: 4 · URL is unknown to Google: 4
-- ✅ `towns` 18d ago: Towns: top 5 by searches: Melbourne CBD 97,200, Geelong 38,400, Southbank 36,880, Ballarat 32,800, Mornington Peninsula 23,800. | Looked up 
-- ✅ `ratings` 18d ago: Ratings: checked 18, updated 2, facts added to 2; 178 never checked. | Once Upon a Time in Hollywood: added plot, box office | Once Upon a T
-- ✅ `travel` 19d ago: 36 searches, 9 calls, US$0.099. Top now: Sydney 33.5, Travel insurance 33, Melbourne 31, Brisbane 21.8, Perth 19.
-- ✅ `collections` 21d ago: Collections: created 3: 90s Drama Movies (69 films, 890/mo) → /discover/90s-drama-movies; 90s Adventure Movies (36 films, 460/mo) → /discove
-- ❌ `collcheck` 22d ago: DataForSEO dataforseo_labs/google/bulk_traffic_estimation/live: Invalid Field: 'targets'.
-- ✅ `demand` 22d ago: Demand: 35 searches analysed; 0 film ideas, 0 new collection ideas. Saved to reports/trailers/demand-2026-11.md.
-- ✅ `recheck` 23d ago: Recheck: looked at 4, published 0. Queue: 4 waiting for OMDb, 14 need review.
-- ✅ `indexcheck` 31d ago: MovieTrailer.Channel: 34 of 34 pages inspected. Discovered – currently not indexed: 16 · URL is unknown to Google: 10 · Submitted and indexe
-- ✅ `keywords` 65d ago: Victorian road trips and itineraries: day trips from melbourne 2900, great alpine road 1900, weekend getaways from melbourne 1900, romantic 
+- ✅ `enrich` 5h ago: Enrich: looked at 0, published 0. Queue: 1 waiting for OMDb, 5 need review.
+- ✅ `stats` 7h ago: community-help-co: 109 views, 8 CTA clicks, 12 Google clicks. | vic: 198 views, 2 CTA clicks, 0 Google clicks. | trailers: 109 views, 5 CTA 
+- ✅ `catalogue` 3d ago: Catalogue: queued 30 film(s): Real Genius (1985): 27310/mo, Iron Eagle (1986): 23080/mo, Ransom (1996): 22290/mo, The Big Sleep (1946): 2225
+- ✅ `competition` 4d ago: Competition: checked 4; 13 still to check (run again). | Rail travel times between NSW stations: openness 0/100; big players none (US$0). | 
+- ✅ `niches` 5d ago: Niches: scored 0 of 0. | Calibrated from 552 page views, 1 affiliate clicks and 0 reported sales (trailers, vic, community-help-co, trade-ad
+- ✅ `discover` 6d ago: Discover: screened 13 new ideas for US$0.21; 3 promoted to scoring: Ferry and island day tour prices by Puget Sound port (1 free domains), W
+- ✅ `indexcheck-paycalc` 11d ago: MyPayCalc: 34 of 34 pages inspected. Submitted and indexed: 25 · URL is unknown to Google: 9
+- ✅ `indexcheck-vic` 11d ago: Vic Tours: 34 of 34 pages inspected. Submitted and indexed: 26 · Discovered – currently not indexed: 4 · URL is unknown to Google: 4
+- ✅ `towns` 19d ago: Towns: top 5 by searches: Melbourne CBD 97,200, Geelong 38,400, Southbank 36,880, Ballarat 32,800, Mornington Peninsula 23,800. | Looked up 
+- ✅ `ratings` 19d ago: Ratings: checked 18, updated 2, facts added to 2; 178 never checked. | Once Upon a Time in Hollywood: added plot, box office | Once Upon a T
+- ✅ `travel` 20d ago: 36 searches, 9 calls, US$0.099. Top now: Sydney 33.5, Travel insurance 33, Melbourne 31, Brisbane 21.8, Perth 19.
+- ✅ `collections` 22d ago: Collections: created 3: 90s Drama Movies (69 films, 890/mo) → /discover/90s-drama-movies; 90s Adventure Movies (36 films, 460/mo) → /discove
+- ❌ `collcheck` 23d ago: DataForSEO dataforseo_labs/google/bulk_traffic_estimation/live: Invalid Field: 'targets'.
+- ✅ `demand` 23d ago: Demand: 35 searches analysed; 0 film ideas, 0 new collection ideas. Saved to reports/trailers/demand-2026-11.md.
+- ✅ `recheck` 24d ago: Recheck: looked at 4, published 0. Queue: 4 waiting for OMDb, 14 need review.
+- ✅ `indexcheck` 32d ago: MovieTrailer.Channel: 34 of 34 pages inspected. Discovered – currently not indexed: 16 · URL is unknown to Google: 10 · Submitted and indexe
+- ✅ `keywords` 66d ago: Victorian road trips and itineraries: day trips from melbourne 2900, great alpine road 1900, weekend getaways from melbourne 1900, romantic 
 
 ## Simon's list (open)
 
@@ -104,6 +104,7 @@ Portfolio A$0–0 · profit A$-23.90/month (12-month average) · IMN HQ → Valu
 
 ## Open GitHub issues
 
+- #30 Site Factory health check: something needs attention [health]
 - #29 Site check: communityhelp.com.au has something broken [sitecheck]
 - #28 Site check: victours.com.au has something broken [sitecheck]
 - #26 Site check: imnetwork.com.au has something broken [sitecheck]
@@ -112,8 +113,25 @@ Portfolio A$0–0 · profit A$-23.90/month (12-month average) · IMN HQ → Valu
 
 ## Changes in the last 7 days
 
-100 commits (17 automated data updates). Hand-made changes:
+100 commits (15 automated data updates). Hand-made changes:
 
+- 2026-12-26 Backyard Wild status for the wallpaper
+- 2026-12-26 Leads: daily call list [skip ci]
+- 2026-12-25 Backyard Wild status for the wallpaper
+- 2026-12-25 Site check: nothing due today [skip ci]
+- 2026-12-25 HQ: morning-report run [skip ci]
+- 2026-12-25 HQ: milestone vic best day 54 visits [skip ci]
+- 2026-12-25 HQ: outreach snapshot
+- 2026-12-25 Backyard Wild status for the wallpaper
+- 2026-12-25 Backyard Wild status for the wallpaper
+- 2026-12-25 Backyard Wild status for the wallpaper
+- 2026-12-25 Backyard Wild status for the wallpaper
+- 2026-12-25 Backyard Wild status for the wallpaper
+- 2026-12-25 Backyard Wild status for the wallpaper
+- 2026-12-25 Backyard Wild status for the wallpaper
+- 2026-12-25 Backyard Wild status for the wallpaper
+- 2026-12-25 Backyard Wild status for the wallpaper
+- 2026-12-25 Backyard Wild status for the wallpaper
 - 2026-12-25 Backyard Wild status for the wallpaper
 - 2026-12-25 Leads: daily call list [skip ci]
 - 2026-12-24 Site check: nothing due today [skip ci]
@@ -122,23 +140,6 @@ Portfolio A$0–0 · profit A$-23.90/month (12-month average) · IMN HQ → Valu
 - 2026-12-24 Backyard Wild status for the wallpaper
 - 2026-12-24 Backyard Wild status for the wallpaper
 - 2026-12-24 HQ: discountmate-worker run [skip ci]
-- 2026-12-24 Backyard Wild status for the wallpaper
-- 2026-12-24 Backyard Wild status for the wallpaper
-- 2026-12-24 Backyard Wild status for the wallpaper
-- 2026-12-24 Backyard Wild status for the wallpaper
-- 2026-12-24 Backyard Wild status for the wallpaper
-- 2026-12-24 Backyard Wild status for the wallpaper
-- 2026-12-24 Backyard Wild status for the wallpaper
-- 2026-12-24 Backyard Wild status for the wallpaper
-- 2026-12-24 Backyard Wild status for the wallpaper
-- 2026-12-24 Leads: daily call list [skip ci]
-- 2026-12-23 Site check: mypaycalc.com.au A 92 (-1) · discountmate.com.au B 89 (-2) · imnetwork.com.au A 93 (+0) [skip ci]
-- 2026-12-23 HQ: auto-fix run [skip ci]
-- 2026-12-23 Backyard Wild status for the wallpaper
-- 2026-12-23 HQ: morning-report run [skip ci]
-- 2026-12-23 HQ: outreach snapshot
-- 2026-12-23 Backyard Wild status for the wallpaper
-- 2026-12-23 Backyard Wild status for the wallpaper
 
 ## Where things live
 
