@@ -2132,35 +2132,35 @@ _Seeds: wedding venues in Austin under 10000, average caterer cost per guest Den
 
 Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits × affiliate clicks × conversion × payout (average of the top 3 matching programmes), plus display ads. These numbers rank ideas against each other; they are not forecasts. They get replaced by our own measured rates as our sites earn.
 
-**Model:** Calibrated from 731 page views, 1 affiliate clicks and 0 reported sales (trailers, vic, community-help-co, trade-admin, paycalc, simon-says-travel, imn, discountmate): click rate 3.7% (assumed 5.0%), conversion 5.0% (assumed 5.0%). The assumption weighs as much as 2,000 views / 200 clicks, so real data takes over as it grows.
+**Model:** Calibrated from 783 page views, 1 affiliate clicks and 0 reported sales (trailers, vic, community-help-co, trade-admin, paycalc, simon-says-travel, imn, discountmate): click rate 3.6% (assumed 5.0%), conversion 5.0% (assumed 5.0%). The assumption weighs as much as 2,000 views / 200 clicks, so real data takes over as it grows.
 
 | Idea | Market | Visits/mo (mid) | Est. revenue/mo (low · mid · high) | Avg payout per sale | Score |
 |---|---|---:|---|---:|---:|
-| Dog breeds | United States | 274,520 | $1,330 · **$12,203** · $58,448 | $18.33 | 75 |
-| US national parks and hiking trails | United States | 89,156 | $284 · **$2,425** · $11,116 | $9 | 74 |
-| US take-home pay by salary and state | United States | 58,948 | $306 · **$2,391** · $10,303 | $9 | 77 |
-| Anime: where to watch and watch order | United States | 102,419 | $192 · **$1,394** · $5,665 | $1.7 | 70 |
-| TV shows: where to watch | United States | 27,719 | $108 · **$752** · $2,939 | $1.7 | 73 |
-| Video games: release dates and trailers | United States | 70,520 | $57 · **$433** · $1,833 | $1.17 | 62 |
-| AU pay and tax calculators (take-home pay by salary) | Australia | 8,647 | $45 · **$351** · $1,511 | $9 | 76 |
-| US cost of living by city | United States | 6,358 | $33 · **$297** · $1,407 | $18.33 | 66 |
-| Book series in reading order | United States | 24,564 | $21 · **$163** · $700 | $1.43 | 53 |
-| Victoria: where to stay by town | Australia | 3,903 | $15 · **$129** · $594 | $11.33 | 66 |
-| AU electric car running costs vs petrol by model | Australia | 2,312 | $11 · **$91** · $409 | $11.5 | 69 |
-| Movie soundtracks and film music | United States | 11,888 | $10 · **$79** · $339 | $1.43 | 53 |
-| Car rental cost by airport and car type | United States | 1,815 | $10 · **$78** · $340 | $10.33 | 69 |
-| AU stamp duty and home buying costs by state | Australia | 2,985 | $11 · **$77** · $297 | $1 | 64 |
-| Board games | United States | 11,226 | $10 · **$74** · $316 | $1.4 | 61 |
-| Victoria: things to do by town | Australia | 1,769 | $5 · **$46** · $222 | $11.33 | 60 |
-| Retro game finder: where to play classic games today (US) | United States | 6,967 | $5 · **$39** · $161 | $0.87 | 58 |
-| AU electricity prices by postcode and retailer | Australia | 604 | $3 · **$20** · $83 | $5 | 61 |
-| AU solar and home battery payback by postcode | Australia | 624 | $3 · **$19** · $77 | $3.5 | 66 |
-| Victoria: where to eat by town | Australia | 779 | $2 · **$16** · $78 | $9 | 51 |
+| Dog breeds | United States | 274,520 | $1,314 · **$12,030** · $57,562 | $18.33 | 75 |
+| US national parks and hiking trails | United States | 89,156 | $281 · **$2,397** · $10,975 | $9 | 74 |
+| US take-home pay by salary and state | United States | 58,948 | $304 · **$2,373** · $10,210 | $9 | 77 |
+| Anime: where to watch and watch order | United States | 102,419 | $191 · **$1,388** · $5,635 | $1.7 | 70 |
+| TV shows: where to watch | United States | 27,719 | $108 · **$750** · $2,930 | $1.7 | 73 |
+| Video games: release dates and trailers | United States | 70,520 | $57 · **$431** · $1,818 | $1.17 | 62 |
+| AU pay and tax calculators (take-home pay by salary) | Australia | 8,647 | $45 · **$348** · $1,498 | $9 | 76 |
+| US cost of living by city | United States | 6,358 | $33 · **$293** · $1,387 | $18.33 | 66 |
+| Book series in reading order | United States | 24,564 | $21 · **$162** · $694 | $1.43 | 53 |
+| Victoria: where to stay by town | Australia | 3,903 | $15 · **$127** · $586 | $11.33 | 66 |
+| AU electric car running costs vs petrol by model | Australia | 2,312 | $11 · **$90** · $405 | $11.5 | 69 |
+| Movie soundtracks and film music | United States | 11,888 | $10 · **$78** · $336 | $1.43 | 53 |
+| AU stamp duty and home buying costs by state | Australia | 2,985 | $11 · **$77** · $296 | $1 | 64 |
+| Car rental cost by airport and car type | United States | 1,815 | $10 · **$77** · $337 | $10.33 | 69 |
+| Board games | United States | 11,226 | $9 · **$73** · $314 | $1.4 | 61 |
+| Victoria: things to do by town | Australia | 1,769 | $5 · **$45** · $219 | $11.33 | 60 |
+| Retro game finder: where to play classic games today (US) | United States | 6,967 | $5 · **$39** · $160 | $0.87 | 58 |
+| AU electricity prices by postcode and retailer | Australia | 604 | $3 · **$20** · $82 | $5 | 61 |
+| AU solar and home battery payback by postcode | Australia | 624 | $3 · **$19** · $76 | $3.5 | 66 |
+| Victoria: where to eat by town | Australia | 779 | $2 · **$16** · $76 | $9 | 51 |
 | Australian clothing brands directory (beason.com.au) | Australia | 949 | $2 · **$14** · $62 | $3.5 | 50 |
 | Amusement and water park ticket cost by region | United States | 318 | $1 · **$7** · $35 | $9 | 52 |
 | AU suburb profiles: prices, rent and demographics | Australia | 134 | $1 · **$5** · $21 | $9 | 55 |
 | Pet-friendly RV and campground by park | United States | 86 | $0 · **$4** · $18 | $18.33 | 52 |
-| Australian winter wear: beanies, jackets and knitwear | Australia | 122 | $0 · **$3** · $14 | $9 | 50 |
+| Australian winter wear: beanies, jackets and knitwear | Australia | 122 | $0 · **$3** · $13 | $9 | 50 |
 | Dog-friendly hotels by city | United States | 55 | $0 · **$3** · $14 | $18.33 | 54 |
 | Retro game finder: where to play classic games today (AU) | Australia | 423 | $0 · **$2** · $10 | $1 | 42 |
 | US public library branches by city | United States | 226 | $0 · **$2** · $9 | $1.43 | 46 |
@@ -2315,6 +2315,12 @@ Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits �
 | Amazon Associates US: physical books | 4.5% | easy | Same Associates account | approved |
 | Amazon Associates US: DVD and Blu-ray | 2.5% | easy | Same Associates account | approved |
 
+### AU stamp duty and home buying costs by state
+
+| Programme | Pays | Approval | To qualify | Status |
+|---|---|---|---|---|
+| Amazon Associates Australia | By category (third-party table, 2021): 9% pet, outdoors, home; 5.5% books; 5% electronics; 3.5% DVD/Blu-ray; 2% digital video; 4% other | easy | Separate amazon.com.au account; 3 qualifying sales within 180 days or the account closes | not applied |
+
 ### Car rental cost by airport and car type
 
 | Programme | Pays | Approval | To qualify | Status |
@@ -2322,12 +2328,6 @@ Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits �
 | Discover Cars / Rentalcars (car hire) | 70% of Discover Cars' profit on the hire + 30% of Full Coverage revenue (their worked example: ~£17 on a 7-day hire) | easy | Free sign-up with your website URL; no stated traffic minimum. Paid monthly by PayPal or wire. | approved |
 | Expedia Group Affiliate | ~2–6% by product | moderate | Travel content site | approved |
 | Travel insurance (World Nomads, SafetyWing, Allianz) | ~10–40% | moderate | check | not applied |
-
-### AU stamp duty and home buying costs by state
-
-| Programme | Pays | Approval | To qualify | Status |
-|---|---|---|---|---|
-| Amazon Associates Australia | By category (third-party table, 2021): 9% pet, outdoors, home; 5.5% books; 5% electronics; 3.5% DVD/Blu-ray; 2% digital video; 4% other | easy | Separate amazon.com.au account; 3 qualifying sales within 180 days or the account closes | not applied |
 
 ### Board games
 
