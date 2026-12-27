@@ -1,6 +1,6 @@
 {
  "_source": "OpenStreetMap routing (OSRM car profile, routing.openstreetmap.de). Estimates with no traffic. Data © OpenStreetMap contributors (ODbL).",
- "fetchedAt": "2026-12-20T21:10:23+00:00",
+ "fetchedAt": "2026-12-27T21:10:02+00:00",
  "from": {
   "name": "Melbourne CBD",
   "centre": [
@@ -30,7 +30,7 @@
      "km": 31
     },
     "anglesea": {
-     "mins": 38,
+     "mins": 37,
      "km": 36
     },
     "werribee": {
@@ -70,7 +70,7 @@
    }
   },
   "ballarat": {
-   "mins": 91,
+   "mins": 92,
    "km": 114,
    "near": {
     "daylesford": {
@@ -79,7 +79,7 @@
     },
     "bacchus-marsh": {
      "mins": 44,
-     "km": 57
+     "km": 58
     },
     "maryborough": {
      "mins": 60,
@@ -190,16 +190,16 @@
    }
   },
   "bright": {
-   "mins": 241,
-   "km": 315,
+   "mins": 242,
+   "km": 314,
    "near": {
     "harrietville": {
      "mins": 23,
      "km": 25
     },
     "myrtleford": {
-     "mins": 27,
-     "km": 31
+     "mins": 28,
+     "km": 30
     },
     "mount-hotham": {
      "mins": 45,
@@ -207,14 +207,14 @@
     },
     "beechworth": {
      "mins": 52,
-     "km": 58
+     "km": 57
     },
     "mount-buller": {
      "mins": 173,
      "km": 187
     },
     "omeo": {
-     "mins": 103,
+     "mins": 104,
      "km": 109
     }
    }
@@ -244,7 +244,7 @@
      "km": 97
     },
     "colac": {
-     "mins": 88,
+     "mins": 87,
      "km": 107
     }
    }
@@ -377,6 +377,10 @@
      "mins": 172,
      "km": 220
     },
+    "horsham": {
+     "mins": 232,
+     "km": 303
+    },
     "echuca": {
      "mins": 294,
      "km": 375
@@ -392,15 +396,11 @@
     "bendigo": {
      "mins": 306,
      "km": 402
-    },
-    "maryborough": {
-     "mins": 303,
-     "km": 386
     }
    }
   },
   "echuca": {
-   "mins": 178,
+   "mins": 177,
    "km": 212,
    "near": {
     "shepparton": {
@@ -460,7 +460,7 @@
    }
   },
   "lakes-entrance": {
-   "mins": 258,
+   "mins": 257,
    "km": 317,
    "near": {
     "metung": {
@@ -580,7 +580,7 @@
    }
   },
   "shepparton": {
-   "mins": 140,
+   "mins": 141,
    "km": 178,
    "near": {
     "euroa": {
@@ -674,7 +674,7 @@
    "km": 164,
    "near": {
     "sale": {
-     "mins": 43,
+     "mins": 42,
      "km": 50
     },
     "warragul": {
@@ -801,6 +801,10 @@
      "mins": 41,
      "km": 48
     },
+    "horsham": {
+     "mins": 55,
+     "km": 67
+    },
     "dunkeld": {
      "mins": 52,
      "km": 64
@@ -812,10 +816,6 @@
     "maryborough": {
      "mins": 110,
      "km": 133
-    },
-    "ballarat": {
-     "mins": 115,
-     "km": 142
     }
    }
   },
@@ -824,7 +824,7 @@
    "km": 64,
    "near": {
     "yarra-glen": {
-     "mins": 16,
+     "mins": 15,
      "km": 14
     },
     "warburton": {
@@ -840,8 +840,8 @@
      "km": 38
     },
     "belgrave": {
-     "mins": 47,
-     "km": 45
+     "mins": 46,
+     "km": 43
     },
     "northcote": {
      "mins": 63,
@@ -867,14 +867,14 @@
     },
     "bright": {
      "mins": 52,
-     "km": 58
+     "km": 57
     },
     "benalla": {
      "mins": 57,
      "km": 74
     },
     "harrietville": {
-     "mins": 73,
+     "mins": 74,
      "km": 82
     }
    }
@@ -892,7 +892,7 @@
      "km": 14
     },
     "docklands": {
-     "mins": 17,
+     "mins": 16,
      "km": 13
     },
     "footscray": {
@@ -964,7 +964,7 @@
      "km": 60
     },
     "ballarat": {
-     "mins": 72,
+     "mins": 71,
      "km": 80
     }
    }
@@ -1000,7 +1000,7 @@
    }
   },
   "ocean-grove": {
-   "mins": 90,
+   "mins": 91,
    "km": 97,
    "near": {
     "barwon-heads": {
@@ -1059,6 +1059,36 @@
     }
    }
   },
+  "horsham": {
+   "mins": 234,
+   "km": 299,
+   "near": {
+    "halls-gap": {
+     "mins": 55,
+     "km": 68
+    },
+    "stawell": {
+     "mins": 55,
+     "km": 67
+    },
+    "ararat": {
+     "mins": 78,
+     "km": 95
+    },
+    "dunkeld": {
+     "mins": 104,
+     "km": 134
+    },
+    "hamilton": {
+     "mins": 102,
+     "km": 130
+    },
+    "maryborough": {
+     "mins": 132,
+     "km": 165
+    }
+   }
+  },
   "swan-hill": {
    "mins": 257,
    "km": 335,
@@ -1079,13 +1109,13 @@
      "mins": 179,
      "km": 215
     },
+    "horsham": {
+     "mins": 177,
+     "km": 229
+    },
     "castlemaine": {
      "mins": 176,
      "km": 223
-    },
-    "shepparton": {
-     "mins": 186,
-     "km": 226
     }
    }
   },
@@ -1245,7 +1275,7 @@
    "near": {
     "warburton": {
      "mins": 71,
-     "km": 77
+     "km": 79
     },
     "traralgon": {
      "mins": 49,
@@ -1450,7 +1480,7 @@
    }
   },
   "port-campbell": {
-   "mins": 196,
+   "mins": 197,
    "km": 240,
    "near": {
     "warrnambool": {
@@ -1690,7 +1720,7 @@
    }
   },
   "mount-hotham": {
-   "mins": 285,
+   "mins": 286,
    "km": 366,
    "near": {
     "harrietville": {
@@ -1707,7 +1737,7 @@
     },
     "myrtleford": {
      "mins": 71,
-     "km": 81
+     "km": 82
     },
     "mount-buller": {
      "mins": 216,
@@ -1740,7 +1770,7 @@
      "km": 118
     },
     "port-campbell": {
-     "mins": 136,
+     "mins": 137,
      "km": 161
     },
     "halls-gap": {
@@ -1800,8 +1830,8 @@
      "km": 72
     },
     "belgrave": {
-     "mins": 79,
-     "km": 79
+     "mins": 77,
+     "km": 77
     },
     "mansfield": {
      "mins": 91,
@@ -1924,8 +1954,8 @@
      "km": 83
     },
     "bright": {
-     "mins": 91,
-     "km": 112
+     "mins": 92,
+     "km": 111
     }
    }
   },
@@ -2073,9 +2103,9 @@
      "mins": 74,
      "km": 94
     },
-    "hamilton": {
-     "mins": 86,
-     "km": 107
+    "horsham": {
+     "mins": 78,
+     "km": 95
     }
    }
   },
@@ -2100,8 +2130,8 @@
      "km": 38
     },
     "healesville": {
-     "mins": 47,
-     "km": 45
+     "mins": 46,
+     "km": 43
     },
     "richmond": {
      "mins": 40,
@@ -2149,10 +2179,10 @@
     },
     "harrietville": {
      "mins": 194,
-     "km": 211
+     "km": 212
     },
     "mount-hotham": {
-     "mins": 216,
+     "mins": 217,
      "km": 238
     },
     "bright": {
@@ -2170,7 +2200,7 @@
    }
   },
   "myrtleford": {
-   "mins": 214,
+   "mins": 215,
    "km": 284,
    "near": {
     "beechworth": {
@@ -2178,8 +2208,8 @@
      "km": 27
     },
     "bright": {
-     "mins": 27,
-     "km": 31
+     "mins": 28,
+     "km": 30
     },
     "wangaratta": {
      "mins": 40,
@@ -2190,8 +2220,8 @@
      "km": 55
     },
     "mount-hotham": {
-     "mins": 71,
-     "km": 81
+     "mins": 72,
+     "km": 82
     },
     "rutherglen": {
      "mins": 64,
@@ -2238,11 +2268,11 @@
      "km": 38
     },
     "footscray": {
-     "mins": 41,
+     "mins": 42,
      "km": 47
     },
     "williamstown": {
-     "mins": 45,
+     "mins": 46,
      "km": 54
     },
     "daylesford": {
@@ -2255,12 +2285,12 @@
     },
     "docklands": {
      "mins": 47,
-     "km": 56
+     "km": 57
     }
    }
   },
   "heathcote": {
-   "mins": 101,
+   "mins": 100,
    "km": 115,
    "near": {
     "seymour": {
@@ -2391,6 +2421,10 @@
      "mins": 28,
      "km": 31
     },
+    "horsham": {
+     "mins": 54,
+     "km": 67
+    },
     "dunkeld": {
      "mins": 75,
      "km": 92
@@ -2402,15 +2436,11 @@
     "hamilton": {
      "mins": 102,
      "km": 124
-    },
-    "ballarat": {
-     "mins": 102,
-     "km": 125
     }
    }
   },
   "euroa": {
-   "mins": 119,
+   "mins": 120,
    "km": 152,
    "near": {
     "benalla": {
@@ -2500,7 +2530,7 @@
    }
   },
   "dunkeld": {
-   "mins": 212,
+   "mins": 213,
    "km": 275,
    "near": {
     "hamilton": {
@@ -2560,7 +2590,7 @@
    }
   },
   "harrietville": {
-   "mins": 262,
+   "mins": 264,
    "km": 339,
    "near": {
     "mount-hotham": {
