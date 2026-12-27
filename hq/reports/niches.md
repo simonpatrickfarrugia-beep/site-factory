@@ -1,6 +1,6 @@
 # Niche finder
 
-Updated 2026-12-20. Google searches in the United States unless an idea says otherwise (Market column). Score = 30% demand + 25% money (CPC) + 25% ease (SEO difficulty) + 20% fit (Claude: data source, automation, monetisation, risk).
+Updated 2026-12-27. Google searches in the United States unless an idea says otherwise (Market column). Score = 30% demand + 25% money (CPC) + 25% ease (SEO difficulty) + 20% fit (Claude: data source, automation, monetisation, risk).
 
 Add ideas by chat: "score these niches: …". Rules: launch at most one new site a month, only while the last one is on track.
 
@@ -50,12 +50,15 @@ Add ideas by chat: "score these niches: …". Rules: launch at most one new site
 | 40 | Freshwater fish species by state | United States | **28** | 0 | 0 | 94 | 22 | 650 | $0.03 | 6 |
 | 41 | Florida spring and cave dive tours | United States | **24** | 0 | 0 | 50 | 55 | 0 | — | — |
 | 42 | Whole-home water filter and softener cost by water quality | United States | **22** | 0 | 0 | 50 | 45 | 0 | — | — |
-| 43 | Rail travel times between NSW stations | Australia | **21** | 0 | 0 | 50 | 44 | 0 | — | — |
-| 44 | Dog walking and boarding rates by city | United States | **21** | 0 | 0 | 50 | 42 | 0 | — | — |
-| 45 | Hunting and fishing licence prices by US state | United States | **21** | 0 | 0 | 50 | 42 | 0 | — | — |
-| 46 | Whale and dolphin tours by US port | United States | **21** | 0 | 0 | 50 | 40 | 0 | — | — |
-| 47 | Ferry and island day tour prices by Puget Sound port | United States | **19** | 0 | 0 | 50 | 30 | 0 | — | — |
-| 48 | Wedding venue and caterer prices by US metro | United States | **17** | 0 | 0 | 50 | 20 | 0 | — | — |
+| 43 | Gun safe and lock buyer guide by capacity | United States | **22** | 0 | 0 | 50 | 46 | 0 | — | — |
+| 44 | Rail travel times between NSW stations | Australia | **21** | 0 | 0 | 50 | 44 | 0 | — | — |
+| 45 | Dog walking and boarding rates by city | United States | **21** | 0 | 0 | 50 | 42 | 0 | — | — |
+| 46 | Hunting and fishing licence prices by US state | United States | **21** | 0 | 0 | 50 | 42 | 0 | — | — |
+| 47 | Whale and dolphin tours by US port | United States | **21** | 0 | 0 | 50 | 40 | 0 | — | — |
+| 48 | Bike and e-scooter hire by Australian beach town | Australia | **20** | 0 | 0 | 50 | 38 | 0 | — | — |
+| 49 | Ferry and island day tour prices by Puget Sound port | United States | **19** | 0 | 0 | 50 | 30 | 0 | — | — |
+| 50 | Garage door and opener cost by US metro | United States | **19** | 0 | 0 | 50 | 30 | 0 | — | — |
+| 51 | Wedding venue and caterer prices by US metro | United States | **17** | 0 | 0 | 50 | 20 | 0 | — | — |
 
 ## US take-home pay by salary and state: 77/100
 
@@ -1936,6 +1939,27 @@ _Seeds: how much does a ginnie springs tour cost, kayak tour prices at rainbow s
 
 _Seeds: water softener cost in [county], whole house filter for [contaminant] well water, reverse osmosis system price [city]. Data cost: US$0.09._
 
+## Gun safe and lock buyer guide by capacity: 22/100
+
+**Verdict:** The demand is real, but the data is weaker than the notes suggest: ATF does not publish safe ratings, and gun-count capacity is an unstandardised manufacturer claim, so the pages would mostly repeat marketing copy unless you add your own measured fit tests. Firearm-related ad restrictions also cap display-ad income, leaving affiliate revenue at roughly 3% on $300–$2,000 sales.
+
+**Site angle:** vaultsizer.com as a filter-first comparison site: one page per model (/safes/[brand]-[model]/) with measured interior dimensions, weight, and UL 72 fire rating where listed, plus filter pages such as /gun-safes-under-40-inches-tall/ and /safes-that-fit-a-closet/. Build the fit-test data (e.g. how many named rifle models a given interior holds) yourself, because that is the only defensible uniqueness.
+
+**Data sources:** Manufacturer spec sheets (dimensions, weight, door thickness), checked against ToS and used as facts only; UL Product iQ / UL listings for fire-rated (UL 72) and burglary-rated (UL 687/768) models, verified manually; Amazon Product Advertising API for current prices and availability (requires qualifying sales); Your own measured interior dimensions and rifle/pistol fit tests; Retailer catalogues (MidwayUSA, Sportsman's Guide) for SKU and price data where feeds are permitted
+
+**Money:** Amazon Associates (about 3% on safes and accessories); MidwayUSA affiliate programme (verify current terms and rate); Sportsman's Guide affiliate programme (verify availability through its network); Lead forms to local safe dealers or installers, if licensed for the region; Display ads are limited: Google Ads and AdSense restrict many firearm-related categories, so do not count on them
+
+**Page types:** /safes/[brand]-[model]/ with dimensions, weight, fire rating, and fit notes; /gun-safes-for-[N]-rifles/ filter pages, only where your fit tests support the count; /gun-safes-under-[height]-inches/ and /gun-safes-[weight]-lbs/ dimension filters; /[brand]/ manufacturer hub pages with model comparison tables; /safes-that-fit-[room-or-furniture]/ for closets, nightstands, and gun cabinets
+
+**Risks:** Capacity counts are manufacturer marketing claims with no standard, so pages built on them may be thin or misleading; The 'ATF/UL listing data' premise is wrong: ATF publishes no safe ratings, and only some models carry UL listings; Spec-sheet scraping may breach manufacturer ToS or copyright; use facts only and verify manually; Google and AdSense firearm ad restrictions cap display income, and advertiser policies can change quickly; Amazon Associates' ToS and firearm category rules can restrict how product data and prices are shown; Top-100 terms carry about 1.1M/month volume, and established gun-safe review sites already hold much of it despite low listed difficulty; Safe-storage and firearm-law content may draw YMYL-style scrutiny, so accuracy and sourcing matter; Legal liability if a page wrongly implies a safe meets a fire or burglary rating it does not hold
+
+**Biggest searches:**
+
+| Search | /mo | Difficulty | CPC |
+|---|---:|---:|---:|
+
+_Seeds: best gun safe for 10 rifles under 1000, fire rated gun safe dimensions for 5 guns, gun safe weight and interior size chart. Data cost: US$0.09._
+
 ## Rail travel times between NSW stations: 21/100
 
 **Verdict:** The data is real and free, and the page pattern can scale, but Google already answers most of these queries with transit cards and Transport NSW's own planner, and rail queries have almost no direct affiliate income. It only works as a utility site monetised through adjacent travel offers, and the 1.37M/mo figure is probably inflated by grouped variants.
@@ -2020,6 +2044,27 @@ _Seeds: fishing license cost Michigan 7 day, deer tag price Pennsylvania residen
 
 _Seeds: how much is a whale watching tour in monterey, dolphin cruise prices in outer banks, whale watching season and tour cost in maine. Data cost: US$0.09._
 
+## Bike and e-scooter hire by Australian beach town: 20/100
+
+**Verdict:** Hire rates are not in any free structured source, so the automatable part is only the OSM cycleway and beach geometry, and that alone won't make pages useful. The e-scooter side carries real legal ambiguity across Australian states and councils, and booking commissions depend on operators you'd have to recruit.
+
+**Site angle:** A single-state guide to bike hire in 15-25 beach towns (for example, Gold Coast/Byron/Sunshine Coast or the Great Ocean Road), with one page per town and per trail. Each page uses OSM-derived route lengths and hire point locations, plus rates you collect and verify by hand, and it links only to bike-hire operators and tour products. Leave e-scooters out, or cover them only where a council trial is current.
+
+**Data sources:** OpenStreetMap via Overpass API: amenity/shop=bicycle_rental, highway=cycleway, route=bicycle relations, beach and town boundaries (ODbL, attribution required); Council open data portals (cycleway and trail datasets, e-scooter trial area boundaries where published); Manually verified operator rates and opening hours, collected per town and refreshed on a fixed schedule; Viator and Rezdy product listings via their partner/affiliate feeds (check terms before pulling data); Google Places API is paid and restricts caching, so use it only for verification if at all
+
+**Money:** Viator Partner Program commissions on bike tours and rentals (verify current rate); Rezdy partner/referral arrangements with operators (confirm whether a programme exists); Amazon Associates AU for helmets, locks and gear; Bike Chain affiliate programme, if confirmed; Direct sponsored listings from hire operators as a later revenue step
+
+**Page types:** /bike-hire/[town] pages with operators, verified rates, opening hours and map; /bike-trails/[town]-[trail] pages with OSM distance, elevation where available, surface and start point; /[town]-cycle-routes hub pages linking trails and hire points; /[region]/bike-hire index pages grouped by state or coast; /best-[town]-bike-tours pages that link booking products only where a real product exists
+
+**Risks:** Hire rates are not open data; scraping operator sites risks copyright and ToS breaches, and manual collection doesn't scale to hundreds of pages; E-scooter hire is legally restricted and changes by state and council, so pages could mislead riders and invite complaints or takedowns; Stale prices and closed operators produce thin, outdated pages that Google will devalue; The 395k/month figure is spread across broad head terms; the long tail is far smaller and bike-hire intent may skew to big-brand operators; Commission rates are small (about 8-10%) and depend on operator partnerships you do not yet have; Seasonal demand means traffic and bookings are concentrated in a few months; Weak defensibility: Google Maps and the big booking platforms already rank for most of these queries
+
+**Biggest searches:**
+
+| Search | /mo | Difficulty | CPC |
+|---|---:|---:|---:|
+
+_Seeds: bike hire near [beach] per hour, e-scooter hire prices [city] per day, cheapest bike rental [trail] Victoria. Data cost: US$0.09._
+
 ## Ferry and island day tour prices by Puget Sound port: 19/100
 
 **Verdict:** The demand is real, but Puget Sound has only about 10 to 20 meaningful ferry routes, so the 'hundreds of pages' model fails and most pages would be near-duplicates. Tour bundles also rarely include the ferry fare, so the 'bundled price' is weak as a product, and at ~8% commission the earnings per visitor are small.
@@ -2040,6 +2085,27 @@ _Seeds: how much is a whale watching tour in monterey, dolphin cruise prices in 
 |---|---:|---:|---:|
 
 _Seeds: how much is the ferry to san juan island, ferry and whale tour price from anacortes, bainbridge island ferry tickets cost per person. Data cost: US$0.09._
+
+## Garage door and opener cost by US metro: 19/100
+
+**Verdict:** The core promise, installed price ranges by door size per metro, has no free structured source: Census ACS gives housing stock and home values, and licence records show who is licensed, not what they charge. The keyword demand is real, but Angi, HomeAdvisor, Fixr and HomeGuide already publish metro cost guides, so a thin programmatic page set would struggle to rank or earn.
+
+**Site angle:** Do not build the price-by-metro site as specified. If you test the niche, build a narrower licensed-installer directory per state and metro from public licence records (name, licence type, status, years active, city), with a short factual page per metro and pricing only from a documented, cited source you maintain. Treat it as a lead-generation test with a kill threshold, not a content farm.
+
+**Data sources:** State contractor licence databases (e.g. CSLB California, TDLR Texas, NY DOS licence search), where licence type covers garage door or general contracting; Census ACS 5-year tables (B25024 units in structure, B25040 house heating as proxy for home stock, B25077 median home value) for metro context only; BLS Consumer Price Index and metro price indexes for general home-repair inflation context; Your own collected quotes: user-submitted or sourced from consented, published quote data, with the method disclosed
+
+**Money:** Home services lead buyers (Angi, HomeAdvisor/Angi Services, Thumbtack): verify current per-lead terms before relying on the $20–60 figure; Amazon Associates for garage door openers and parts (real programme, modest commission); Display ads (AdSense/Mediavine-style) only after traffic justifies it; Chamberlain and LiftMaster affiliate: no confirmed open public programme found; verify before counting it
+
+**Page types:** /[state]/garage-door-installers/[metro] pages, built from licence records; /garage-door-opener-cost/[metro] only if backed by a documented price source, with the method shown; /[metro]/garage-door-spring-repair pages, which lead buyers may pay for but which carry safety risk; State-level index pages linking to metro pages
+
+**Risks:** Price ranges cannot be sourced from Census or licence data, so the pages would be invented or AI-filled, which is exactly the thin-content pattern Google penalises; Entrenched competitors (Angi, HomeAdvisor, HomeGuide, Fixr) hold these SERPs, and low keyword difficulty for a few hundred terms may reflect low commercial value rather than a gap; Lead-buyer terms can change, cap leads per metro, or reject low-intent traffic; lead payouts are not guaranteed; Licence records are noisy: duplicates, expired licences, name mismatches, and state-specific schemas that cost time to normalise; Garage doors carry injury risk (torsion springs); DIY or repair advice creates liability and may need disclaimers; Pricing claims without sourcing could trigger consumer-protection complaints or advertiser disputes; Search volume figures are Google Ads group estimates, so the 270k total overstates the number of distinct searchable queries
+
+**Biggest searches:**
+
+| Search | /mo | Difficulty | CPC |
+|---|---:|---:|---:|
+
+_Seeds: how much does a garage door replacement cost in [city], garage door opener price [state] installation, two car garage door cost per size [metro]. Data cost: US$0.09._
 
 ## Wedding venue and caterer prices by US metro: 17/100
 
@@ -2066,47 +2132,47 @@ _Seeds: wedding venues in Austin under 10000, average caterer cost per guest Den
 
 Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits × affiliate clicks × conversion × payout (average of the top 3 matching programmes), plus display ads. These numbers rank ideas against each other; they are not forecasts. They get replaced by our own measured rates as our sites earn.
 
-**Model:** Calibrated from 552 page views, 1 affiliate clicks and 0 reported sales (trailers, vic, community-help-co, trade-admin, paycalc, simon-says-travel, imn, discountmate): click rate 4.0% (assumed 5.0%), conversion 5.0% (assumed 5.0%). The assumption weighs as much as 2,000 views / 200 clicks, so real data takes over as it grows.
+**Model:** Calibrated from 731 page views, 1 affiliate clicks and 0 reported sales (trailers, vic, community-help-co, trade-admin, paycalc, simon-says-travel, imn, discountmate): click rate 3.7% (assumed 5.0%), conversion 5.0% (assumed 5.0%). The assumption weighs as much as 2,000 views / 200 clicks, so real data takes over as it grows.
 
 | Idea | Market | Visits/mo (mid) | Est. revenue/mo (low · mid · high) | Avg payout per sale | Score |
 |---|---|---:|---|---:|---:|
-| Dog breeds | United States | 274,520 | $1,393 · **$12,853** · $61,773 | $18.33 | 75 |
-| US national parks and hiking trails | United States | 89,156 | $294 · **$2,529** · $11,647 | $9 | 74 |
-| US take-home pay by salary and state | United States | 58,948 | $312 · **$2,459** · $10,654 | $9 | 77 |
-| Anime: where to watch and watch order | United States | 102,419 | $194 · **$1,416** · $5,780 | $1.7 | 70 |
-| TV shows: where to watch | United States | 27,719 | $109 · **$758** · $2,970 | $1.7 | 73 |
-| Video games: release dates and trailers | United States | 70,520 | $58 · **$444** · $1,887 | $1.17 | 62 |
-| AU pay and tax calculators (take-home pay by salary) | Australia | 8,647 | $46 · **$361** · $1,563 | $9 | 76 |
-| US cost of living by city | United States | 6,358 | $34 · **$312** · $1,484 | $18.33 | 66 |
-| Book series in reading order | United States | 24,564 | $21 · **$168** · $723 | $1.43 | 53 |
-| Victoria: where to stay by town | Australia | 3,903 | $15 · **$134** · $623 | $11.33 | 66 |
-| AU electric car running costs vs petrol by model | Australia | 2,312 | $11 · **$95** · $427 | $11.5 | 69 |
-| Movie soundtracks and film music | United States | 11,888 | $10 · **$81** · $350 | $1.43 | 53 |
-| Car rental cost by airport and car type | United States | 1,815 | $10 · **$80** · $352 | $10.33 | 69 |
-| AU stamp duty and home buying costs by state | Australia | 2,985 | $11 · **$78** · $299 | $1 | 64 |
-| Board games | United States | 11,226 | $10 · **$76** · $327 | $1.4 | 61 |
-| Victoria: things to do by town | Australia | 1,769 | $5 · **$48** · $236 | $11.33 | 60 |
-| Retro game finder: where to play classic games today (US) | United States | 6,967 | $5 · **$40** · $165 | $0.87 | 58 |
-| AU electricity prices by postcode and retailer | Australia | 604 | $3 · **$20** · $85 | $5 | 61 |
-| AU solar and home battery payback by postcode | Australia | 624 | $3 · **$19** · $78 | $3.5 | 66 |
-| Victoria: where to eat by town | Australia | 779 | $2 · **$17** · $82 | $9 | 51 |
-| Australian clothing brands directory (beason.com.au) | Australia | 949 | $2 · **$15** · $65 | $3.5 | 50 |
-| Amusement and water park ticket cost by region | United States | 318 | $1 · **$8** · $37 | $9 | 52 |
-| AU suburb profiles: prices, rent and demographics | Australia | 134 | $1 · **$5** · $22 | $9 | 55 |
-| Pet-friendly RV and campground by park | United States | 86 | $0 · **$4** · $19 | $18.33 | 52 |
-| Retro game finder: where to play classic games today (AU) | Australia | 423 | $0 · **$3** · $11 | $1 | 42 |
+| Dog breeds | United States | 274,520 | $1,330 · **$12,203** · $58,448 | $18.33 | 75 |
+| US national parks and hiking trails | United States | 89,156 | $284 · **$2,425** · $11,116 | $9 | 74 |
+| US take-home pay by salary and state | United States | 58,948 | $306 · **$2,391** · $10,303 | $9 | 77 |
+| Anime: where to watch and watch order | United States | 102,419 | $192 · **$1,394** · $5,665 | $1.7 | 70 |
+| TV shows: where to watch | United States | 27,719 | $108 · **$752** · $2,939 | $1.7 | 73 |
+| Video games: release dates and trailers | United States | 70,520 | $57 · **$433** · $1,833 | $1.17 | 62 |
+| AU pay and tax calculators (take-home pay by salary) | Australia | 8,647 | $45 · **$351** · $1,511 | $9 | 76 |
+| US cost of living by city | United States | 6,358 | $33 · **$297** · $1,407 | $18.33 | 66 |
+| Book series in reading order | United States | 24,564 | $21 · **$163** · $700 | $1.43 | 53 |
+| Victoria: where to stay by town | Australia | 3,903 | $15 · **$129** · $594 | $11.33 | 66 |
+| AU electric car running costs vs petrol by model | Australia | 2,312 | $11 · **$91** · $409 | $11.5 | 69 |
+| Movie soundtracks and film music | United States | 11,888 | $10 · **$79** · $339 | $1.43 | 53 |
+| Car rental cost by airport and car type | United States | 1,815 | $10 · **$78** · $340 | $10.33 | 69 |
+| AU stamp duty and home buying costs by state | Australia | 2,985 | $11 · **$77** · $297 | $1 | 64 |
+| Board games | United States | 11,226 | $10 · **$74** · $316 | $1.4 | 61 |
+| Victoria: things to do by town | Australia | 1,769 | $5 · **$46** · $222 | $11.33 | 60 |
+| Retro game finder: where to play classic games today (US) | United States | 6,967 | $5 · **$39** · $161 | $0.87 | 58 |
+| AU electricity prices by postcode and retailer | Australia | 604 | $3 · **$20** · $83 | $5 | 61 |
+| AU solar and home battery payback by postcode | Australia | 624 | $3 · **$19** · $77 | $3.5 | 66 |
+| Victoria: where to eat by town | Australia | 779 | $2 · **$16** · $78 | $9 | 51 |
+| Australian clothing brands directory (beason.com.au) | Australia | 949 | $2 · **$14** · $62 | $3.5 | 50 |
+| Amusement and water park ticket cost by region | United States | 318 | $1 · **$7** · $35 | $9 | 52 |
+| AU suburb profiles: prices, rent and demographics | Australia | 134 | $1 · **$5** · $21 | $9 | 55 |
+| Pet-friendly RV and campground by park | United States | 86 | $0 · **$4** · $18 | $18.33 | 52 |
 | Australian winter wear: beanies, jackets and knitwear | Australia | 122 | $0 · **$3** · $14 | $9 | 50 |
-| Dog-friendly hotels by city | United States | 55 | $0 · **$3** · $15 | $18.33 | 54 |
+| Dog-friendly hotels by city | United States | 55 | $0 · **$3** · $14 | $18.33 | 54 |
+| Retro game finder: where to play classic games today (AU) | Australia | 423 | $0 · **$2** · $10 | $1 | 42 |
 | US public library branches by city | United States | 226 | $0 · **$2** · $9 | $1.43 | 46 |
 | Mattress and sleep product buyer guides by size and firmness | United States | 46 | $0 · **$2** · $8 | $9 | 54 |
 | Australian loungewear and comfortwear brands | Australia | 36 | $0 · **$1** · $4 | $9 | 42 |
 | Cruise line port guide: ship itineraries by port with shore excursion booking | United States | 34 | $0 · **$1** · $4 | $9 | 47 |
-| Golf course green fee and tee time by US city | United States | 39 | $0 · **$1** · $5 | $9 | 43 |
+| Golf course green fee and tee time by US city | United States | 39 | $0 · **$1** · $4 | $9 | 43 |
 | Hurricane history by coastal state | United States | 0 | $0 · **$0** · $0 | $3.83 | 33 |
 | Freshwater fish species by state | United States | 3 | $0 · **$0** · $0 | $7 | 28 |
 | Rail travel times between NSW stations | Australia | 0 | $0 · **$0** · $0 | $11.33 | 21 |
 | US school district enrollment by county | United States | 0 | $0 · **$0** · $0 | $9 | 31 |
-| US airport runway and elevation facts | United States | 4 | $0 · **$0** · $1 | $11.33 | 33 |
+| US airport runway and elevation facts | United States | 4 | $0 · **$0** · $0 | $11.33 | 33 |
 | Pet insurance quotes by breed and state | United States | 2 | $0 · **$0** · $0 | $18.33 | 52 |
 | Dog walking and boarding rates by city | United States | 0 | $0 · **$0** · $0 | $18.33 | 21 |
 | Heat pump and furnace installer cost by state | United States | 1 | $0 · **$0** · $0 | $4.33 | 52 |
@@ -2118,6 +2184,9 @@ Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits �
 | Ferry and island day tour prices by Puget Sound port | United States | 0 | $0 · **$0** · $0 | $9 | 19 |
 | Whale and dolphin tours by US port | United States | 0 | $0 · **$0** · $0 | $9 | 21 |
 | Florida spring and cave dive tours | United States | 0 | $0 · **$0** · $0 | $9 | 24 |
+| Gun safe and lock buyer guide by capacity | United States | 0 | $0 · **$0** · $0 | $4.27 | 22 |
+| Bike and e-scooter hire by Australian beach town | Australia | 0 | $0 · **$0** · $0 | $9 | 20 |
+| Garage door and opener cost by US metro | United States | 0 | $0 · **$0** · $0 | $0 | 19 |
 
 ## Programmes to consider, by idea
 
@@ -2369,14 +2438,6 @@ Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits �
 | Rover (pet sitting) | ~15% per referral | moderate | check | not applied |
 | Ruffwear (dog gear) | ~8% | easy | check | not applied |
 
-### Retro game finder: where to play classic games today (AU)
-
-| Programme | Pays | Approval | To qualify | Status |
-|---|---|---|---|---|
-| Amazon Associates Australia | By category (third-party table, 2021): 9% pet, outdoors, home; 5.5% books; 5% electronics; 3.5% DVD/Blu-ray; 2% digital video; 4% other | easy | Separate amazon.com.au account; 3 qualifying sales within 180 days or the account closes | not applied |
-| Green Man Gaming *(check)* | check | easy | check | not applied |
-| Humble Bundle partner *(check)* | check | easy | check | not applied |
-
 ### Australian winter wear: beanies, jackets and knitwear
 
 | Programme | Pays | Approval | To qualify | Status |
@@ -2402,6 +2463,14 @@ Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits �
 | Expedia Group Affiliate | ~2–6% by product | moderate | Travel content site | approved |
 | Travel insurance (World Nomads, SafetyWing, Allianz) | ~10–40% | moderate | check | not applied |
 | Rover (pet sitting) | ~15% per referral | moderate | check | not applied |
+
+### Retro game finder: where to play classic games today (AU)
+
+| Programme | Pays | Approval | To qualify | Status |
+|---|---|---|---|---|
+| Amazon Associates Australia | By category (third-party table, 2021): 9% pet, outdoors, home; 5.5% books; 5% electronics; 3.5% DVD/Blu-ray; 2% digital video; 4% other | easy | Separate amazon.com.au account; 3 qualifying sales within 180 days or the account closes | not applied |
+| Green Man Gaming *(check)* | check | easy | check | not applied |
+| Humble Bundle partner *(check)* | check | easy | check | not applied |
 
 ### US public library branches by city
 
@@ -2648,6 +2717,33 @@ Per month, once a site ranks (usually 6–18 months). Low / mid / high: visits �
 | Ruffwear (dog gear) | ~8% | easy | check | not applied |
 | REI | 5% per sale | moderate | Apply via AvantLink with site + audience details; $50 payout threshold | not applied |
 | Klook Affiliate | 2–5% per booking | easy | Application via CJ with site + audience details; $50 payout threshold | approved |
+
+### Gun safe and lock buyer guide by capacity
+
+| Programme | Pays | Approval | To qualify | Status |
+|---|---|---|---|---|
+| Ruffwear (dog gear) | ~8% | easy | check | not applied |
+| REI | 5% per sale | moderate | Apply via AvantLink with site + audience details; $50 payout threshold | not applied |
+| Amazon Associates US: sports and outdoors | 3% | easy | Same Associates account | approved |
+
+### Bike and e-scooter hire by Australian beach town
+
+| Programme | Pays | Approval | To qualify | Status |
+|---|---|---|---|---|
+| Booking.com Affiliate Partner | Revenue share, up to ~40% of Booking's commission (roughly 4% of the stay) | moderate | Content site about travel; tax form + payment details (W-8BEN-E for AU companies) | approved |
+| Hotel groups (Marriott, Hilton, IHG) | ~3–7% | moderate | check | not applied |
+| Expedia Group Affiliate | ~2–6% by product | moderate | Travel content site | approved |
+| Viator Partner Program | ~8% of booking value | easy | Website with travel content | approved |
+| GetYourGuide Partner Program | ~8% baseline, tiered up for volume | easy | Website with travel content | approved |
+| Ruffwear (dog gear) | ~8% | easy | check | not applied |
+| Klook Affiliate | 2–5% per booking | easy | Application via CJ with site + audience details; $50 payout threshold | approved |
+| Amazon Associates Australia | By category (third-party table, 2021): 9% pet, outdoors, home; 5.5% books; 5% electronics; 3.5% DVD/Blu-ray; 2% digital video; 4% other | easy | Separate amazon.com.au account; 3 qualifying sales within 180 days or the account closes | not applied |
+
+### Garage door and opener cost by US metro
+
+| Programme | Pays | Approval | To qualify | Status |
+|---|---|---|---|---|
+| _No programme in the catalogue yet: research needed_ | | | | |
 
 ## Ad networks (when traffic qualifies)
 
