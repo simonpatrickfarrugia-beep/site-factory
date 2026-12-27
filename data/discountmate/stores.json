@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-23",
+  "checked": "2026-12-28",
   "note": "Every offer comes from the store's own website, with the page and the date we saw it. Codes go to history when they end; they're never shown as live after that.",
   "stores": [
     {
@@ -1028,10 +1028,28 @@
       "facts": [
         { "k": "Free shipping", "v": "Free standard shipping in Australia on orders of $25 or more. Priority shipping is free on $75 or more, otherwise $10. Click & Collect is free.", "source": "https://www.mecca.com/en-au/help/does-mecca-offer-free-shipping-au/", "checked": "2026-12-16" },
         { "k": "Beauty Loop", "v": "Rewards levels based on what you spend in a year, starting at $300. Gifts at every level.", "source": "https://www.mecca.com/en-au/beauty-loop/", "way": "loyalty", "checked": "2026-12-16" },
-        { "k": "Birthday surprise", "v": "Beauty Loop members get a birthday surprise (the store doesn't state its value).", "source": "https://www.mecca.com/en-au/beauty-loop/", "way": "birthday", "checked": "2026-12-16" }
+        { "k": "Birthday surprise", "v": "Beauty Loop members get a birthday surprise (the store doesn't state its value).", "source": "https://www.mecca.com/en-au/beauty-loop/", "way": "birthday", "checked": "2026-12-16" },
+        { "k": "Boxing Day clearance", "v": "Beauty Loop members get up to 50% off select products online from 26 Dec 2026 to 1 Jan 2027, while stock lasts.", "source": "https://www.mecca.com/en-au/terms-conditions/sales-promotions/boxing-day-clearance/", "way": "sale", "checked": "2026-12-28" }
       ],
-      "offers": [],
-      "history": []
+      "offers": [
+        {
+          "id": "boxing-day-clearance",
+          "kind": "sale",
+          "code": null,
+          "title": "Boxing Day Online Clearance: up to 50% off select products",
+          "value": { "type": "percent", "n": 50 },
+          "minSpend": null,
+          "terms": "Beauty Loop members only. Online, 6am AEDT 26 Dec 2026 to 5:59am AEDT 1 Jan 2027, or until stock runs out. No code needed; can't be combined with other offers. Excludes gift cards and services. Limited stock.",
+          "source": "https://www.mecca.com/en-au/terms-conditions/sales-promotions/boxing-day-clearance/",
+          "firstSeen": "2026-12-28",
+          "lastSeen": "2026-12-28",
+          "ends": "2027-01-01",
+          "status": "live"
+        }
+      ],
+      "history": [
+        { "date": "2026-12-28", "text": "Mecca's Boxing Day Online Clearance (up to 50% off, Beauty Loop members) runs 26 Dec to 1 Jan." }
+      ]
     },
     {
       "slug": "adairs",
@@ -1040,8 +1058,9 @@
       "category": "Home",
       "path": "adairs-discount-code",
       "facts": [
-        { "k": "Linen Lovers", "v": "Membership program: free standard shipping within Australia and 5% off sale prices.", "source": "https://www.adairs.com.au/sales/", "way": "loyalty", "checked": "2026-12-16" },
-        { "k": "Sale and outlet", "v": "Sale, clearance and outlet sections with marked-down items.", "source": "https://www.adairs.com.au/sales/", "way": "sale", "checked": "2026-12-16" }
+        { "k": "Linen Lovers", "v": "$19.95 for a two-year membership. Free standard shipping on orders over $50 (furniture and oversized items excluded), at least 10% off full-price items, and a $20 welcome reward on a $50+ purchase after joining. Rewards can't be combined with other offers; gift cards are excluded.", "source": "https://www.adairs.com.au/help-centre/linen-lovers/", "way": "loyalty", "checked": "2026-12-28" },
+        { "k": "Sale and outlet", "v": "Sale, clearance and outlet sections with marked-down items.", "source": "https://www.adairs.com.au/sales/", "way": "sale", "checked": "2026-12-16" },
+        { "k": "Birthday reward", "v": "Linen Lovers members get a $20 reward when they spend $50 or more, emailed the week before the birthday and valid for 45 days. Needs email opt-in and birthday details.", "source": "https://www.adairs.com.au/help-centre/linen-lovers/", "way": "birthday", "checked": "2026-12-28" }
       ],
       "offers": [],
       "history": []
@@ -1419,6 +1438,64 @@
           "status": "live"
         }
       ],
+      "history": []
+    },
+    {
+      "slug": "nike",
+      "name": "Nike",
+      "url": "https://www.nike.com/au/",
+      "category": "Sport",
+      "path": "nike-discount-code",
+      "facts": [
+        { "k": "Free delivery", "v": "Members get free standard delivery on orders of $80 or more (guests $150 or more), otherwise $9.95. Express is $14.95.", "source": "https://www.nike.com/au/membership/shipping" },
+        { "k": "Returns", "v": "30 days from delivery for unworn items with tags. Online orders placed 1 Nov to 25 Dec 2026 get 60 days. Members return free; guests have $9.95 deducted.", "source": "https://www.nike.com/au/help/a/returns-policy" },
+        { "k": "Student discount", "v": "10% off full-price items for verified students aged 16+ via UNiDAYS. One code a month, max $70 off, online and in the app only, not on reduced items.", "source": "https://www.nike.com/au/help/a/student-discount", "way": "student", "checked": "2026-12-28" },
+        { "k": "Nike Membership", "v": "Free to join: member-only offers, free standard delivery from $80 (guests need $150) and free return delivery. It's perks, not a points scheme.", "source": "https://www.nike.com/au/help/a/member-benefits", "way": "loyalty", "checked": "2026-12-28" },
+        { "k": "Sale section", "v": "Sale styles are up to 40% off with no code needed, while stocks last.", "source": "https://www.nike.com/au/promo-code", "way": "sale", "checked": "2026-12-28" }
+      ],
+      "offers": [
+        {
+          "id": "student-10",
+          "kind": "signup",
+          "code": null,
+          "title": "10% off for verified students (UNiDAYS)",
+          "value": { "type": "percent", "n": 10 },
+          "minSpend": null,
+          "terms": "Students in Australia aged 16+, verified via UNiDAYS. Single-use code that expires at the end of the month; one redemption a month. Full-price items only, max basket $700 and max discount $70. Online and in the Nike App only. Can't be combined with other offers.",
+          "source": "https://www.nike.com/au/help/a/student-discount",
+          "firstSeen": "2026-12-28",
+          "lastSeen": "2026-12-28",
+          "ends": null,
+          "status": "live"
+        },
+        {
+          "id": "sale-up-to-40",
+          "kind": "sale",
+          "code": null,
+          "title": "Up to 40% off sale styles",
+          "value": { "type": "percent", "n": 40 },
+          "minSpend": null,
+          "terms": "Sale items only, no code needed, while stocks last. The page gives no end date.",
+          "source": "https://www.nike.com/au/promo-code",
+          "firstSeen": "2026-12-28",
+          "lastSeen": "2026-12-28",
+          "ends": null,
+          "status": "live"
+        }
+      ],
+      "history": []
+    },
+    {
+      "slug": "officeworks",
+      "name": "Officeworks",
+      "url": "https://www.officeworks.com.au/",
+      "category": "Office",
+      "path": "officeworks-discount-code",
+      "facts": [
+        { "k": "Click and Collect", "v": "Free Click and Collect (bring photo ID and your order confirmation). Home delivery cost depends on postcode and shows at checkout. Uncollected orders are refunded after 30 days.", "source": "https://www.officeworks.com.au/help-centre/online-orders" },
+        { "k": "Price Beat Guarantee", "v": "Find the same in-stock item cheaper at an Australian retailer and Officeworks matches it, then takes 5% off. Claim in store or by phone on 1300 633 423, not online. Max 2 products per competitor offer; excludes bundles, multi-buys, cashback and coupon deals, ex-display and unverified marketplace sellers.", "source": "https://www.officeworks.com.au/information/policies/price-beat-guarantee", "way": "price-match", "checked": "2026-12-28" }
+      ],
+      "offers": [],
       "history": []
     }
   ]
