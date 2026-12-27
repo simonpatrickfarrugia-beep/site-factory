@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-26T19:00:08.822Z",
+ "generatedAt": "2026-12-27T19:00:08.746Z",
  "period": {
-  "start": "2026-11-28",
-  "end": "2026-12-25"
+  "start": "2026-11-29",
+  "end": "2026-12-26"
  },
  "gscPeriod": {
-  "start": "2026-11-26",
-  "end": "2026-12-23"
+  "start": "2026-11-27",
+  "end": "2026-12-24"
  },
  "sources": {
   "ga4": true,
@@ -14,16 +14,16 @@
   "notes": []
  },
  "totals": {
-  "views": 113,
-  "prevViews": 68,
-  "users": 100,
+  "views": 138,
+  "prevViews": 67,
+  "users": 125,
   "cta": {
    "watch_more": 3,
    "swipe_film": 1,
    "disc": 1
   },
   "gscClicks": 0,
-  "gscImpressions": 108
+  "gscImpressions": 93
  },
  "daily": [
   {
@@ -135,25 +135,49 @@
    "date": "2026-12-25",
    "views": 5,
    "cta": 0
+  },
+  {
+   "date": "2026-12-26",
+   "views": 25,
+   "cta": 0
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 50,
-   "prevViews": 22,
-   "users": 45,
+   "views": 54,
+   "prevViews": 21,
+   "users": 49,
    "cta": {},
    "gscClicks": 0,
    "gscImpressions": 9,
    "gscPosition": 25.8,
    "topQuery": "site:www.moviestrailerswatch.com",
-   "allViews": 249,
+   "allViews": 253,
    "allCta": {
     "films_banner": 2
    },
-   "d7": 19,
+   "d7": 22,
    "prev7": 11
+  },
+  {
+   "path": "/watch",
+   "views": 10,
+   "prevViews": 0,
+   "users": 7,
+   "cta": {
+    "watch_more": 3
+   },
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 10,
+   "allCta": {
+    "watch_more": 3
+   },
+   "d7": 4,
+   "prev7": 3
   },
   {
    "path": "/browse",
@@ -166,55 +190,36 @@
    "gscPosition": null,
    "topQuery": null,
    "allViews": 49,
-   "prev7": 3,
-   "d7": 2
-  },
-  {
-   "path": "/watch",
-   "views": 8,
-   "prevViews": 0,
-   "users": 5,
-   "cta": {
-    "watch_more": 3
-   },
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 8,
-   "allCta": {
-    "watch_more": 3
-   },
-   "prev7": 4,
-   "d7": 2
+   "d7": 2,
+   "prev7": 0
   },
   {
    "path": "/free-classic-movies",
-   "views": 5,
+   "views": 6,
    "prevViews": 3,
-   "users": 5,
+   "users": 6,
    "cta": {},
    "gscClicks": 0,
    "gscImpressions": 0,
    "gscPosition": null,
    "topQuery": null,
-   "allViews": 8,
-   "d7": 1,
-   "prev7": 1
+   "allViews": 9,
+   "d7": 2,
+   "prev7": 0
   },
   {
    "path": "/discover",
-   "views": 5,
+   "views": 6,
    "prevViews": 1,
-   "users": 5,
+   "users": 6,
    "cta": {},
    "gscClicks": 0,
    "gscImpressions": 0,
    "gscPosition": null,
    "topQuery": null,
-   "allViews": 6,
-   "d7": 2,
-   "prev7": 1
+   "allViews": 7,
+   "d7": 3,
+   "prev7": 0
   },
   {
    "path": "/discover/90s-sci-fi-blockbusters",
@@ -294,9 +299,7 @@
    "gscImpressions": 0,
    "gscPosition": null,
    "topQuery": null,
-   "allViews": 6,
-   "prev7": 1,
-   "d7": 0
+   "allViews": 6
   },
   {
    "path": "/movies/star-wars-episode-viii---the-last-jedi-2017",
@@ -349,6 +352,20 @@
    "allViews": 3
   },
   {
+   "path": "/movies/the-golden-child-1986",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 3,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
    "path": "/movies/the-karate-kid-part-ii-1986",
    "views": 1,
    "prevViews": 0,
@@ -375,6 +392,20 @@
    "allViews": 2,
    "prev7": 1,
    "d7": 0
+  },
+  {
+   "path": "/movies/inglourious-basterds-2009",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 2,
+   "d7": 1,
+   "prev7": 0
   },
   {
    "path": "/actors/chris-hemsworth",
@@ -429,6 +460,20 @@
    "allViews": 1
   },
   {
+   "path": "/movies/a-view-to-a-kill-1985",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
    "path": "/movies/alien-1979",
    "views": 1,
    "prevViews": 0,
@@ -479,7 +524,35 @@
    }
   },
   {
+   "path": "/movies/dune-1984",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
    "path": "/movies/gladiator-2000",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/movies/harry-potter-and-the-goblet-of-fire-2005",
    "views": 1,
    "prevViews": 0,
    "users": 1,
@@ -519,6 +592,20 @@
    "prev7": 0
   },
   {
+   "path": "/movies/no-time-to-die-2021",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
    "path": "/movies/oceans-twelve-2004",
    "views": 1,
    "prevViews": 0,
@@ -533,7 +620,49 @@
    "d7": 0
   },
   {
+   "path": "/movies/octopussy-1983",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
    "path": "/movies/pinocchio-1940",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/movies/quantum-of-solace-2008",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/movies/return-to-oz-1985",
    "views": 1,
    "prevViews": 0,
    "users": 1,
@@ -561,7 +690,77 @@
    "prev7": 0
   },
   {
+   "path": "/movies/sister-act-1992",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/movies/skyfall-2012",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
    "path": "/movies/the-avengers-2012",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/movies/the-delta-force-1986",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/movies/the-living-daylights-1987",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/movies/the-lord-of-the-rings-the-two-towers-2002",
    "views": 1,
    "prevViews": 0,
    "users": 1,
@@ -604,6 +803,48 @@
   },
   {
    "path": "/movies/the-secret-world-of-arrietty-2010",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/movies/the-shining-1980",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/movies/the-thin-man-1934",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/movies/the-twilight-saga-new-moon-2009",
    "views": 1,
    "prevViews": 0,
    "users": 1,
@@ -779,8 +1020,8 @@
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 25,
-   "gscPosition": 64,
+   "gscImpressions": 19,
+   "gscPosition": 64.7,
    "topQuery": "the prestige trailer",
    "allViews": 2
   },
@@ -1038,18 +1279,6 @@
   },
   {
    "path": "/movies/terminator-2-judgment-day-1991",
-   "views": 0,
-   "prevViews": 0,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 2
-  },
-  {
-   "path": "/movies/the-golden-child-1986",
    "views": 0,
    "prevViews": 0,
    "users": 0,
@@ -1329,18 +1558,6 @@
    "allViews": 1
   },
   {
-   "path": "/movies/inglourious-basterds-2009",
-   "views": 0,
-   "prevViews": 0,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 1
-  },
-  {
    "path": "/movies/interstellar-2014",
    "views": 0,
    "prevViews": 0,
@@ -1598,9 +1815,9 @@
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 14,
-   "gscPosition": 68.3,
-   "topQuery": "1999 box office"
+   "gscImpressions": 5,
+   "gscPosition": 84,
+   "topQuery": "number 1 movie in 1999"
   },
   {
    "path": "/movies/insomnia-2002",
@@ -1651,8 +1868,8 @@
   {
    "query": "the prestige trailer",
    "clicks": 0,
-   "impressions": 11,
-   "position": 63.2,
+   "impressions": 8,
+   "position": 63.6,
    "page": "/movies/the-prestige-2006"
   },
   {
@@ -1679,8 +1896,8 @@
   {
    "query": "the prestige movie trailer",
    "clicks": 0,
-   "impressions": 5,
-   "position": 62.4,
+   "impressions": 4,
+   "position": 62,
    "page": "/movies/the-prestige-2006"
   },
   {
@@ -1698,20 +1915,6 @@
    "page": "/movies/star-wars-episode-viii---the-last-jedi-2017"
   },
   {
-   "query": "prestige trailer",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 63,
-   "page": "/movies/the-prestige-2006"
-  },
-  {
-   "query": "the prestige film trailer",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 60.7,
-   "page": "/movies/the-prestige-2006"
-  },
-  {
    "query": "site:www.moviestrailerswatch.com",
    "clicks": 0,
    "impressions": 2,
@@ -1726,11 +1929,18 @@
    "page": "/movies/batman-begins-2005"
   },
   {
-   "query": "1999 box office",
+   "query": "prestige trailer",
    "clicks": 0,
    "impressions": 2,
-   "position": 50.5,
-   "page": "/discover/1999-box-office-highlights"
+   "position": 63.5,
+   "page": "/movies/the-prestige-2006"
+  },
+  {
+   "query": "the prestige film trailer",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 61.5,
+   "page": "/movies/the-prestige-2006"
   },
   {
    "query": "trailer for the prestige",
@@ -1807,34 +2017,6 @@
    "clicks": 0,
    "impressions": 1,
    "position": 94,
-   "page": "/discover/1999-box-office-highlights"
-  },
-  {
-   "query": "number one movie in 1999",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 96,
-   "page": "/discover/1999-box-office-highlights"
-  },
-  {
-   "query": "top grossing movie 1999",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 55,
-   "page": "/discover/1999-box-office-highlights"
-  },
-  {
-   "query": "top grossing movies 1999",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 52,
-   "page": "/discover/1999-box-office-highlights"
-  },
-  {
-   "query": "top grossing movies of 1999",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 56,
    "page": "/discover/1999-box-office-highlights"
   },
   {
@@ -1965,11 +2147,6 @@
   }
  ],
  "gscDaily": [
-  {
-   "date": "2026-11-26",
-   "clicks": 0,
-   "impressions": 15
-  },
   {
    "date": "2026-11-27",
    "clicks": 0,
@@ -2104,12 +2281,17 @@
    "date": "2026-12-23",
    "clicks": 0,
    "impressions": 2
+  },
+  {
+   "date": "2026-12-24",
+   "clicks": 0,
+   "impressions": 0
   }
  ],
  "allTime": {
   "start": "2026-09-13",
-  "views": 537,
-  "users": 358,
+  "views": 562,
+  "users": 383,
   "cta": {
    "watch_more": 3,
    "films_banner": 2,
@@ -2523,6 +2705,11 @@
     "date": "2026-12-25",
     "views": 5,
     "cta": 0
+   },
+   {
+    "date": "2026-12-26",
+    "views": 25,
+    "cta": 0
    }
   ]
  },
@@ -2531,7 +2718,7 @@
    {
     "source": "(direct)",
     "medium": "(none)",
-    "sessions": 79
+    "sessions": 104
    },
    {
     "source": "chatgpt.com",
@@ -2574,18 +2761,6 @@
    }
   ],
   "daily": [
-   {
-    "date": "2026-12-12",
-    "source": "(direct)",
-    "medium": "(none)",
-    "sessions": 1
-   },
-   {
-    "date": "2026-12-12",
-    "source": "bing",
-    "medium": "organic",
-    "sessions": 1
-   },
    {
     "date": "2026-12-13",
     "source": "(direct)",
@@ -2693,6 +2868,12 @@
     "source": "(direct)",
     "medium": "(none)",
     "sessions": 5
+   },
+   {
+    "date": "2026-12-26",
+    "source": "(direct)",
+    "medium": "(none)",
+    "sessions": 25
    }
   ]
  }
