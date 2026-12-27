@@ -82,3 +82,12 @@
 - Trailers: no non-films in review. 28 Days Later had matched its making-of documentary on OMDb: pinned imdbId tt0289043, back to `new`. Zona Merah: Dead City (feed, no OMDb match yet) left in review. Still for Simon: High Life (wrong imdbId), Rabbit-Proof Fence and Goldfinger (no official trailer). Christmas collection stays featured until 6 Jan.
 - Money model: niches scored 0 (nothing waiting); calibration 4.0% click rate, 5.0% conversion (552 views). Priority report refreshed.
 - Todo: the approval switch item now covers the Weekly autopilot as well as the DiscountMate worker (worker failed again 20 Dec). Cloudflare Workers Builds disconnect moved to `parked` (optional, harmless) to keep the list at 11. Sprint "First $1" unchanged: A$0, deadline 11 Jan (21 days).
+
+## 2026-12-28 · Weekly autopilot
+- Health: #30 is the DiscountMate worker's page-read gate (PROVENANCE_REQUIRED), not fixable from here: covered by Simon's `dm-worker-approve`. Site checks #28 (Vic: 6 business websites not answering) and #29 (CHC: MacKillop placements page) are outside links; left to the auto-fixer, as with #20 and #26.
+- Affiliates: no approvals, signups or earnings in Gmail (last 8 days). No buttons switched on.
+- Vic: published Horsham (60 places: 13 motels, pubs, cafés, botanic gardens, weir, Wimmera River). 88 towns live; Check build 386 pages, 0 thin, deployed. Wikipedia blocked again (page reads need approval), so the intro uses only our own map data: straight-line distances computed from the probe centres (Melbourne ~270 km, Halls Gap ~55 km). Held with notes: Kilmore 19, Korumburra 14, Alexandra 13, Mirboo North 14, Koroit 10 (none to eat), Romsey 3; Chiltern probe came back empty. vic-photos and vic-drive dispatched. Towns list now used up: added `vic-next-towns` (decide) with a 20-town batch.
+- Quality: every brand clean in today's Check build (0 thin, 0 near-dup, 0 hard fails).
+- Trailers: 28 Days Later published. Rejected Zona Merah: Dead City (feed, no OMDb match for 2+ weeks; Simon's 7 Dec rule). Left for Simon: High Life, Rabbit-Proof Fence, Goldfinger, Paranormal Activity (2007, no OMDb match). Christmas collection stays featured until 6 Jan.
+- Money model: niches scored 0 (nothing waiting); calibration now 783 views, 3.6% click rate, 5.0% conversion. Priority report refreshed.
+- Todo: 12 open (added `vic-next-towns`; `imn-setup-nov` loses its stale "November"). Sprint "First $1": A$0, 14 days left (11 Jan).
