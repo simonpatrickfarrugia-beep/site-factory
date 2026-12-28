@@ -1,6 +1,6 @@
 # Competition check
 
-Updated 2026-12-21. Google top 10 for each niche's best keywords. A slot is **beatable** when a forum (Reddit, Quora, Fandom...) or a small site (under 30k est. search visits/month) holds it. **Openness** 0-100 weights the top 3 positions most. Rough guide: 40+ open, 20-40 possible with a strong angle, under 20 owned by big brands.
+Updated 2026-12-28. Google top 10 for each niche's best keywords. A slot is **beatable** when a forum (Reddit, Quora, Fandom...) or a small site (under 30k est. search visits/month) holds it. **Openness** 0-100 weights the top 3 positions most. Rough guide: 40+ open, 20-40 possible with a strong angle, under 20 owned by big brands.
 
 | Idea | Openness | Keywords checked | Biggest players |
 |---|---:|---:|---|
@@ -42,6 +42,7 @@ Updated 2026-12-21. Google top 10 for each niche's best keywords. A slot is **be
 | US public library branches by city | **0** | 6 | google.com (566.1M) |
 | Dog walking and boarding rates by city | **0** | 0 | — |
 | Wedding venue and caterer prices by US metro | **0** | 0 | — |
+| Hunting and fishing licence prices by US state | **0** | 0 | — |
 
 ## Mattress and sleep product buyer guides by size and firmness (openness 79)
 
@@ -417,6 +418,11 @@ Updated 2026-12-21. Google top 10 for each niche's best keywords. A slot is **be
 |---|---:|---:|---|---|
 
 ## Wedding venue and caterer prices by US metro (openness 0)
+
+| Keyword | /mo | Openness | Beatable slots | Top 3 |
+|---|---:|---:|---|---|
+
+## Hunting and fishing licence prices by US state (openness 0)
 
 | Keyword | /mo | Openness | Beatable slots | Top 3 |
 |---|---:|---:|---|---|
