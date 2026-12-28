@@ -2,7 +2,7 @@
 
 Run on the ThinkStation:
     cd C:\\BackyardWild
-    curl -o setup_quality.py https://raw.githubusercontent.com/simonpatrickfarrugia-beep/site-factory/backyard-wild/weekly-review/scripts/backyard-wild/setup_quality.py
+    curl -o setup_quality.py https://raw.githubusercontent.com/simonpatrickfarrugia-beep/site-factory/main/scripts/backyard-wild/setup_quality.py
     py -3.12 setup_quality.py
 
 Without options it only shows you: it downloads the scripts, makes a review of the channel (read only, stays
@@ -23,7 +23,7 @@ import sys
 import urllib.request
 from pathlib import Path
 
-BRANCH = "backyard-wild/weekly-review"
+BRANCH = "main"
 RAW = f"https://raw.githubusercontent.com/simonpatrickfarrugia-beep/site-factory/{BRANCH}/scripts/backyard-wild/"
 BASE = Path(os.environ.get("BW_BASE", r"C:\BackyardWild"))
 UPLOADER = BASE / "upload_clips.py"
