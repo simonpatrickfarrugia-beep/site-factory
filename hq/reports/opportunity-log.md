@@ -135,3 +135,34 @@ Why: the held 8 Dec pattern. Hub searches are "<town> victoria/vic" ("bright vic
 single venues with no data in the repo. "daylesford" (drafted 24 Nov). Day trips hub and Phillip Island stay first in line once drafts clear.
 
 **Re-check on 2027-01-19:** hub impressions, position and clicks vs 1,757 / 78.8 / 0, and "bright victoria" (73.8), "lorne victoria" (91.3), "torquay" (90.0), "williamstown" (93.4).
+
+## 2026-12-29 (scheduled run, first with all six sites)
+
+Data: Search Console 28 Nov–25 Dec 2026 (IMN 27 Nov–24 Dec). No DataForSEO spend. Web pages could not be opened this run
+(page-read approval timed out), so everything published uses repo data only: `data/trade-admin/apps.json` (prices checked 25 Oct 2026),
+`data/imn/guides.json` (sources checked 17 Nov 2026), `data/discountmate/stores.json` (checked 28 Dec 2026).
+
+**Published live (3b), commit 7a28577, "Check build" passed, probed live, IndexNow pinged:**
+- Trade Admin /tradify-vs-servicem8: 4 FAQs (who's cheaper, per-user vs per-job, GST, free plan), FAQPage schema. For "servicem8 vs tradify" +5 variants, 291 impr, pos 67.3.
+- Trade Admin /servicem8-pricing: 4 FAQs (cost a month, per user, free plan, SMS). For "servicem8 pricing" +2, 78 impr, pos 76.3.
+- IMN /websites-for-tradies: 2 FAQs up top ("How much does a website for a tradie cost?", "Do tradies need a website?"). For "websites for tradies" +5, 1,086 impr, pos 93.4.
+- DiscountMate home: "Quick answers" block + FAQPage schema, built from the category-page data (fashion: the AI question word for word; beauty; sportswear when 3+ stores are live).
+  For "which online retailers offer the best available coupons for fashion purchases in australia?", 250 impr on /, pos 7.6, 0 clicks.
+
+**Fixed:** nothing on titles.
+
+**Drafted:** nothing for Vic / MyPayCalc. Simon's list still has the 6 Nov opportunity drafts waiting (tax brackets, HECS, Mornington Main Street,
+Warrnambool stay, Daylesford, Lorne). Same bottleneck as 8, 15 and 22 Dec.
+
+**Skipped on judgement:**
+- CHC "community services placement" (home at 7.4, 117 impr): /community-services-placement exists since 22 Nov and is linked from the home page and nav,
+  but has 0 impressions in 28 days. Not a copy problem; likely not indexed yet. Worth an index check / Request indexing, not another page.
+- CHC "gratitude journal pdf": strengthened 28 Dec (Simon's line, FAQ, PDF title). "resume help com": head-term style mix, page already the builder.
+- Trade Admin "tradify vs fergus" (83 impr on /which-job-app): /tradify-vs-fergus already exists; Google just shows the quiz. "fieldhive vs servicem8": no Fieldhive data.
+- DiscountMate Myer / Cotton On (396 / 194 impr, pos ~63): store pages are data-built; offers only from stores.json, no hand-written copy. Boxing Day 2025/2022 years: past events.
+- IMN "how much does a website cost australia" (522 impr, pos 91.5): page is already a sourced guide; the hosting-cost variant needs a source read this run.
+  "mypaycalc" on /our-sites (8.6): brand search, MyPayCalc itself should win it. "i4tradies": another business's name.
+- MyPayCalc "pay calculator australia 2026–27" (301,000/mo head term), Vic "daylesford" (drafted 24 Nov), "dockside mildura" (one venue, no data).
+
+**Re-check on 2027-01-26:** "servicem8 vs tradify" (67.3), "servicem8 pricing" (76.3), "websites for tradies" (93.4), DiscountMate home question (7.6, 0 clicks): position, clicks.
+Still due 2027-01-19: Vic hub titles (1,757 impr / 78.8 / 0 clicks).
