@@ -3,7 +3,7 @@ import BookCta from './BookCta.astro';
 interface Props {
   book: string;
   page: {
-    title: string; lede: string; quote: string; quoteBy: string; morning: string[]; evening: string[];
+    title: string; lede: string; quote: string; quoteBy: string; story?: string; faq?: { q: string; a: string }[]; morning: string[]; evening: string[];
     howTo: { t: string; d: string }[]; prompts: Record<string, string[]>; affirmations: string[];
     files: { full: { href: string; label: string; note: string }; one: { href: string; label: string; note: string } };
     preview: string;
@@ -49,7 +49,7 @@ const { book, page: j } = Astro.props;
 </section>
 
 <section class="chc-wrap chc-section">
-  <blockquote class="chc-quote"><p>{j.quote}</p><footer>{j.quoteBy}</footer></blockquote>
+  <blockquote class="chc-quote"><p>{j.quote}</p>{j.story && <p>{j.story}</p>}<footer>{j.quoteBy}</footer></blockquote>
 </section>
 
 <section class="chc-wrap chc-section chc-section--tight">
@@ -69,5 +69,12 @@ const { book, page: j } = Astro.props;
   <p>Pick one that feels true enough, and write the same one every day for a week. Repetition is the point.</p>
   <ul class="chc-affirmations">{j.affirmations.map((a) => <li>{a}</li>)}</ul>
 </section>
+
+{j.faq && j.faq.length > 0 && (
+  <section class="chc-wrap chc-section chc-section--tight">
+    <h2 class="chc-h2">Questions about the journal</h2>
+    <div class="chc-faq">{j.faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}</div>
+  </section>
+)}
 
 <BookCta book={book} heading="Want help turning daily goals into weekly progress?" text="That's what mentoring is for: small goals, weekly check-ins and written notes. Email Simon for a free chat." />

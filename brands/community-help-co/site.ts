@@ -108,6 +108,7 @@ export function routes(): Route[] {
       seo: { title: j.seoTitle + SUFFIX, rawTitle: true, description: j.description, image: `${SITE}${j.preview}` },
       schema: [
         { '@context': 'https://schema.org', '@type': 'DigitalDocument', name: 'Daily Intentions & Reflections: free 90-day gratitude journal', description: j.description, encodingFormat: 'application/pdf', isAccessibleForFree: true, url: `${SITE}${j.files.full.href}`, author: { '@type': 'Person', name: 'Simon Farrugia' }, publisher: { '@id': `${SITE}/#org` } },
+        ...(j.faq?.length ? [faqSchema(j.faq.map((f: { q: string; a: string }) => ({ q: f.q, a: f.a, service: null })))] : []),
         crumbs([{ name: 'Home', path: '' }, { name: 'Free daily journal', path: 'free-daily-journal' }]),
       ],
       props: { ...common, page: j },
