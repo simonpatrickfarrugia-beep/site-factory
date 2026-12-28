@@ -370,9 +370,32 @@ def switch_off():
     say("Weekly review is off. You can still run it by hand.")
 
 
+def hourly_extras():
+    """Thumbnails for newly scheduled Shorts, and the monthly best-of in the first week of the month."""
+    try:
+        import shorts_quality
+        if shorts_quality.QUALITY_ON:
+            shorts_quality.set_thumbnails()
+    except Exception as e:
+        say(f"thumbnails skipped: {e}")
+    try:
+        import best_of
+        if best_of.BESTOF_ON and dt.datetime.now().day <= 7:
+            done = OUT_DIR / "best-of-done.txt"
+            month = dt.datetime.now().strftime("%Y-%m")
+            if not done.exists() or done.read_text().strip() != month:
+                best_of.make(do_upload=True)
+                OUT_DIR.mkdir(parents=True, exist_ok=True)
+                done.write_text(month)
+    except Exception as e:
+        say(f"best-of skipped, trying again in an hour: {e}")
+
+
 def watch():
     stamp = OUT_DIR / "last-run.txt"
+    sys.path.insert(0, str(BASE))
     while True:
+        hourly_extras()
         if REVIEW_ON:
             now = dt.datetime.now()
             last = stamp.read_text().strip() if stamp.exists() else ""

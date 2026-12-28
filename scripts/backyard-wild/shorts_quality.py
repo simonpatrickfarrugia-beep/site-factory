@@ -194,6 +194,14 @@ def fix_any(out):
 
 
 # ---------------------------------------------------------------- thumbnails on YouTube
+def remember(video_id, path):
+    """Keeps which Short file became which YouTube video (best_of.py uses it)."""
+    p = BASE / "shorts_map.json"
+    m = json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+    m[video_id] = str(path)
+    p.write_text(json.dumps(m, indent=1), encoding="utf-8")
+
+
 def set_thumbnails(dry=False):
     """Sets <short>.jpg as the thumbnail of Shorts still scheduled on YouTube. Matches each one to the Short file
     made within 20 minutes before it was uploaded. Skips any that already have a custom thumbnail."""
@@ -221,6 +229,7 @@ def set_thumbnails(dry=False):
         say(f"   {v['snippet']['title']}: thumbnail {near[0].name}")
         if dry:
             continue
+        remember(v["id"], near[0].with_suffix(".mp4"))
         try:
             yt.thumbnails().set(videoId=v["id"], media_body=MediaFileUpload(str(near[0]))).execute()
             done.add(v["id"])

@@ -11,7 +11,7 @@ Nothing is uploaded, no Short on YouTube changes, and the uploader isn't touched
 
     py -3.12 setup_quality.py --switch-on    (only once Simon has said yes)
 adds the quality step to upload_clips.py (copy kept as upload_clips.before-quality.py), switches it on,
-switches the Monday review on, sets thumbnails for Shorts already scheduled, and restarts the uploader.
+switches the Monday review and the monthly best-of Short on, sets thumbnails for Shorts already scheduled, and restarts the uploader.
 Undo: py -3.12 setup_quality.py --switch-off
 """
 
@@ -29,7 +29,7 @@ BASE = Path(os.environ.get("BW_BASE", r"C:\BackyardWild"))
 UPLOADER = BASE / "upload_clips.py"
 BACKUP = BASE / "upload_clips.before-quality.py"
 MARK = "# --- Backyard Wild quality step (setup_quality.py) ---"
-FILES = ["shorts_quality.py", "weekly_review.py"]
+FILES = ["shorts_quality.py", "weekly_review.py", "best_of.py"]
 
 WRAPPER = f'''
 {MARK}
@@ -154,6 +154,7 @@ def switch_on():
     if not add_hook():
         return
     set_flag(BASE / "shorts_quality.py", "QUALITY_ON", True)
+    set_flag(BASE / "best_of.py", "BESTOF_ON", True)
     subprocess.run([sys.executable, str(BASE / "weekly_review.py"), "--switch-on"], cwd=str(BASE))
     subprocess.Popen(["cmd", "/c", "start", "", "/min", sys.executable, str(BASE / "weekly_review.py"), "--watch"], cwd=str(BASE))
     sys.path.insert(0, str(BASE))
@@ -170,6 +171,7 @@ def switch_on():
 def switch_off():
     step("Switching it off")
     set_flag(BASE / "shorts_quality.py", "QUALITY_ON", False)
+    set_flag(BASE / "best_of.py", "BESTOF_ON", False)
     subprocess.run([sys.executable, str(BASE / "weekly_review.py"), "--switch-off"], cwd=str(BASE))
     if BACKUP.exists():
         shutil.copy2(BACKUP, UPLOADER)

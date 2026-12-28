@@ -14,7 +14,8 @@ The Backyard Wild pipeline runs on the ThinkStation from `C:\BackyardWild`. Only
 | `snapshot.py` | repo | morning-report line from `hq/backyard-wild.json` |
 | `weekly_review.py` | repo (copy to PC) | Monday review of every Short's views (read only), sent to `hq/backyard-wild-review.json` |
 | `shorts_quality.py` | repo (copy to PC) | cuts the empty start so a Short opens on the bird, saves the best frame as its thumbnail, fixes clumsy titles |
-| `setup_quality.py` | repo | preview of both (default), `--switch-on` / `--switch-off` |
+| `best_of.py` | repo (copy to PC) | first week of each month: last month's 5 most-watched Shorts cut into one new ~50 s best-of Short with music, scheduled next day at noon |
+| `setup_quality.py` | repo | preview (default), `--switch-on` / `--switch-off` for all of the above |
 
 ## Background music on Shorts (`shorts_sound.py`)
 
@@ -67,5 +68,5 @@ Lasting fix, in `run_once`, keep the best two weeks of clips whatever their age,
 (stays on the PC) and improved copies of the 3 newest Shorts in `C:\BackyardWild\quality-preview`. It changes nothing else.
 `--switch-on` hooks `shorts_quality` into `make_short` (and the title/description functions) the same way the music step is
 hooked, turns on the Monday 8am review (sent to Site Factory with the key `bw_status.py` uses), sets thumbnails for scheduled
-Shorts, and restarts the uploader. Claude's weekly worker (`.claude/skills/backyard-wild-review`) then reads the review and
+Shorts, switches the monthly best-of Short on (`best_of.py`, run from the review's hourly loop), and restarts the uploader. Claude's weekly worker (`.claude/skills/backyard-wild-review`) then reads the review and
 writes what to favour into `data/backyard-wild/shorts-style.json`, which `shorts_quality.py` reads once a day.
