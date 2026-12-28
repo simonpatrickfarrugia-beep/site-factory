@@ -26,6 +26,7 @@ To change what a worker does, edit its SKILL.md and push. The scheduled task pic
 | Auto-fix | `auto-fix` | Mon + Thu 10:47 | Sonnet | Cloudflare, Claude Code Remote | safe site check fixes in code/data, D1 `claude_jobs` log, `hq/runs.json` |
 | DiscountMate worker | `discountmate-worker` | Mon/Wed/Fri 05:37 | Sonnet | Claude Code Remote | `data/discountmate/stores.json`, `data/discountmate/queue.json`, `hq/runs.json` |
 | IMN preview | `imn-preview` | on demand ("preview for <business>" or queued from HQ) | Opus | Cloudflare, Claude Code Remote | D1 `previews` only |
+| Backyard Wild review | `backyard-wild-review` | Mon 09:17 (after the ThinkStation's 8am review) | Sonnet | Claude Code Remote | `data/backyard-wild/shorts-style.json`, `hq/reports/backyard-wild-review.md`, `hq/runs.json` |
 
 Claude Code Remote is what lets a scheduled run attach and push to this repo; web search is built in.
 Sonnet for reading and formatting, Opus where the job is research or judgement.

@@ -3,14 +3,14 @@ name: backyard-wild-review
 description: Weekly Backyard Wild Shorts review. Reads the ThinkStation's review of the channel, works out what the most-watched Shorts have in common (picture, opening, title, description, time of day) and writes what to favour into data/backyard-wild/shorts-style.json. Monday mornings, after the PC sends its review.
 ---
 
-Follow `CLAUDE.md`. Repo changes allowed here: `data/backyard-wild/shorts-style.json` and `hq/reports/backyard-wild-review.md` only.
+Follow `CLAUDE.md`. Repo changes allowed here: `data/backyard-wild/shorts-style.json`, `hq/reports/backyard-wild-review.md` and the run log only.
 Never upload, change or delete anything on YouTube, and never change the PC's scripts.
 
 ## Inputs
 - `hq/backyard-wild-review.json`: written each Monday by `C:\BackyardWild\weekly_review.py`. Per video: views, likes,
   views per day over the first week (`viewsPerDay`), age, publish time, title `pattern`, thumbnail brightness/colour/busy
   (0-100), and when the sign-in allows it `avgViewPercent` / `avgViewSeconds`. `top` / `bottom` = best and weakest quarter
-  of Shorts at least 3 days old. If `asOf` is more than 8 days old, say the PC hasn't sent a review and stop.
+  of Shorts at least 3 days old. If it's missing or `asOf` is more than 8 days old, say the PC hasn't sent a review, log the run as `fail` and stop.
 - `hq/backyard-wild-review/<id>.jpg`: thumbnails of the top 3 and bottom 3. Look at each one.
 - Last week's `data/backyard-wild/shorts-style.json` and `hq/reports/backyard-wild-review.md`.
 
@@ -28,5 +28,6 @@ Never upload, change or delete anything on YouTube, and never change the PC's sc
   dated, with the Shorts it rests on), add `titleFixes` only for clear wording mistakes. Set `favour.minLiveliness` only when
   `quality_log` scores show a clear cut-off (leave null otherwise).
 - `hq/reports/backyard-wild-review.md`: the week in 5 lines for Simon, numbers first.
-- Commit `Backyard Wild weekly review [skip ci]`, push. Final message: 3 lines for Simon (best Short and why, weakest and why,
+- Last step: `python3 scripts/hq/log_run.py backyard-wild-review ok "<one-line summary>"` (use `fail` and say why if the PC sent no review or a step failed).
+- Commit `Backyard Wild weekly review [skip ci]` (include `hq/runs.json`), push. Final message: 3 lines for Simon (best Short and why, weakest and why,
   one change made or suggested). Changes that would change what's posted beyond `titleFixes` go in as a suggestion, not a change.
