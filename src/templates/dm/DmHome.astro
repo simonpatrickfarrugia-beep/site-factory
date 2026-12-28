@@ -1,8 +1,8 @@
 ---
 import DmSignup from './DmSignup.astro';
 interface Row { slug: string; name: string; category: string; href: string; headline: string; live: number; codes: number }
-interface Props { stores: Row[]; checked: string; sales?: { href: string; label: string }[] }
-const { stores, sales = [] } = Astro.props;
+interface Props { stores: Row[]; checked: string; sales?: { href: string; label: string }[]; answers?: { q: string; a: string; href: string; label: string }[] }
+const { stores, sales = [], answers = [] } = Astro.props;
 ---
 <section class="dm-hero">
   <div class="dm-wrap">
@@ -16,6 +16,18 @@ const { stores, sales = [] } = Astro.props;
     <p class="dm-saved" data-savings hidden>Shoppers told us they saved <strong data-total></strong> with codes from here <span class="dm-muted">(<span data-count></span>)</span>.</p>
   </div>
 </section>
+
+{answers.length > 0 && (
+  <section class="dm-wrap dm-section dm-answers" aria-labelledby="answers-h">
+    <h2 class="dm-h2" id="answers-h">Quick answers</h2>
+    {answers.map((f) => (
+      <div class="dm-answer-item">
+        <h3>{f.q}</h3>
+        <p>{f.a} <a href={f.href}>{f.label} →</a></p>
+      </div>
+    ))}
+  </section>
+)}
 
 <section class="dm-wrap dm-section">
   <h2 class="dm-h2">Stores we check</h2>

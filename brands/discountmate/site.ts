@@ -107,6 +107,13 @@ export function routes(): Route[] {
     Beauty: { path: 'beauty-discount-codes', noun: 'beauty' },
   };
   const categoryLinks: { href: string; label: string }[] = [];
+  // Home quick answers (opportunity engine, 29 Dec 2026): Google and AI search show the home page at ~position 6–8 for
+  // "which online retailers offer the best available coupons for fashion purchases in australia?" (250 impressions, 0 clicks).
+  // The answer is built from the same data as each category page, so it changes as offers do.
+  const homeAnswers: { q: string; a: string; href: string; label: string }[] = [];
+  const HOME_Q: Record<string, string> = {
+    Fashion: 'Which online retailers offer the best available coupons for fashion purchases in Australia?',
+  };
   const categoryRoutes: Route[] = [];
   for (const [category, cp] of Object.entries(CATEGORY_PAGES)) {
     const inCat = stores.filter((s) => s.category === category);
@@ -148,6 +155,7 @@ export function routes(): Route[] {
     ];
     const Noun = cp.noun.charAt(0).toUpperCase() + cp.noun.slice(1);
     categoryLinks.push({ href: `/${cp.path}`, label: `${Noun}: which stores have a code right now` });
+    homeAnswers.push({ q: HOME_Q[category] ?? `Which Australian ${cp.noun} stores have a discount code right now?`, a: codeLine + signupLine, href: `/${cp.path}`, label: `All ${n} ${cp.noun} stores we check` });
     categoryRoutes.push({
       path: cp.path,
       template: 'dmCategory',
@@ -174,8 +182,11 @@ export function routes(): Route[] {
     path: '',
     template: 'dmHome',
     seo: { title: 'DiscountMate: Australian Discount Codes That Actually Work', rawTitle: true, description: 'Australian discount codes, checked and timestamped. See when each code last worked, copy it in one tap, and see every store’s sale history.' },
-    schema: [org, { '@context': 'https://schema.org', '@type': 'WebSite', name: 'DiscountMate', url: SITE }],
-    props: { stores: list, checked: data.checked, sales: [...getSingleton<Sales>('sales').events.map((ev) => ({ href: `/sales/${ev.slug}`, label: `${ev.name.replace(/ sales$/, '')} ${ev.year}: which stores have announced their sales` })), ...categoryLinks] },
+    schema: [
+      org, { '@context': 'https://schema.org', '@type': 'WebSite', name: 'DiscountMate', url: SITE },
+      ...(homeAnswers.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: homeAnswers.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : []),
+    ],
+    props: { stores: list, checked: data.checked, answers: homeAnswers, sales: [...getSingleton<Sales>('sales').events.map((ev) => ({ href: `/sales/${ev.slug}`, label: `${ev.name.replace(/ sales$/, '')} ${ev.year}: which stores have announced their sales` })), ...categoryLinks] },
   });
 
   out.push({
