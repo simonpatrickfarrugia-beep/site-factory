@@ -21,7 +21,7 @@ To change what a worker does, edit its SKILL.md and push. The scheduled task pic
 | IMN Radar (**switched off 12 Dec 2026**: outreach off, organic inbound only; pause its schedule) | `imn-radar` | Mon/Wed/Fri 07:34 | Opus | Cloudflare, Claude Code Remote | D1 orgs/contacts/touches, hq_kv, `hq/runs.json` |
 | Weekly autopilot | `weekly-autopilot` | Mon 07:59 | Opus | Gmail (read), Claude Code Remote | repo data, todo, reports, `hq/runs.json` |
 | RBA rate day | `rba-rate-day` | each RBA decision day 15:15 | Opus | Claude Code Remote | `data/paycalc/rates.json` |
-| Opportunity engine | `opportunity-engine` | Tue 07:47 | Opus | Claude Code Remote | titles in code/data, `hq/opportunities.json`, `hq/ready/opportunities/`, todo, `hq/reports/opportunity-log.md`, `hq/runs.json` |
+| Opportunity engine | `opportunity-engine` | Tue 07:47 | Opus | Claude Code Remote | titles in code/data, live pages for trade-admin/CHC/DiscountMate/IMN, `hq/opportunities.json`, `hq/ready/opportunities/`, todo, `hq/reports/opportunity-log.md`, `hq/runs.json` |
 | Claude queue | `claude-queue` | 09:03, 13:03, 19:03 daily | Sonnet | Cloudflare, Claude Code Remote | whatever the queued job needs (under CLAUDE.md), D1 `claude_jobs` status |
 | Auto-fix | `auto-fix` | Mon + Thu 10:47 | Sonnet | Cloudflare, Claude Code Remote | safe site check fixes in code/data, D1 `claude_jobs` log, `hq/runs.json` |
 | DiscountMate worker | `discountmate-worker` | Mon/Wed/Fri 05:37 | Sonnet | Claude Code Remote | `data/discountmate/stores.json`, `data/discountmate/queue.json`, `hq/runs.json` |

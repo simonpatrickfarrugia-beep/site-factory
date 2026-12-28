@@ -1,6 +1,6 @@
 ---
 name: opportunity-engine
-description: Weekly search opportunities per site — find searches each site is already shown for in Google, ship the quick title fixes, and draft the best new or deeper pages for Simon to add his own line and approve. Run by the Tuesday 07:47 Melbourne scheduled task, or when Simon says "run the opportunity engine".
+description: Weekly search opportunities per site — find searches each site is already shown for in Google, ship the quick title fixes, publish new or deeper pages straight away for Trade Admin, Community Help Co, DiscountMate and IMN, and draft them for Simon to approve on Vic Tours and MyPayCalc. Run by the Tuesday 07:47 Melbourne scheduled task, or when Simon says "run the opportunity engine".
 ---
 
 # Opportunity engine
@@ -8,7 +8,7 @@ description: Weekly search opportunities per site — find searches each site is
 Turn Search Console data into the pages that win clicks. Google already shows our sites for real searches; most rank on
 pages 5–9. This worker picks the best few each week, fixes what's quick, and drafts the rest for Simon.
 Follow `CLAUDE.md` (hard rules, commits, DataForSEO cap). The quality bar is the house rule: no mass thin AI content.
-Everything published is built on real data in this repo plus Simon's own words.
+Everything published is built on real data in this repo or checked official sources (plus Simon's own words where he gives them).
 
 Sites: `vic`, `paycalc`, `trade-admin`, `community-help-co`, `discountmate` and `imn` (added 12 Dec 2026: Simon moved IMN to organic
 inbound, and each of these now has 50+ Search Console impressions a week). Add others to the run line below when they pass that mark.
@@ -36,7 +36,8 @@ Best score first, but use judgement: a search we can genuinely answer better tha
   built from repo data, plus the question word for word as an FAQ. Where data can answer it automatically (like DiscountMate's
   category pages), prefer a data-built page over hand-written copy.
 
-## 3. Draft for Simon (strengthen / new-page)
+## 3. Draft for Simon (strengthen / new-page) — `vic` and `paycalc` only
+For `trade-admin`, `community-help-co`, `discountmate` and `imn`, skip this step and go to 3b.
 Write each draft to `hq/ready/opportunities/<YYYY-MM-DD>-<site>-<slug>.md`:
 - Target search, the variants, current page and position, monthly searches
 - What the searcher wants (one line)
@@ -47,6 +48,23 @@ Write each draft to `hq/ready/opportunities/<YYYY-MM-DD>-<site>-<slug>.md`:
 
 Then add one `todo` item per draft to `hq/portfolio.json`: `mins` 3, `why` (the search and its monthly volume), `ready` =
 {what: "Draft ready: add your line and reply 'publish <slug>'", link: GitHub link to the draft, at}. Keep the list under ~10 open.
+
+## 3b. Publish straight away — `trade-admin`, `community-help-co`, `discountmate`, `imn`
+Simon, 28 Dec 2026: "go live, and then if there's any issues, I can revisit it later and tell you to take it down if needed."
+So for these four sites, strengthen / new-page / answer picks go live this run with no draft and no review. The bar goes up, not down:
+- Every fact comes from repo data or an official source page read this run, with its date. If a fact can't be checked, leave it out.
+- Never write in Simon's voice: no first-person lines, quotes, stories or opinions as him. The page stands on checked facts alone.
+  If a page only works with his first-hand line, draft it as in step 3 instead.
+- Each page answers its search directly in the first two sentences, and is useful on its own (not a reworded copy of another page).
+- No employer or sister brands named, no outreach, no prices or offers that aren't in repo data. DiscountMate: offers only via
+  `stores.json` / `sales.json`, never hand-written.
+- Put the copy into the site's data (paths in step 4), run that brand's build and `scripts/quality.py`. Any hard fail, thin-page or
+  near-duplicate warning on the new page: don't publish it, draft it as in step 3 instead.
+- Commit to `main`, wait for "Check build" to pass and deploy, probe the live URL, ping IndexNow.
+- Add a done `todo` item per page to `hq/portfolio.json` with the live link and "reply 'take down <slug>' to remove it".
+
+**Take down** (when Simon says "take down <slug>" or that a page has an issue): revert that page's commit or remove its data entry,
+build-check, push, confirm the live URL is gone or back to the old version, and note it in the log.
 
 ## 4. Publish (when Simon replies "publish <slug>" with his line)
 "publish <slug> with A" (or B / C) = use that suggested line from the draft's "Suggested lines" block as SIMON'S LINE, word for word unless he edits it.
@@ -63,5 +81,5 @@ so the engine learns which kinds of change move rankings.
 `python3 scripts/hq/log_run.py opportunity-engine ok "<summary>"`, commit `HQ: opportunity-engine run [skip ci]` (code changes in a
 separate commit without `[skip ci]`), push.
 
-Final message, one phone screen: fixes shipped (pages affected), drafts waiting (with the question for each), last month's
+Final message, one phone screen: fixes shipped (pages affected), pages published live (each live URL, and that he can say 'take down <slug>'), drafts waiting (with the question for each), last month's
 re-checks (moved up / no change), DataForSEO cost.
