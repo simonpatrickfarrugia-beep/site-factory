@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-27T19:00:08.746Z",
+ "generatedAt": "2026-12-28T19:00:08.857Z",
  "period": {
-  "start": "2026-11-29",
-  "end": "2026-12-26"
+  "start": "2026-11-30",
+  "end": "2026-12-27"
  },
  "gscPeriod": {
-  "start": "2026-11-27",
-  "end": "2026-12-24"
+  "start": "2026-11-28",
+  "end": "2026-12-25"
  },
  "sources": {
   "ga4": true,
@@ -14,19 +14,14 @@
   "notes": []
  },
  "totals": {
-  "views": 33,
-  "prevViews": 202,
-  "users": 26,
+  "views": 78,
+  "prevViews": 194,
+  "users": 71,
   "cta": {},
   "gscClicks": 1,
-  "gscImpressions": 149
+  "gscImpressions": 139
  },
  "daily": [
-  {
-   "date": "2026-11-29",
-   "views": 2,
-   "cta": 0
-  },
   {
    "date": "2026-12-03",
    "views": 2,
@@ -81,25 +76,86 @@
    "date": "2026-12-26",
    "views": 2,
    "cta": 0
+  },
+  {
+   "date": "2026-12-27",
+   "views": 47,
+   "cta": 0
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 20,
-   "prevViews": 186,
-   "users": 14,
+   "views": 27,
+   "prevViews": 178,
+   "users": 21,
    "cta": {},
    "gscClicks": 1,
-   "gscImpressions": 145,
-   "gscPosition": 44.6,
+   "gscImpressions": 135,
+   "gscPosition": 41.7,
    "topQuery": "mypaycalc",
-   "allViews": 241,
-   "d7": 6,
-   "prev7": 4
+   "allViews": 250,
+   "d7": 14,
+   "prev7": 3
   },
   {
    "path": "/hecs-help-repayments",
+   "views": 4,
+   "prevViews": 4,
+   "users": 4,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 8,
+   "d7": 2,
+   "prev7": 0
+  },
+  {
+   "path": "/contact",
+   "views": 3,
+   "prevViews": 1,
+   "users": 2,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 5,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/mortgage-repayment-calculator",
+   "views": 3,
+   "prevViews": 1,
+   "users": 3,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 4,
+   "d7": 2,
+   "prev7": 0
+  },
+  {
+   "path": "/tax-brackets",
+   "views": 3,
+   "prevViews": 1,
+   "users": 3,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 4,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/salary",
    "views": 2,
    "prevViews": 4,
    "users": 2,
@@ -109,62 +165,36 @@
    "gscPosition": null,
    "topQuery": null,
    "allViews": 6,
-   "prev7": 1,
-   "d7": 0
+   "d7": 1,
+   "prev7": 0
   },
   {
-   "path": "/contact",
+   "path": "/how-we-calculate",
    "views": 2,
-   "prevViews": 1,
-   "users": 1,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 4
-  },
-  {
-   "path": "/tax-brackets",
-   "views": 2,
-   "prevViews": 1,
+   "prevViews": 0,
    "users": 2,
    "cta": {},
    "gscClicks": 0,
    "gscImpressions": 0,
    "gscPosition": null,
    "topQuery": null,
-   "allViews": 3,
-   "prev7": 2,
-   "d7": 0
+   "allViews": 2,
+   "d7": 1,
+   "prev7": 0
   },
   {
-   "path": "/salary",
-   "views": 1,
-   "prevViews": 4,
-   "users": 1,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 5,
-   "prev7": 1,
-   "d7": 0
-  },
-  {
-   "path": "/mortgage-repayment-calculator",
-   "views": 1,
-   "prevViews": 1,
-   "users": 1,
+   "path": "/salary/90000-after-tax",
+   "views": 2,
+   "prevViews": 0,
+   "users": 2,
    "cta": {},
    "gscClicks": 0,
    "gscImpressions": 0,
    "gscPosition": null,
    "topQuery": null,
    "allViews": 2,
-   "prev7": 1,
-   "d7": 0
+   "d7": 1,
+   "prev7": 0
   },
   {
    "path": "/salary/125000-after-tax",
@@ -193,7 +223,7 @@
    "allViews": 2
   },
   {
-   "path": "/how-we-calculate",
+   "path": "/salary/50000-after-tax",
    "views": 1,
    "prevViews": 0,
    "users": 1,
@@ -202,7 +232,331 @@
    "gscImpressions": 0,
    "gscPosition": null,
    "topQuery": null,
-   "allViews": 1
+   "allViews": 2,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/about",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 4,
+   "gscPosition": 2.8,
+   "topQuery": "mypaycalc",
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/affiliate-disclosure",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/how-we-make-money",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/mortgage-repayments/1200000",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/mortgage-repayments/1500000",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/mortgage-repayments/200000",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/mortgage-repayments/250000",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/mortgage-repayments/300000",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/mortgage-repayments/350000",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/mortgage-repayments/400000",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/mortgage-repayments/450000",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/mortgage-repayments/500000",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/mortgage-repayments/550000",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/mortgage-repayments/600000",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/mortgage-repayments/650000",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/mortgage-repayments/700000",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/mortgage-repayments/750000",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/mortgage-repayments/800000",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/mortgage-repayments/850000",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/mortgage-repayments/900000",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/mortgage-repayments/950000",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/privacy-policy",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/salary/110000-after-tax",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
   },
   {
    "path": "/salary/40000-after-tax",
@@ -217,7 +571,7 @@
    "allViews": 1
   },
   {
-   "path": "/salary/90000-after-tax",
+   "path": "/salary/45000-after-tax",
    "views": 1,
    "prevViews": 0,
    "users": 1,
@@ -226,7 +580,65 @@
    "gscImpressions": 0,
    "gscPosition": null,
    "topQuery": null,
-   "allViews": 1
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/salary/55000-after-tax",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/salary/60000-after-tax",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/salary/70000-after-tax",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/salary/80000-after-tax",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
   },
   {
    "path": "/hecs-help-repayments&ct=ga&cd=CAEYCSoUMTQ1MzE0MTk1MDg1NjUwMTMyODkyGmNhNzgzYWZjMjViYTgyMzc6Y29tOmVuOlVT&usg=AOvVaw2zUjzrBeXTX0jRJtzwFeJQ",
@@ -278,36 +690,13 @@
    "gscPosition": null,
    "topQuery": null,
    "allViews": 1
-  },
-  {
-   "path": "/salary/50000-after-tax",
-   "views": 0,
-   "prevViews": 0,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 1
-  },
-  {
-   "path": "/about",
-   "views": 0,
-   "prevViews": 0,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 4,
-   "gscPosition": 2.8,
-   "topQuery": "mypaycalc"
   }
  ],
  "queries": [
   {
    "query": "mypaycalc",
    "clicks": 1,
-   "impressions": 50,
+   "impressions": 51,
    "position": 3.6,
    "page": "/"
   },
@@ -389,20 +778,6 @@
    "page": "/"
   },
   {
-   "query": "salary calculator australia",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 68,
-   "page": "/"
-  },
-  {
-   "query": "simple pay calculator",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 76,
-   "page": "/"
-  },
-  {
    "query": "take home salary australia",
    "clicks": 0,
    "impressions": 2,
@@ -424,13 +799,6 @@
    "page": "/"
   },
   {
-   "query": "aus salary calculator",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 56,
-   "page": "/"
-  },
-  {
    "query": "aus take home pay calculator",
    "clicks": 0,
    "impressions": 1,
@@ -445,31 +813,10 @@
    "page": "/"
   },
   {
-   "query": "australian salary calculator",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 71,
-   "page": "/"
-  },
-  {
    "query": "base salary calculator",
    "clicks": 0,
    "impressions": 1,
    "position": 57,
-   "page": "/"
-  },
-  {
-   "query": "bi weekly salary",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 29,
-   "page": "/"
-  },
-  {
-   "query": "free pay calculator australia",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 75,
    "page": "/"
   },
   {
@@ -501,13 +848,6 @@
    "page": "/"
   },
   {
-   "query": "monthly take home pay calculator",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 100,
-   "page": "/"
-  },
-  {
    "query": "my pay rate calculator",
    "clicks": 0,
    "impressions": 1,
@@ -533,13 +873,6 @@
    "clicks": 0,
    "impressions": 1,
    "position": 100,
-   "page": "/"
-  },
-  {
-   "query": "pay and salary calculator australia",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 72,
    "page": "/"
   },
   {
@@ -641,17 +974,17 @@
    "page": "/"
   },
   {
+   "query": "payg calculator 2026",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 99,
+   "page": "/"
+  },
+  {
    "query": "payg tax calculator 2026",
    "clicks": 0,
    "impressions": 1,
    "position": 56,
-   "page": "/"
-  },
-  {
-   "query": "payrise calculator",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 60,
    "page": "/"
   },
   {
@@ -669,6 +1002,13 @@
    "page": "/"
   },
   {
+   "query": "salary after tax australia",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 59,
+   "page": "/"
+  },
+  {
    "query": "salary caculator",
    "clicks": 0,
    "impressions": 1,
@@ -676,10 +1016,24 @@
    "page": "/"
   },
   {
+   "query": "salary calculator australia",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 57,
+   "page": "/"
+  },
+  {
    "query": "salary calculator vic",
    "clicks": 0,
    "impressions": 1,
    "position": 75,
+   "page": "/"
+  },
+  {
+   "query": "simple pay calculator",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 57,
    "page": "/"
   },
   {
@@ -739,13 +1093,6 @@
    "page": "/"
   },
   {
-   "query": "what is take home pay after taxes calculator",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 98,
-   "page": "/"
-  },
-  {
    "query": "what should my pay be",
    "clicks": 0,
    "impressions": 1,
@@ -761,11 +1108,6 @@
   }
  ],
  "gscDaily": [
-  {
-   "date": "2026-11-27",
-   "clicks": 0,
-   "impressions": 13
-  },
   {
    "date": "2026-11-28",
    "clicks": 0,
@@ -900,12 +1242,17 @@
    "date": "2026-12-24",
    "clicks": 1,
    "impressions": 6
+  },
+  {
+   "date": "2026-12-25",
+   "clicks": 0,
+   "impressions": 3
   }
  ],
  "allTime": {
   "start": "2026-10-29",
-  "views": 273,
-  "users": 134,
+  "views": 320,
+  "users": 181,
   "cta": {
    "salary_to_calc": 1
   },
@@ -1109,6 +1456,11 @@
     "date": "2026-12-26",
     "views": 2,
     "cta": 0
+   },
+   {
+    "date": "2026-12-27",
+    "views": 47,
+    "cta": 0
    }
   ]
  },
@@ -1117,7 +1469,7 @@
    {
     "source": "(direct)",
     "medium": "(none)",
-    "sessions": 22
+    "sessions": 67
    },
    {
     "source": "google",
@@ -1141,12 +1493,6 @@
    }
   ],
   "daily": [
-   {
-    "date": "2026-12-13",
-    "source": "(direct)",
-    "medium": "(none)",
-    "sessions": 7
-   },
    {
     "date": "2026-12-14",
     "source": "bing",
@@ -1188,6 +1534,12 @@
     "source": "google",
     "medium": "organic",
     "sessions": 1
+   },
+   {
+    "date": "2026-12-27",
+    "source": "(direct)",
+    "medium": "(none)",
+    "sessions": 47
    }
   ]
  }
