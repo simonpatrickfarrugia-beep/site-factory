@@ -1,8 +1,8 @@
 # Trailer channel catalogue candidates
 
-Updated 2026-12-22. Monthly Google searches in United States for "<film> movie" + "<film> trailer". Any year; films still in cinemas wait until they can be rented or streamed.
+Updated 2026-12-29. Monthly Google searches in United States for "<film> movie" + "<film> trailer". Any year; films still in cinemas wait until they can be rented or streamed.
 
-26 waiting · 380 sent to the pipeline · 1 already on the site · 0 skipped.
+56 waiting · 410 sent to the pipeline · 1 already on the site · 0 skipped.
 
 Add films by chat: "add candidates: <theme or list>". The weekly run queues the most-searched ones.
 
@@ -10,16 +10,17 @@ Add films by chat: "add candidates: <theme or list>". The weekly run queues the 
 
 | Theme | Films | Searches/mo |
 |---|---:|---:|
-| 2000s crowd-pleasers | 43 | 3,980,200 |
-| Family classics | 32 | 3,225,150 |
-| Classic Hollywood | 40 | 3,139,010 |
-| 80s comedy | 34 | 2,149,330 |
-| 90s comedy | 29 | 2,096,190 |
-| Romantic comedies | 16 | 2,080,900 |
-| 90s thrillers | 24 | 1,876,090 |
-| 80s sci-fi & fantasy | 28 | 1,451,150 |
+| 2000s crowd-pleasers | 52 | 4,827,210 |
+| Family classics | 39 | 4,126,240 |
+| Classic Hollywood | 46 | 3,398,570 |
+| 80s comedy | 40 | 2,387,320 |
+| 90s comedy | 34 | 2,289,790 |
+| Romantic comedies | 21 | 2,268,210 |
+| 90s thrillers | 28 | 1,941,150 |
+| 80s sci-fi & fantasy | 31 | 1,495,760 |
+| 80s action | 38 | 1,344,900 |
 | 70s New Hollywood | 21 | 1,296,320 |
-| 80s action | 30 | 1,152,570 |
+| Musicals | 7 | 1,254,560 |
 | Sports dramas | 15 | 1,035,860 |
 | 70s horror | 10 | 960,910 |
 | 90s favourites | 8 | 932,310 |
@@ -34,6 +35,33 @@ Add films by chat: "add candidates: <theme or list>". The weekly run queues the 
 
 | Film | Searches/mo | Theme |
 |---|---:|---|
+| Cabaret (1972) | 33,210 | Musicals |
+| Zootopia (2016) | 25,100 | Family classics |
+| Dave (1993) | 23,500 | 90s comedy |
+| Moulin Rouge! (2001) | 22,920 | Musicals |
+| Serendipity (2001) | 22,790 | Romantic comedies |
+| Ladyhawke (1985) | 22,680 | 80s sci-fi & fantasy |
+| West Side Story (1961) | 22,590 | Musicals |
+| The Sting (1973) | 22,410 | Classic Hollywood |
+| Die Hard with a Vengeance (1995) | 22,310 | 80s action |
+| Lethal Weapon 2 (1989) | 22,250 | 80s action |
+| Escape from L.A. (1996) | 18,190 | 80s action |
+| Star Trek II: The Wrath of Khan (1982) | 18,120 | 80s sci-fi & fantasy |
+| Sideways (2004) | 15,520 | 2000s crowd-pleasers |
+| Anatomy of a Murder (1959) | 14,910 | Classic Hollywood |
+| Bowfinger (1999) | 14,910 | 90s comedy |
+| 50 First Dates (2004) | 12,820 | Romantic comedies |
+| Roxanne (1987) | 12,190 | 80s comedy |
+| Crimson Tide (1995) | 8,490 | 90s thrillers |
+| Tootsie (1982) | 8,360 | 80s comedy |
+| Cliffhanger (1993) | 6,860 | 90s thrillers |
+| Zombieland (2009) | 5,120 | 2000s crowd-pleasers |
+| Big Business (1988) | 4,570 | 80s comedy |
+| Cat on a Hot Tin Roof (1958) | 4,450 | Classic Hollywood |
+| Return of the Jedi (1983) | 3,810 | 80s sci-fi & fantasy |
+| The Nutty Professor (1996) | 3,770 | 90s comedy |
+| Midnight Run (1988) | 2,660 | 80s action |
+| Shoot to Kill (1988) | 2,470 | 80s action |
 | Indiana Jones and the Last Crusade (1989) | 2,070 | 80s action |
 | Dreamscape (1984) | 1,740 | 80s sci-fi & fantasy |
 | Raw Deal (1986) | 1,690 | 80s action |
@@ -60,3 +88,6 @@ Add films by chat: "add candidates: <theme or list>". The weekly run queues the 
 | Bringing Up Baby (1938) | — | Classic Hollywood |
 | Million Dollar Baby (2004) | — | Sports dramas |
 | The 40-Year-Old Virgin (2005) | — | 2000s crowd-pleasers |
+| To All the Boys I've Loved Before (2018) | — | Romantic comedies |
+| Kiss the Girls (1997) | — | 90s thrillers |
+| The Last Boy Scout (1991) | — | 80s action |
