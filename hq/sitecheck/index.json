@@ -4,72 +4,59 @@
    "name": "victours.com.au",
    "url": "https://victours.com.au",
    "owner": "imn",
-   "scannedAt": "2026-12-22T01:44:47Z",
-   "score": 92,
+   "scannedAt": "2026-12-29T02:33:46Z",
+   "score": 95,
    "grade": "A",
-   "change": -3,
+   "change": 3,
    "first": false,
    "stage": "building",
    "cadenceDays": 7,
-   "nextDue": "2026-12-29",
-   "topFix": "Google impressions down 64% week on week",
-   "broken": 1,
-   "newIssues": 2,
-   "fixed": 0,
+   "nextDue": "2027-01-05",
+   "topFix": "\"dromana\": we're not in the top 10 (Search Console avg 92); visitmorningtonpeninsula.org leads",
+   "broken": 0,
+   "newIssues": 1,
+   "fixed": 3,
    "costUsd": 0.02,
    "top": [
     {
-     "id": "impressions-drop",
-     "title": "Google impressions down 64% week on week",
-     "severity": "high",
-     "area": "google",
-     "fix": "Check Search Console → Pages for dropped pages, and whether a recent change touched titles.",
-     "pages": [],
-     "detail": "",
-     "broken": false
-    },
-    {
-     "id": "broken-outside",
-     "title": "6 outside link(s) go to a missing page",
-     "severity": "medium",
-     "area": "health",
-     "fix": "Update or remove the links (often an official website that moved).",
-     "pages": [
-      "/frankston",
-      "/gippsland/eat",
-      "/great-ocean-road/eat",
-      "/high-country"
-     ],
-     "detail": "https://laporchetta.com.au/ (no answer); https://www.seanchai.com.au (no answer); https://australiannationalsurfingmuseum.com.au/ (no answer); https://allsmiles.com.au/ (no answer); https://www.brookl",
-     "broken": true
-    },
-    {
      "id": "rival-dromana",
-     "title": "\"dromana\": we're not in the top 10 (Search Console avg 93); visitmorningtonpeninsula.org leads",
+     "title": "\"dromana\": we're not in the top 10 (Search Console avg 92); visitmorningtonpeninsula.org leads",
      "severity": "low",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
       "/dromana"
      ],
-     "detail": "Top 5: 1. visitmorningtonpeninsula.org, 2. en.wikipedia.org, 3. visitvictoria.com, 4. travelvictoria.com.au, 5. dromanaestate.com.au",
+     "detail": "Top 5: 1. visitmorningtonpeninsula.org, 2. en.wikipedia.org, 3. visitvictoria.com, 4. parks.vic.gov.au, 5. tripadvisor.com.au",
      "broken": false
     },
     {
      "id": "rival-kyneton",
-     "title": "\"kyneton\": we're not in the top 10 (Search Console avg 91); kyneton.org.au leads",
+     "title": "\"kyneton\": we're not in the top 10 (Search Console avg 90); visitmacedonranges.com leads",
      "severity": "low",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
       "/kyneton"
      ],
-     "detail": "Top 5: 1. kyneton.org.au, 2. en.wikipedia.org, 3. visitmelbourne.com, 4. visitmacedonranges.com, 5. mrsc.vic.gov.au",
+     "detail": "Top 5: 1. visitmacedonranges.com, 2. kyneton.org.au, 3. en.wikipedia.org, 4. visitmelbourne.com, 5. mrsc.vic.gov.au",
+     "broken": false
+    },
+    {
+     "id": "rival-williamstown",
+     "title": "\"williamstown\": we're not in the top 10 (Search Console avg 93); en.wikipedia.org leads",
+     "severity": "low",
+     "area": "rivals",
+     "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+     "pages": [
+      "/williamstown"
+     ],
+     "detail": "Top 5: 1. en.wikipedia.org, 2. visitmelbourne.com, 3. hobsonsbay.vic.gov.au, 4. travelvictoria.com.au, 5. visitwilliamstown.com.au",
      "broken": false
     },
     {
      "id": "rival-beechworth",
-     "title": "\"beechworth\": we're not in the top 10 (Search Console avg 95); explorebeechworth.com.au leads",
+     "title": "\"beechworth\": we're not in the top 10 (Search Console avg 96); explorebeechworth.com.au leads",
      "severity": "low",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
@@ -78,6 +65,18 @@
      ],
      "detail": "Top 5: 1. explorebeechworth.com.au, 2. beechworth.com, 3. en.wikipedia.org, 4. victoriashighcountry.com.au, 5. caravanparkbeechworth.com.au",
      "broken": false
+    },
+    {
+     "id": "rival-myrtleford",
+     "title": "\"myrtleford\": we're not in the top 10 (Search Console avg 84); en.wikipedia.org leads",
+     "severity": "low",
+     "area": "rivals",
+     "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+     "pages": [
+      "/myrtleford"
+     ],
+     "detail": "Top 5: 1. en.wikipedia.org, 2. visitmyrtlefordvic.com.au, 3. visitvictoria.com, 4. unknown site, 5. victoriashighcountry.com.au",
+     "broken": false
     }
    ]
   },
@@ -85,33 +84,23 @@
    "name": "movietrailer.channel",
    "url": "https://www.movietrailer.channel",
    "owner": "imn",
-   "scannedAt": "2026-12-22T01:44:47Z",
-   "score": 91,
+   "scannedAt": "2026-12-29T02:33:46Z",
+   "score": 92,
    "grade": "A",
-   "change": -1,
+   "change": 1,
    "first": false,
    "stage": "building",
    "cadenceDays": 7,
-   "nextDue": "2026-12-29",
-   "topFix": "Google impressions down 53% week on week",
+   "nextDue": "2027-01-05",
+   "topFix": "Google shows only 13 of 600 pages",
    "broken": 0,
    "newIssues": 1,
-   "fixed": 0,
+   "fixed": 2,
    "costUsd": 0.02,
    "top": [
     {
-     "id": "impressions-drop",
-     "title": "Google impressions down 53% week on week",
-     "severity": "high",
-     "area": "google",
-     "fix": "Check Search Console → Pages for dropped pages, and whether a recent change touched titles.",
-     "pages": [],
-     "detail": "",
-     "broken": false
-    },
-    {
      "id": "few-pages-in-google",
-     "title": "Google shows only 15 of 600 pages",
+     "title": "Google shows only 13 of 600 pages",
      "severity": "medium",
      "area": "indexing",
      "fix": "Cut or merge weak pages (noindex the thinnest), link the best ones from the home page, and earn a few links from other sites.",
@@ -121,27 +110,43 @@
     },
     {
      "id": "not-indexed",
-     "title": "2 of your top 8 pages aren't in Google's index",
+     "title": "3 of your top 8 pages aren't in Google's index",
      "severity": "high",
      "area": "indexing",
      "fix": "Make the page more useful than what ranks, link to it from the home page, then request indexing in Search Console.",
      "pages": [
+      "/movies/crouching-tiger-hidden-dragon-2001",
       "/movies/the-fugitive-1993",
-      "/movies/black-panther-2018"
+      "/movies/alien-1979"
      ],
-     "detail": "/movies/the-fugitive-1993: Discovered – currently not indexed; /movies/black-panther-2018: URL is unknown to Google",
+     "detail": "/movies/crouching-tiger-hidden-dragon-2001: Discovered – currently not indexed; /movies/the-fugitive-1993: Discovered – currently not indexed; /movies/alien-1979: Discovered – currently not indexed",
      "broken": false
     },
     {
-     "id": "rival-the-prestige-trailer",
-     "title": "\"the prestige trailer\": we're not in the top 10 (Search Console avg 63); unknown site leads",
+     "id": "seo-words",
+     "title": "5 page(s) under 250 words",
+     "severity": "low",
+     "area": "seo",
+     "fix": "Fine for tools; for guides add the answer people search for.",
+     "pages": [
+      "/movies/mr-irrelevant",
+      "/movies/whalefall-2026",
+      "/movies/winnie-the-pooh-blood-and-honey-3-2025",
+      "/movies/a-fox-under-a-pink-moon-2022"
+     ],
+     "detail": "",
+     "broken": false
+    },
+    {
+     "id": "rival-batman-begins-movie-trailer",
+     "title": "\"batman begins movie trailer\": we're not in the top 10 (Search Console avg 62); unknown site leads",
      "severity": "low",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
-      "/movies/the-prestige-2006"
+      "/movies/batman-begins-2005"
      ],
-     "detail": "Top 5: 1. unknown site, 2. imdb.com, 3. unknown site, 4. imdb.com, 5. unknown site",
+     "detail": "Top 5: 1. unknown site, 2. unknown site, 3. imdb.com, 4. unknown site, 5. vimeo.com",
      "broken": false
     },
     {
@@ -153,7 +158,7 @@
      "pages": [
       "/discover/wes-anderson-feature-films"
      ],
-     "detail": "Top 5: 1. imdb.com, 2. en.wikipedia.org, 3. letterboxd.com, 4. editorial.rottentomatoes.com, 5. unknown site",
+     "detail": "Top 5: 1. imdb.com, 2. en.wikipedia.org, 3. editorial.rottentomatoes.com, 4. unknown site, 5. letterboxd.com",
      "broken": false
     }
    ]
@@ -162,54 +167,66 @@
    "name": "communityhelp.com.au",
    "url": "https://communityhelp.com.au",
    "owner": "imn",
-   "scannedAt": "2026-12-22T01:44:47Z",
-   "score": 95,
+   "scannedAt": "2026-12-29T02:33:46Z",
+   "score": 92,
    "grade": "A",
-   "change": 0,
+   "change": -3,
    "first": false,
    "stage": "building",
    "cadenceDays": 7,
-   "nextDue": "2026-12-29",
-   "topFix": "\"community services placement\": we're not in the top 10 (Search Console avg 7); mackillop.org.au leads",
+   "nextDue": "2027-01-05",
+   "topFix": "\"community services placement\": we're not in the top 10 (Search Console avg 7); au.indeed.com leads",
    "broken": 1,
-   "newIssues": 3,
-   "fixed": 2,
+   "newIssues": 2,
+   "fixed": 1,
    "costUsd": 0.02,
    "top": [
     {
      "id": "rival-community-services-placement",
-     "title": "\"community services placement\": we're not in the top 10 (Search Console avg 7); mackillop.org.au leads",
+     "title": "\"community services placement\": we're not in the top 10 (Search Console avg 7); au.indeed.com leads",
      "severity": "medium",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
       "/"
      ],
-     "detail": "Top 5: 1. mackillop.org.au, 2. au.indeed.com, 3. youthoffthestreets.com.au, 4. anglicaresq.org.au, 5. au.indeed.com",
+     "detail": "Top 5: 1. au.indeed.com, 2. mackillop.org.au, 3. youthoffthestreets.com.au, 4. anglicarewa.org.au, 5. careers.anglicarevic.org.au",
      "broken": false
     },
     {
      "id": "rival-community-help",
-     "title": "\"community help\": we're #8 (Search Console avg 7); qld.gov.au leads",
+     "title": "\"community help\": we're not in the top 10 (Search Console avg 7); qld.gov.au leads",
      "severity": "medium",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
       "/"
      ],
-     "detail": "Top 5: 1. qld.gov.au, 2. waconnect.org.au, 3. ourcommunity.com.au, 4. askizzy.org.au, 5. unitingwa.org.au",
+     "detail": "Top 5: 1. qld.gov.au, 2. waconnect.org.au, 3. ourcommunity.com.au, 4. betterhealth.vic.gov.au, 5. wa.gov.au",
+     "broken": false
+    },
+    {
+     "id": "seo-title",
+     "title": "1 title outside 30–65 characters",
+     "severity": "medium",
+     "area": "seo",
+     "fix": "Rewrite to 30–65 characters with the main search first.",
+     "pages": [
+      "/free-daily-journal"
+     ],
+     "detail": "",
      "broken": false
     },
     {
      "id": "rival-90-day-gratitude-journal",
-     "title": "\"90 day gratitude journal\": we're #9 (Search Console avg 8); retreatyourself.com leads",
+     "title": "\"90 day gratitude journal\": we're not in the top 10 (Search Console avg 8); retreatyourself.com leads",
      "severity": "medium",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
       "/free-daily-journal"
      ],
-     "detail": "Top 5: 1. retreatyourself.com, 2. amazon.com.au, 3. developgoodhabits.com, 4. writetome.com.au, 5. onplanners.com",
+     "detail": "Top 5: 1. retreatyourself.com, 2. amazon.com.au, 3. dymocks.com.au, 4. developgoodhabits.com, 5. amazon.com.au",
      "broken": false
     },
     {
@@ -221,20 +238,8 @@
      "pages": [
       "/community-services-placement"
      ],
-     "detail": "https://www.mackillop.org.au/careers/student-placements-at-mackillop (no answer)",
+     "detail": "https://www.maroondah.vic.gov.au/Community-support-business/Youth-Services/Youth-Services- (no answer)",
      "broken": true
-    },
-    {
-     "id": "rival-jobfinder",
-     "title": "\"jobfinder\": we're not in the top 10 (Search Console avg 12); workforceaustralia.gov.au leads",
-     "severity": "medium",
-     "area": "rivals",
-     "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
-     "pages": [
-      "/job-finder"
-     ],
-     "detail": "Top 5: 1. workforceaustralia.gov.au, 2. au.seek.com, 3. au.indeed.com, 4. careerone.com.au, 5. jobfinder-ai.com",
-     "broken": false
     }
    ]
   },
@@ -639,9 +644,13 @@
    ]
   }
  },
- "updated": "2026-12-27T23:08:34Z",
+ "updated": "2026-12-29T02:33:46Z",
  "lastRun": {
-  "at": "2026-12-27T23:08:34Z",
-  "scanned": []
+  "at": "2026-12-29T02:33:46Z",
+  "scanned": [
+   "trailers",
+   "vic",
+   "community-help-co"
+  ]
  }
 }

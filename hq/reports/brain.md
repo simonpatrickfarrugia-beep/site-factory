@@ -1,14 +1,14 @@
 # IMN brain
 
-Updated 2026-12-28. Every site check fix is recorded, then measured 35 days later against a control (rest of the site, or rest of the portfolio for site-wide fixes). Proven fix types climb the top-5 on every other site.
+Updated 2026-12-29. Every site check fix is recorded, then measured 35 days later against a control (rest of the site, or rest of the portfolio for site-wide fixes). Proven fix types climb the top-5 on every other site.
 
-**13 fixes recorded** · 13 measuring · 0 wins · 0 flat · 0 worse · 0 too little data
+**13 fixes recorded** · 12 measuring · 0 wins · 0 flat · 0 worse · 1 too little data
 
 ## Playbook
 
 | Fix type | Area | Wins | Flat | Worse | Measuring | Median lift | Proven |
 |---|---|---:|---:|---:|---:|---:|---|
-| broken-outside | health | 0 | 0 | 0 | 3 | — |  |
+| broken-outside | health | 0 | 0 | 0 | 2 | — |  |
 | not-indexed | indexing | 0 | 0 | 0 | 4 | — |  |
 | seo-desc | seo | 0 | 0 | 0 | 2 | — |  |
 | seo-og | seo | 0 | 0 | 0 | 1 | — |  |
@@ -29,6 +29,6 @@ Updated 2026-12-28. Every site check fix is recorded, then measured 35 days late
 - 2026-12-01 · communityhelp.com.au: 1 description outside 70–160 characters → measuring from 2027-01-05
 - 2026-11-25 · tradeadmin.com.au: 1 of your top 8 pages aren't in Google's index → measuring from 2026-12-30
 - 2026-11-25 · movietrailer.channel: 4 of your top 8 pages aren't in Google's index → measuring from 2026-12-31
-- 2026-11-23 · communityhelp.com.au: 2 outside link(s) go to a missing page → measuring from 2026-12-29
+- 2026-11-23 · communityhelp.com.au: 2 outside link(s) go to a missing page → too little traffic to tell
 
 _Made by scripts/brain/brain.py. Lift = growth in Google impressions on the fixed pages minus the control's growth. Early signals, not proof._

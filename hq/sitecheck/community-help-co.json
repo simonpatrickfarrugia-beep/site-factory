@@ -3,12 +3,12 @@
  "name": "communityhelp.com.au",
  "url": "https://communityhelp.com.au",
  "owner": "imn",
- "scannedAt": "2026-12-22T01:44:47Z",
+ "scannedAt": "2026-12-29T02:33:46Z",
  "stage": "building",
  "stageWhy": "no revenue in the last 60 days",
  "cadenceDays": 7,
- "nextDue": "2026-12-29",
- "score": 95,
+ "nextDue": "2027-01-05",
+ "score": 92,
  "grade": "A",
  "areas": {
   "health": {
@@ -27,8 +27,8 @@
    "label": "Sitemap & indexing"
   },
   "seo": {
-   "score": 97,
-   "grade": "A",
+   "score": 88,
+   "grade": "B",
    "label": "Titles, descriptions & schema"
   },
   "content": {
@@ -47,8 +47,8 @@
    "label": "Google trend"
   },
   "rivals": {
-   "score": 55,
-   "grade": "D",
+   "score": 35,
+   "grade": "F",
    "label": "Competitors"
   }
  },
@@ -58,42 +58,56 @@
    "id": "rival-community-services-placement",
    "area": "rivals",
    "severity": "medium",
-   "title": "\"community services placement\": we're not in the top 10 (Search Console avg 7); mackillop.org.au leads",
+   "title": "\"community services placement\": we're not in the top 10 (Search Console avg 7); au.indeed.com leads",
    "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
    "pages": [
     "/"
    ],
    "count": 1,
-   "detail": "Top 5: 1. mackillop.org.au, 2. au.indeed.com, 3. youthoffthestreets.com.au, 4. anglicaresq.org.au, 5. au.indeed.com",
-   "impact": 5.4,
+   "detail": "Top 5: 1. au.indeed.com, 2. mackillop.org.au, 3. youthoffthestreets.com.au, 4. anglicarewa.org.au, 5. careers.anglicarevic.org.au",
+   "impact": 5.5,
    "broken": false
   },
   {
    "id": "rival-community-help",
    "area": "rivals",
    "severity": "medium",
-   "title": "\"community help\": we're #8 (Search Console avg 7); qld.gov.au leads",
+   "title": "\"community help\": we're not in the top 10 (Search Console avg 7); qld.gov.au leads",
    "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
    "pages": [
     "/"
    ],
    "count": 1,
-   "detail": "Top 5: 1. qld.gov.au, 2. waconnect.org.au, 3. ourcommunity.com.au, 4. askizzy.org.au, 5. unitingwa.org.au",
-   "impact": 5.4,
+   "detail": "Top 5: 1. qld.gov.au, 2. waconnect.org.au, 3. ourcommunity.com.au, 4. betterhealth.vic.gov.au, 5. wa.gov.au",
+   "impact": 5.5,
+   "broken": false
+  },
+  {
+   "id": "seo-title",
+   "area": "seo",
+   "severity": "medium",
+   "title": "1 title outside 30–65 characters",
+   "fix": "Rewrite to 30–65 characters with the main search first.",
+   "pages": [
+    "/free-daily-journal"
+   ],
+   "count": 1,
+   "detail": "",
+   "impact": 4.8,
    "broken": false
   },
   {
    "id": "rival-90-day-gratitude-journal",
    "area": "rivals",
    "severity": "medium",
-   "title": "\"90 day gratitude journal\": we're #9 (Search Console avg 8); retreatyourself.com leads",
+   "title": "\"90 day gratitude journal\": we're not in the top 10 (Search Console avg 8); retreatyourself.com leads",
    "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
    "pages": [
     "/free-daily-journal"
    ],
    "count": 1,
-   "detail": "Top 5: 1. retreatyourself.com, 2. amazon.com.au, 3. developgoodhabits.com, 4. writetome.com.au, 5. onplanners.com",
-   "impact": 4.7,
+   "detail": "Top 5: 1. retreatyourself.com, 2. amazon.com.au, 3. dymocks.com.au, 4. developgoodhabits.com, 5. amazon.com.au",
+   "impact": 4.8,
    "broken": false
   },
   {
@@ -106,36 +120,36 @@
     "/community-services-placement"
    ],
    "count": 1,
-   "detail": "https://www.mackillop.org.au/careers/student-placements-at-mackillop (no answer)",
-   "impact": 2.7,
+   "detail": "https://www.maroondah.vic.gov.au/Community-support-business/Youth-Services/Youth-Services- (no answer)",
+   "impact": 2.6,
    "broken": true
-  },
-  {
-   "id": "rival-jobfinder",
-   "area": "rivals",
-   "severity": "medium",
-   "title": "\"jobfinder\": we're not in the top 10 (Search Console avg 12); workforceaustralia.gov.au leads",
-   "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
-   "pages": [
-    "/job-finder"
-   ],
-   "count": 1,
-   "detail": "Top 5: 1. workforceaustralia.gov.au, 2. au.seek.com, 3. au.indeed.com, 4. careerone.com.au, 5. jobfinder-ai.com",
-   "impact": 2.7,
-   "broken": false
   },
   {
    "id": "rival-support-community",
    "area": "rivals",
    "severity": "low",
-   "title": "\"support community\": we're not in the top 10 (Search Console avg 42); supportcommunity.com leads",
+   "title": "\"support community\": we're not in the top 10 (Search Console avg 39); supportcommunity.com leads",
    "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
    "pages": [
     "/"
    ],
    "count": 1,
-   "detail": "Top 5: 1. supportcommunity.com, 2. qld.gov.au, 3. sca.community, 4. csisa.org.au, 5. waconnect.org.au",
+   "detail": "Top 5: 1. supportcommunity.com, 2. qld.gov.au, 3. csisa.org.au, 4. sca.community, 5. ourcommunity.com.au",
    "impact": 2.2,
+   "broken": false
+  },
+  {
+   "id": "rival-resume-help-com",
+   "area": "rivals",
+   "severity": "low",
+   "title": "\"resume help com\": we're not in the top 10 (Search Console avg 26); resumehelp.com leads",
+   "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+   "pages": [
+    "/resume-builder"
+   ],
+   "count": 1,
+   "detail": "Top 5: 1. resumehelp.com, 2. au.trustpilot.com, 3. unknown site, 4. pinterest.com, 5. unknown site",
+   "impact": 1.2,
    "broken": false
   },
   {
@@ -154,48 +168,53 @@
   }
  ],
  "google": {
-  "impr7": 126,
-  "imprPrev7": 108,
-  "clicks7": 5,
-  "clicksPrev7": 1,
-  "impr28": 463,
-  "clicks28": 11,
-  "views28": 105,
-  "viewsPrev28": 132,
-  "recentViews": 14,
-  "lastGa4Day": "2026-12-20",
-  "gscTo": "2026-12-18"
+  "impr7": 167,
+  "imprPrev7": 126,
+  "clicks7": 4,
+  "clicksPrev7": 5,
+  "impr28": 545,
+  "clicks28": 14,
+  "views28": 123,
+  "viewsPrev28": 141,
+  "recentViews": 18,
+  "lastGa4Day": "2026-12-27",
+  "gscTo": "2026-12-25"
  },
  "queries": [
   {
    "query": "community services placement",
-   "position": 7.1,
-   "impressions": 41
+   "position": 7.2,
+   "impressions": 44
   },
   {
    "query": "community help",
-   "position": 6.6,
+   "position": 7.1,
+   "impressions": 31
+  },
+  {
+   "query": "resume help com",
+   "position": 26.2,
    "impressions": 29
   },
   {
    "query": "community service placement",
-   "position": 10.3,
-   "impressions": 23
+   "position": 9.6,
+   "impressions": 17
   },
   {
    "query": "support community",
-   "position": 42.4,
-   "impressions": 12
-  },
-  {
-   "query": "local community support",
-   "position": 3.4,
-   "impressions": 11
+   "position": 39,
+   "impressions": 14
   },
   {
    "query": "90 day gratitude journal",
-   "position": 8.4,
-   "impressions": 8
+   "position": 8.5,
+   "impressions": 10
+  },
+  {
+   "query": "local community support",
+   "position": 4,
+   "impressions": 7
   },
   {
    "query": "student placement community services near me",
@@ -203,9 +222,19 @@
    "impressions": 6
   },
   {
-   "query": "jobfinder",
-   "position": 12.2,
+   "query": "help community",
+   "position": 4,
    "impressions": 5
+  },
+  {
+   "query": "gratitude journal pdf",
+   "position": 28.6,
+   "impressions": 5
+  },
+  {
+   "query": "community helping",
+   "position": 12.8,
+   "impressions": 4
   },
   {
    "query": "simon support",
@@ -213,8 +242,13 @@
    "impressions": 4
   },
   {
-   "query": "intentions and reflections a daily journal",
-   "position": 9.3,
+   "query": "free printable gratitude journal pdf",
+   "position": 25.3,
+   "impressions": 4
+  },
+  {
+   "query": "gratitude journal pdf free download",
+   "position": 19.8,
    "impressions": 4
   },
   {
@@ -223,33 +257,23 @@
    "impressions": 3
   },
   {
-   "query": "community services work placement",
-   "position": 13,
-   "impressions": 3
-  },
-  {
-   "query": "help community",
-   "position": 3,
-   "impressions": 3
-  },
-  {
-   "query": "community helping",
-   "position": 13,
-   "impressions": 3
-  },
-  {
-   "query": "gratitude journal pdf free download",
-   "position": 20,
-   "impressions": 3
-  },
-  {
-   "query": "part time job australia",
-   "position": 24.7,
-   "impressions": 3
-  },
-  {
    "query": "simon farrugia",
-   "position": 7.5,
+   "position": 8.3,
+   "impressions": 3
+  },
+  {
+   "query": "free resume free",
+   "position": 7,
+   "impressions": 3
+  },
+  {
+   "query": "consultant employment",
+   "position": 4,
+   "impressions": 2
+  },
+  {
+   "query": "intentions and reflections a daily journal",
+   "position": 10.5,
    "impressions": 2
   },
   {
@@ -258,8 +282,8 @@
    "impressions": 2
   },
   {
-   "query": "gratitude journal pdf",
-   "position": 28.5,
+   "query": "journaling ideas",
+   "position": 1.5,
    "impressions": 2
   },
   {
@@ -268,8 +292,18 @@
    "impressions": 2
   },
   {
-   "query": "how to get part time jobs in australia",
-   "position": 23,
+   "query": "jobfinder",
+   "position": 9,
+   "impressions": 2
+  },
+  {
+   "query": "part time job australia",
+   "position": 26,
+   "impressions": 2
+  },
+  {
+   "query": "free resume writing services",
+   "position": 63,
    "impressions": 2
   },
   {
@@ -283,18 +317,18 @@
    "impressions": 1
   },
   {
+   "query": "community services job",
+   "position": 10,
+   "impressions": 1
+  },
+  {
+   "query": "community services work placement",
+   "position": 13,
+   "impressions": 1
+  },
+  {
    "query": "job community services",
    "position": 4,
-   "impressions": 1
-  },
-  {
-   "query": "co help",
-   "position": 8,
-   "impressions": 1
-  },
-  {
-   "query": "communityhelp",
-   "position": 10,
    "impressions": 1
   },
   {
@@ -303,18 +337,8 @@
    "impressions": 1
   },
   {
-   "query": "help support",
-   "position": 26,
-   "impressions": 1
-  },
-  {
-   "query": "is there anyone i can talk to for free?",
-   "position": 1,
-   "impressions": 1
-  },
-  {
-   "query": "is there someone i can talk to for free?",
-   "position": 32,
+   "query": "simon community phone number",
+   "position": 7,
    "impressions": 1
   },
   {
@@ -328,13 +352,18 @@
    "impressions": 1
   },
   {
-   "query": "free printable gratitude journal pdf",
-   "position": 29,
+   "query": "90 days of gratitude",
+   "position": 11,
    "impressions": 1
   },
   {
    "query": "free?",
    "position": 1,
+   "impressions": 1
+  },
+  {
+   "query": "gratitude journal pdf free",
+   "position": 23,
    "impressions": 1
   },
   {
@@ -348,8 +377,18 @@
    "impressions": 1
   },
   {
-   "query": "journaling ideas",
-   "position": 1,
+   "query": "pdf gratitude journal",
+   "position": 35,
+   "impressions": 1
+  },
+  {
+   "query": "jog catalyst online",
+   "position": 4,
+   "impressions": 1
+  },
+  {
+   "query": "how to get part time jobs in australia",
+   "position": 22,
    "impressions": 1
   },
   {
@@ -358,18 +397,18 @@
    "impressions": 1
   },
   {
-   "query": "part time help",
-   "position": 1,
-   "impressions": 1
-  },
-  {
-   "query": "part time job finder",
-   "position": 1,
-   "impressions": 1
-  },
-  {
    "query": "part time jobs in australia",
    "position": 30,
+   "impressions": 1
+  },
+  {
+   "query": "quick job finder",
+   "position": 23,
+   "impressions": 1
+  },
+  {
+   "query": "life mentor",
+   "position": 55,
    "impressions": 1
   },
   {
@@ -378,28 +417,18 @@
    "impressions": 1
   },
   {
+   "query": "free online resume",
+   "position": 10,
+   "impressions": 1
+  },
+  {
    "query": "free resume builder online",
    "position": 9,
    "impressions": 1
   },
   {
-   "query": "free resume writing services",
-   "position": 61,
-   "impressions": 1
-  },
-  {
-   "query": "freeresume",
-   "position": 42,
-   "impressions": 1
-  },
-  {
-   "query": "resume builder",
-   "position": 9,
-   "impressions": 1
-  },
-  {
-   "query": "resume help com",
-   "position": 25,
+   "query": "free resume writing service",
+   "position": 71,
    "impressions": 1
   }
  ],
@@ -410,67 +439,67 @@
     "top": [
      {
       "rank": 1,
-      "domain": "mackillop.org.au",
-      "url": "https://google.com/goto?url=CAESggEBxCJF18MxTRF3r84kAysiSwrttR6muRjmBW0F1VshaLVzHjsw0v_MtUvAjKoPlz9dlZcPcOD-CIzF7jgMRcxsChFe-rcbszI9N35XB8DHxrmUtcEFCHiWt7zSarBnlzi_Cv3u4Ojpmdxpx4fu87ApSeLesiYtm4bz4lEqmqKxMyxl&gsessionid=kn2VqvZSBAoTc7xqR3EStYQWZG1lh-SigtCTm-8VjqaFXl2eXMHgHQ",
-      "title": "Student placements at MacKillop"
+      "domain": "au.indeed.com",
+      "url": "https://google.com/goto?url=CAESlQEBxCJF18f7pfpA0cZU3h75aahg9nY1KKGWamFsAJDZP5doBp1owfhm3kPXOeIAnF4LG8PGvAcKegDEU-RrQQSNnczKBdL6qXSNQ0Gf02py9dzUcJctNgBXIO1imccRnM1fJ2rDHGkcP2c0YSRrIO6FINGmC5TFvsYIq0PEr1FoKcch5s7iq7TNtUZKfI6WiDsarGaS6A&gsessionid=Zy7vO-44Y4HJezMz2S4i7Keewwt-Hau_lvT6Kb75uz9aOx9K3sztsQ",
+      "title": "116 Student Placement, Community Services Jobs ..."
      },
      {
       "rank": 2,
-      "domain": "au.indeed.com",
-      "url": "https://google.com/goto?url=CAESlgEBxCJF1zJa7KUCbIEVxe-VmyjQXAjd_Sa2b8wyD2Q9n8cf3wKuBes4xkz5COtZABmB8DPEknZGttFls9lVsiN7EeVxWA-GV5kdeLZTwjCoAi_OEbjd9oGvJorivQMgqpA086dIb0kaDfzQPulWexr29garyBSXdMX9OvT1O7CgHbNFCPHjJkdCMK7euE1Zy-Zz5FRi7no&gsessionid=Vl44E6vLtICgIVPX9qXqoX1LGenXT3TyMUe6Y0RHoUS6k8Gfgnv7qg",
-      "title": "Student Placement, Community Services jobs in ..."
+      "domain": "mackillop.org.au",
+      "url": "https://google.com/goto?url=CAESggEBxCJF1yrPPjnE4R9-_Eq0efsOcDN1KsFQ1pyKBAfVtiFJAJq04O56_1xU3bQsJzwEhy4sPLr_OmUUylzeJT1Qu_fZUTrk6DWwfSOmdtUWEKS_PUGdDD2uqWgSQk_UfF4iw-nqFUIm2Bg43e45mKtJ5NK1aZ2GjZIPheAucCIMG9L4&gsessionid=Zy7vO-44Y4HJezMz2S4i7Keewwt-Hau_lvT6Kb75uz9aOx9K3sztsQ",
+      "title": "Student placements at MacKillop"
      },
      {
       "rank": 3,
       "domain": "youthoffthestreets.com.au",
-      "url": "https://google.com/goto?url=CAESuQEBxCJF17EjycirsKlhwGnV_VCbe7z6zjX37142kEyNAL3bInoR89fQro6O_3mhsFKWm1In3s5TKCPIyTFsMP07PaEWPbxJhRtqNUXoz_VIbc96PQy_0J0EFXaQe2jWvIEuiCeuaDScCHkCB8PzQ69ptmOUQ4cCao-qiNzWFFaxGMq9r5MuV_t9ugFsvVxoLzH8uzAjdW-MwLf8RUQQd3nYotfh6IJl5LGzUErt83Me-lfyELLIhV1jSw&gsessionid=kn2VqvZSBAoTc7xqR3EStYQWZG1lh-SigtCTm-8VjqaFXl2eXMHgHQ",
+      "url": "https://google.com/goto?url=CAESuQEBxCJF1-pTRGRgFGsBJx5HMgiGw7XchCkK2Fwm7wtEB51hEo-G0-ZaElM_nUyqgDs-iEaQydBYH2NSlKbSneHIfKjeP_o0t-U4eXHrcHO8nA6X10gp1OpWpo9b6Zev8polcKvImeyo17j0Chrit1mhPmf3iAifLXvA6E110trFKia-Xgc3jM1cCKhuyk6BDZ6eHfE6TGQ5768HwnabeOa9xPHXh8OIpFgPjdmVLIq_b1ogVM2HSHIv-g&gsessionid=Zy7vO-44Y4HJezMz2S4i7Keewwt-Hau_lvT6Kb75uz9aOx9K3sztsQ",
       "title": "Student placements at Youth Off The Streets"
      },
      {
       "rank": 4,
-      "domain": "anglicaresq.org.au",
-      "url": "https://google.com/goto?url=CAESbAHEIkXXobFL1tgxOPxgLho03rj4iA_h7hVrLBO9sg7l9n7Q2B4JVpqpvdZQEQS3_SglizoWv0Lh1ZpKeHmBHm4HUZQdMDwuby_YPvLFYQuunWTJiGNfotIg4Yvn3rDzaAbyCEJvt-eQK6CsMA&gsessionid=kn2VqvZSBAoTc7xqR3EStYQWZG1lh-SigtCTm-8VjqaFXl2eXMHgHQ",
-      "title": "Student Placements"
-     },
-     {
-      "rank": 5,
-      "domain": "au.indeed.com",
-      "url": "https://google.com/goto?url=CAESmQEBxCJF13or2gTAcvxezQO8HxwPhIocEhLphMr3klDv_m1YOs_y_XSwZO-4w50q68ujUOQRFU9VoauGw9wA2Ud4lriOjIf6CWvJ2cJYrPDyUfbn1mwfTj6IbYC-5uKh8YdVoZYrruj-rZj8PWSkod0KjWmK4UI7a3w0ec6AAzWLkP6wH0Ovavzl55hJi4Qzz9REr1XiYa6eS8A&gsessionid=Vl44E6vLtICgIVPX9qXqoX1LGenXT3TyMUe6Y0RHoUS6k8Gfgnv7qg",
-      "title": "100 Student Placement, Community Services Jobs ..."
-     },
-     {
-      "rank": 6,
       "domain": "anglicarewa.org.au",
-      "url": "https://google.com/goto?url=CAEShwEBxCJF19oEeFpWMeQ-IcctMNlM1IxtBGljByYLun4w8sZGSm_ee_c6CQjHw-rhu3F7depRNgfG41qYzIxWt3Nt6nlMvUEEMt9oBpvuLIK4EwtCnoMpfapwWRUSn_nnoSyL1Z1GGDMaZgCp5w24owz1vsGSiGVsMijUO8ql5ieC8wh7Ps07z1w&gsessionid=kn2VqvZSBAoTc7xqR3EStYQWZG1lh-SigtCTm-8VjqaFXl2eXMHgHQ",
+      "url": "https://google.com/goto?url=CAEShwEBxCJF1_5u7xRZTlFhyC4H9XT2IOMvJTDB-iCfy4rimKcTAr3OxFKVpywpAcNEczTqhRKPq2HXaC7ABcYFykZQwQrkhFgr5hHgb4D40qT_eq7eOLaMioSC3674WyFpMqGgWP8JmqZiUqc8l3QTEpvB-fmFpwmfwUYq5cgOzgZifVOuk955-zc&gsessionid=Zy7vO-44Y4HJezMz2S4i7Keewwt-Hau_lvT6Kb75uz9aOx9K3sztsQ",
       "title": "Students | Career Opportunities | Jobs & Placements at ..."
      },
      {
-      "rank": 7,
+      "rank": 5,
       "domain": "careers.anglicarevic.org.au",
-      "url": "https://google.com/goto?url=CAESfAHEIkXXUtRsH17dIkGua_OQuIuJznbf2vcSKnwExBJDvdXPAd7aX8csMeFCbzw2XrO3B-yVYd--GZOzqt56aYjFJ5zp7JfqOpAaUqg2KHZQ0vI5DJ0Tvjkcr8zncvcH_5RGkBjkYrxIvM7oAih5hXlUtoufErmYwGOG1Gk&gsessionid=kn2VqvZSBAoTc7xqR3EStYQWZG1lh-SigtCTm-8VjqaFXl2eXMHgHQ",
+      "url": "https://google.com/goto?url=CAESfAHEIkXXINxQeBxQMgqPxt0nPcKlCGg_cr7M5LpmPGXwgsY2f4lyGIBxLHUe4XVCMYRc3Ky8pg1xkbKrdwU28pOVNoB2Km-z3OgfxRkYl5OwQHYc-RGBQ0FIPtP73je2kH6F5m0Aw6-LicQDlCI_zu66oN43eYhixaDTTnU&gsessionid=Zy7vO-44Y4HJezMz2S4i7Keewwt-Hau_lvT6Kb75uz9aOx9K3sztsQ",
       "title": "Students and Early Careers"
      },
      {
-      "rank": 8,
+      "rank": 6,
       "domain": "cmrh.org.au",
-      "url": "https://google.com/goto?url=CAESaQHEIkXXrEgHZMfobEo35kAEGnomk_ZudDYSknKanlw8jSaDvimsnL8IJg6xa85enEFwXwP7zcjqqVxpMgp3ArXiccELpjOE3uaPomkG_NXcdYUvF6-NR-EkOvtiVyMEGRq6fQRbAOTIVg&gsessionid=kn2VqvZSBAoTc7xqR3EStYQWZG1lh-SigtCTm-8VjqaFXl2eXMHgHQ",
+      "url": "https://google.com/goto?url=CAESaQHEIkXXXbMwn-Ae5A989uXjSRUoM5SZe85Xuga9FpBvxYynkapa7kgZMVFwBkNbLixOLFmMDxdn7NUNeoYznLrsifHXwy7Z5jW35Qu2rGFVi7YFnECRz25tPVe2U7HfiPv3rDrhBVxLxQ&gsessionid=Zy7vO-44Y4HJezMz2S4i7Keewwt-Hau_lvT6Kb75uz9aOx9K3sztsQ",
       "title": "CMRH Student Placements"
      },
      {
-      "rank": 9,
+      "rank": 7,
       "domain": "au.seek.com",
-      "url": "https://google.com/goto?url=CAESigEBxCJF1_m6EcMMMy6EqjzHNMGiN5kesAyl3vbjbgMsK-mZaJABaWOiRkl6rxCwiqcmZU1WuPVRvfH1PvOldiMgOEp9GDpdVPQlQzeysSD0VaCUcYyTRqI5dZ2LL_5w6BG5OtkNrsyRPHLYkq2z8reql1ukbn1E3NIFA03PrWJIds3Hz8sODLYA590&gsessionid=kn2VqvZSBAoTc7xqR3EStYQWZG1lh-SigtCTm-8VjqaFXl2eXMHgHQ",
-      "title": "Community Services Placement Jobs in New South Wales NSW"
+      "url": "https://google.com/goto?url=CAESogEBxCJF1y6ydvl1E1SzcB1t-CQld0J_HdTaQFgPUZprxRsMDKQvALhG6fqKrXNIc-mvIN7O6ITvYBoUag8Aso1nzyflwplJ0rkUyC65zYrmkN6_s1XfjRl3q4Hz-2PQ0nahOm9dBndmWxrLmeo75rpC4HOTniZqeuz-o7kBcfvwC9Uwoyec5IsoR2Ok_ga6VaHKvVIOUc3cViTro71xn4J1Qr0&gsessionid=Zy7vO-44Y4HJezMz2S4i7Keewwt-Hau_lvT6Kb75uz9aOx9K3sztsQ",
+      "title": "272 Community Services Placement jobs in CBD & Inner ..."
+     },
+     {
+      "rank": 8,
+      "domain": "intereach.com.au",
+      "url": "https://google.com/goto?url=CAESbQHEIkXXKjOwfxDL047jn_UKcYRYiOqNKJxNmiig92cUgeKtZg-TLVTkmw8jqaxDinYDR-RHQJ8c8lF3aH6gvVr6S3tzLa6WRgI6ly4txNqpLJ7S1aIKy9H0V8Y_kTm55ygWhwsMiJLbkNEkpvc&gsessionid=Zy7vO-44Y4HJezMz2S4i7Keewwt-Hau_lvT6Kb75uz9aOx9K3sztsQ",
+      "title": "Student Placement"
+     },
+     {
+      "rank": 9,
+      "domain": "au.indeed.com",
+      "url": "https://google.com/goto?url=CAESkgEBxCJF176AJ_9gBocMCySGDRXR3vhEiHMV8tIa5mpAEaB-oGMpMVaH0MmwpiYHdzYyuBDEopoMFohSKcNpCRGTaRjG1fmL9-ahVpXe3Fbt2vPiBu0EEfCZQsXU-mkdMrAJ8ATmTjNV_BcHT33yLMaBSJgPqa3XrtVvaTe9ZdiDrfBMISfzbhWH0DMnyu3HyPgOuw&gsessionid=Zy7vO-44Y4HJezMz2S4i7Keewwt-Hau_lvT6Kb75uz9aOx9K3sztsQ",
+      "title": "Student Placement, Community Services jobs in Sydney Nsw"
      },
      {
       "rank": 10,
-      "domain": "communitywork.org.au",
-      "url": "https://google.com/goto?url=CAESfAHEIkXXajA5FtN7f5Mj8urYQp9vVsAwvufVqhtLAu2YQHfFtkjE3L-8omz_xFcZloZ_NK1MaX_qNIJvRnguJJhh7J6eTY3Vqf2tNN5bawqVI2STvLpBHU0xc_gkZ1-7ws0MaeHfWAWRa15T826_53qOqGr57Yp0EaK98d8&gsessionid=kn2VqvZSBAoTc7xqR3EStYQWZG1lh-SigtCTm-8VjqaFXl2eXMHgHQ",
-      "title": "Fieldwork Placements"
+      "domain": "ds.org.au",
+      "url": "https://google.com/goto?url=CAESawHEIkXXX3iYs1sNiuvoE7-xtrz4OJOobgfzjXTzUHRoM4xnUT-iZTfYg4cYJiwCjQBMx1YViD_0qnDosWefLfhq1KdiASbuUMU--mTyP0BtV9CMSFhRp34RKnD1tdIbxZtm-kOEoi-HZFvM&gsessionid=Zy7vO-44Y4HJezMz2S4i7Keewwt-Hau_lvT6Kb75uz9aOx9K3sztsQ",
+      "title": "Student Placement & Research"
      }
     ],
-    "impressions": 41,
-    "gscPosition": 7.1,
+    "impressions": 44,
+    "gscPosition": 7.2,
     "ourPage": "/",
     "ourRank": null
    },
@@ -480,68 +509,137 @@
      {
       "rank": 1,
       "domain": "qld.gov.au",
-      "url": "https://google.com/goto?url=CAESXgHEIkXXLhBahufCJI7epQSNNqszX-qsUrJhtQ4_N0_TUT7ihvSfqfL4hmufDLT9KU7nGVjy6GarnWRqOfhUaGz1rt5VW5M4k6e7DZ6iMMzPQIHsLx57_rg0jVQPR80&gsessionid=cSae-bbt7Y0OK7F7DG49_Sj5eUy0thZwdED7BruJ_DY33ErSLYPjMA",
+      "url": "https://google.com/goto?url=CAESXgHEIkXXRHK7Q7mCY7LY_M1v2I6rqJEXG_mO9LOOH6_VoZcbt_vJB9HA8E4SgB1XlPUBBXTZcENua9D6gDZExX0oZOQ1C6JXg7SUOE9ZNV6S1PAD_xxnqxOBmSsr4i4&gsessionid=Jl8nNKaKZGUkDHRWezlwNrx_eCEfr0XeoOenHAI2TEDzJhIsq5dgGQ",
       "title": "Community support - qld.gov.au"
      },
      {
       "rank": 2,
       "domain": "waconnect.org.au",
-      "url": "https://google.com/goto?url=CAESVwHEIkXXql5WEPXt0ngNFArWAALJrffC16hkWGBc04CU76Kn2JxpA46fewBiBGJ0ZMVFVv9XM-fHxKXSBGTtmer9KIzOZGfbmD3SaGb_W_t6UEnerhwlBA&gsessionid=cSae-bbt7Y0OK7F7DG49_Sj5eUy0thZwdED7BruJ_DY33ErSLYPjMA",
+      "url": "https://google.com/goto?url=CAESVwHEIkXXPN-61uz_AB7RCJKC8O8xLE44Sjl_F35iwfmCenT8Ag6NxpNXEefO0h02mU8wpDZcClIxvOWUUnE_y35yt-fWOCuCTsLA8Sbuz8ToxD2ydqpd4A&gsessionid=Jl8nNKaKZGUkDHRWezlwNrx_eCEfr0XeoOenHAI2TEDzJhIsq5dgGQ",
       "title": "WAConnect - Community Services Directory"
      },
      {
       "rank": 3,
       "domain": "ourcommunity.com.au",
-      "url": "https://google.com/goto?url=CAESXgHEIkXXYYJjP-qp765pDheurAdhm0GNd736fVV31sDTb7C_s0mEJ1cATK8F1Qk26g4OH15M2WxzpSqmWfBgLcRsg7HVl_PQxbtM6V7csBmUra18JhRFFzhusdS6LVE&gsessionid=cSae-bbt7Y0OK7F7DG49_Sj5eUy0thZwdED7BruJ_DY33ErSLYPjMA",
+      "url": "https://google.com/goto?url=CAESXgHEIkXX3w5MFelYoUy1AFpAl57Ffgt1Kqwzut8VzRrbLYYVu3fdjI7oe1_9oiPNo9DRKOnEGCNC91w8Hr6jhovNiNZraFZNbacdOGI1KG7C3aQ7YBJuQ9mo9FsKxi8&gsessionid=Jl8nNKaKZGUkDHRWezlwNrx_eCEfr0XeoOenHAI2TEDzJhIsq5dgGQ",
       "title": "Our Community"
      },
      {
       "rank": 4,
-      "domain": "askizzy.org.au",
-      "url": "https://google.com/goto?url=CAESVQHEIkXXGss6ZscECpK5D9GmDlILjU8hwAVPQUYMuwwg2P-lPQHLlnb365PYfrysnR9CReQ-0KcSIOSWNe3hmzeinSVt2OQirowuNmHh8l6eGqnBwc8&gsessionid=cSae-bbt7Y0OK7F7DG49_Sj5eUy0thZwdED7BruJ_DY33ErSLYPjMA",
-      "title": "Ask Izzy"
+      "domain": "betterhealth.vic.gov.au",
+      "url": "https://google.com/goto?url=CAESjgEBxCJF15W10Eq6nfEw6EhX_sBZou_xG0CK0_IyX5PA-GiLzSoYcOPwvExXcpnHdZUWuajWyV31zPQhG_LUaBzEVMIbuBWLMDJ9GJ4aZKNEDCxFhnQdGg-kw2GraGo86MFW0GWDvHDx9vyfqb1dif91UZm6In1QeBLUMZ3o7xEtkicBeUgZfIHX51jE9zI4&gsessionid=Jl8nNKaKZGUkDHRWezlwNrx_eCEfr0XeoOenHAI2TEDzJhIsq5dgGQ",
+      "title": "Community services"
      },
      {
       "rank": 5,
-      "domain": "unitingwa.org.au",
-      "url": "https://google.com/goto?url=CAESYwHEIkXXic1DP8yy3NwUqmF7MySU7VTEk1gPW1ka3PfMjP3xOvwvAnwWr64uYyVYvCkanblffmKLp_dp-HfIdLNsAhUMkrol6Ed0ZC6imciYHyRppUPwflfWnk7qwVfAVUt9pQ&gsessionid=cSae-bbt7Y0OK7F7DG49_Sj5eUy0thZwdED7BruJ_DY33ErSLYPjMA",
-      "title": "Get support | Community services"
+      "domain": "wa.gov.au",
+      "url": "https://google.com/goto?url=CAESbgHEIkXXJFUa6Ykl6mEI4vMWRqCaaiH85BaavuOZnVViGacobxEluUgepH7ZfGOJKNGcdYAQ6-nuQaOrTUsuSct1CtGt8uB4IucPOEAFCXdXno_PNKvxBYtmx0ClDg5BoZrjyuqIj80vz3iKHBEM&gsessionid=Jl8nNKaKZGUkDHRWezlwNrx_eCEfr0XeoOenHAI2TEDzJhIsq5dgGQ",
+      "title": "Community services"
      },
      {
       "rank": 6,
-      "domain": "betterhealth.vic.gov.au",
-      "url": "https://google.com/goto?url=CAESjgEBxCJF15hbafe01ZjPyQ4YHuXA6ABmUI-WFV4b5WBzm2JNAuXN1HniwG4kplKFEVrUHH1MD5MPXo2Q3zdPBCn5RgiOstQ6Mo0PQR2iFZdTtYDPwGHWReFZaZ3ZrTls2L4Bxvxo5bDbwKBvl9k3dUhBYec24mxlr-zo0qksKJGLpUYsDv8BUbwFxpms_L7a&gsessionid=cSae-bbt7Y0OK7F7DG49_Sj5eUy0thZwdED7BruJ_DY33ErSLYPjMA",
-      "title": "Community services"
+      "domain": "commsatwork.org",
+      "url": "https://google.com/goto?url=CAESfgHEIkXXp07P09sFAIWuqp9iWRs-k6w-VzgWbUQmeCg8On3Fu_f0SuBpsqmPfr1SF9BiBzV5Y2ldfmzD9cqv_VjIJeKkVWN2c581ivBl2FnEao1T-gHXMPFq0XSu0Cxsh4fHzdh2tNCH7iiGZu3GoybB3_kuMyn1AWDPm33qZA&gsessionid=Jl8nNKaKZGUkDHRWezlwNrx_eCEfr0XeoOenHAI2TEDzJhIsq5dgGQ",
+      "title": "Support Services for the Canberra Community"
      },
      {
       "rank": 7,
       "domain": "givit.org.au",
-      "url": "https://google.com/goto?url=CAESYAHEIkXXuHIsSThQOmKyje9ESARjeuffyQDdpCd3P7HhkQ4wyFPikLu2l8P_ilTVPWW0GbTTr6nIbE0sEdWONNyDs8CRABilkO2u9U8nCuRIglC-KASgmjwY_9hYKqCqzQ&gsessionid=cSae-bbt7Y0OK7F7DG49_Sj5eUy0thZwdED7BruJ_DY33ErSLYPjMA",
+      "url": "https://google.com/goto?url=CAESYAHEIkXX3TrU4lNu09D-FD6oBAC6heSwlSC-7XUw-dggVJ67DITxLmq13VNSm7EcHiEJbSSgI7K0FU9seb9RKpy8FOVt2T09bHBSwUTkgj_E6E5IgoXn4VHggtu3NtpGpg&gsessionid=Jl8nNKaKZGUkDHRWezlwNrx_eCEfr0XeoOenHAI2TEDzJhIsq5dgGQ",
       "title": "Need Help | Individuals | See Registered Charities Who ..."
      },
      {
       "rank": 8,
-      "domain": "communityhelp.com.au",
-      "url": "https://google.com/goto?url=CAESWwHEIkXXp1cYZzF3kZDZHuSdXnd4B5x7oa3lv09TPP8bDX5hnQoT4GjiPVVUnXeTAp2uIMA3yXjpIoW9Q9wzUWb-a9HeJOFPSH-E9IwX5azvFIvU1NAAazx3c-Y&gsessionid=cSae-bbt7Y0OK7F7DG49_Sj5eUy0thZwdED7BruJ_DY33ErSLYPjMA",
-      "title": "Community Help Co: Career Coaching & Job Support ..."
-     },
-     {
-      "rank": 9,
-      "domain": "wa.gov.au",
-      "url": "https://google.com/goto?url=CAESbgHEIkXXmdCKAwZ6VKZZhpjUXr4CzW71dFqdqMWpVV-f4Jbbi2K8LiXzZSm7aRnjfZD3rl2O_26hv-ySs1trwmOTi0qJHe-i_zIBjMdRrnnff7YwOA8zwq-Xh-eHBUpnpFnVXpDPqUnhrWtFQaMg&gsessionid=cSae-bbt7Y0OK7F7DG49_Sj5eUy0thZwdED7BruJ_DY33ErSLYPjMA",
+      "domain": "nsw.gov.au",
+      "url": "https://google.com/goto?url=CAESZwHEIkXXzrP0wfBZSIeX7pM-T6N49hTG4Iu3BRz2iB625egg-KcWCNtSLNIR8OFk04F6Dx0taYjONttNrW6rQg_rUwakyxSG5QdAvHWxzYmbu0Ba2R2yrbEGWQ0zfPTTq0F3t55YgPU&gsessionid=Jl8nNKaKZGUkDHRWezlwNrx_eCEfr0XeoOenHAI2TEDzJhIsq5dgGQ",
       "title": "Community services"
      },
      {
+      "rank": 9,
+      "domain": "mycommunitydirectory.com.au",
+      "url": "https://google.com/goto?url=CAESlwEBxCJF11i9ia7KLUbN8AsCuGhZxhqgzPf-cZ5EK-qy6aFB_6HCYwvhYCHtGJhXbaMlZkdxrGkRxV5XjXr10vurpxTS0XCHf7kjgsOFL0XHwe7uud0zmBWLUCbOKBCWR-hLULUic2i-ZBkvZJ48NBw-pKspI6xxS-xrlnxkaj-JA4DLwz5RAvmUdiKNvWkklD_68Mal0fWe&gsessionid=Jl8nNKaKZGUkDHRWezlwNrx_eCEfr0XeoOenHAI2TEDzJhIsq5dgGQ",
+      "title": "Canberra (ACT) - self help"
+     },
+     {
       "rank": 10,
-      "domain": "commsatwork.org",
-      "url": "https://google.com/goto?url=CAESfgHEIkXX4m0FLi3_NMQU_i-KS2d0sW3zMFnT6n1fbr82fxtk4Nu5QCXxFGTSf4o8gW28O5JilJRUKcY_j4EghRk_xfePOgrVnOwEVw-dukwygDxqgQ2dfDoz-_UQLAQBoNJf4863_TOZeg0rEkiZFS5qIYbioTSPshTCmUc_pw&gsessionid=cSae-bbt7Y0OK7F7DG49_Sj5eUy0thZwdED7BruJ_DY33ErSLYPjMA",
-      "title": "Support Services for the Canberra Community"
+      "domain": "unitingsa.com.au",
+      "url": "https://google.com/goto?url=CAESagHEIkXXVIqBFYXJ8lItrMak0huVUYtW1F8RthiUzP48u-PfWxch01x9zOiq0XP9MyWw3fWrr4ITa9-LJMqiXMj88epPChqS1Mjj5jBqOHtLrGopqUDtzQ3xp6G9E78-qSArpuPLkpbD2KI&gsessionid=Jl8nNKaKZGUkDHRWezlwNrx_eCEfr0XeoOenHAI2TEDzJhIsq5dgGQ",
+      "title": "Community Services Adelaide - Giving you access to support."
+     }
+    ],
+    "impressions": 31,
+    "gscPosition": 7.1,
+    "ourPage": "/",
+    "ourRank": null
+   },
+   {
+    "keyword": "resume help com",
+    "top": [
+     {
+      "rank": 1,
+      "domain": "resumehelp.com",
+      "url": "https://google.com/goto?url=CAESWQHEIkXXfj-zIBSy-QQWmpPPXHHYBvRGoJ08SxMloUlnKLze893mkNBxJ8Mrx6loXC4qf-ws5hHlnxH0OFlEsfMQ7rRvYk4cPLfLEbmZ18YjfxwukZ_DWvQc&gsessionid=23kVtA7iXzsOyA0hVcLvdRX36hjh6tU-YbVHl79jqDFn4pNZWA-QxA",
+      "title": "Resume Help"
+     },
+     {
+      "rank": 2,
+      "domain": "au.trustpilot.com",
+      "url": "https://google.com/goto?url=CAESbQHEIkXXl2Q9xrDsWDhitJaXfFPafglwOowJdU8DQk_miIIPtqdQc3cdayihufycZoajhloLTGCPa_dNTw0yuJ4TWBmwnTBSmcxCRewlGaWskTesArFYK0-6w92RaMuwrIeRJR6niTOcItNOnyk&gsessionid=23kVtA7iXzsOyA0hVcLvdRX36hjh6tU-YbVHl79jqDFn4pNZWA-QxA",
+      "title": "Read Customer Service Reviews of resumehelp.com"
+     },
+     {
+      "rank": 3,
+      "domain": "unknown site",
+      "url": "https://google.com/goto?url=CAESYwHEIkXX2QfAPSE9vv0Fcat1FRRPKWUb0V73jhv2JR8k-IMj92-oGhez_jfmHAhJGal17B2YLsWvjUttMSp_I4nNWdksHyGlfYfBk-ibacNUOfMzvA44iTvmx38fPkA6O6KFxQ&gsessionid=23kVtA7iXzsOyA0hVcLvdRX36hjh6tU-YbVHl79jqDFn4pNZWA-QxA",
+      "title": "ResumeHelp | Hamilton"
+     },
+     {
+      "rank": 4,
+      "domain": "pinterest.com",
+      "url": "https://google.com/goto?url=CAESYwHEIkXXoUILp6uM2yIm1oQZwJprm3vW7yiKPz0HB1c2EeIriWu8tAw2y1gv1wQg8XH8eIxwaiptegl_Pgt4FYGPnojsC2thJWxbYUGZ1DsgWymJMaU4AjophcQcLmhwECV10w&gsessionid=23kVtA7iXzsOyA0hVcLvdRX36hjh6tU-YbVHl79jqDFn4pNZWA-QxA",
+      "title": "ResumeHelp"
+     },
+     {
+      "rank": 5,
+      "domain": "unknown site",
+      "url": "https://google.com/goto?url=CAESYgHEIkXX9onTYh3zeC68EH5kQO6aeglmvm8SEDS5mkPJWqx7fsOse6Mob5RbDc8gBGfQmN2vVE4Nnj4Of5m1tga9_ulgBOMEmro1HoRq092BkcuYiwMow10V8Aze19jE8Ycv&gsessionid=23kVtA7iXzsOyA0hVcLvdRX36hjh6tU-YbVHl79jqDFn4pNZWA-QxA",
+      "title": "r/ResumeHelp"
+     },
+     {
+      "rank": 6,
+      "domain": "getresumehelp.com",
+      "url": "https://google.com/goto?url=CAESWAHEIkXXUuX9ndOCaHIppn2M_ww2SF67V47zzS2mEPdn8JUgxsjtWQoykv_XRtuS8Pa40tmWB-R38gSEZkyV2H5OdVFjJ8aDghKdUtTa4qEFIp7_qsFPtVs&gsessionid=23kVtA7iXzsOyA0hVcLvdRX36hjh6tU-YbVHl79jqDFn4pNZWA-QxA",
+      "title": "Get Resume Help | Resume Writing | LinkedIn Profile | Cover ..."
+     },
+     {
+      "rank": 7,
+      "domain": "resume.com",
+      "url": "https://google.com/goto?url=CAESVQHEIkXXyTyYj90POY68ewtkqyGF-DENa2Sk13fZQudreNGP_xZYIsnua7Fb_r7Q_cO5Al9C3nupI888mhu9jAAWahw8d5XObpIiMJEhje326z4EJEw&gsessionid=23kVtA7iXzsOyA0hVcLvdRX36hjh6tU-YbVHl79jqDFn4pNZWA-QxA",
+      "title": "Free Resume Builder - Create & Download Easily | Resume.com"
+     },
+     {
+      "rank": 8,
+      "domain": "rmit.edu.au",
+      "url": "https://google.com/goto?url=CAESpQEBxCJF168kkz3nphPRfkphkWSqVF_nJzUDlg0K-xxiWibXyhp7qbCabDktAf1q2Ixq-Oxm_HI1bRIEnA0L_W2dPw1-j03PF9ZXAeiQu9nwOqr7vA3KRAoZc630OEGN9gCEvAz_G8HXdBVpM1dzyoPQAUf2d0fqyTWMEcHlFwVgyVW5Ek4jNhkPiluCQ5GrmeHOdcnCOB09sLK1N9beJfYxBaTUo8o&gsessionid=23kVtA7iXzsOyA0hVcLvdRX36hjh6tU-YbVHl79jqDFn4pNZWA-QxA",
+      "title": "Online career support"
+     },
+     {
+      "rank": 9,
+      "domain": "simplegrad.com",
+      "url": "https://google.com/goto?url=CAESZwHEIkXXktk00V6KePhQcmfNw2MbRMSHpA-asVDYLILG15644eOxFxf44J8WoSATtBJxAQxq-Aey42QDm1rbMNV4AU3BSg0GQAc9A2Cs2x9GNCjYfEaUANrdkx8QZGyCjRVIl982meU&gsessionid=23kVtA7iXzsOyA0hVcLvdRX36hjh6tU-YbVHl79jqDFn4pNZWA-QxA",
+      "title": "ResumeHelp.com Review"
+     },
+     {
+      "rank": 10,
+      "domain": "workskil.com.au",
+      "url": "https://google.com/goto?url=CAESjAEBxCJF10ecc_ObNfzjVsU3gcMZzOi4hcNjGCT8uPcwdVPOHiKl_1gY9iMRRx2s213CM7UGjVujVKzp9-eqoNRKr4CIwB7ZeTwyIY7zApHrdhX8sGr9hbzC1LtuTc0BCKlobVbhDQCY_Pp6XP8gjo_A93vdGGhs0O4WfFFe_0YnWW6G3Dka0GrBCt_Frg&gsessionid=23kVtA7iXzsOyA0hVcLvdRX36hjh6tU-YbVHl79jqDFn4pNZWA-QxA",
+      "title": "Resume and Cover Letter"
      }
     ],
     "impressions": 29,
-    "gscPosition": 6.6,
-    "ourPage": "/",
-    "ourRank": 8
+    "gscPosition": 26.2,
+    "ourPage": "/resume-builder",
+    "ourRank": null
    },
    {
     "keyword": "support community",
@@ -549,66 +647,66 @@
      {
       "rank": 1,
       "domain": "supportcommunity.com",
-      "url": "https://google.com/goto?url=CAESWwHEIkXXf8gqZ9BTby8qYcbHM0N4fk335JVY8Azzp_-v9akCBVoHzMUV1fFwl6jlNQk2GZ2AksxJLGfdPIFB3t8Gzuw1iAtSXxE2Bom9WJoCnDkGviP9cTgoNCA&gsessionid=0KhILajhs-XxMuzp_o2AYsLLAGqkkGGetLdI8K0l5nqh0co1pBk78g",
+      "url": "https://google.com/goto?url=CAESWwHEIkXXQM9i_NIyzshfOrwV7m1fjoOK3vfp9qkuKB8FbpwHXfC4rR95bv-nIW0WXl6-xSJUopZvD1S9Z1MnaHSy4q3Wcx7273mOAk1g8OjkyQb2aQhgujOgw-w&gsessionid=yS0z3ekDkxTT7YAAXwOpzUIOJZRZL2mkN7-w3aX2DIEJvkNAn5Bpwg",
       "title": "Support Community | Home"
      },
      {
       "rank": 2,
       "domain": "qld.gov.au",
-      "url": "https://google.com/goto?url=CAESXgHEIkXX7SJ_5uGCVbZ9MF_Rlg4V_NKZbOVfSpDj0reZN7K8gxyRxRYZIcDsCw1J6KttuuBax3ZHtXvazKdaHBu9331cXI39lPlSBE1zduF4SyE11yHpuiH_wL3M9io&gsessionid=0KhILajhs-XxMuzp_o2AYsLLAGqkkGGetLdI8K0l5nqh0co1pBk78g",
+      "url": "https://google.com/goto?url=CAESXgHEIkXXAq2-iFUUOwNeFZYY_IcU7R_MsfBEHaY8YszI5ibRvFxC6WV9RW9NZzkap80DvMMLyg-z-ZCDiqq-Zifxq2Ds2osyGZhut4FXWdxH2G34dlzr6HIF933Kcfo&gsessionid=yS0z3ekDkxTT7YAAXwOpzUIOJZRZL2mkN7-w3aX2DIEJvkNAn5Bpwg",
       "title": "Community support - qld.gov.au"
      },
      {
       "rank": 3,
-      "domain": "sca.community",
-      "url": "https://google.com/goto?url=CAESWAHEIkXXjUjwdPWSCpmuTFloZ1QVLXl-Ag0S67uRR4j76qjRD5sOYjYfKFvu06dim75fiGORyht5IU4vtREFkRM9RQ-j1p-gm1LJq9WD3zqy597bi52N8dE&gsessionid=0KhILajhs-XxMuzp_o2AYsLLAGqkkGGetLdI8K0l5nqh0co1pBk78g",
-      "title": "sca.community"
-     },
-     {
-      "rank": 4,
       "domain": "csisa.org.au",
-      "url": "https://google.com/goto?url=CAESUwHEIkXXKvoEEh-XPq8q--de5B79l6U6OgECRfPHuX6hA7uL56yqKeZ1YQZwzAic2sSMscceqS8OQ_shTxgG_EMtRB4nK7LoTJZRLwF4NWZRKB37&gsessionid=0KhILajhs-XxMuzp_o2AYsLLAGqkkGGetLdI8K0l5nqh0co1pBk78g",
+      "url": "https://google.com/goto?url=CAESUwHEIkXX6Qsc5tXQmAORt3yrmWPiDV9KzCtkN3WVs_6svrzIquxApSWfqIitNadRIxrfOQuJuzFHWn6qVCkbAjVMT0jqUyCNgqgYPQ1Vgu1fZuPM&gsessionid=yS0z3ekDkxTT7YAAXwOpzUIOJZRZL2mkN7-w3aX2DIEJvkNAn5Bpwg",
       "title": "Community Support Incorporated | Your Life. Your Way."
      },
      {
+      "rank": 4,
+      "domain": "sca.community",
+      "url": "https://google.com/goto?url=CAESWAHEIkXXW0MrBMvhAyCFP85j8FB65A4ar-V4K-LJHcTniR3lGXofD1j7_7R4GJbI9P2By3IpxcOIcP0SLnrfjNzgjn_urNWTGI3Hj8WZ0u-VTYdyfZnVYik&gsessionid=yS0z3ekDkxTT7YAAXwOpzUIOJZRZL2mkN7-w3aX2DIEJvkNAn5Bpwg",
+      "title": "sca.community"
+     },
+     {
       "rank": 5,
-      "domain": "waconnect.org.au",
-      "url": "https://google.com/goto?url=CAESVwHEIkXXfW5jjzhnxmKn4Wg-ZPc2F7uC6IIxTGDuAKo5AE83bqzVCzbPtU1C7ojBQ0h02U0c66ItBOyuxeejvEBS3NrbfDbTi31XoOGJ1_OnDURP7E2KtA&gsessionid=0KhILajhs-XxMuzp_o2AYsLLAGqkkGGetLdI8K0l5nqh0co1pBk78g",
-      "title": "WAConnect - Community Services Directory"
+      "domain": "ourcommunity.com.au",
+      "url": "https://google.com/goto?url=CAESXgHEIkXXJgbyyJIWEay13RI8H3ODOE8cjO3vVAtKMZga86eYOziuxHfS0KhAcT1dKpb43J8_YRhLpb1Bc9jL-ngnmqDHEVvwvj0TUVnVabxEE2syA-WB8zHSC4I5kgE&gsessionid=yS0z3ekDkxTT7YAAXwOpzUIOJZRZL2mkN7-w3aX2DIEJvkNAn5Bpwg",
+      "title": "Our Community"
      },
      {
       "rank": 6,
       "domain": "mable.com.au",
-      "url": "https://google.com/goto?url=CAESmAEBxCJF15_t8yju47BN49plOQmGvoPI4xUbvTg4YP2RNM2auz_yrrXNQ9fAeolaE5Hswy3Gqg9L3oyJE7ZQPMTlINRgt470tx_9TBygtAG4x_61GM9X1imZ8B3pzgWKNtBAWBti6t2Joy9H62NAdrm8IMTFQQi4RvNP1UF5UM1vvXn444733qjXY2I9G1FEOykd9YbG8R9Z8Q&gsessionid=0KhILajhs-XxMuzp_o2AYsLLAGqkkGGetLdI8K0l5nqh0co1pBk78g",
+      "url": "https://google.com/goto?url=CAESmAEBxCJF14pf4dReL6U-vbCF6s7yHjEOeBf66me43xB_rDctPKVjhSkEBORd2TbiIkMozlN2BBWVWb3Fty-3F2HNgWSJqWYaGjYDsuyK1Bzu76SHx0LabNoAYFYd4MY4W30mLY_WIc3QtWssFsFfnxA3A08z0lKCB5FR-OE_vUeHvVEE5brWetGvZMlgcZ24lpmFE_4kfEnIuw&gsessionid=yS0z3ekDkxTT7YAAXwOpzUIOJZRZL2mkN7-w3aX2DIEJvkNAn5Bpwg",
       "title": "Tips for finding your support community"
      },
      {
       "rank": 7,
       "domain": "ndis.gov.au",
-      "url": "https://google.com/goto?url=CAESkwEBxCJF1z6aGKsszslYLtMZ6-5fC-mouCUfK0FrdQo4yFnkMLU0-lqnjhEiI0Ky8QmrvNzClcqpBHhrpourPpDbM3jP4ijTpUJ4m_tVX0uMFGvIrlB94cmyp9-wUaF-C0A5RGfPtI9hsQAw91jFkHvOWrE4k19c0Vae8eqrbDiop1ub37r630Z-vtonm0jovY3Bxmg&gsessionid=0KhILajhs-XxMuzp_o2AYsLLAGqkkGGetLdI8K0l5nqh0co1pBk78g",
-      "title": "What are community connections"
+      "url": "https://google.com/goto?url=CAESnQEBxCJF1526iQQ4DdoVCPT75D4LS9RA4LbswBFXgM9i7XXoXUwtVJxBJVhyOOdAqJKFYLVGP5ngrTZSfllMgHwl3ovDQLP77YTnBHIrZRicl6LNd9TamkXPEf-jSxQQ6m7pDb2dukOSCnnclppVPRSl0W_U_Kz2IWlmgvlU9da1soN3hBHel4klL3UTSCvt5FvmwU04a-hZkomWaC8b&gsessionid=yS0z3ekDkxTT7YAAXwOpzUIOJZRZL2mkN7-w3aX2DIEJvkNAn5Bpwg",
+      "title": "What are community connections | National Disability ..."
      },
      {
       "rank": 8,
-      "domain": "unknown site",
-      "url": "https://google.com/goto?url=CAEScAHEIkXXXa7Efj8nCZe13QOSouqUFfeKJAH90-gw_GJ0mO7_bcXZ3mZ_aN_NY5lXl3Aer2g1jjaMc1trgQZlRQbVmMHO2FmUdnYrGhMZ-41azpyckH6mhpk6JeyfzFOlx3ISJ-vOWKHIDc0pJBT5OP8&gsessionid=0KhILajhs-XxMuzp_o2AYsLLAGqkkGGetLdI8K0l5nqh0co1pBk78g",
-      "title": "Support Community"
+      "domain": "cisvic.org.au",
+      "url": "https://google.com/goto?url=CAESVAHEIkXXWDgEIhwCOxIU4Fkz_ffL8nNAsav9d2z_FIT9WBilCtSH0w1w6RjjtJdlKVbc7WbYzCBYpm1YeA16PJbeCvOgNrJfjjKWWJccfvtXW3IEpQ&gsessionid=yS0z3ekDkxTT7YAAXwOpzUIOJZRZL2mkN7-w3aX2DIEJvkNAn5Bpwg",
+      "title": "Community Information & Support Victoria - CISVic"
      },
      {
       "rank": 9,
-      "domain": "uniting.org",
-      "url": "https://google.com/goto?url=CAESgQEBxCJF1-Y-sV63v2ByyQMg0tbgDRNB7WwUzujZOLQXFWVdbNoLTHmQTCEutvhG3AXtUw_Z4jd_RsLcekq93hQ_Ep_6z6_nSjwl599R0XI6xkYKNLnITpYUNNBnVAStZ0vRc-547umKHNg8KQa49YJlWPYVgva6G85RHECy4QO_U-0&gsessionid=0KhILajhs-XxMuzp_o2AYsLLAGqkkGGetLdI8K0l5nqh0co1pBk78g",
-      "title": "Community support services"
+      "domain": "waconnect.org.au",
+      "url": "https://google.com/goto?url=CAESVwHEIkXXeb4Kui0TCkvThF2dKlFwlxtuOJj48PNhV0fgJU8vVCyzaFYMZnVNM72_O-wHH-BqUdK4obSuZlnmAkilYhdaWDfPr-ekd1VF0v8CcgYdRIEmgA&gsessionid=yS0z3ekDkxTT7YAAXwOpzUIOJZRZL2mkN7-w3aX2DIEJvkNAn5Bpwg",
+      "title": "WAConnect - Community Services Directory"
      },
      {
       "rank": 10,
       "domain": "supportcommunity.com",
-      "url": "https://google.com/goto?url=CAESawHEIkXXPzMS1zbGiEkNG_W8E88Hk2M3oAqyuh13LBXbHQ37waaXKAtTGUXMDI_eDuhAsFtc4xfhubRQ1mTRRhjOxrNICaC2xxVu-4xqHQ2evIuSZ6CJJe8irSE0DRjAgKmmV_d1Ww23aKVC&gsessionid=0KhILajhs-XxMuzp_o2AYsLLAGqkkGGetLdI8K0l5nqh0co1pBk78g",
+      "url": "https://google.com/goto?url=CAESawHEIkXXTTidOGZMBnYZs9U2jCSuQFibJtyW_dNfIDXh7jFAIs4_ALbHCV5CVkow_Iv0pIWdrd14mNgP_6tl0peZ8dwo3QkAAuN_ZLj0evGFtNL-svGc1qmoVb6UJRVGGIQw0e-8kcq0lhh1&gsessionid=yS0z3ekDkxTT7YAAXwOpzUIOJZRZL2mkN7-w3aX2DIEJvkNAn5Bpwg",
       "title": "Login"
      }
     ],
-    "impressions": 12,
-    "gscPosition": 42.4,
+    "impressions": 14,
+    "gscPosition": 39,
     "ourPage": "/",
     "ourRank": null
    },
@@ -618,136 +716,67 @@
      {
       "rank": 1,
       "domain": "retreatyourself.com",
-      "url": "https://google.com/goto?url=CAEStQEBxCJF1-HAee2gwQupSIt_X05BaTa5JoGB8ywDnSLmc7V1FtPfS6ooNgVyLMp9-Fx5eljy5HfNlOUJyeAP2L67xHe5mqOXJMfDFTWsfHRTSPs9giAmWle7t69hhms_UpQUsf5pTtZMWObFshSg7bID-VbkNaLFYy5xzhiu6J-5kVWHn5-LF5jRLfuSxomnVFZE68JhuIf93Ug4ScLeSxWxTvMdZVCckHTC45z36Z0pQ9l_FdFL&gsessionid=Y-601nZVddkNPDsmGqlY7jpUGZBZvrX_qWyniklE-zdXg-8yil1zIw",
+      "url": "https://google.com/goto?url=CAEStQEBxCJF11WPDFU0FSi9nsR3z2IimKuVNXJsBbsPqoh9yrZR7qEXelty98A1vSNs8zPtw5jC8l8Snj38SgMV2GAOTCLA3o18wTr8FXsEtHnBLlLUzxfN-onFt-3OZ70pSsJ69QGJruXda7JKB6bSg0SUC16qU_HXFZsBD0Lo0XVosswW16EkjExD-tkpvYd_bHA5eCufdI6OF-XZ6rsqEHw7HF5_hlooxfNk7rzxSNsWvZPNQdSh&gsessionid=-CEEumFZAaYwMI3NSH1c4wkRO0orL5cfC0Zl_VPB6FWTEA8EYBC26A",
       "title": "The 90 Day Gratitude Journal"
      },
      {
       "rank": 2,
       "domain": "amazon.com.au",
-      "url": "https://google.com/goto?url=CAESkQEBxCJF11-Afjs4Z6U8us1s7G9wN0DiMdmqoz6GZsGo260HW-6HmWJQPwyOxEMxUbzbImqPiWyYyc22qqqdCFCl2yiWQY_K7pvJEkcbXhx3b00xmRxXA5qISmg2BWH62pucXKhO6hk9sSYk0DcZbK9MMcom6nU6gxL-NhUp1zBWGcTEb1J3LFubJIdQzt-rsV0u&gsessionid=Y-601nZVddkNPDsmGqlY7jpUGZBZvrX_qWyniklE-zdXg-8yil1zIw",
+      "url": "https://google.com/goto?url=CAESkQEBxCJF1-zACUxsBfA1WoAAoAUhCBSFPcVLQ-p_vK-vlOjLeHGONvbvmniOzTwTIKQSK4iQ6wGFrAVXBF3mKF1YINKD6hW7691lbckqYGaPJ7VulYIEOwNts_e5rermjCiax9-ZQyShhC5SnTjm8vo1SoFm4iZwVuiDz-yMp8cC7AZ70cYCDwCS7YOpVXpJe4xV&gsessionid=-CEEumFZAaYwMI3NSH1c4wkRO0orL5cfC0Zl_VPB6FWTEA8EYBC26A",
       "title": "The 90-Day Gratitude Journal: A Mindful Practice for ..."
      },
      {
       "rank": 3,
-      "domain": "developgoodhabits.com",
-      "url": "https://google.com/goto?url=CAESpAEBxCJF1_6J6qvfNusnxGiPgvOJzPHFDmxF-C42iF-AjR34PM3_fLmSitrcyWrMJtkOvZxpigulblFqCnFfrZZOtcA0L-ozs-lizdEocGzj4QQnkZ2GhAR2MmEcMESx2u84DlCXMUD57T5MnUkTCeMOTaR0GdvehwO0Sx_2wsoCFluFFSE4UQE2vdqXUIWHz9i6DrxADZBmkGLgtDAfY6mlIvXXDw&gsessionid=Y-601nZVddkNPDsmGqlY7jpUGZBZvrX_qWyniklE-zdXg-8yil1zIw",
-      "title": "The 90-Day Gratitude Journal"
+      "domain": "dymocks.com.au",
+      "url": "https://google.com/goto?url=CAESpwEBxCJF12JSRxZn_OOlxAmz6Hzaq7nac-sktJaAFtUH1Sa5hyilA4KvqjnaYl36fejjUt9abBBJUBOcyY4q628JEKeUJz1KBOilrLnd6NPYfjJTU8XnS8Bl18fky11W-t9ZfWQLt0TQwMtzBBQsnfuzMF5PKUmWVTkAwX4VnV5HECxx2Ze5hQ3cmxwm7vdLeG4xHm9sZ_p89bw-kcLmz4teE8VfDALzXQ&gsessionid=-CEEumFZAaYwMI3NSH1c4wkRO0orL5cfC0Zl_VPB6FWTEA8EYBC26A",
+      "title": "Gratitude: A Day and Night Reflection Journal"
      },
      {
       "rank": 4,
-      "domain": "writetome.com.au",
-      "url": "https://google.com/goto?url=CAESwAEBxCJF16Cn4DZucI9VzZO0woLPZx5D3zbnHk57LBIlj_bbpZaU3tzo0U_ol-0EMmnEENWgmKkXwiXkaAbd8iXrOH_Wr9_yfV9TChFOfdeLh0UhiOS5cxXJtrq6aylUlWwx21pAU4QxU1mVrY6kudgql_d6hOF-WfFUZp-UIjTP7yhKSRw0vuDvoqFhctE0C1CNu9xmY6WVyBmjku8_cG7vXvEBwJTIPTkWek7fWEhbTCwG9ttGH5jQiHqEENWGwX8&gsessionid=Y-601nZVddkNPDsmGqlY7jpUGZBZvrX_qWyniklE-zdXg-8yil1zIw",
-      "title": "Family Gratitude Journal - Stone"
+      "domain": "developgoodhabits.com",
+      "url": "https://google.com/goto?url=CAESpAEBxCJF1w82Z7Jtd42xFyEh0fAM68MtasnfKkxQgqlhtjiVVZQ41dOlSg8Bq_fL1NG1bIJEoe0Ajp8gHOfHGzjuR7Ezl_M8YFVyDC_hAsqPpvtPlHuHLZOmmynsk24qOjOTUHvMNY5cUuVacOW60l5-rkiEIV1WfZ59of5DjVudhzJCBgaRTI8LPpx1VNKzFjHyiqIq7XSR9wzYkBu0A60d0yuoTg&gsessionid=-CEEumFZAaYwMI3NSH1c4wkRO0orL5cfC0Zl_VPB6FWTEA8EYBC26A",
+      "title": "The 90-Day Gratitude Journal"
      },
      {
       "rank": 5,
-      "domain": "onplanners.com",
-      "url": "https://google.com/goto?url=CAESggEBxCJF1w7arNwaJLy8HwE6G7haNSikV_FvwHoPMbKxT52GWTMPuCR0VZ1-WLrv-BtVPHFN5Sy2APGKyMlEswQpXqSxbxDGTTG4IJWCaa0Vu5zeytWf4pn0C2qrv7TwJsPWN8jqdZDL6JXiEwuLtWTlNZYt-dee4coeYEwXVWQfghAD&gsessionid=Y-601nZVddkNPDsmGqlY7jpUGZBZvrX_qWyniklE-zdXg-8yil1zIw",
-      "title": "90-Day Gratitude Digital Journal (Light Theme)"
+      "domain": "amazon.com.au",
+      "url": "https://google.com/goto?url=CAESkwEBxCJF1-ZC58US4814B1htzWoVv2VavdY1qohV5fbihYrDOOOYxKNYSokRmuIF6zji5BXvAVN2omVvwbTlNAewYtcUVlj87S1r86ZyJKXVsv2BINGzwb-C1j76OsKxJuRch6id2Ls_tsu1gWHde-vhuWezykQhKLYxhtO9CsIkF1yWv5qP1GbByFT_oytehEYMd2o&gsessionid=-CEEumFZAaYwMI3NSH1c4wkRO0orL5cfC0Zl_VPB6FWTEA8EYBC26A",
+      "title": "90 Day Gratitude Journal : Kinzie, Meghan"
      },
      {
       "rank": 6,
       "domain": "scribd.com",
-      "url": "https://google.com/goto?url=CAESkQEBxCJF1zDDEEA4yB_6zp4uJKOsFZZmDKwzoFadYFp28WFaj7wSinp3nq5b4eudLp9ewI0eYyEmTGEKCGyVbD56H88vHveHF4YS6DQHFfw63lcbr5Aov0nnSup_k8PC-AsfwlRHqK139Xg2mmLS1iB-ulgu1oKxn2DSkwtAXPhorgdmF9iMAz9zrsWPa-mZ3t6V&gsessionid=Y-601nZVddkNPDsmGqlY7jpUGZBZvrX_qWyniklE-zdXg-8yil1zIw",
+      "url": "https://google.com/goto?url=CAESkQEBxCJF10jePMucq76BukbFhflfXY-lJSZVsz4hsE2YHEwwGIxFmsOwFlyZfcYGawgb7lI80k-6-G7xc5FRT7NJHCXM3CCjC68enBd8sLpCfmJ_Mdkki-1cQeWEBl6TELz32d0ahX0Exp5va1bpQBninYJEihfdX7_zT38Rq1u3CzPrtwty7dygXTHJ65cXRY9i&gsessionid=-CEEumFZAaYwMI3NSH1c4wkRO0orL5cfC0Zl_VPB6FWTEA8EYBC26A",
       "title": "The 90 Day Gratitude Journal - Final V2 PDF"
      },
      {
       "rank": 7,
-      "domain": "dymocks.com.au",
-      "url": "https://google.com/goto?url=CAESpwEBxCJF16UEeCG0LKL_we5CnTrAImvcm6Nr1OvKx7L3yFk8R6i3Ur1xABy_JD5p1-Va-5Oltn60M0CkWCqAk_HEooU4aCkhEhWZ-H8QAMUSS0E2URNCYi59ar0-s8NdALyZer9lZpl-YIghq1fH5STHYz4rwUJGFKzJsuvKlJj35IMtoKBsDBGI-_PkP_r4CP1STBmJPpVfw2ZDCp6XBe0bU1qCaTZmcw&gsessionid=Y-601nZVddkNPDsmGqlY7jpUGZBZvrX_qWyniklE-zdXg-8yil1zIw",
-      "title": "Gratitude: A Day and Night Reflection Journal - Dymocks"
+      "domain": "onplanners.com",
+      "url": "https://google.com/goto?url=CAESggEBxCJF10lR7cMEb1Hr7VrBj4uuYTOcSitaJ530KmwGPvasds8RxRLxwMlGyQrFG34Z1H-reOSqNJ7sKatpJxcm98ykY4R9O2V5gU6UcDV2ExAfAo1fAA3N_i7gt2F1tzxRFXpqNzXd7fYU5w4uYw6E0Nz-n8I5zlSoddxA0otPK8oa&gsessionid=-CEEumFZAaYwMI3NSH1c4wkRO0orL5cfC0Zl_VPB6FWTEA8EYBC26A",
+      "title": "90-Day Gratitude Digital Journal (Light Theme)"
      },
      {
       "rank": 8,
+      "domain": "unknown site",
+      "url": "https://google.com/goto?url=CAES0gEBxCJF1y6uE0Xf9FROTqScizQsdcQVZz_buRx-0Iz9dQ0B3qLlq46TCQ_H7AOctEnmExtoE3fwueD62eO7G5MHGgkmj2zWpLM6MW6pz7HReSUE_tQxcv_3T9FRpxHqBkVVZgZh-pHDHmRrcrzigf1e8Gm3bA-iGijQ_L2j8XWE49fnbWGiVnzbGgb5xQjqqjRk2c5f13dliPyrFyuuRlBAZE1Cl4T00GquDqvH1W7kiG8VDLzktVbXiXcGi8PeWnV6asQxRGCb-6StO9vimJuTpEY&gsessionid=-CEEumFZAaYwMI3NSH1c4wkRO0orL5cfC0Zl_VPB6FWTEA8EYBC26A",
+      "title": "90-Day Gratitude Journey: 3-Minute Journal to Rewire ..."
+     },
+     {
+      "rank": 9,
+      "domain": "pinterest.com",
+      "url": "https://google.com/goto?url=CAESegHEIkXXiW7eileV50fjp7r7EUOLjj9iFIjc1MGyEdoIlCRI_5vJcZY7aU1u58eiRBKImpYuskXCy2Isos2QdNzlpammiPlziym0PK4yqlbv6nqsXm5Djzz3XOZZB7iBXW41KfsmyHw8fYDKA8gorg0V3Ck1v1tPXuc8&gsessionid=-CEEumFZAaYwMI3NSH1c4wkRO0orL5cfC0Zl_VPB6FWTEA8EYBC26A",
+      "title": "90 Day Journal"
+     },
+     {
+      "rank": 10,
       "domain": "prosperplanner.com",
-      "url": "https://google.com/goto?url=CAESwAEBxCJF10oEDU_iCfvQE9su1xlXCVAmRVH_0mKOsRuOGdFTAgOTjLPXtqKrRA7hjdNimGtgp8IzVE5MPa1T71V_ejrAjFcXhaJrVPEyHRTg9d-Gd6G_7g0Sa9RkRELK_BaJsbMC5qV7VYAZr5coHEO6n_7XW63UsD8Hiz1x4xwUIfpmW4QoxukMhYUfQ88zHzA747XMXUV3mUKq4KDiHcJkYryYUI4ha_DN6cUmcCI3Bhuefm9VTUEUH1B1zK-JFGI&gsessionid=Y-601nZVddkNPDsmGqlY7jpUGZBZvrX_qWyniklE-zdXg-8yil1zIw",
+      "url": "https://google.com/goto?url=CAESwAEBxCJF11gpm-cRAPI5CmjnQ9b0y6Lf0IsY36XxtXxf_egxE992qC4FcGi-4NOBxFgE5PjloKgMB3Y4RIhY3dYz3XIHRjvn98noHoHXNP6wE8ujFknrc8gZ6SYTYae0RVqe5bCmu3C7GQuEg5WPZa6szwHRO2Hvj_48tpw3_iC-2_reIi3oNWK5eWvgSzQinWYTid1VL2w-LEaqFNq-o4iyZrp82cyw2G2OTpmsC-9wMNr44skNtc7SNbQukmRECIc&gsessionid=-CEEumFZAaYwMI3NSH1c4wkRO0orL5cfC0Zl_VPB6FWTEA8EYBC26A",
       "title": "90 Day Gratitude Journal"
-     },
-     {
-      "rank": 9,
-      "domain": "communityhelp.com.au",
-      "url": "https://google.com/goto?url=CAESbQHEIkXXoyawYfN5KSz284mvrA6kHbJR4xM6lrE28SVzHcDYr_mNH5MrVnG5TpacjEn_46cX73ZhG-eyf8szpf_mwPfxqAkyfEpNiO2efrRO8tgTxYwhoLwos3KXF3cmOU8DhOuMWKhAdiHwBao&gsessionid=Y-601nZVddkNPDsmGqlY7jpUGZBZvrX_qWyniklE-zdXg-8yil1zIw",
-      "title": "Free Gratitude Journal: Printable 90-Day PDF"
-     },
-     {
-      "rank": 10,
-      "domain": "migoals.com",
-      "url": "https://google.com/goto?url=CAESrQEBxCJF11w7Mcds3CA--LDa1jSkEx63kU3hBPnzvI_EeF-0AoengxtxKPC--nlmB5QdgQLay5v7pn0lZ69fMYYYox98RHPgCPN1pJ1ldnXaeVL9bKb-w_WBjYq0NfnSJPWjWyES1GisiQAVcYPKfS_Lk7mHa4ZJyK78cSsMU_KJpuCJ5k41SJUM-9lyXj0UzZshASQb6s3l3g7FZFs2EwmanGDnXh0r9JR03_3W-g&gsessionid=Y-601nZVddkNPDsmGqlY7jpUGZBZvrX_qWyniklE-zdXg-8yil1zIw",
-      "title": "Daily Gratitude Journal | 20% Off First Order"
      }
     ],
-    "impressions": 8,
-    "gscPosition": 8.4,
+    "impressions": 10,
+    "gscPosition": 8.5,
     "ourPage": "/free-daily-journal",
-    "ourRank": 9
-   },
-   {
-    "keyword": "jobfinder",
-    "top": [
-     {
-      "rank": 1,
-      "domain": "workforceaustralia.gov.au",
-      "url": "https://google.com/goto?url=CAESdAHEIkXXIm0Cva6MhrkOcuUs2P5FJyNAlqpjzmtvETQ1HQh4iAnSUmoZhUkCu75xzugJFmoGfyabAYthFBa8qamsPiY95oqW7RB0Ylxm7cPPCKjhv9iRoXAa0Get9fn6OI1jc7XR0XqVIJT5FsLiHZ5ehkG9&gsessionid=DeYN3CuPk5zG2F-ZmDfS76QL6kZNLfI6q9lCembAXOGZyGk_xWT8Cw",
-      "title": "Find a job - Workforce Australia for individuals"
-     },
-     {
-      "rank": 2,
-      "domain": "au.seek.com",
-      "url": "https://google.com/goto?url=CAESUgHEIkXXWKzKBLPcmHmV4PPxol29fQ9PK9hj2C8OgeaI72kmlG1ws5mZ6rggwkCM_TD-HWbo6FKM3rgDBZqqcUmwe8OwALkC_gR7rH0SsAowBfc&gsessionid=DeYN3CuPk5zG2F-ZmDfS76QL6kZNLfI6q9lCembAXOGZyGk_xWT8Cw",
-      "title": "SEEK - Australia's no. 1 jobs, employment, career and ..."
-     },
-     {
-      "rank": 3,
-      "domain": "au.indeed.com",
-      "url": "https://google.com/goto?url=CAESVAHEIkXXuvnmyT08s9F4DgQ-HTvvc-ARymdiT5CzFa4OVZ83OMbMhH1M3IZXLEIGoapAOqEfeiofbl6dqnqTR-FeIs88hYN_4TMBuvTyDIk4QGE0JA&gsessionid=DeYN3CuPk5zG2F-ZmDfS76QL6kZNLfI6q9lCembAXOGZyGk_xWT8Cw",
-      "title": "Indeed: Job Search"
-     },
-     {
-      "rank": 4,
-      "domain": "careerone.com.au",
-      "url": "https://google.com/goto?url=CAESWwHEIkXXr_DYmva2wi-2B6OqeTi2WVHgiytqhEEhpWm7zmPakwWgGZ0GfgoYyAb4G0uvqpNbgYAjCpWlDmhF5ugg7iDvid7RyQE0GgIQ1E1GcXOXFrCkPQvcdOw&gsessionid=DeYN3CuPk5zG2F-ZmDfS76QL6kZNLfI6q9lCembAXOGZyGk_xWT8Cw",
-      "title": "CareerOne: Job Search - Find Your Next Career Opportunity"
-     },
-     {
-      "rank": 5,
-      "domain": "jobfinder-ai.com",
-      "url": "https://google.com/goto?url=CAESWwHEIkXXwInMoW9cT4EZcBxMAsUfJMYxxNRsk29nMNECh9VcbTOhRGxgIfkbrYHpluAVc9oysQNtscEqaoVhmdNOSkHt45_HMjsI6ij6yT6SBD65Fj1Zom9ue6Q&gsessionid=DeYN3CuPk5zG2F-ZmDfS76QL6kZNLfI6q9lCembAXOGZyGk_xWT8Cw",
-      "title": "Jobfinder AI: AI Job Finder That Applies For You"
-     },
-     {
-      "rank": 6,
-      "domain": "careeronestop.org",
-      "url": "https://google.com/goto?url=CAESgAEBxCJF1-DeE4WHOGSg0W5-Mbl2NiqhZWsgvnO0TUUj6ifANNiXiNj5hUwfg6raVTSKYtzm755IranFGCnHBb3h0xDcNaY9DCWdXAWRStVgwEpZdCJJ7dDD1VZL18KLnxK4I8VlqiWaXIx7Ythlmoi9wkQjFRlnufmWbdWf_SBlww&gsessionid=DeYN3CuPk5zG2F-ZmDfS76QL6kZNLfI6q9lCembAXOGZyGk_xWT8Cw",
-      "title": "CareerOneStop Job Finder"
-     },
-     {
-      "rank": 7,
-      "domain": "jobs.wa.gov.au",
-      "url": "https://google.com/goto?url=CAESWQHEIkXXyhCA5zzRZd5CpwBRQe22Ci9DKBQskhdwX1i6x7XAcFYJ8oeudiRqLLBALd3rGdLAycHTbP9TT0FvkyKEBfr86pjlDRW3ANCjZTAmAvts2ZfywSQV&gsessionid=DeYN3CuPk5zG2F-ZmDfS76QL6kZNLfI6q9lCembAXOGZyGk_xWT8Cw",
-      "title": "WA Jobs | Find A Job And Career In Perth and Western Australia"
-     },
-     {
-      "rank": 8,
-      "domain": "au.seek.com",
-      "url": "https://google.com/goto?url=CAESaAHEIkXXXiDQeX7NtALZPVljLto0FoKO2l4OJe9NjyuGDRw1nYnA19xz_n6Z8LnbSkqrdehOC3gaJcqeG0Y-RkqLZmTdxnsLsIpmPjXEUWbDrb5xMDSRxXUeGWEz3krG8O96VmDHAaqa&gsessionid=DeYN3CuPk5zG2F-ZmDfS76QL6kZNLfI6q9lCembAXOGZyGk_xWT8Cw",
-      "title": "Jobs in All Sydney NSW - SEEK"
-     },
-     {
-      "rank": 9,
-      "domain": "play.google.com",
-      "url": "https://play.google.com/store/apps/details?id=com.brodski.android.jobfinder&hl=en_AU",
-      "title": "Jobfinder – Apps on Google Play"
-     },
-     {
-      "rank": 10,
-      "domain": "workforceaustralia.gov.au",
-      "url": "https://google.com/goto?url=CAESZAHEIkXXQp0JRnodLnH-O6jKTRLBHwc5gP3NOyfeAH2OXT4_HXCtS9tyaT6shKYTJWC6m-foIyqQQFQnI6yQy3eEOL3JTNnYzGaRe5aYqd4YX6kfGs_b7X15roKc3sVQO7k72M8&gsessionid=DeYN3CuPk5zG2F-ZmDfS76QL6kZNLfI6q9lCembAXOGZyGk_xWT8Cw",
-      "title": "Workforce Australia for individuals"
-     }
-    ],
-    "impressions": 5,
-    "gscPosition": 12.2,
-    "ourPage": "/job-finder",
     "ourRank": null
    }
   ],
@@ -756,7 +785,7 @@
     "url": "https://communityhelp.com.au/",
     "verdict": "PASS",
     "coverage": "Submitted and indexed",
-    "lastCrawl": "2026-12-19T00:25:56Z",
+    "lastCrawl": "2026-12-24T23:09:37Z",
     "googleCanonical": "https://communityhelp.com.au/",
     "robots": "ALLOWED",
     "fetch": "SUCCESSFUL"
@@ -780,38 +809,20 @@
     "fetch": "SUCCESSFUL"
    },
    {
-    "url": "https://communityhelp.com.au/job-catalyst",
-    "verdict": "PASS",
-    "coverage": "Submitted and indexed",
-    "lastCrawl": "2026-10-22T07:17:21Z",
-    "googleCanonical": "https://communityhelp.com.au/job-catalyst",
-    "robots": "ALLOWED",
-    "fetch": "SUCCESSFUL"
-   },
-   {
-    "url": "https://communityhelp.com.au/how-it-works",
-    "verdict": "PASS",
-    "coverage": "Submitted and indexed",
-    "lastCrawl": "2026-12-13T20:59:15Z",
-    "googleCanonical": "https://communityhelp.com.au/how-it-works",
-    "robots": "ALLOWED",
-    "fetch": "SUCCESSFUL"
-   },
-   {
     "url": "https://communityhelp.com.au/resume-builder",
     "verdict": "PASS",
     "coverage": "Submitted and indexed",
-    "lastCrawl": "2026-12-16T17:22:01Z",
+    "lastCrawl": "2026-12-25T16:21:22Z",
     "googleCanonical": "https://communityhelp.com.au/resume-builder",
     "robots": "ALLOWED",
     "fetch": "SUCCESSFUL"
    },
    {
-    "url": "https://communityhelp.com.au/faq",
+    "url": "https://communityhelp.com.au/job-catalyst",
     "verdict": "PASS",
     "coverage": "Submitted and indexed",
-    "lastCrawl": "2026-12-04T01:59:35Z",
-    "googleCanonical": "https://communityhelp.com.au/faq",
+    "lastCrawl": "2026-12-25T12:57:57Z",
+    "googleCanonical": "https://communityhelp.com.au/job-catalyst",
     "robots": "ALLOWED",
     "fetch": "SUCCESSFUL"
    },
@@ -823,6 +834,24 @@
     "googleCanonical": "https://communityhelp.com.au/about",
     "robots": "ALLOWED",
     "fetch": "SUCCESSFUL"
+   },
+   {
+    "url": "https://communityhelp.com.au/cover-letter-builder",
+    "verdict": "PASS",
+    "coverage": "Submitted and indexed",
+    "lastCrawl": "2026-10-23T23:41:06Z",
+    "googleCanonical": "https://communityhelp.com.au/cover-letter-builder",
+    "robots": "ALLOWED",
+    "fetch": "SUCCESSFUL"
+   },
+   {
+    "url": "https://communityhelp.com.au/faq",
+    "verdict": "PASS",
+    "coverage": "Submitted and indexed",
+    "lastCrawl": "2026-12-26T00:43:14Z",
+    "googleCanonical": "https://communityhelp.com.au/faq",
+    "robots": "ALLOWED",
+    "fetch": "SUCCESSFUL"
    }
   ],
   "error": null
@@ -832,7 +861,7 @@
   {
    "url": "https://communityhelp.com.au/",
    "lite": true,
-   "serverSecs": 0.06,
+   "serverSecs": 0.07,
    "htmlKb": 18,
    "blocking": 1,
    "images": 2,
@@ -843,8 +872,8 @@
   {
    "url": "https://communityhelp.com.au/free-daily-journal",
    "lite": true,
-   "serverSecs": 0.12,
-   "htmlKb": 15,
+   "serverSecs": 0.11,
+   "htmlKb": 17,
    "blocking": 1,
    "images": 2,
    "noDims": 0,
@@ -853,7 +882,7 @@
   }
  ],
  "quality": {
-  "summary": "16 indexable pages · average 426 words of their own per page · 0 thin · 0 near-duplicate pairs · 0 hard fails",
+  "summary": "16 indexable pages · average 437 words of their own per page · 0 thin · 0 near-duplicate pairs · 0 hard fails",
   "thin": 0,
   "near": 0
  },
@@ -861,95 +890,91 @@
   "internal": 18,
   "outside": 12,
   "checkedOutside": 12,
-  "unsureOutside": 2
+  "unsureOutside": 1
  },
  "affiliateOk": 0,
- "secs": 210,
+ "secs": 161,
  "change": {
   "first": false,
-  "since": "2026-12-15T14:46:19Z",
-  "score": 0,
+  "since": "2026-12-22T01:44:47Z",
+  "score": -3,
   "newIssues": [
-   "1 outside link(s) go to a missing page",
-   "\"jobfinder\": we're not in the top 10 (Search Console avg 12); workforceaustralia.gov.au leads",
-   "\"support community\": we're not in the top 10 (Search Console avg 42); supportcommunity.com leads"
+   "1 title outside 30–65 characters",
+   "\"resume help com\": we're not in the top 10 (Search Console avg 26); resumehelp.com leads"
   ],
   "fixed": [
-   "\"local community support\": we're not in the top 10 (Search Console avg 3); developmentaid.org leads",
-   "\"simon support\": we're not in the top 10 (Search Console avg 8); facebook.com leads"
+   "\"jobfinder\": we're not in the top 10 (Search Console avg 12); workforceaustralia.gov.au leads"
   ],
-  "impr28": 15,
-  "clicks28": 2,
-  "views28": 13,
+  "impr28": 82,
+  "clicks28": 3,
+  "views28": 18,
   "rivals": [
    {
     "keyword": "community services placement",
     "new": [
-     "mackillop.org.au",
-     "youthoffthestreets.com.au",
+     "anglicarewa.org.au",
+     "careers.anglicarevic.org.au"
+    ],
+    "dropped": [
      "anglicaresq.org.au"
     ],
-    "dropped": [],
     "ours": null
    },
    {
     "keyword": "community help",
     "new": [
-     "qld.gov.au",
-     "waconnect.org.au",
-     "ourcommunity.com.au",
+     "betterhealth.vic.gov.au",
+     "wa.gov.au"
+    ],
+    "dropped": [
      "askizzy.org.au",
      "unitingwa.org.au"
     ],
-    "dropped": [
-     "nsw.gov.au",
-     "communityassist.au",
-     "facebook.com",
-     "communityhelp.com.au",
-     "mycommunitydirectory.com.au"
-    ],
     "ours": [
-     4,
-     8
+     8,
+     null
     ]
+   },
+   {
+    "keyword": "support community",
+    "new": [
+     "ourcommunity.com.au"
+    ],
+    "dropped": [
+     "waconnect.org.au"
+    ],
+    "ours": null
    },
    {
     "keyword": "90 day gratitude journal",
     "new": [
-     "retreatyourself.com",
-     "developgoodhabits.com",
+     "dymocks.com.au"
+    ],
+    "dropped": [
      "writetome.com.au",
      "onplanners.com"
     ],
-    "dropped": [
-     "etsy.com"
-    ],
     "ours": [
-     null,
-     9
+     9,
+     null
     ]
    }
   ],
   "positions": [
    {
-    "query": "ndis mentoring",
-    "was": 57,
-    "now": 43
+    "query": "free printable gratitude journal pdf",
+    "was": 29,
+    "now": 25.3
    },
    {
     "query": "support community",
-    "was": 50,
-    "now": 42.4
+    "was": 42.4,
+    "now": 39
    },
    {
-    "query": "help support",
-    "was": 21.3,
-    "now": 26
-   },
-   {
-    "query": "part time jobs in australia",
-    "was": 24,
-    "now": 30
+    "query": "jobfinder",
+    "was": 12.2,
+    "now": 9
    }
   ]
  },
@@ -1016,6 +1041,13 @@
    "grade": "A",
    "impr28": 448,
    "clicks28": 9
+  },
+  {
+   "at": "2026-12-22T01:44:47Z",
+   "score": 95,
+   "grade": "A",
+   "impr28": 463,
+   "clicks28": 11
   }
  ],
  "issue": "open"
