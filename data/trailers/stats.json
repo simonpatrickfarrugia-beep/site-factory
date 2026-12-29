@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-28T19:00:08.857Z",
+ "generatedAt": "2026-12-29T19:00:08.936Z",
  "period": {
-  "start": "2026-11-30",
-  "end": "2026-12-27"
+  "start": "2026-12-01",
+  "end": "2026-12-28"
  },
  "gscPeriod": {
-  "start": "2026-11-28",
-  "end": "2026-12-25"
+  "start": "2026-11-29",
+  "end": "2026-12-26"
  },
  "sources": {
   "ga4": true,
@@ -14,16 +14,16 @@
   "notes": []
  },
  "totals": {
-  "views": 162,
-  "prevViews": 63,
-  "users": 149,
+  "views": 172,
+  "prevViews": 58,
+  "users": 159,
   "cta": {
    "watch_more": 3,
    "swipe_film": 1,
    "disc": 1
   },
   "gscClicks": 0,
-  "gscImpressions": 89
+  "gscImpressions": 84
  },
  "daily": [
   {
@@ -145,13 +145,18 @@
    "date": "2026-12-27",
    "views": 24,
    "cta": 0
+  },
+  {
+   "date": "2026-12-28",
+   "views": 10,
+   "cta": 0
   }
  ],
  "pages": [
   {
    "path": "/",
    "views": 56,
-   "prevViews": 20,
+   "prevViews": 19,
    "users": 51,
    "cta": {},
    "gscClicks": 0,
@@ -162,14 +167,14 @@
    "allCta": {
     "films_banner": 2
    },
-   "d7": 21,
-   "prev7": 12
+   "d7": 17,
+   "prev7": 16
   },
   {
    "path": "/watch",
-   "views": 10,
+   "views": 13,
    "prevViews": 0,
-   "users": 7,
+   "users": 10,
    "cta": {
     "watch_more": 3
    },
@@ -177,17 +182,17 @@
    "gscImpressions": 0,
    "gscPosition": null,
    "topQuery": null,
-   "allViews": 10,
+   "allViews": 13,
    "allCta": {
     "watch_more": 3
    },
-   "d7": 4,
+   "d7": 7,
    "prev7": 3
   },
   {
    "path": "/browse",
    "views": 8,
-   "prevViews": 29,
+   "prevViews": 28,
    "users": 5,
    "cta": {},
    "gscClicks": 0,
@@ -195,25 +200,11 @@
    "gscPosition": null,
    "topQuery": null,
    "allViews": 49,
-   "d7": 2,
-   "prev7": 0
+   "d7": 1,
+   "prev7": 1
   },
   {
    "path": "/free-classic-movies",
-   "views": 6,
-   "prevViews": 2,
-   "users": 6,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 9,
-   "d7": 2,
-   "prev7": 0
-  },
-  {
-   "path": "/discover",
    "views": 6,
    "prevViews": 1,
    "users": 6,
@@ -222,9 +213,23 @@
    "gscImpressions": 0,
    "gscPosition": null,
    "topQuery": null,
+   "allViews": 9,
+   "d7": 1,
+   "prev7": 1
+  },
+  {
+   "path": "/discover",
+   "views": 6,
+   "prevViews": 0,
+   "users": 6,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
    "allViews": 7,
-   "d7": 3,
-   "prev7": 0
+   "d7": 2,
+   "prev7": 1
   },
   {
    "path": "/discover/90s-sci-fi-blockbusters",
@@ -237,8 +242,8 @@
    "gscPosition": null,
    "topQuery": null,
    "allViews": 4,
-   "prev7": 2,
-   "d7": 1
+   "d7": 1,
+   "prev7": 1
   },
   {
    "path": "/movies/dumbo-1941",
@@ -297,7 +302,7 @@
   {
    "path": "/original-films",
    "views": 1,
-   "prevViews": 4,
+   "prevViews": 3,
    "users": 1,
    "cta": {},
    "gscClicks": 0,
@@ -329,8 +334,8 @@
    "gscPosition": null,
    "topQuery": null,
    "allViews": 4,
-   "d7": 1,
-   "prev7": 0
+   "prev7": 1,
+   "d7": 0
   },
   {
    "path": "/movies/letters-from-iwo-jima-2006",
@@ -486,6 +491,34 @@
   },
   {
    "path": "/actors/mel-gibson",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/discover/1998-box-office-highlights",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/discover/2000s-comedy-movies",
    "views": 1,
    "prevViews": 0,
    "users": 1,
@@ -688,6 +721,20 @@
   },
   {
    "path": "/movies/gladiator-2000",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/movies/grease-1978",
    "views": 1,
    "prevViews": 0,
    "users": 1,
@@ -1021,6 +1068,34 @@
    "prev7": 0
   },
   {
+   "path": "/movies/the-devil-all-the-time-2020",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
+   "path": "/movies/the-great-escape-1963",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
+  },
+  {
    "path": "/movies/the-incredibles-2004",
    "views": 1,
    "prevViews": 0,
@@ -1077,7 +1152,7 @@
    "prev7": 0
   },
   {
-   "path": "/movies/the-ring-2002",
+   "path": "/movies/the-princess-bride-1987",
    "views": 1,
    "prevViews": 0,
    "users": 1,
@@ -1091,6 +1166,20 @@
    "prev7": 0
   },
   {
+   "path": "/movies/the-ring-2002",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "prev7": 1,
+   "d7": 0
+  },
+  {
    "path": "/movies/the-secret-world-of-arrietty-2010",
    "views": 1,
    "prevViews": 0,
@@ -1101,8 +1190,8 @@
    "gscPosition": null,
    "topQuery": null,
    "allViews": 1,
-   "d7": 1,
-   "prev7": 0
+   "prev7": 1,
+   "d7": 0
   },
   {
    "path": "/movies/the-shining-1980",
@@ -1185,6 +1274,20 @@
    "gscPosition": null,
    "topQuery": null,
    "allViews": 1
+  },
+  {
+   "path": "/movies/vertigo-1958",
+   "views": 1,
+   "prevViews": 0,
+   "users": 1,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 1,
+   "d7": 1,
+   "prev7": 0
   },
   {
    "path": "/movies/schindlers-list-1994",
@@ -1337,8 +1440,8 @@
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 15,
-   "gscPosition": 64.3,
+   "gscImpressions": 12,
+   "gscPosition": 64.8,
    "topQuery": "the prestige trailer",
    "allViews": 2
   },
@@ -2097,17 +2200,6 @@
    "topQuery": "insomnia film trailer"
   },
   {
-   "path": "/discover/1999-box-office-highlights",
-   "views": 0,
-   "prevViews": 0,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 4,
-   "gscPosition": 81.5,
-   "topQuery": null
-  },
-  {
    "path": "/about",
    "views": 0,
    "prevViews": 0,
@@ -2128,6 +2220,17 @@
    "gscImpressions": 2,
    "gscPosition": 88,
    "topQuery": "quentin tarantino movies streaming"
+  },
+  {
+   "path": "/discover/1999-box-office-highlights",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 2,
+   "gscPosition": 90,
+   "topQuery": null
   },
   {
    "path": "/discover/christopher-nolan-feature-films",
@@ -2171,13 +2274,6 @@
    "page": "/movies/the-prestige-2006"
   },
   {
-   "query": "the prestige movie trailer",
-   "clicks": 0,
-   "impressions": 4,
-   "position": 62,
-   "page": "/movies/the-prestige-2006"
-  },
-  {
    "query": "batman 2005 trailer",
    "clicks": 0,
    "impressions": 3,
@@ -2192,6 +2288,13 @@
    "page": "/movies/star-wars-episode-viii---the-last-jedi-2017"
   },
   {
+   "query": "the prestige movie trailer",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 62.3,
+   "page": "/movies/the-prestige-2006"
+  },
+  {
    "query": "site:www.moviestrailerswatch.com",
    "clicks": 0,
    "impressions": 2,
@@ -2204,13 +2307,6 @@
    "impressions": 2,
    "position": 59,
    "page": "/movies/batman-begins-2005"
-  },
-  {
-   "query": "the prestige film trailer",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 61.5,
-   "page": "/movies/the-prestige-2006"
   },
   {
    "query": "trailer for the prestige",
@@ -2416,19 +2512,14 @@
    "page": "/movies/the-departed-2006"
   },
   {
-   "query": "prestige trailer",
+   "query": "the prestige film trailer",
    "clicks": 0,
    "impressions": 1,
-   "position": 62,
+   "position": 59,
    "page": "/movies/the-prestige-2006"
   }
  ],
  "gscDaily": [
-  {
-   "date": "2026-11-28",
-   "clicks": 0,
-   "impressions": 5
-  },
   {
    "date": "2026-11-29",
    "clicks": 0,
@@ -2563,12 +2654,17 @@
    "date": "2026-12-25",
    "clicks": 0,
    "impressions": 1
+  },
+  {
+   "date": "2026-12-26",
+   "clicks": 0,
+   "impressions": 0
   }
  ],
  "allTime": {
   "start": "2026-09-13",
-  "views": 586,
-  "users": 407,
+  "views": 596,
+  "users": 417,
   "cta": {
    "watch_more": 3,
    "films_banner": 2,
@@ -2992,6 +3088,11 @@
     "date": "2026-12-27",
     "views": 24,
     "cta": 0
+   },
+   {
+    "date": "2026-12-28",
+    "views": 10,
+    "cta": 0
    }
   ]
  },
@@ -3000,7 +3101,7 @@
    {
     "source": "(direct)",
     "medium": "(none)",
-    "sessions": 128
+    "sessions": 138
    },
    {
     "source": "chatgpt.com",
@@ -3043,12 +3144,6 @@
    }
   ],
   "daily": [
-   {
-    "date": "2026-12-14",
-    "source": "(direct)",
-    "medium": "(none)",
-    "sessions": 1
-   },
    {
     "date": "2026-12-15",
     "source": "(direct)",
@@ -3156,6 +3251,12 @@
     "source": "(direct)",
     "medium": "(none)",
     "sessions": 24
+   },
+   {
+    "date": "2026-12-28",
+    "source": "(direct)",
+    "medium": "(none)",
+    "sessions": 10
    }
   ]
  }
