@@ -247,19 +247,19 @@
    "name": "tradeadmin.com.au",
    "url": "https://tradeadmin.com.au",
    "owner": "imn",
-   "scannedAt": "2026-12-22T23:56:01Z",
+   "scannedAt": "2026-12-30T00:55:38Z",
    "score": 93,
    "grade": "A",
    "change": 0,
    "first": false,
    "stage": "building",
    "cadenceDays": 7,
-   "nextDue": "2026-12-29",
+   "nextDue": "2027-01-06",
    "topFix": "1 of your top 8 pages aren't in Google's index",
    "broken": 0,
-   "newIssues": 0,
-   "fixed": 0,
-   "costUsd": 0.02,
+   "newIssues": 1,
+   "fixed": 2,
+   "costUsd": 0.016,
    "top": [
     {
      "id": "not-indexed",
@@ -270,36 +270,12 @@
      "pages": [
       "/job-management-software"
      ],
-     "detail": "/job-management-software: URL is unknown to Google",
-     "broken": false
-    },
-    {
-     "id": "rival-job-management-app-australia",
-     "title": "\"job management app australia\": we're not in the top 10 (Search Console avg 66); flowody.com leads",
-     "severity": "low",
-     "area": "rivals",
-     "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
-     "pages": [
-      "/which-job-app"
-     ],
-     "detail": "Top 5: 1. flowody.com, 2. tradiepad.com.au, 3. tradifyhq.com, 4. apps.xero.com, 5. officeshed.com.au",
-     "broken": false
-    },
-    {
-     "id": "rival-tradify-vs-fergus",
-     "title": "\"tradify vs fergus\": we're not in the top 10 (Search Console avg 56); unknown site leads",
-     "severity": "low",
-     "area": "rivals",
-     "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
-     "pages": [
-      "/which-job-app"
-     ],
-     "detail": "Top 5: 1. unknown site, 2. tradifyhq.com, 3. fergus.com, 4. softwareadvice.com, 5. unknown site",
+     "detail": "/job-management-software: Discovered – currently not indexed",
      "broken": false
     },
     {
      "id": "rival-servicem8-vs-tradify",
-     "title": "\"servicem8 vs tradify\": we're not in the top 10 (Search Console avg 64); itrade.net leads",
+     "title": "\"servicem8 vs tradify\": we're not in the top 10 (Search Console avg 66); itrade.net leads",
      "severity": "low",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
@@ -310,8 +286,32 @@
      "broken": false
     },
     {
+     "id": "rival-service-mate-vs-tradify",
+     "title": "\"service mate vs tradify\": we're not in the top 10 (Search Console avg 61); servicem8.com leads",
+     "severity": "low",
+     "area": "rivals",
+     "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+     "pages": [
+      "/tradify-vs-servicem8"
+     ],
+     "detail": "Top 5: 1. servicem8.com, 2. unknown site, 3. itrade.net, 4. softwareadvice.com, 5. servicescale.com.au",
+     "broken": false
+    },
+    {
+     "id": "rival-tradesman-quote-template",
+     "title": "\"tradesman quote template\": we're not in the top 10 (Search Console avg 82); quotemateapp.au leads",
+     "severity": "low",
+     "area": "rivals",
+     "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+     "pages": [
+      "/builder-quote-template"
+     ],
+     "detail": "Top 5: 1. quotemateapp.au, 2. yourtradebase.com, 3. xero.com, 4. facebook.com, 5. scalify.au",
+     "broken": false
+    },
+    {
      "id": "rival-servicem8-pricing",
-     "title": "\"servicem8 pricing\": we're not in the top 10 (Search Console avg 75); servicem8.com leads",
+     "title": "\"servicem8 pricing\": we're not in the top 10 (Search Console avg 76); servicem8.com leads",
      "severity": "low",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
@@ -327,26 +327,26 @@
    "name": "mypaycalc.com.au",
    "url": "https://mypaycalc.com.au",
    "owner": "imn",
-   "scannedAt": "2026-12-23T23:48:50Z",
+   "scannedAt": "2026-12-30T00:55:38Z",
    "score": 92,
    "grade": "A",
-   "change": -1,
+   "change": 0,
    "first": false,
    "stage": "building",
    "cadenceDays": 7,
-   "nextDue": "2026-12-30",
-   "topFix": "Google impressions down 53% week on week",
+   "nextDue": "2027-01-06",
+   "topFix": "Google shows only 2 of 81 pages",
    "broken": 0,
-   "newIssues": 3,
-   "fixed": 2,
+   "newIssues": 2,
+   "fixed": 3,
    "costUsd": 0.02,
    "top": [
     {
-     "id": "impressions-drop",
-     "title": "Google impressions down 53% week on week",
-     "severity": "high",
-     "area": "google",
-     "fix": "Check Search Console → Pages for dropped pages, and whether a recent change touched titles.",
+     "id": "few-pages-in-google",
+     "title": "Google shows only 2 of 81 pages",
+     "severity": "medium",
+     "area": "indexing",
+     "fix": "Cut or merge weak pages (noindex the thinnest), link the best ones from the home page, and earn a few links from other sites.",
      "pages": [],
      "detail": "",
      "broken": false
@@ -360,43 +360,44 @@
      "pages": [
       "/"
      ],
-     "detail": "Top 5: 1. paycalculator.com.au, 2. moneysmart.gov.au, 3. ato.gov.au, 4. newcastlepermanent.com.au, 5. industrysuper.com",
+     "detail": "Top 5: 1. paycalculator.com.au, 2. moneysmart.gov.au, 3. industrysuper.com, 4. salary.calculatorsaustralia.com.au, 5. au.seek.com",
      "broken": false
     },
     {
      "id": "not-indexed",
-     "title": "1 of your top 8 pages aren't in Google's index",
+     "title": "2 of your top 8 pages aren't in Google's index",
      "severity": "high",
      "area": "indexing",
      "fix": "Make the page more useful than what ranks, link to it from the home page, then request indexing in Search Console.",
      "pages": [
-      "/mortgage-repayment-calculator"
+      "/mortgage-repayment-calculator",
+      "/mortgage-repayments/1200000"
      ],
-     "detail": "/mortgage-repayment-calculator: URL is unknown to Google",
+     "detail": "/mortgage-repayment-calculator: URL is unknown to Google; /mortgage-repayments/1200000: URL is unknown to Google",
      "broken": false
     },
     {
-     "id": "rival-salary-calculator-australia",
-     "title": "\"salary calculator australia\": we're not in the top 10 (Search Console avg 68); paycalculator.com.au leads",
+     "id": "rival-pay-calculator-australia-2026-27",
+     "title": "\"pay calculator australia 2026–27\": we're not in the top 10 (Search Console avg 86); paycalculator.com.au leads",
      "severity": "low",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
       "/"
      ],
-     "detail": "Top 5: 1. paycalculator.com.au, 2. au.seek.com, 3. salary.calculatorsaustralia.com.au, 4. emumoney.com.au, 5. moneysmart.gov.au",
+     "detail": "Top 5: 1. paycalculator.com.au, 2. moneysmart.gov.au, 3. salary.calculatorsaustralia.com.au, 4. emumoney.com.au, 5. paycalculatorau.com",
      "broken": false
     },
     {
-     "id": "rival-australian-pay-calculator",
-     "title": "\"australian pay calculator\": we're not in the top 10 (Search Console avg 71); paycalculator.com.au leads",
+     "id": "rival-81000-after-tax-australia",
+     "title": "\"81000 after tax australia\": we're not in the top 10 (Search Console avg 66); au.talent.com leads",
      "severity": "low",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
       "/"
      ],
-     "detail": "Top 5: 1. paycalculator.com.au, 2. calculate.fairwork.gov.au, 3. emumoney.com.au, 4. moneysmart.gov.au, 5. au.seek.com",
+     "detail": "Top 5: 1. au.talent.com, 2. aftertaxcalculator.au, 3. moneysmart.gov.au, 4. link.com.au, 5. jobsearch.com.au",
      "broken": false
     }
    ]
@@ -405,17 +406,17 @@
    "name": "simonsaystravel.com.au",
    "url": "https://simonsaystravel.com.au",
    "owner": "imn",
-   "scannedAt": "2026-12-22T23:56:01Z",
+   "scannedAt": "2026-12-30T00:55:38Z",
    "score": 92,
    "grade": "A",
-   "change": -8,
+   "change": 0,
    "first": false,
    "stage": "building",
    "cadenceDays": 7,
-   "nextDue": "2026-12-29",
+   "nextDue": "2027-01-06",
    "topFix": "3 of your top 8 pages aren't in Google's index",
    "broken": 0,
-   "newIssues": 6,
+   "newIssues": 0,
    "fixed": 0,
    "costUsd": 0.02,
    "top": [
@@ -430,19 +431,19 @@
       "/reports/2026-11",
       "/destinations"
      ],
-     "detail": "/reports: Discovered – currently not indexed; /reports/2026-11: URL is unknown to Google; /destinations: Discovered – currently not indexed",
+     "detail": "/reports: Discovered – currently not indexed; /reports/2026-11: Discovered – currently not indexed; /destinations: Discovered – currently not indexed",
      "broken": false
     },
     {
      "id": "rival-europe-trip-from-sydney",
-     "title": "\"europe trip from sydney\": we're not in the top 10 (Search Console avg 6); tripadeal.com.au leads",
+     "title": "\"europe trip from sydney\": we're not in the top 10 (Search Console avg 7); tripadeal.com.au leads",
      "severity": "medium",
      "area": "rivals",
      "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
      "pages": [
       "/destinations/europe"
      ],
-     "detail": "Top 5: 1. tripadeal.com.au, 2. deals.flightcentre.com.au, 3. travelrite.com.au, 4. flightcentre.com.au, 5. costsavertour.com",
+     "detail": "Top 5: 1. tripadeal.com.au, 2. flightcentre.com.au, 3. travelrite.com.au, 4. costsavertour.com, 5. expedia.com.au",
      "broken": false
     },
     {
@@ -454,7 +455,7 @@
      "pages": [
       "/destinations/europe"
      ],
-     "detail": "Top 5: 1. flightcentre.com.au, 2. singaporeair.com, 3. etihad.com, 4. iknowthepilot.com.au, 5. momondo.com.au",
+     "detail": "Top 5: 1. flightcentre.com.au, 2. etihad.com, 3. singaporeair.com, 4. iknowthepilot.com.au, 5. momondo.com.au",
      "broken": false
     },
     {
@@ -466,7 +467,7 @@
      "pages": [
       "/destinations/europe"
      ],
-     "detail": "Top 5: 1. etihad.com, 2. flightcentre.com.au, 3. iknowthepilot.com.au, 4. cheapflights.com.au, 5. momondo.com.au",
+     "detail": "Top 5: 1. etihad.com, 2. flightcentre.com.au, 3. iknowthepilot.com.au, 4. skyscanner.com.au, 5. momondo.com.au",
      "broken": false
     },
     {
@@ -478,7 +479,7 @@
      "pages": [
       "/destinations/europe"
      ],
-     "detail": "Top 5: 1. singaporeair.com, 2. cheapflights.com.au, 3. iknowthepilot.com.au, 4. flightcentre.com.au, 5. kayak.com.au",
+     "detail": "Top 5: 1. singaporeair.com, 2. cheapflights.com.au, 3. iknowthepilot.com.au, 4. momondo.com.au, 5. flightcentre.com.au",
      "broken": false
     }
    ]
@@ -644,13 +645,13 @@
    ]
   }
  },
- "updated": "2026-12-29T02:33:46Z",
+ "updated": "2026-12-30T00:55:38Z",
  "lastRun": {
-  "at": "2026-12-29T02:33:46Z",
+  "at": "2026-12-30T00:55:38Z",
   "scanned": [
-   "trailers",
-   "vic",
-   "community-help-co"
+   "trade-admin",
+   "simon-says-travel",
+   "paycalc"
   ]
  }
 }

@@ -3,11 +3,11 @@
  "name": "mypaycalc.com.au",
  "url": "https://mypaycalc.com.au",
  "owner": "imn",
- "scannedAt": "2026-12-23T23:48:50Z",
+ "scannedAt": "2026-12-30T00:55:38Z",
  "stage": "building",
  "stageWhy": "no revenue in the last 60 days",
  "cadenceDays": 7,
- "nextDue": "2026-12-31",
+ "nextDue": "2027-01-06",
  "score": 92,
  "grade": "A",
  "areas": {
@@ -22,8 +22,8 @@
    "label": "Tracking & money links"
   },
   "indexing": {
-   "score": 81,
-   "grade": "B",
+   "score": 75,
+   "grade": "C",
    "label": "Sitemap & indexing"
   },
   "seo": {
@@ -42,8 +42,8 @@
    "label": "Speed"
   },
   "google": {
-   "score": 84,
-   "grade": "B",
+   "score": 100,
+   "grade": "A",
    "label": "Google trend"
   },
   "rivals": {
@@ -55,15 +55,15 @@
  "pages": 81,
  "findings": [
   {
-   "id": "impressions-drop",
-   "area": "google",
-   "severity": "high",
-   "title": "Google impressions down 53% week on week",
-   "fix": "Check Search Console → Pages for dropped pages, and whether a recent change touched titles.",
+   "id": "few-pages-in-google",
+   "area": "indexing",
+   "severity": "medium",
+   "title": "Google shows only 2 of 81 pages",
+   "fix": "Cut or merge weak pages (noindex the thinnest), link the best ones from the home page, and earn a few links from other sites.",
    "pages": [],
    "count": 1,
    "detail": "",
-   "impact": 15,
+   "impact": 7.5,
    "broken": false
   },
   {
@@ -76,64 +76,51 @@
     "/"
    ],
    "count": 1,
-   "detail": "Top 5: 1. paycalculator.com.au, 2. moneysmart.gov.au, 3. ato.gov.au, 4. newcastlepermanent.com.au, 5. industrysuper.com",
-   "impact": 9.0,
+   "detail": "Top 5: 1. paycalculator.com.au, 2. moneysmart.gov.au, 3. industrysuper.com, 4. salary.calculatorsaustralia.com.au, 5. au.seek.com",
+   "impact": 6.7,
    "broken": false
   },
   {
    "id": "not-indexed",
    "area": "indexing",
    "severity": "high",
-   "title": "1 of your top 8 pages aren't in Google's index",
+   "title": "2 of your top 8 pages aren't in Google's index",
    "fix": "Make the page more useful than what ranks, link to it from the home page, then request indexing in Search Console.",
    "pages": [
-    "/mortgage-repayment-calculator"
+    "/mortgage-repayment-calculator",
+    "/mortgage-repayments/1200000"
    ],
-   "count": 1,
-   "detail": "/mortgage-repayment-calculator: URL is unknown to Google",
-   "impact": 5.5,
+   "count": 2,
+   "detail": "/mortgage-repayment-calculator: URL is unknown to Google; /mortgage-repayments/1200000: URL is unknown to Google",
+   "impact": 6.1,
    "broken": false
   },
   {
-   "id": "rival-salary-calculator-australia",
+   "id": "rival-pay-calculator-australia-2026-27",
    "area": "rivals",
    "severity": "low",
-   "title": "\"salary calculator australia\": we're not in the top 10 (Search Console avg 68); paycalculator.com.au leads",
+   "title": "\"pay calculator australia 2026–27\": we're not in the top 10 (Search Console avg 86); paycalculator.com.au leads",
    "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
    "pages": [
     "/"
    ],
    "count": 1,
-   "detail": "Top 5: 1. paycalculator.com.au, 2. au.seek.com, 3. salary.calculatorsaustralia.com.au, 4. emumoney.com.au, 5. moneysmart.gov.au",
-   "impact": 3.6,
-   "broken": false
-  },
-  {
-   "id": "rival-australian-pay-calculator",
-   "area": "rivals",
-   "severity": "low",
-   "title": "\"australian pay calculator\": we're not in the top 10 (Search Console avg 71); paycalculator.com.au leads",
-   "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
-   "pages": [
-    "/"
-   ],
-   "count": 1,
-   "detail": "Top 5: 1. paycalculator.com.au, 2. calculate.fairwork.gov.au, 3. emumoney.com.au, 4. moneysmart.gov.au, 5. au.seek.com",
-   "impact": 3.6,
+   "detail": "Top 5: 1. paycalculator.com.au, 2. moneysmart.gov.au, 3. salary.calculatorsaustralia.com.au, 4. emumoney.com.au, 5. paycalculatorau.com",
+   "impact": 2.7,
    "broken": false
   },
   {
    "id": "rival-81000-after-tax-australia",
    "area": "rivals",
    "severity": "low",
-   "title": "\"81000 after tax australia\": we're not in the top 10 (Search Console avg 66); ato.gov.au leads",
+   "title": "\"81000 after tax australia\": we're not in the top 10 (Search Console avg 66); au.talent.com leads",
    "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
    "pages": [
     "/"
    ],
    "count": 1,
-   "detail": "Top 5: 1. ato.gov.au, 2. au.talent.com, 3. aftertaxcalculator.au, 4. moneysmart.gov.au, 5. link.com.au",
-   "impact": 3.6,
+   "detail": "Top 5: 1. au.talent.com, 2. aftertaxcalculator.au, 3. moneysmart.gov.au, 4. link.com.au, 5. jobsearch.com.au",
+   "impact": 2.7,
    "broken": false
   },
   {
@@ -146,50 +133,47 @@
     "/"
    ],
    "count": 1,
-   "detail": "Top 5: 1. adp.com, 2. adp.com, 3. adp.com, 4. adp.com, 5. rollbyadp.com",
-   "impact": 3.6,
+   "detail": "Top 5: 1. adp.com, 2. adp.com, 3. adp.com, 4. adp.com, 5. adp.com",
+   "impact": 2.7,
    "broken": false
   },
   {
-   "id": "few-pages-in-google",
-   "area": "indexing",
+   "id": "rival-salary-calculator-month",
+   "area": "rivals",
    "severity": "low",
-   "title": "Google shows only 1 of 81 pages (site is 56 days old)",
-   "fix": "Nothing to do yet: new sites take about 2 months to show in Google. If it is still under 12 pages on 28 Dec 2026, cut or merge weak pages and earn a few links.",
-   "pages": [],
+   "title": "\"salary calculator month\": we're not in the top 10 (Search Console avg 53); paycalculator.com.au leads",
+   "fix": "Compare our page with the top 3: answer the search in the first screen, add what they lack (data, plan, tool), link to it from busy pages.",
+   "pages": [
+    "/"
+   ],
    "count": 1,
-   "detail": "",
-   "impact": 3,
+   "detail": "Top 5: 1. paycalculator.com.au, 2. industrysuper.com, 3. au.seek.com, 4. emumoney.com.au, 5. moneysmart.gov.au",
+   "impact": 2.7,
    "broken": false
   }
  ],
  "google": {
-  "impr7": 23,
-  "imprPrev7": 49,
-  "clicks7": 0,
+  "impr7": 22,
+  "imprPrev7": 22,
+  "clicks7": 1,
   "clicksPrev7": 0,
-  "impr28": 169,
-  "clicks28": 0,
-  "views28": 34,
-  "viewsPrev28": 234,
-  "recentViews": 3,
-  "lastGa4Day": "2026-12-21",
-  "gscTo": "2026-12-20"
+  "impr28": 135,
+  "clicks28": 1,
+  "views28": 87,
+  "viewsPrev28": 147,
+  "recentViews": 58,
+  "lastGa4Day": "2026-12-28",
+  "gscTo": "2026-12-26"
  },
  "queries": [
   {
    "query": "mypaycalc",
-   "position": 3.8,
-   "impressions": 46
+   "position": 3.6,
+   "impressions": 50
   },
   {
-   "query": "salary calculator australia",
-   "position": 68.5,
-   "impressions": 6
-  },
-  {
-   "query": "australian pay calculator",
-   "position": 71.2,
+   "query": "pay calculator australia 2026–27",
+   "position": 86.4,
    "impressions": 5
   },
   {
@@ -203,33 +187,18 @@
    "impressions": 4
   },
   {
-   "query": "australian salary calculator",
-   "position": 73.8,
-   "impressions": 4
-  },
-  {
-   "query": "pay calculator australia 2026–27",
-   "position": 87,
-   "impressions": 4
-  },
-  {
-   "query": "free pay calculator australia",
-   "position": 64.3,
-   "impressions": 3
-  },
-  {
-   "query": "pay and salary calculator australia",
-   "position": 68,
-   "impressions": 3
-  },
-  {
    "query": "salary calculator month",
    "position": 53.3,
    "impressions": 3
   },
   {
-   "query": "aus salary calculator",
-   "position": 63,
+   "query": "australian pay calculator",
+   "position": 76.5,
+   "impressions": 2
+  },
+  {
+   "query": "australian pay calculator after tax",
+   "position": 100,
    "impressions": 2
   },
   {
@@ -258,11 +227,6 @@
    "impressions": 2
   },
   {
-   "query": "simple pay calculator",
-   "position": 76,
-   "impressions": 2
-  },
-  {
    "query": "take home salary australia",
    "position": 56,
    "impressions": 2
@@ -278,43 +242,13 @@
    "impressions": 1
   },
   {
-   "query": "au pay calculator",
-   "position": 56,
-   "impressions": 1
-  },
-  {
-   "query": "australia salary calculator",
-   "position": 55,
+   "query": "aus take home pay calculator",
+   "position": 37,
    "impressions": 1
   },
   {
    "query": "australia take home salary calculator",
    "position": 46,
-   "impressions": 1
-  },
-  {
-   "query": "australian pay calculator after tax",
-   "position": 100,
-   "impressions": 1
-  },
-  {
-   "query": "base salary calculator",
-   "position": 57,
-   "impressions": 1
-  },
-  {
-   "query": "bi weekly salary",
-   "position": 29,
-   "impressions": 1
-  },
-  {
-   "query": "calculate weekly pay",
-   "position": 62,
-   "impressions": 1
-  },
-  {
-   "query": "casual pay calculator",
-   "position": 57,
    "impressions": 1
   },
   {
@@ -328,18 +262,13 @@
    "impressions": 1
   },
   {
+   "query": "income after tax calculator australia",
+   "position": 93,
+   "impressions": 1
+  },
+  {
    "query": "income calculator after tax",
    "position": 61,
-   "impressions": 1
-  },
-  {
-   "query": "monthly take home pay calculator",
-   "position": 100,
-   "impressions": 1
-  },
-  {
-   "query": "monthly total salary",
-   "position": 76,
    "impressions": 1
   },
   {
@@ -358,6 +287,11 @@
    "impressions": 1
   },
   {
+   "query": "pay after tax",
+   "position": 100,
+   "impressions": 1
+  },
+  {
    "query": "pay calculator",
    "position": 87,
    "impressions": 1
@@ -365,16 +299,6 @@
   {
    "query": "pay calculator 2024",
    "position": 98,
-   "impressions": 1
-  },
-  {
-   "query": "pay calculator au",
-   "position": 51,
-   "impressions": 1
-  },
-  {
-   "query": "pay calculator for australian workers",
-   "position": 55,
    "impressions": 1
   },
   {
@@ -423,8 +347,73 @@
    "impressions": 1
   },
   {
-   "query": "paycheck estimate",
+   "query": "payday calculator",
+   "position": 63,
+   "impressions": 1
+  },
+  {
+   "query": "paye calculator",
+   "position": 55,
+   "impressions": 1
+  },
+  {
+   "query": "paye calculator au",
+   "position": 51,
+   "impressions": 1
+  },
+  {
+   "query": "payg calculator 2026",
+   "position": 99,
+   "impressions": 1
+  },
+  {
+   "query": "payg tax calculator 2026",
+   "position": 56,
+   "impressions": 1
+  },
+  {
+   "query": "payroll calculator",
+   "position": 60,
+   "impressions": 1
+  },
+  {
+   "query": "payscale australia",
+   "position": 43,
+   "impressions": 1
+  },
+  {
+   "query": "salary after tax australia",
+   "position": 59,
+   "impressions": 1
+  },
+  {
+   "query": "salary caculator",
+   "position": 62,
+   "impressions": 1
+  },
+  {
+   "query": "salary calculator australia",
    "position": 57,
+   "impressions": 1
+  },
+  {
+   "query": "salary calculator vic",
+   "position": 75,
+   "impressions": 1
+  },
+  {
+   "query": "simple pay calculator",
+   "position": 57,
+   "impressions": 1
+  },
+  {
+   "query": "simply pay calculator",
+   "position": 61,
+   "impressions": 1
+  },
+  {
+   "query": "take home pay calculator tax",
+   "position": 59,
    "impressions": 1
   }
  ],
@@ -436,204 +425,135 @@
      {
       "rank": 1,
       "domain": "paycalculator.com.au",
-      "url": "https://google.com/goto?url=CAESWwHEIkXXKIHQ5FG5NbPRny-3uJ7520hWffGUOJ5FFfYCA41uSXhAYAPpUXgHf9Zz11CYjI8CdzZ-xT44KKQibgvWxkL89ELre4CZPQh1fwXF5ULm5qwN6NbPbIs&gsessionid=vS0PMVle7mNM1ijnsFz5mfSN6VBCXUakbPahEh_TgnvaqiLzNXy6bw",
+      "url": "https://google.com/goto?url=CAESWwHEIkXXSEgiOWv2RsfvfznNLyMbrygKYkNFV_JOBn0ILqSh2Y9WIss-YnI9EvnmnJbMAsF6vu-WVaiJBhy3g0_cNAYhabIZo688Dp8GlG_9ed2cGny8COtaDpU&gsessionid=yMccTXHgTHLlmBAR611EZisGR8ruV0JYxAF1SDmkqPa6L9ju23imFg",
       "title": "Pay Calculator Australia – Tax, Salary and Take-Home Pay"
      },
      {
       "rank": 2,
       "domain": "moneysmart.gov.au",
-      "url": "https://google.com/goto?url=CAESegHEIkXXD5CBQkVzTFCASId35CS_txuV7D3Dk-lU1hgjOQeLbBC9JDBR5gyZZspUGeu2tvebhMkm80gUbQl4Mw0eFG-DAxvGSXzDOQFq_jG85i6wE2nGlOHjxp90Uh2pl9UVKF7lfYY6b4VqU5VunzFjII82dB6dmClM&gsessionid=vS0PMVle7mNM1ijnsFz5mfSN6VBCXUakbPahEh_TgnvaqiLzNXy6bw",
+      "url": "https://google.com/goto?url=CAESegHEIkXXTJUpXczuU4grF3Pbl3WaLSWSPm_DsobsW7BR2mm9A6SfG9uNrBForGttGMyog_jNUVpURSMZsmdOgU9UwjsK3mOAjnuuL5FIe2qGNDqwoeX6jajkTFGnk0fEXLdjn1GwCLcGbj6uQrSAgMioJFJPkzGYhX36&gsessionid=yMccTXHgTHLlmBAR611EZisGR8ruV0JYxAF1SDmkqPa6L9ju23imFg",
       "title": "Income tax calculator - Moneysmart.gov.au"
      },
      {
       "rank": 3,
-      "domain": "ato.gov.au",
-      "url": "https://google.com/goto?url=CAEShQEBxCJF18CsFd9xhpaI4D3Lw3wONDLviwBxGNRCrhke6NqHO278AsHMdEKHjBb_ox4zt97_QLh9Kz2CVytOuGO817cJKYQ9ygO34e9MPeEsQlFt-0Zf40yBqo2RRvPeTUiK1I5BXBiLFXFZkQyI-bMxJz0AkukTNDj4seftoeLxkI0XjFvC&gsessionid=vS0PMVle7mNM1ijnsFz5mfSN6VBCXUakbPahEh_TgnvaqiLzNXy6bw",
-      "title": "Gross pay estimator"
-     },
-     {
-      "rank": 4,
-      "domain": "newcastlepermanent.com.au",
-      "url": "https://google.com/goto?url=CAEStQEBxCJF17typHQI9coyi09TJWOgiK4Yjkmzy68x02T-XPa7FJpzt4e0UAuLLR3rXglM18_h_7es8MULG5QwS3El6IIRnbvbQl89EmYWa5K6ouLFx-VFNa2o5Hho6YiSiXAmrCWtwFggXbdR5XcrzyoPwSOzB8UreLHaVKRhoM722A4NCkDXwx-nhZkggrcPqrfP3gOpMkNMUSTtmUPdUp8C0h7GZKxHynRioDq6Xl-12N3PR6T7&gsessionid=vS0PMVle7mNM1ijnsFz5mfSN6VBCXUakbPahEh_TgnvaqiLzNXy6bw",
-      "title": "Income Tax Calculator"
-     },
-     {
-      "rank": 5,
       "domain": "industrysuper.com",
-      "url": "https://google.com/goto?url=CAESjAEBxCJF1-1H0POKMtMlQOCwc0fd-v3lrMbZEu0y-vz1l84cLzAsJ3uP2zTSHNTQ01JqgG9fLUbtaDMp6AiXg6U6bwEYUvSNst1fbSuN0AUHA6-0lt3qcgHNHypQBI9lVVzoc2JmwjKgL6tS-JsA43YzEy2GRp3ZDp4p4vr9rL6ysr-8LfdPw9SLN1ex7A&gsessionid=vS0PMVle7mNM1ijnsFz5mfSN6VBCXUakbPahEh_TgnvaqiLzNXy6bw",
+      "url": "https://google.com/goto?url=CAESjAEBxCJF14tN8P8HMxM6ejVUIJOBRaF4ApzyqvLbIc12ruoE9Nptbo6Dmp743oltqTzDYb1mGdpRJa3yTD54-mJMX9zVr_pzYYMYnXpLWSHgi_X6tmF8nEwDat6dmTGIMH74-JU2y9GeJUeeFGaK533zkC1ivsWKb0tfq5wB3XnEFgkFiQuQuM7L0CbaiQ&gsessionid=yMccTXHgTHLlmBAR611EZisGR8ruV0JYxAF1SDmkqPa6L9ju23imFg",
       "title": "Pay Calculator Australia - Take Home Net Pay"
      },
      {
-      "rank": 6,
-      "domain": "emumoney.com.au",
-      "url": "https://google.com/goto?url=CAEScAHEIkXXdnkZ667lGRMs4ggioY7RGpYVu0JaZ-npOD8vVUe82MoIipFxK8EBudtmJyOyQSirb5WFWwCAIxYlBziVsnQ5F_2Qr4hy7SwHe80xIJMsUy85upwnmQz8ZJ8BLhyAyfYJTDhYI1KvIPNeIpw&gsessionid=vS0PMVle7mNM1ijnsFz5mfSN6VBCXUakbPahEh_TgnvaqiLzNXy6bw",
-      "title": "Pay Calculator Australia 2026-27"
+      "rank": 4,
+      "domain": "salary.calculatorsaustralia.com.au",
+      "url": "https://google.com/goto?url=CAESaQHEIkXXUG8uNrEUlhFbhl2kKv6G16E7abicoSt0bMY3xu73s_bR8GJUm7SOYW63T0TEIJ-6Ge_fqJDDfDKQxo0zeGgbSQSqYyz_gflgOVWE52PTH_CRp-wSPgkemHghP0OMJ7nqlT7MjQ&gsessionid=yMccTXHgTHLlmBAR611EZisGR8ruV0JYxAF1SDmkqPa6L9ju23imFg",
+      "title": "Salary Calculator - Australia - 2026-2027 Tax Rates"
      },
      {
-      "rank": 7,
+      "rank": 5,
       "domain": "au.seek.com",
-      "url": "https://google.com/goto?url=CAESdgHEIkXXJcmPK2VhFLV_ZwVkIpyJ8erZc9whk34Pg3ol0ALwxKA2E4IxduE-dq6K5ptAkMhbI5L9CLcd93xdO_Z89FUaf2KchO3E3ox1DJ5EyIxpj_CW79GktFfLvXkHQ8s_m9zmK3xiihLcVswmA13Wx7J4mH4&gsessionid=vS0PMVle7mNM1ijnsFz5mfSN6VBCXUakbPahEh_TgnvaqiLzNXy6bw",
-      "title": "SEEK Pay Calculator - Find Out Your Take Home Pay and Taxes"
+      "url": "https://google.com/goto?url=CAESdgHEIkXX-vDt0iFgnyxH4r5FCcelU0oFPFRIeLWhZMUzP7MRBOqwv9CjeMvJtX76by6yhU56fU7o8ts4JtKDh0X2iz4V-QQBa1Pki1chdV23KxPakE36bLaE81nI1rWVvjYtPfish9s3RLR5BDvE3pqDay7Lqf0&gsessionid=yMccTXHgTHLlmBAR611EZisGR8ruV0JYxAF1SDmkqPa6L9ju23imFg",
+      "title": "Salary and pay calculator"
      },
      {
-      "rank": 8,
-      "domain": "calculate.fairwork.gov.au",
-      "url": "https://google.com/goto?url=CAESbQHEIkXXhzu8-0zMKVfjbEJxRKRVGbZ05J2Y-wPLpHnEXBG62HrdO7wOlV5F7Q2Otm_3lLvAQphQ9ROc76fGzJSFFNyOUVSUT5ZC6evVnxVu6JEbm95aSwXrieCC1URMF1pc3HQb5-K0mlzEr4k&gsessionid=vS0PMVle7mNM1ijnsFz5mfSN6VBCXUakbPahEh_TgnvaqiLzNXy6bw",
-      "title": "P.A.C.T Pay Calculator - Find your award"
-     },
-     {
-      "rank": 9,
+      "rank": 6,
       "domain": "aussalarycalculator.com.au",
-      "url": "https://google.com/goto?url=CAESYQHEIkXXjoskaxqyQRWQXrQbhuDpGw_4E9LjpTep2Otty2R_-zZ4-SkLu7gelvAKxBO45EDLjnA8aHRkt4D5GY7KsZg1uhPltSaXEnSkVYl56djSSHeXxcDtaCLm4fichrM&gsessionid=vS0PMVle7mNM1ijnsFz5mfSN6VBCXUakbPahEh_TgnvaqiLzNXy6bw",
+      "url": "https://google.com/goto?url=CAESYQHEIkXXSRxaGlLDgRbaEPvKBOxc1DwqbLi0sS-4dLG-tQwtpDBZzhJwe3beiSfWVGUrUsNKJ3sZMEmJ36YjSnq8qqU3BTcJ5LTZnejCmjo3VB6wNo4CLA9k_fOCot4-wd8&gsessionid=yMccTXHgTHLlmBAR611EZisGR8ruV0JYxAF1SDmkqPa6L9ju23imFg",
       "title": "Wage, Pay & Salary Calculator Australia 2026-27 | Free"
      },
      {
-      "rank": 10,
+      "rank": 7,
+      "domain": "afgonline.com.au",
+      "url": "https://google.com/goto?url=CAESgwEBxCJF19OfkVi7C8lcuEGRRiclnDsw_6sIvYuOcO35d-cXsmTfvfeieduqzB_a7pfuyy6AmsHthmtYjDgxUY7GnOoZzed3DltJefBiPSxZOBPN6mWwHDUTk6ATubvVltf1xhPJxtGBsOyVWdei5UoIMmK6k1ZpBaB9dGL-dN4ui9bP9w&gsessionid=yMccTXHgTHLlmBAR611EZisGR8ruV0JYxAF1SDmkqPa6L9ju23imFg",
+      "title": "Income Annualisation Calculator - AFG"
+     },
+     {
+      "rank": 8,
       "domain": "paycal.com.au",
-      "url": "https://google.com/goto?url=CAESVAHEIkXXdrHoaSNT2yew1K2rxRUIyoz5fLLJT3J4xlIL4OTjEKtVIQuqfSm3ZN3gYShsqkfghhTVkO-WlBRBAuA1OTgHZpjs7NhOIPBdpixXKAzr6Q&gsessionid=vS0PMVle7mNM1ijnsFz5mfSN6VBCXUakbPahEh_TgnvaqiLzNXy6bw",
+      "url": "https://google.com/goto?url=CAESVAHEIkXXCKrhygWvgrZ3D6-9tQ9As8Te0eGvi2UytXKpgCp5Hb__VoposZ0N4FytkHKxB8pnVpU75nL4iEzo_DgTpF4udifUngyVfHDtK-4mFPYTRg&gsessionid=yMccTXHgTHLlmBAR611EZisGR8ruV0JYxAF1SDmkqPa6L9ju23imFg",
       "title": "Pay Calculator Australia 2026-27 | Wage & Salary After Tax"
+     },
+     {
+      "rank": 9,
+      "domain": "resourced.com.au",
+      "url": "https://google.com/goto?url=CAESbwHEIkXXeNvlqe4xv4cK-MhRik5cLxYnAMEYn20Rv9bd6Ei2CUdKSQ1VK6rvYahbYlK7KKHBvslfOjiCXRH1m-Osp2a_RfyqwevZo5q4f1JPa6NOJaC5N_4whTrL5uyyg6jbCb55sd_TvSOuh0eYWA&gsessionid=yMccTXHgTHLlmBAR611EZisGR8ruV0JYxAF1SDmkqPa6L9ju23imFg",
+      "title": "Pay Calculator Australia 2026-27: Take-Home Pay After Tax"
+     },
+     {
+      "rank": 10,
+      "domain": "premiumbroker.com.au",
+      "url": "https://google.com/goto?url=CAESagHEIkXXZJkxhqJqpMi08GnU6VPOeDTxr8A7zs4uUHwbbqcRBIVDMYKepGS66qvKng03AFvZ3zVa4X7YRahFqDd5odEVOLcKdm309ETeOtYin02DkrpPFLHE-t6sMrrP-1AnZQW0jKvo9OY&gsessionid=yMccTXHgTHLlmBAR611EZisGR8ruV0JYxAF1SDmkqPa6L9ju23imFg",
+      "title": "YTD Payslip Calculator"
      }
     ],
-    "impressions": 46,
-    "gscPosition": 3.8,
+    "impressions": 50,
+    "gscPosition": 3.6,
     "ourPage": "/",
     "ourRank": null
    },
    {
-    "keyword": "salary calculator australia",
+    "keyword": "pay calculator australia 2026–27",
     "top": [
      {
       "rank": 1,
       "domain": "paycalculator.com.au",
-      "url": "https://google.com/goto?url=CAESWwHEIkXX39X2RBWLDalhBNp_r_6fOKw9vgtUka_jC82McA8q4ZV79IkeIfIXn4v9GHRhptzITByLgFyNa-67DyoHMFGKg0Vxo485sY1o0FGFo2xjldmGFpJ1ZqQ&gsessionid=1HgF8f9rfGhxHQ3wzriJY3RE6vAo-JXorW_wSI0zhu_fmpnl70cdUw",
+      "url": "https://google.com/goto?url=CAESWwHEIkXXzEO77st6-90Fs6cN1OBtLbHz0vCn0aKz78y71vEeaGCk1FfS5wNUEq8vmbCQwlU0wNMsfLvbZVlqiJQQ0Lf7cgRxMKJpvsgwmgzH3ddSx0NLz9LBzrs&gsessionid=cOpVKc5DrzWxc-Yu_SdfoT0dYM6Q7iaCk7N1Kn_lKvA8g1wyl8PWnA",
       "title": "Pay Calculator Australia – Tax, Salary and Take-Home Pay"
      },
      {
       "rank": 2,
-      "domain": "au.seek.com",
-      "url": "https://google.com/goto?url=CAESdgHEIkXXGZJ2eN54InVuVCXl55e5ZZWVsHq9BnQxPQYC2j8nb2sfeFMmCbFG6nESHghGK2VxFfAXw-vfsnPe-0eSO0HP4m81ZbjIuRGkIfGESn9KvMTTvCr1R4ptv7MC2xlaQdQXsWF5gD2CoPYuQOX6rpzElws&gsessionid=1HgF8f9rfGhxHQ3wzriJY3RE6vAo-JXorW_wSI0zhu_fmpnl70cdUw",
-      "title": "SEEK Pay Calculator - Find Out Your Take Home Pay and Taxes"
+      "domain": "moneysmart.gov.au",
+      "url": "https://google.com/goto?url=CAESegHEIkXX_yC9dH3W-nLXRZuOxKrtXoHMHUztvD6QhO3K3pRV4W-6itwDUaCNketez6r8kQ19tNcpjFLzoAyMcQnPk2cKOhHq0QqbTx_PuLG8rN6Dvw-FQ68Y8BqOUSnA2_xWvZMgkOBZnqHUaVESwYM1jJaxznYomCxR&gsessionid=cOpVKc5DrzWxc-Yu_SdfoT0dYM6Q7iaCk7N1Kn_lKvA8g1wyl8PWnA",
+      "title": "Income tax calculator - Moneysmart.gov.au"
      },
      {
       "rank": 3,
       "domain": "salary.calculatorsaustralia.com.au",
-      "url": "https://google.com/goto?url=CAESaQHEIkXXoXRAPahFyPup47bUY5FPlf3X-kFUkHKVTtY77DxN6kfIJsCiO5XyNlylHZdLSrHoQJJzAfHYj3gECk312SaxS8mG_iZlYVuEQlDdUz8o3K3uu6ZCTyE3ZZJtFuJGVbM761_-3Q&gsessionid=1HgF8f9rfGhxHQ3wzriJY3RE6vAo-JXorW_wSI0zhu_fmpnl70cdUw",
+      "url": "https://google.com/goto?url=CAESaQHEIkXXBVPSyQlzH9I4zpE9_tqqRyOZ280nRjHcZy1Pr8rafW4zLuiFOVfJWe63NeQJwcjn8nPuakWGe9RR8Hfg3-76AZ_Uf5A5ITIA4EfTpUpECSLBX1kVJg02tED-2uRDCCr7ccifwA&gsessionid=cOpVKc5DrzWxc-Yu_SdfoT0dYM6Q7iaCk7N1Kn_lKvA8g1wyl8PWnA",
       "title": "Salary Calculator - Australia - 2026-2027 Tax Rates"
      },
      {
       "rank": 4,
       "domain": "emumoney.com.au",
-      "url": "https://google.com/goto?url=CAEScAHEIkXXsbmbQM7oOXhb5TO_bFNL2p6FA-GBto1OXmgV5Qi_OeDadhzI7L4QNDv5XyYWZD_h3OrhSsLEPN7Tyz2cPWZft4QArFuovU1g9ZMlNTBtV2YN-QzRUig-UFf6L9SVKrUI0pYv7-NSla2gBGE&gsessionid=1HgF8f9rfGhxHQ3wzriJY3RE6vAo-JXorW_wSI0zhu_fmpnl70cdUw",
+      "url": "https://google.com/goto?url=CAEScAHEIkXXWIlFdGf-jLwKvUXcmwVuzBuHRdYzlp_8050E6T8TjQGiVYSHJjGslB2x9hqz-AWR73_wRz_Jash_ri5HKiN4l-xm-2rQWMx3YTjZsLPaLFsoLbnWKxelm6pB9ZMkJ02xmouhZrqiPAFjexw&gsessionid=cOpVKc5DrzWxc-Yu_SdfoT0dYM6Q7iaCk7N1Kn_lKvA8g1wyl8PWnA",
       "title": "Pay Calculator Australia 2026-27"
      },
      {
       "rank": 5,
-      "domain": "moneysmart.gov.au",
-      "url": "https://google.com/goto?url=CAESegHEIkXXcoy-oeiz2sZjCMEk8SV8cmNVMQwfNvriGrINXjZ3O-TDO1_bKDMlE6liYl06eaUHAr1CSAsBpkeNLGjuAQg0uyBQPUjzSw2T1c10ZYBoXNVYIKRijrd2deQk2UAV_Gkw0f-VlFpXn4fblbfI5I05BCT7wnxI&gsessionid=1HgF8f9rfGhxHQ3wzriJY3RE6vAo-JXorW_wSI0zhu_fmpnl70cdUw",
-      "title": "Income tax calculator - Moneysmart.gov.au"
+      "domain": "paycalculatorau.com",
+      "url": "https://google.com/goto?url=CAESWgHEIkXX1U6m391n2Nbiv3yIhliYY8eYXDA9iG1wMszwBsyrYAT_JN69g0PuQh-iWWndSLevHD-VcOZgJvGYQpBZ-bWnckFJRF9hJ6L-7xAYff4zIWlp2JodKw&gsessionid=cOpVKc5DrzWxc-Yu_SdfoT0dYM6Q7iaCk7N1Kn_lKvA8g1wyl8PWnA",
+      "title": "Australian Salary & Tax Calculator 2026-27"
      },
      {
       "rank": 6,
-      "domain": "calculate.fairwork.gov.au",
-      "url": "https://google.com/goto?url=CAESYAHEIkXXGlsJGjK4fnkdJ5zxwX2qOddS7x4WmpLLqjK9siN3XDaOugNKgY9kwgid2PahUlR3t2yM0gW-y17eDZ6UNbKsicH6S_r_HlkrgmvU3AueQX4hYfo7nmjplSYFMQ&gsessionid=1HgF8f9rfGhxHQ3wzriJY3RE6vAo-JXorW_wSI0zhu_fmpnl70cdUw",
-      "title": "Pay Calculator - Fair Work Ombudsman"
+      "domain": "aussalarycalculator.com.au",
+      "url": "https://google.com/goto?url=CAESYQHEIkXX7ULVKLfXcfcsfgjnkQxcLZdCDyp36ySjz4CaUZs7gk0N-fW2LP-ljFbQAD0kHuYbh8JFwHLdT3L9t5W6gfisfhH2BcPCc9LgPD7ju22UCGuK7O-CI-ZIFSKZqsw&gsessionid=cOpVKc5DrzWxc-Yu_SdfoT0dYM6Q7iaCk7N1Kn_lKvA8g1wyl8PWnA",
+      "title": "Wage, Pay & Salary Calculator Australia 2026-27 | Free"
      },
      {
       "rank": 7,
       "domain": "wagecalculator.com.au",
-      "url": "https://google.com/goto?url=CAESYAHEIkXXtk5_l8o1qGLxE8NBa00ivrRZi2JWfaVkEL-T0PmBGWRS6uh8pPYnqRMRqcSzrQVsfZUOOXUuQtF31t9n4pK0nDev7ZN4Qg6lZucvIZpbQT63aRP_D__wKcz1vw&gsessionid=1HgF8f9rfGhxHQ3wzriJY3RE6vAo-JXorW_wSI0zhu_fmpnl70cdUw",
+      "url": "https://google.com/goto?url=CAESYAHEIkXX0mepAWjwGBrn2Vhq_ORLRYYc5wfJSd4YilEiPGqatR7TIlYM0XD9bXNUai53tM3PNra09jpda4D8aItmkYhwMJmhteqMsz_mB8befbb4s0W3U51l-7OYgdfH-g&gsessionid=cOpVKc5DrzWxc-Yu_SdfoT0dYM6Q7iaCk7N1Kn_lKvA8g1wyl8PWnA",
       "title": "Pay Calculator | Wage, Salary & Take-Home Pay After Tax"
      },
      {
       "rank": 8,
-      "domain": "aussalarycalculator.com.au",
-      "url": "https://google.com/goto?url=CAESYQHEIkXXwDdWz5-_8-P8WXe1qBFmLqmi3_YHzOXCd2UPiHuqSl2d7EbJ8NzPFx94oEtDIKKnMKHOtZgLbcMuXVpo4hOAdu1mGIdoW11EcSRGAi_mQZqQELEHEIQUqrYRY1g&gsessionid=1HgF8f9rfGhxHQ3wzriJY3RE6vAo-JXorW_wSI0zhu_fmpnl70cdUw",
-      "title": "Wage, Pay & Salary Calculator Australia 2026-27 | Free"
+      "domain": "money.com.au",
+      "url": "https://google.com/goto?url=CAESZQHEIkXXl0uwA_8DXSyeoorcec5WFUSzFVdLak21Fvi6qKMPtYbNnprpmDdo4togLQrVXFEG9F7JNerrXch2UllJNppgSdJctcSnygFVWqrrd34nMkzNXYHxtOa3sugZesP-xF8s&gsessionid=cOpVKc5DrzWxc-Yu_SdfoT0dYM6Q7iaCk7N1Kn_lKvA8g1wyl8PWnA",
+      "title": "Pay Calculator Australia 2026 – What's Your Take Home ..."
      },
      {
       "rank": 9,
-      "domain": "industrysuper.com",
-      "url": "https://google.com/goto?url=CAESjAEBxCJF1zm67HAtbgpwrrGUdNl1ZX7FDTHE-imzbSkoC0Es_-k60jCHUcWObqRvcPGqOeZoqJcJneDdNkRT37SAfRZnkgA0W6HAHZQS4cxlM9TL6jeAJO7kMcB4kju0DC3LVPztyjDFbZiepQ4eBQOts4hjv-f0CVH347s5Sjq0tVMu_SVQb_t6aW66XA&gsessionid=1HgF8f9rfGhxHQ3wzriJY3RE6vAo-JXorW_wSI0zhu_fmpnl70cdUw",
-      "title": "Pay Calculator Australia - Take Home Net Pay"
+      "domain": "australiapaycalculator.com.au",
+      "url": "https://google.com/goto?url=CAESZAHEIkXXweBfKzjddKmc-nsbicW7ULb2Nh-pUApOlJMiH2j79cPmXLwCdUpUvvFVoEykO6h1rYo8hMk_l3W3YPxi5zHbz6RjOvDx0JVpeI6uCUUlSjXK5V8me3vASGQsax7xwu8&gsessionid=cOpVKc5DrzWxc-Yu_SdfoT0dYM6Q7iaCk7N1Kn_lKvA8g1wyl8PWnA",
+      "title": "Australia Pay Calculator | Free Pay & Tax Tools"
      },
      {
       "rank": 10,
       "domain": "paycal.com.au",
-      "url": "https://google.com/goto?url=CAESVAHEIkXXBhnNvsOGG-0BOLd7yIDm0jHEQ-8yzMY5PbRswFpebcnMkqJ_YWkLsN1B2DqdQKtT29vJt9mkgKyZrjiSE-IyuqAt587EnSAVrM2sl04jJg&gsessionid=1HgF8f9rfGhxHQ3wzriJY3RE6vAo-JXorW_wSI0zhu_fmpnl70cdUw",
-      "title": "Pay Calculator Australia 2026-27 | Wage & Salary After Tax"
-     }
-    ],
-    "impressions": 6,
-    "gscPosition": 68.5,
-    "ourPage": "/",
-    "ourRank": null
-   },
-   {
-    "keyword": "australian pay calculator",
-    "top": [
-     {
-      "rank": 1,
-      "domain": "paycalculator.com.au",
-      "url": "https://google.com/goto?url=CAESWwHEIkXXUGLVfUzIbVukncp3Ecjz8LIlw9ofZhgd4AmVCay-CNfk_5w-ZZW6btVmFirG71J3JINryeAx2VKlVfcha3rp9zAGdawG81a9s_3mZDRAZP2a2DcgeZk&gsessionid=wAkCVbFaF-GTWMZ9Kj4HU34jLjVs0luRco-l4n0j_I1NkQtFtehJ8w",
-      "title": "Pay Calculator Australia – Tax, Salary and Take-Home Pay"
-     },
-     {
-      "rank": 2,
-      "domain": "calculate.fairwork.gov.au",
-      "url": "https://google.com/goto?url=CAESbQHEIkXX63hHVW2N9bTV4iI7BFaynUSdy3Ex0e5w5vHHEN5emaNjrPyuugPaN808Okv6DsRb_h3b3e70hJphS7ZtQ3PZLFZuVURQOIt44P2P0QRsX-YTRXlfwf9IKuKrZuEMANOmmS6gJyohGS8&gsessionid=wAkCVbFaF-GTWMZ9Kj4HU34jLjVs0luRco-l4n0j_I1NkQtFtehJ8w",
-      "title": "P.A.C.T Pay Calculator - Find your award"
-     },
-     {
-      "rank": 3,
-      "domain": "emumoney.com.au",
-      "url": "https://google.com/goto?url=CAEScAHEIkXXG4J3bTjneWvTeIPCuh3Xt-pvSQrubwxXOEB4cq8M3laC2qXWlWds20LmXX04mWEsa2i9RU5TL8asyS0ftdqBIYpl-_izVOPOcc45aiGVeFjoJmoQ1tRBAHgfr66F_pQDz5i03m1jnFQEXb0&gsessionid=wAkCVbFaF-GTWMZ9Kj4HU34jLjVs0luRco-l4n0j_I1NkQtFtehJ8w",
-      "title": "Pay Calculator Australia 2026-27"
-     },
-     {
-      "rank": 4,
-      "domain": "moneysmart.gov.au",
-      "url": "https://google.com/goto?url=CAESegHEIkXXd3S6S2vcyR5HWAptHvVExSNUb-zEijFGcgWuTa-3tAquIqveEWzPgBko0YdV2eXycpJ2Z2Whyy_HweF0d-kDDH2dlJOODivTLbaNNYmtmCqpOMFFVZX_YYCIk_LkLgR2sR8sEd5XvJMlji7GKl01_L4_D6wn&gsessionid=wAkCVbFaF-GTWMZ9Kj4HU34jLjVs0luRco-l4n0j_I1NkQtFtehJ8w",
-      "title": "Income tax calculator - Moneysmart.gov.au"
-     },
-     {
-      "rank": 5,
-      "domain": "au.seek.com",
-      "url": "https://google.com/goto?url=CAESdgHEIkXXo0PnbDDQKBavu8-TS24bTwOboWiuwVB8Mu40JqKZ6zNhWEVQaxwF1D6gz-jBqeOkfRGd7jtT7BX7x9wESG7pxphZ7YbBQj4r8ebOjfIwQaXbkczSBbE4p176rh9iShAH8vXEaDeDIenZ1ibkBCX-eW4&gsessionid=wAkCVbFaF-GTWMZ9Kj4HU34jLjVs0luRco-l4n0j_I1NkQtFtehJ8w",
-      "title": "SEEK Pay Calculator - Find Out Your Take Home Pay and Taxes"
-     },
-     {
-      "rank": 6,
-      "domain": "wagecalculator.com.au",
-      "url": "https://google.com/goto?url=CAESYAHEIkXXr4CEPslynZUC4Og7t9IFv3-Kr1VEPks0VnMlc7XEguxr6puEnKlhkRP7EiyP3eq97ElFwgR0EVVs7CoQ9LJP5q7S8e9R_pWXVWuw0dVkSZDgP7LQqsaXAsL5FA&gsessionid=wAkCVbFaF-GTWMZ9Kj4HU34jLjVs0luRco-l4n0j_I1NkQtFtehJ8w",
-      "title": "Pay Calculator | Wage, Salary & Take-Home Pay After Tax"
-     },
-     {
-      "rank": 7,
-      "domain": "salary.calculatorsaustralia.com.au",
-      "url": "https://google.com/goto?url=CAESaQHEIkXXGi9V-YnO5U3aGxOn2N6OKBctHh4DCGJv3_Nx-ZyObMogUgvauNgRp7C3T_ez1ec0H8DPO5dZuMwUjycwldUAfUTE_6thGFZk6r8pbXNMaa978J0w35stRbnsc_3h-pYnJK7e1Q&gsessionid=wAkCVbFaF-GTWMZ9Kj4HU34jLjVs0luRco-l4n0j_I1NkQtFtehJ8w",
-      "title": "Salary Calculator - Australia - 2026-2027 Tax Rates"
-     },
-     {
-      "rank": 8,
-      "domain": "aussalarycalculator.com.au",
-      "url": "https://google.com/goto?url=CAESYQHEIkXXkOmNSrH3TRGNZEI7-FonMFbCJ4a6jug3NkNV3yrg8UqkxmUwQEf-UBgXGGQmzPfCb13C77d-tgf_B2BOn2kTTeI1IJAP_D86i3uWmSHL3g4x3Tq446pTgBPZOks&gsessionid=wAkCVbFaF-GTWMZ9Kj4HU34jLjVs0luRco-l4n0j_I1NkQtFtehJ8w",
-      "title": "Wage, Pay & Salary Calculator Australia 2026-27 | Free"
-     },
-     {
-      "rank": 9,
-      "domain": "calculate.fairwork.gov.au",
-      "url": "https://google.com/goto?url=CAESYAHEIkXXViX0hkMoe_C9_KwIw4LnrH_v5Q4dP7oYJsT3Ml4z5VJVEz66TgpTKIVyixKtbVrSWjem3xAX0-B_pHDInli1q9QzmqEqOCrBS5ObbPvwy2PiTgRqsCZCkavm5A&gsessionid=wAkCVbFaF-GTWMZ9Kj4HU34jLjVs0luRco-l4n0j_I1NkQtFtehJ8w",
-      "title": "Pay Calculator - Fair Work Ombudsman"
-     },
-     {
-      "rank": 10,
-      "domain": "paycal.com.au",
-      "url": "https://google.com/goto?url=CAESVAHEIkXXZoIOVcGc0-y55f9tK7PX7dd9GYwmxqfpfNFGSKuLZFJ8u8eTq4pIFRDwJyVl8B-dE7qOZZOKVPTId7bC3ggPdodZC0tg3OzqmwpXNm3dlw&gsessionid=wAkCVbFaF-GTWMZ9Kj4HU34jLjVs0luRco-l4n0j_I1NkQtFtehJ8w",
+      "url": "https://google.com/goto?url=CAESVAHEIkXXS4iGpwDA2nLkqMNAJ-fgio4K6WSUL8-d-JuLui_bIgj9Y8oPvbS-Ohi-lMW9WtCVITBQ1vlo7BP2qm6ZpXl6_xFGpBsB68XA5igxPGZ73g&gsessionid=cOpVKc5DrzWxc-Yu_SdfoT0dYM6Q7iaCk7N1Kn_lKvA8g1wyl8PWnA",
       "title": "Pay Calculator Australia 2026-27 | Wage & Salary After Tax"
      }
     ],
     "impressions": 5,
-    "gscPosition": 71.2,
+    "gscPosition": 86.4,
     "ourPage": "/",
     "ourRank": null
    },
@@ -642,63 +562,63 @@
     "top": [
      {
       "rank": 1,
-      "domain": "ato.gov.au",
-      "url": "https://google.com/goto?url=CAESiwEBxCJF1wEUEEjfKY4XYABEMvAE5siV2gVLvHCx-xtV9K2QY_M19Y4riSeA9o3uEwDhZsiLwbk6BOO7s3fjfQSya8xmqHekUSz5kydX3TQ0poks8HVhoMJGuOhOq7C0RdAqUMJLdDx7kjzj-kWYP0o0vQoK5xBkvx2j6_16p9s5XUQINok_XAlhJUSk&gsessionid=Xa0kWwtEtxOFsVKy2r4ge5linNc0Dugvr5jCm8-xfnJLV3I7Uby-CA",
-      "title": "Simple tax calculator"
-     },
-     {
-      "rank": 2,
       "domain": "au.talent.com",
-      "url": "https://google.com/goto?url=CAEScgHEIkXXnU37whZuUbqkIP-jAO7E-bklChugU2qrvOkao5XmelD3tdqspzsKdBYUll5abHeQqFHpJ5dbGl7MoJOqUFQFN5NE-HPJ6PWSf50I5P2RoDzE-Bexw2UJlch8V4cx1bpq47H1JNU1kmeJ40fSPw&gsessionid=Xa0kWwtEtxOFsVKy2r4ge5linNc0Dugvr5jCm8-xfnJLV3I7Uby-CA",
+      "url": "https://google.com/goto?url=CAEScgHEIkXXzt-WH-3TZtQma4XGJVWEmmgzMnGAkWvU3DUaqiZ9Nquf_3BmsIqP2oEsSc5zi7mFy84XfCCgwwyCqIMsEjO-PX3jZCm4aL8pIca7DfycsXhyhzm-bnGoji36rSAk8EaiTvQLsWOXvi77CQQJsg&gsessionid=NoALOdgAbEDJ4Fi-YS8m4EqicIvAFEqqHjWIZNBim_q0NzU-rAVKdg",
       "title": "$81000 income tax calculator 2026 - Australia - salary after ..."
      },
      {
-      "rank": 3,
+      "rank": 2,
       "domain": "aftertaxcalculator.au",
-      "url": "https://google.com/goto?url=CAESfAHEIkXXqdMXvg-Cpo_bVA2lXSt-krJaba4H-DZjo9FP2TL3RSI8bENnkSpQ_nGkTf4ZVXd4MbreFCIp1Sw3JYPl_pbXBceDKBziZbZAmZiVTjqRli1H3cpJpcP3SbtD3ZgmdVUUP4mcAYYMNIbx-a9BRCQcnn6crdh-WEU&gsessionid=Xa0kWwtEtxOFsVKy2r4ge5linNc0Dugvr5jCm8-xfnJLV3I7Uby-CA",
+      "url": "https://google.com/goto?url=CAESfAHEIkXXoJ4lJi_VVjTEIlUNoAJuxdl-GmSFLLaIKv2_A0798Iw-oyW1wWDCj-I-6W12jONO1iHJnmrdgl8llRaXNWA4NTS5BIFmcHS42OZ4k9JvA7Fe8nywnfKqJh_bLgaqv5v1UI2wqzEi3-kVBWCUBIXGgxR_S0qtLXY&gsessionid=NoALOdgAbEDJ4Fi-YS8m4EqicIvAFEqqHjWIZNBim_q0NzU-rAVKdg",
       "title": "$81000 vs $80000 After Tax in Australia (2026–27)"
      },
      {
-      "rank": 4,
+      "rank": 3,
       "domain": "moneysmart.gov.au",
-      "url": "https://google.com/goto?url=CAESegHEIkXXo-osV1DTffs6Mtp8Pmwz-rnaKOP6hhAnTSoNW5jutljBkcUJ5_Pso7SJp6VK-5uj1ZZsVlloejzGO1b9b1NMmVXJldrPXw6a5aE4V_TBuP8t8pSlXaP_ROUHZEA5OCmTHpjZL6_pke5A-JwMGHrWb6_OPq5F&gsessionid=Xa0kWwtEtxOFsVKy2r4ge5linNc0Dugvr5jCm8-xfnJLV3I7Uby-CA",
+      "url": "https://google.com/goto?url=CAESegHEIkXXabzO6ntSur_5C7JMx2dkoh6CP1T5ZgICKr-tuws1tAhnorIiNGgPLuuMrmPUbjewoLjTaF5d32diNZCiAucez9EbWRj1MxiLDWIGaOzoclhOEatWga95B9jHQK7OePe2fmLfppo5_pHcUDQmiwP9wB9Yitri&gsessionid=NoALOdgAbEDJ4Fi-YS8m4EqicIvAFEqqHjWIZNBim_q0NzU-rAVKdg",
       "title": "Income tax calculator - Moneysmart.gov.au"
      },
      {
-      "rank": 5,
+      "rank": 4,
       "domain": "link.com.au",
-      "url": "https://google.com/goto?url=CAESawHEIkXXOHrhl-W3DUpnqFXIAu7vOIGNOQYeNY2y2QCKgw7hqKPpmjGwCAjcSQp9ICRZqAVa6ls80njCh4UOMwsorg9QoFAN-PYF8EaykQqIukQFiUgABe_qUWjeoKYc1JYIKc-8vQDBLVYs&gsessionid=Xa0kWwtEtxOFsVKy2r4ge5linNc0Dugvr5jCm8-xfnJLV3I7Uby-CA",
+      "url": "https://google.com/goto?url=CAESawHEIkXXQTuPzImEaQLEQvQlX0DV_GhtkcxHBdCbqI7eajfHnhaJsMSfKCXq9qRHEmZ8IT_sgAfo69Mv6EwWvoNKctyDBhZJzeKqXoVWh5QOtkug4Hz1fHK24-HLE_KHFxdCL1Hy_mmJQno6&gsessionid=NoALOdgAbEDJ4Fi-YS8m4EqicIvAFEqqHjWIZNBim_q0NzU-rAVKdg",
       "title": "$110,000 After Tax in Australia | $84,280 Take-Home"
      },
      {
-      "rank": 6,
+      "rank": 5,
       "domain": "jobsearch.com.au",
-      "url": "https://google.com/goto?url=CAESbwHEIkXX6XgW8MYG8dr-8hSKumgyHSdJnc1wxjnAgAwToFxGvmVjxa0FUEoFmNNM-2c7GMogOnTO6P97XikobDweGziwX4v45_J216CLDLxihr5shE6rWwaI_SLFjxE3hR7l8lSVSE_fVPHt2sfeBQ&gsessionid=Xa0kWwtEtxOFsVKy2r4ge5linNc0Dugvr5jCm8-xfnJLV3I7Uby-CA",
+      "url": "https://google.com/goto?url=CAESbwHEIkXXcs6n1XziVIeAi0b-PnBM21MECfSo8saKETzR91tbXLM4tx50dgSxcee5Bz7krseaVpVpvPUrV7K2g_LFsYOaI79a2da6Vvlm-NqV9LvG2HcnAoEtbkJRijyFsbOSVPgjMhUy9-L_QnDxUg&gsessionid=NoALOdgAbEDJ4Fi-YS8m4EqicIvAFEqqHjWIZNBim_q0NzU-rAVKdg",
       "title": "$81000 After Tax in Australia (2026–27)"
      },
      {
-      "rank": 7,
-      "domain": "auscalculators.com.au",
-      "url": "https://google.com/goto?url=CAESdwHEIkXX9C4U7wzdHyLXzEw1Qm8GST0dTH737ktvh10i1N-Yo1fYSRvfU-SdOsm4WbZhpFthQ2eL0i-RBAOOE8Cz-BRNAy30xicJQB_JOdJZlBcjkSw8DADz3Rlaq_cm86US8MbiW_FeHQxwKp_h1VOE2PmMDaaW&gsessionid=Xa0kWwtEtxOFsVKy2r4ge5linNc0Dugvr5jCm8-xfnJLV3I7Uby-CA",
-      "title": "$91000 After Tax Australia 2026–27: Weekly & Monthly Pay"
-     },
-     {
-      "rank": 8,
+      "rank": 6,
       "domain": "beyondbank.com.au",
-      "url": "https://google.com/goto?url=CAESfQHEIkXXvbzGGiME9GZ0cO1mvsPKrZP545zXh4BcCNyQRp6C3ygVFdxmN7_SI-y_j_E6cTJFqJPLnZZdXz-DB2_igBHG3DtfMuhVH5AMjtzer8w9ladcA-L2YgUcyQkFJ7DT5qxnNi35hsdEKJaPysjVAPFC6p7pVtDjElX2&gsessionid=Xa0kWwtEtxOFsVKy2r4ge5linNc0Dugvr5jCm8-xfnJLV3I7Uby-CA",
+      "url": "https://google.com/goto?url=CAESfQHEIkXXo0lR7JEFOlJ3y9Sntl516Zy2k1opJEcFEd_i_8aePP7kppZQXiOhheGVAg5OkU30anYchTQzJUwer57FOBpi44l3m6jxJOck5gq07oShILW1m-hwao9zyg_OR-kVVw3JJX3hq82575Dmbn5MzP-nIOnXbOVWX2Bc&gsessionid=NoALOdgAbEDJ4Fi-YS8m4EqicIvAFEqqHjWIZNBim_q0NzU-rAVKdg",
       "title": "Income Tax Calculator | Take Home Pay"
      },
      {
+      "rank": 7,
+      "domain": "industrysuper.com",
+      "url": "https://google.com/goto?url=CAESjAEBxCJF13otEsdQEJmQe9f1U29oNSV85NYvMx3O1kaD4s5fdl752idYV6AbmQ2YVpJwZUYYSwzjQ1faSk-g6fYCpR7tREDMkhM4Hpajk74NZXR-F0dXgY3wMSPpCWMFv-77VzdCzSdbmCie2DzWUzypdHBM4t_JHPYBW6B9sv-fKOr6ENQ8-mu2HhCcEw&gsessionid=NoALOdgAbEDJ4Fi-YS8m4EqicIvAFEqqHjWIZNBim_q0NzU-rAVKdg",
+      "title": "Salary Calculator Australia - Annual, Monthly, Weekly"
+     },
+     {
+      "rank": 8,
+      "domain": "paycalculator.com.au",
+      "url": "https://google.com/goto?url=CAESWwHEIkXXWdF-xXsJ0c_GxhMKLAX6R9FvW_dmkp24vVUFoLK0AUuP6uRh5M8qr9DIx7hbzyYDclMziBz3uUzKR_61mSpnNCaPr_zJ5SMLNvf8Q07GkU9N1llW0o0&gsessionid=NoALOdgAbEDJ4Fi-YS8m4EqicIvAFEqqHjWIZNBim_q0NzU-rAVKdg",
+      "title": "Pay Calculator Australia – Tax, Salary and Take-Home Pay"
+     },
+     {
       "rank": 9,
-      "domain": "bcu.com.au",
-      "url": "https://google.com/goto?url=CAESdwHEIkXX6RDws6aw0rtH-MIpNJyiBP6oEFIdjYOOcndWq5d_R1NaJzD3IevzqIgyuVHd0hzIhBxolWJ32T1VqiRqmI0CnqzNkC8-mbcCKiskvblqVk4F4YeD4O9EUmSLPaO3erJ1K8xbNlzqjKebxlj_rZJI86Xf&gsessionid=Xa0kWwtEtxOFsVKy2r4ge5linNc0Dugvr5jCm8-xfnJLV3I7Uby-CA",
-      "title": "Income tax calculator - salary after tax"
+      "domain": "affordex.io",
+      "url": "https://google.com/goto?url=CAESoQEBxCJF1_OfiNsJEy4X3bVrY33NNGLQm0ZmlWakmrcHSQlFYTtMWm5lBRa9OHmfnDDlVBIyXUc67SaWrXknZVr8qCxzKy1uRvA_OsBnpkoeSY4laK1PyaIFHJqN87Tf91FgyTb2gYRAJJJHKOsIpKYByVW8yG4v9chGOC5maXVGdvm230ksUjAnlBVynJkeIFYO39wFPoqcQrqa6ZjdiqUuyg&gsessionid=NoALOdgAbEDJ4Fi-YS8m4EqicIvAFEqqHjWIZNBim_q0NzU-rAVKdg",
+      "title": "2026-2027 Tax Rates - Australian Capital Territory"
      },
      {
       "rank": 10,
-      "domain": "industrysuper.com",
-      "url": "https://google.com/goto?url=CAESjAEBxCJF1w4hu6YQPOiGdp2KMdn9x7Li4eozWPV73INe33PmygUBju8u1wG7TQpdalXPvTHIXtodCEnpzEAoNeUIdmA35yUIRnAEpcCydE4SKILdDUA5sSaHQF6L3MS2M2qZ3f_bTsIgCRMIG4b3NWoaHy3KcYmUGQEZOrDr8SymHywDm4PyovWdgufBXQ&gsessionid=Xa0kWwtEtxOFsVKy2r4ge5linNc0Dugvr5jCm8-xfnJLV3I7Uby-CA",
-      "title": "Salary Calculator Australia - Annual, Monthly, Weekly"
+      "domain": "bcu.com.au",
+      "url": "https://google.com/goto?url=CAESdwHEIkXXrMu7oWj6sFa3EIN-GqfoBTnzubJw1Uh0C6tyqCCt7XVG8HYmPUHRJH2ZHnG-lqGnsjh9Pt6eQ1UQdH_mF501wqVDRnc5wDoC0eQW6NexGCkSZ_5ckJQLOgAcV8RisNqu9C7rheJYroLGuUxa9zp-0Xj6&gsessionid=NoALOdgAbEDJ4Fi-YS8m4EqicIvAFEqqHjWIZNBim_q0NzU-rAVKdg",
+      "title": "Income tax calculator - salary after tax"
      }
     ],
     "impressions": 4,
@@ -712,66 +632,135 @@
      {
       "rank": 1,
       "domain": "adp.com",
-      "url": "https://google.com/goto?url=CAESiAEBxCJF1w8kKbDcvEffZZUr69_i5SZgF8WMv5zcpn4aQkF2dO6m8v3lDs1EsUbUImgoKu4-SC8EWDKatsRB21QwB8yJyJiaCxlC316vYscsMBtekblmBmZ3_jmweXceUP1qf6925zrc-40GQDICjWuj5IXeAqCmp7RlJtrgblYK0ubrvE0hUwZl&gsessionid=bfv1nJXlCkf2OACJdQYtvX9rXqe8DBuySpRccAoGoqLAOI3QnAaLyw",
+      "url": "https://google.com/goto?url=CAESiAEBxCJF12FdBfsd2JV65qsFhWcd4BACzbU5JbOWJ5h0wjawpOv-hXIeNG_Jfv3wCwv0EdA6i5q6BIAS4Ir4-9ZmJlKvrIGhtr7Zj0j7Lxnvb3rBLEuKg6xD1RWObiR_NObmOTCG5AA3doe69qeJxVPdh_CVkMsSD_HmYvYTLva-5hgsTtpGLDKC&gsessionid=hV6KwQPYpWVgACCvW9VtoCcugQste8QsHeXMIrSWvrUWDrAspiIN7g",
       "title": "Salary Paycheck Calculator – Calculate Net Income"
      },
      {
       "rank": 2,
       "domain": "adp.com",
-      "url": "https://google.com/goto?url=CAESiAEBxCJF15TZBG1TBP4eQ3Hy9hVTO8AjnRuW9xqF-OiTm96rJmkCxupbAYgzxSmmN9nzt_2ai2b8njhxCD3UKjaEZdTCSsCjvING_nUCP1oOyNRf07DLHPzwswbCT8B1ngSyfj_PMEdXoEM0mbG63-kEP0Gj8xynFfbID_x4Rph14Zl8IVy0wMFs&gsessionid=bfv1nJXlCkf2OACJdQYtvX9rXqe8DBuySpRccAoGoqLAOI3QnAaLyw",
+      "url": "https://google.com/goto?url=CAESiAEBxCJF13Ijx3a1th16v6M0qPGhsqfzwiXCRoQwxpbMTo0n7ceOYtRi_NMNA6_Ae_1cBGXbJh8o88mrafMLhAeLKysoNQmkR0JOAfeeNCxEK2Qr4qGcWrZ3hHwkKNOl7dUaLMAGSwY7jLgWFFZGs1PRTr2aKLoq-eJun5YmDVG3Mpyk7AWUxJTO&gsessionid=hV6KwQPYpWVgACCvW9VtoCcugQste8QsHeXMIrSWvrUWDrAspiIN7g",
       "title": "Hourly Paycheck Calculator"
      },
      {
       "rank": 3,
       "domain": "adp.com",
-      "url": "https://google.com/goto?url=CAESbQHEIkXX6a8RZjyii8fWcRmiwlSBQebuj0pvLAyySjt466z3nbTkx32lVO0co-J5Oxa2A-Mz4CRCajyyNRZS05dsX0NKNOwR0YiB7ClgiQw8pjlq5h7-93U4j40enF_p48a2HpMixPl8yazhc5Q&gsessionid=bfv1nJXlCkf2OACJdQYtvX9rXqe8DBuySpRccAoGoqLAOI3QnAaLyw",
+      "url": "https://google.com/goto?url=CAESbQHEIkXX0LUc7laGhJ0wyyOrCX4nEs3QHk_wCXi7g0c-HhSrTXEqSYGsQd4SBfOnG5Ts7rs4lL2MKlfiqJBTkL9Hb-MGD6Mf3daSi-m4zigfaPU3ecL8cQwOOBMyCtNk9OEwMEJn5Nejx0ZcuuA&gsessionid=hV6KwQPYpWVgACCvW9VtoCcugQste8QsHeXMIrSWvrUWDrAspiIN7g",
       "title": "Salary, Payroll, 401k, Tax and Health & Benefits Calculators"
      },
      {
       "rank": 4,
       "domain": "adp.com",
-      "url": "https://google.com/goto?url=CAESggEBxCJF19h2xIuAR60gXueLENhKuUZ5_5BYJTNEKEZuGxOip0__rcNAUpfywpFxA7FkPGc-X-T5MGQtRJDTwcgcypNeQb-hLhbo5qaiwI3bW1GU1ypGydD6H91HyZ9bkUkkidIPm8i7f3iccAc7hGKCQAV5gIZQlh_7sYycRZcXMqFs&gsessionid=bfv1nJXlCkf2OACJdQYtvX9rXqe8DBuySpRccAoGoqLAOI3QnAaLyw",
-      "title": "Gross Pay Calculator"
+      "url": "https://google.com/goto?url=CAESmAEBxCJF17kAQLF7qwoqtJ_qNoE0xkGyFFTo80PzS1dBVfLV9dFApz5tI_51Z2D_sjFaL7Ni0M0Tv2jpwkO5qbtRMFvvl-g75gap621pVoyGFyXacJGKo3xSrJz-pyidGa3J_WhrF6lMZHuHrRBs92K4icsSXVrALbNLUOO32DEwh_zm-n7QvSmLRUSm2s8tSfaLCxxvK0DeyQ&gsessionid=hV6KwQPYpWVgACCvW9VtoCcugQste8QsHeXMIrSWvrUWDrAspiIN7g",
+      "title": "New York Paycheck Calculator"
      },
      {
       "rank": 5,
-      "domain": "rollbyadp.com",
-      "url": "https://google.com/goto?url=CAEScgHEIkXX5abvTkqzRvqjPnPEzcJwzikywliwj0vV1h2SWIM2xO8CmnSjBh1KBOleqDGMgxOuRJ5mG0c5b21zSIN5Cc-OP1cGVadD6uyer22vXN39E_zwtEasUiArZIENF921U_pMp2iV-1stexkf0stH4g&gsessionid=bfv1nJXlCkf2OACJdQYtvX9rXqe8DBuySpRccAoGoqLAOI3QnAaLyw",
-      "title": "Free Online Paycheck Calculator"
+      "domain": "adp.com",
+      "url": "https://google.com/goto?url=CAESggEBxCJF17bVixey5hVAVlomMBS6EyHBN0Dgb_AD9MA3dOVf2HvbDkIGuUwxvJIedHGHkhd0NXcBR4Bpw4v3IUM9C76USeO-bTjNqzjc_5RsUvXUSBISM7YRIottIa8Yrb47y8DGIYKRFtDv_oD91fB3AHbiojN66YN-Rh_tzZt7d-jT&gsessionid=hV6KwQPYpWVgACCvW9VtoCcugQste8QsHeXMIrSWvrUWDrAspiIN7g",
+      "title": "Gross Pay Calculator"
      },
      {
       "rank": 6,
-      "domain": "adpvantage.adp.com",
-      "url": "https://google.com/goto?url=CAESpwEBxCJF1wCIAg3BkmV-9Gh2CtTngiQxjAH6V78lgFoElg6mzfAUoLZ-5eWExFDQz55JcdOSPv0q8enf5Drvz5iYQLkjOf--fCbidHJrb6kcslsLseC07kDGVO3tv_DpeIvxP561w8rjLQa9LB3vtbmGhVplswwcKQivBcIX25FSxWuwu1CGa3b13gSswnd78p4AZfzh-ALTHmFU7kjsplibssOOvfI3oA&gsessionid=bfv1nJXlCkf2OACJdQYtvX9rXqe8DBuySpRccAoGoqLAOI3QnAaLyw",
-      "title": "Salary Paycheck Calculator"
+      "domain": "rollbyadp.com",
+      "url": "https://google.com/goto?url=CAEScgHEIkXX5bLQFqnvR5iK1jR3Y2GQS6mkfHLVDrS_4sTROtK5ODzPp3PgTtACEhklh75mM16ea2cGeQO3yIJrREBFwuS81QcE9qEjWlf-vEXyca39gBSRKLSWK4PtQgzLycKjljs0EnkkSHmcy8tfogaK5g&gsessionid=hV6KwQPYpWVgACCvW9VtoCcugQste8QsHeXMIrSWvrUWDrAspiIN7g",
+      "title": "Free Online Paycheck Calculator"
      },
      {
       "rank": 7,
-      "domain": "au.adp.com",
-      "url": "https://google.com/goto?url=CAESZQHEIkXX9bWPnv3KLyOfOAC7Sb9mTQqjlY3Cd0AzL_2FW-ig6wM_y_tTYX1p9xgJoFMGtS1xqWd-UpYEJSaJ4yrnJVLYPejBe4yORXugnsZTntP1_0pPw3E8Y5Noz-fe0fgJoETH&gsessionid=bfv1nJXlCkf2OACJdQYtvX9rXqe8DBuySpRccAoGoqLAOI3QnAaLyw",
-      "title": "ADP Tools | ADP Australia"
+      "domain": "adpvantage.adp.com",
+      "url": "https://google.com/goto?url=CAESpwEBxCJF182KvLQJWxztgvxBj-ORTpSS90NxcZIBRdPOJmyRg-tgQFSGNaDe8n_ZI5IinlFd7IN1YgepaH3ESCyCqMANNd2dD35y1UelwXU-ivD67ZHCFpnA92_JDSA3S0qOq0mme2fqPNYY4bALq4rQsXfXjSN_HpnDLkJUix-Lx-a3YVMroJm0rKicp8NWzMvOaCj-HYTUtcTfysJPzi1wFAsgiZZMyw&gsessionid=hV6KwQPYpWVgACCvW9VtoCcugQste8QsHeXMIrSWvrUWDrAspiIN7g",
+      "title": "Salary Paycheck Calculator"
      },
      {
       "rank": 8,
-      "domain": "calculate.fairwork.gov.au",
-      "url": "https://google.com/goto?url=CAESYAHEIkXXSUBG7lgXAWyOV25OsRmiA44QMlAISz212lrmdvUpeR0AW6xWFOyyg0L6j7TZ83hBAbLbwy4PMzmXsMdjDlzDnUXEoMnO2KGCJvDikqu7NlxPNpJMZOvcUd1A-A&gsessionid=bfv1nJXlCkf2OACJdQYtvX9rXqe8DBuySpRccAoGoqLAOI3QnAaLyw",
-      "title": "Pay Calculator - Fair Work Ombudsman"
+      "domain": "au.adp.com",
+      "url": "https://google.com/goto?url=CAESZQHEIkXX0BgOd_IOautCgfED25NBnttfuJ7RLZ_dW9Kvnf2tOxW20keEUim_PJDohKY9cxojpCtfU7hOH0z62JyD31R9Kxkiu4d7Hdf1QORQlnaEHtOmv68xDo7CsGurOHP0O478&gsessionid=hV6KwQPYpWVgACCvW9VtoCcugQste8QsHeXMIrSWvrUWDrAspiIN7g",
+      "title": "ADP Tools | ADP Australia"
      },
      {
       "rank": 9,
       "domain": "au.seek.com",
-      "url": "https://google.com/goto?url=CAESdgHEIkXXLmrDPoLUbYGgBm0KYUr8pOdhEEYlZvfpAM7T1Rjs39UqRBnEvFVNkFrvsUxLdqKld1srDZMoe0mh64cMnuKVCnRczBRPYQJ2AkCgKsYUEFdBNelv71RuL-ebwkGl9y6T2TVANU-A-XBrn6wA7EvPij4&gsessionid=bfv1nJXlCkf2OACJdQYtvX9rXqe8DBuySpRccAoGoqLAOI3QnAaLyw",
-      "title": "SEEK Pay Calculator - Find Out Your Take Home Pay and Taxes"
+      "url": "https://google.com/goto?url=CAESdgHEIkXXc8-SwiDj8lWIRhBUfSXGu5FphjWWKMCXx69it4MdfmZn6hA-8FT5WPaE7nsoPUesej_z_w4-VLWb-J7vDQaAJyq0Qg7qPHHISnMUMwY8ZSY5O8x-uDDmXwPRZ2y3oaDGOXaGWKYaG9fFftWcnPLXAvo&gsessionid=hV6KwQPYpWVgACCvW9VtoCcugQste8QsHeXMIrSWvrUWDrAspiIN7g",
+      "title": "Salary and pay calculator"
      },
      {
       "rank": 10,
       "domain": "industrysuper.com",
-      "url": "https://google.com/goto?url=CAESjAEBxCJF1wFABCrdUK48DMVA0ioYIbgNTEGWeC00Y4-Tds7QrIiwnJE-3I2JnfUctyG4KNXQLolCeNlHXhey3Mcv4kQGW2eHwCarIzCTkzphix6wMTaQAbBYLUdjiPPoFkqWvlXOl8ulH9kn4Oyi_dBuYo72AqjRm0J0twr8LAKnZpFhdRB3WXCadSU3dw&gsessionid=bfv1nJXlCkf2OACJdQYtvX9rXqe8DBuySpRccAoGoqLAOI3QnAaLyw",
+      "url": "https://google.com/goto?url=CAESjAEBxCJF19u-iuPYPJisggUqObtbKEfbanw48TxfkGPr2AA7KC6lDZjI6tElCdff1L9Jjv7enIY_r_zN-2Wq2Sd3HW3sJAnJ9GQAVO9ecX5mrJcE412EwjV3fGgYGBIwvb2e3ESq2rrjXW-0g_44E3lME-QJNX4z-3G7w8wyVlNONyiN11XUnalL8vbZ5Q&gsessionid=1OJ17HIAvaYIBrfoOX-BKEdqGNJJqM7RPV9_bBnvFEa0YJs2rTmZhw",
       "title": "Pay Calculator Australia - Take Home Net Pay"
      }
     ],
     "impressions": 4,
     "gscPosition": 32,
+    "ourPage": "/",
+    "ourRank": null
+   },
+   {
+    "keyword": "salary calculator month",
+    "top": [
+     {
+      "rank": 1,
+      "domain": "paycalculator.com.au",
+      "url": "https://google.com/goto?url=CAESWwHEIkXXA6YXw4HUP_Qg1CyJPkMHgYLHf6-OXaB_2iV1Io73p-GNOFa7ohjxsj2JXGmAvXkHTZT7OaIlSPvU5Uw-JjRzbWVhUJ6sv_E1l0HWMf3MI8jfJWtlXS0&gsessionid=-dJlEtgjuv4vrPWXJfEBGzcDc3WvSfQBqptFd8MgZTaHIrccrzYWLQ",
+      "title": "Pay Calculator Australia – Tax, Salary and Take-Home Pay"
+     },
+     {
+      "rank": 2,
+      "domain": "industrysuper.com",
+      "url": "https://google.com/goto?url=CAESjAEBxCJF1-sYNaB5aBzRu7Pzz_lNFExL2LPH9LLq0m0zUVPdixge-gAsNrQnH1CYep8EhpWCqbJvHbNlMfsOFWRQfWSnF8L35tTc7P8eLW_4YZMD6BHyzHWz68THq6CYFk-w-mJe6Ga48b7B84H8T9zoX7_oxrDFjAbqGJkHP6j7paOXLMdMWBenQ_RtqQ&gsessionid=-dJlEtgjuv4vrPWXJfEBGzcDc3WvSfQBqptFd8MgZTaHIrccrzYWLQ",
+      "title": "Pay Calculator Australia - Take Home Net Pay"
+     },
+     {
+      "rank": 3,
+      "domain": "au.seek.com",
+      "url": "https://google.com/goto?url=CAESdgHEIkXXA444gnTygbj0Xs59OqYYAUB_RLtW4cxFnelnrCn-uMSYwm2tjBCuYh6ETEiAEYLqa4WZOHMqN5m4SCWYmTaNbwSEDkD54oiDJlanggQi3TZF79xqVwZ8GZmfsIF6eOfj1XT5VZDu2bQ4YakzCHyb65A&gsessionid=-dJlEtgjuv4vrPWXJfEBGzcDc3WvSfQBqptFd8MgZTaHIrccrzYWLQ",
+      "title": "Salary and pay calculator"
+     },
+     {
+      "rank": 4,
+      "domain": "emumoney.com.au",
+      "url": "https://google.com/goto?url=CAEScAHEIkXXkd4y2gUrF-lV85us0yYWPkupDUrdn3pF_INWabZ6XROu6HTuBzeC4j_XJhAwjvwSmUfzI2zI9fTX2PfSXzPfrsbkc28Cl6yT2R1HSoKlE1NCW5QVuLJRwWuge8oLUStbChtdPTJlz7mEWB4&gsessionid=-dJlEtgjuv4vrPWXJfEBGzcDc3WvSfQBqptFd8MgZTaHIrccrzYWLQ",
+      "title": "Pay Calculator Australia 2026-27"
+     },
+     {
+      "rank": 5,
+      "domain": "moneysmart.gov.au",
+      "url": "https://google.com/goto?url=CAESegHEIkXXaTCWajtMk9kjf1oGIQjnQKPJbNnNJR84SjS-srF-dddaHwSjEv96on1mZtyAtxA46WFgz12jNKb_Rxuo5ZKweSqLbYlZgkbm2tioY4sMeHWV3PuYbv8cYw1CId5QBw_wLKYrA7OohiLQZdnKlLsZ4nc0F9SG&gsessionid=-dJlEtgjuv4vrPWXJfEBGzcDc3WvSfQBqptFd8MgZTaHIrccrzYWLQ",
+      "title": "Income tax calculator - Moneysmart.gov.au"
+     },
+     {
+      "rank": 6,
+      "domain": "wagecalculator.com.au",
+      "url": "https://google.com/goto?url=CAESYAHEIkXXTOalsJobcCvPmRRT8u7jvXev7yg2LsILaydxzwDgD1tPctMksz8XgRqgA5l_IU8v2eH1__BT0LTzN4VLmvbu3VAGXp7a7-lgPuDuHVGQimG1X-_mDzMGhd1NNg&gsessionid=-dJlEtgjuv4vrPWXJfEBGzcDc3WvSfQBqptFd8MgZTaHIrccrzYWLQ",
+      "title": "Pay Calculator | Wage, Salary & Take-Home Pay After Tax"
+     },
+     {
+      "rank": 7,
+      "domain": "salary.calculatorsaustralia.com.au",
+      "url": "https://google.com/goto?url=CAESaQHEIkXXXDL6WNxh97sx7jvA1aMv8-K-WQHA8IIcHJHwfPULsrtAR-d0VOy7eeP9FJMWIkEBtzC8UuIdlRy4Vs7vQJjDY9FUr0Nqlyp0ZhVLcSyiJ2OB-WzE2wEnSu_ehRMst6s9ZL5TCQ&gsessionid=-dJlEtgjuv4vrPWXJfEBGzcDc3WvSfQBqptFd8MgZTaHIrccrzYWLQ",
+      "title": "Salary Calculator - Australia - 2026-2027 Tax Rates"
+     },
+     {
+      "rank": 8,
+      "domain": "bcu.com.au",
+      "url": "https://google.com/goto?url=CAESdwHEIkXXToFGCZlgo_TswaQqyKkuN2wSNoqR3UY9zw5Bdafe5j7UKzKdm0SnbLjQK9ZJdB3JsuNxlWjEx8Dx23sXGVPl452MLNuxubtUqfJkQiJqWoPuGGTf8CQJw4N5wBJfwUs3o6NYUBWKpt_vBHpPcU782fjX&gsessionid=-dJlEtgjuv4vrPWXJfEBGzcDc3WvSfQBqptFd8MgZTaHIrccrzYWLQ",
+      "title": "Income tax calculator - salary after tax"
+     },
+     {
+      "rank": 9,
+      "domain": "paycal.com.au",
+      "url": "https://google.com/goto?url=CAESVAHEIkXX2BXsjou0sk9Ahj-yC6ut_Z0z0Lwqt7WXuVEUQcfMNLVvCG80k11Y1Lf0OcqtdYgWzRJBEyMNn03x6orvdyPIB_VtyQdmPodAgkAe40_uZg&gsessionid=-dJlEtgjuv4vrPWXJfEBGzcDc3WvSfQBqptFd8MgZTaHIrccrzYWLQ",
+      "title": "Pay Calculator Australia 2026-27 | Wage & Salary After Tax"
+     },
+     {
+      "rank": 10,
+      "domain": "aussalarycalculator.com.au",
+      "url": "https://google.com/goto?url=CAESYQHEIkXXL6C_cRDW6_4WqkFjD8jZ0VY5pjn2om1cNW2mrdvBMW8JdLAQf12mPe9XmiEsAe29-x3YAj8lKBIj4dV3fN8qbHZ3Alwg9ezlgWtva-5YbB3UbOi01yMHNMPcnVk&gsessionid=-dJlEtgjuv4vrPWXJfEBGzcDc3WvSfQBqptFd8MgZTaHIrccrzYWLQ",
+      "title": "Wage, Pay & Salary Calculator Australia 2026-27 | Free"
+     }
+    ],
+    "impressions": 3,
+    "gscPosition": 53.3,
     "ourPage": "/",
     "ourRank": null
    }
@@ -787,38 +776,11 @@
     "fetch": "SUCCESSFUL"
    },
    {
-    "url": "https://mypaycalc.com.au/salary",
-    "verdict": "PASS",
-    "coverage": "Submitted and indexed",
-    "lastCrawl": "2026-12-18T22:52:56Z",
-    "googleCanonical": "https://mypaycalc.com.au/salary",
-    "robots": "ALLOWED",
-    "fetch": "SUCCESSFUL"
-   },
-   {
-    "url": "https://mypaycalc.com.au/tax-brackets",
-    "verdict": "PASS",
-    "coverage": "Submitted and indexed",
-    "lastCrawl": "2026-12-10T18:09:43Z",
-    "googleCanonical": "https://mypaycalc.com.au/tax-brackets",
-    "robots": "ALLOWED",
-    "fetch": "SUCCESSFUL"
-   },
-   {
     "url": "https://mypaycalc.com.au/hecs-help-repayments",
     "verdict": "PASS",
     "coverage": "Submitted and indexed",
     "lastCrawl": "2026-12-21T14:27:27Z",
     "googleCanonical": "https://mypaycalc.com.au/hecs-help-repayments",
-    "robots": "ALLOWED",
-    "fetch": "SUCCESSFUL"
-   },
-   {
-    "url": "https://mypaycalc.com.au/contact",
-    "verdict": "PASS",
-    "coverage": "Submitted and indexed",
-    "lastCrawl": "2026-12-12T10:03:37Z",
-    "googleCanonical": "https://mypaycalc.com.au/contact",
     "robots": "ALLOWED",
     "fetch": "SUCCESSFUL"
    },
@@ -832,11 +794,38 @@
     "fetch": "PAGE_FETCH_STATE_UNSPECIFIED"
    },
    {
-    "url": "https://mypaycalc.com.au/salary/40000-after-tax",
+    "url": "https://mypaycalc.com.au/tax-brackets",
     "verdict": "PASS",
     "coverage": "Submitted and indexed",
-    "lastCrawl": "2026-12-12T06:26:18Z",
-    "googleCanonical": "https://mypaycalc.com.au/salary/40000-after-tax",
+    "lastCrawl": "2026-12-10T18:09:43Z",
+    "googleCanonical": "https://mypaycalc.com.au/tax-brackets",
+    "robots": "ALLOWED",
+    "fetch": "SUCCESSFUL"
+   },
+   {
+    "url": "https://mypaycalc.com.au/contact",
+    "verdict": "PASS",
+    "coverage": "Submitted and indexed",
+    "lastCrawl": "2026-12-29T08:17:57Z",
+    "googleCanonical": "https://mypaycalc.com.au/contact",
+    "robots": "ALLOWED",
+    "fetch": "SUCCESSFUL"
+   },
+   {
+    "url": "https://mypaycalc.com.au/mortgage-repayments/1200000",
+    "verdict": "NEUTRAL",
+    "coverage": "URL is unknown to Google",
+    "lastCrawl": null,
+    "googleCanonical": null,
+    "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "fetch": "PAGE_FETCH_STATE_UNSPECIFIED"
+   },
+   {
+    "url": "https://mypaycalc.com.au/salary",
+    "verdict": "PASS",
+    "coverage": "Submitted and indexed",
+    "lastCrawl": "2026-12-18T22:52:56Z",
+    "googleCanonical": "https://mypaycalc.com.au/salary",
     "robots": "ALLOWED",
     "fetch": "SUCCESSFUL"
    },
@@ -857,7 +846,7 @@
   {
    "url": "https://mypaycalc.com.au/",
    "lite": true,
-   "serverSecs": 0.07,
+   "serverSecs": 0.08,
    "htmlKb": 21,
    "blocking": 1,
    "images": 1,
@@ -866,10 +855,10 @@
    "psiError": "HTTP Error 429: Too Many Requests"
   },
   {
-   "url": "https://mypaycalc.com.au/salary",
+   "url": "https://mypaycalc.com.au/hecs-help-repayments",
    "lite": true,
-   "serverSecs": 0.13,
-   "htmlKb": 18,
+   "serverSecs": 0.07,
+   "htmlKb": 14,
    "blocking": 1,
    "images": 1,
    "noDims": 0,
@@ -889,119 +878,70 @@
   "unsureOutside": 5
  },
  "affiliateOk": 0,
- "secs": 146,
+ "secs": 152,
  "change": {
   "first": false,
-  "since": "2026-12-17T00:59:40Z",
-  "score": -1,
+  "since": "2026-12-23T23:48:50Z",
+  "score": 0,
   "newIssues": [
-   "Google impressions down 53% week on week",
-   "\"81000 after tax australia\": we're not in the top 10 (Search Console avg 66); ato.gov.au leads",
-   "\"adp salary paycheck calculator\": we're not in the top 10 (Search Console avg 32); adp.com leads"
+   "\"pay calculator australia 2026–27\": we're not in the top 10 (Search Console avg 86); paycalculator.com.au leads",
+   "\"salary calculator month\": we're not in the top 10 (Search Console avg 53); paycalculator.com.au leads"
   ],
   "fixed": [
-   "\"free pay calculator australia\": we're not in the top 10 (Search Console avg 74); paycalculator.com.au leads",
-   "\"online pay calculator australia\": we're not in the top 10 (Search Console avg 75); paymetriclabs.com leads"
+   "Google impressions down 53% week on week",
+   "\"salary calculator australia\": we're not in the top 10 (Search Console avg 68); paycalculator.com.au leads",
+   "\"australian pay calculator\": we're not in the top 10 (Search Console avg 71); paycalculator.com.au leads"
   ],
-  "impr28": -168,
-  "clicks28": 0,
-  "views28": -21,
+  "impr28": -34,
+  "clicks28": 1,
+  "views28": 53,
   "rivals": [
    {
     "keyword": "mypaycalc",
     "new": [
-     "paycalculator.com.au",
-     "moneysmart.gov.au",
-     "ato.gov.au",
-     "newcastlepermanent.com.au",
-     "industrysuper.com"
-    ],
-    "dropped": [
-     "salaryadviser.com",
-     "trolleysaver.com.au",
-     "calcbucks.com",
-     "mymoneyplan.info",
-     "posapt.au"
-    ],
-    "ours": null
-   },
-   {
-    "keyword": "salary calculator australia",
-    "new": [
-     "paycalculator.com.au",
-     "au.seek.com",
      "salary.calculatorsaustralia.com.au",
-     "emumoney.com.au",
-     "moneysmart.gov.au"
-    ],
-    "dropped": [
-     "netpaymate.com",
-     "nativeteams.com",
-     "salaryadviser.com",
-     "yourincomecalculator.com",
-     "countworkhours.com"
-    ],
-    "ours": null
-   },
-   {
-    "keyword": "australian pay calculator",
-    "new": [
-     "paycalculator.com.au",
-     "calculate.fairwork.gov.au",
-     "emumoney.com.au",
-     "moneysmart.gov.au",
      "au.seek.com"
     ],
     "dropped": [
-     "nativeteams.com",
-     "salarycalculators.com.au",
-     "takehomepaycalculator.com.au",
-     "mydailycalc.com",
-     "calqwise.com"
+     "ato.gov.au",
+     "newcastlepermanent.com.au"
+    ],
+    "ours": null
+   },
+   {
+    "keyword": "81000 after tax australia",
+    "new": [
+     "jobsearch.com.au"
+    ],
+    "dropped": [
+     "ato.gov.au"
+    ],
+    "ours": null
+   },
+   {
+    "keyword": "adp salary paycheck calculator",
+    "new": [],
+    "dropped": [
+     "rollbyadp.com"
     ],
     "ours": null
    }
   ],
   "positions": [
    {
-    "query": "pay calculator au",
-    "was": 73.5,
-    "now": 51
+    "query": "simple pay calculator",
+    "was": 76,
+    "now": 57
    },
    {
-    "query": "pay calculator nsw",
-    "was": 65,
-    "now": 53
-   },
-   {
-    "query": "au pay calculator",
-    "was": 67,
-    "now": 56
-   },
-   {
-    "query": "calculate weekly pay",
-    "was": 73,
-    "now": 62
-   },
-   {
-    "query": "australia salary calculator",
-    "was": 65,
-    "now": 55
-   },
-   {
-    "query": "free pay calculator australia",
-    "was": 73.5,
-    "now": 64.3
-   },
-   {
-    "query": "pay calculator australia 2026–27",
-    "was": 90,
-    "now": 87
+    "query": "salary calculator australia",
+    "was": 68.5,
+    "now": 57
    },
    {
     "query": "australian pay calculator",
-    "was": 67.5,
-    "now": 71.2
+    "was": 71.2,
+    "now": 76.5
    }
   ]
  },
@@ -1081,6 +1021,13 @@
    "score": 93,
    "grade": "A",
    "impr28": 337,
+   "clicks28": 0
+  },
+  {
+   "at": "2026-12-23T23:48:50Z",
+   "score": 92,
+   "grade": "A",
+   "impr28": 169,
    "clicks28": 0
   }
  ],
