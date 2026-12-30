@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-29T03:56:52Z",
- "day": "2026-12-29",
+ "generatedAt": "2026-12-30T02:07:54Z",
+ "day": "2026-12-30",
  "micro": {
   "items": [
    {
     "key": "fixes",
     "label": "Site check fixes cleared",
-    "value": 9,
+    "value": 14,
     "target": 3,
     "status": "green",
     "unit": "",
@@ -16,7 +16,7 @@
    {
     "key": "shipped",
     "label": "Site improvements shipped",
-    "value": 3,
+    "value": 4,
     "target": 3,
     "status": "green",
     "unit": "",
@@ -48,6 +48,18 @@
     "what": "\"online pay calculator australia\": we're not in the top 10 (Search Console avg 75); paymetriclabs.com leads"
    },
    {
+    "site": "paycalc",
+    "what": "Google impressions down 53% week on week"
+   },
+   {
+    "site": "paycalc",
+    "what": "\"salary calculator australia\": we're not in the top 10 (Search Console avg 68); paycalculator.com.au leads"
+   },
+   {
+    "site": "paycalc",
+    "what": "\"australian pay calculator\": we're not in the top 10 (Search Console avg 71); paycalculator.com.au leads"
+   },
+   {
     "site": "vic",
     "what": "Google impressions down 64% week on week"
    },
@@ -58,6 +70,14 @@
    {
     "site": "vic",
     "what": "\"red hill barn\": we're not in the top 10 (Search Console avg 70); redhillbarn.com.au leads"
+   },
+   {
+    "site": "trade-admin",
+    "what": "\"job management app australia\": we're not in the top 10 (Search Console avg 66); flowody.com leads"
+   },
+   {
+    "site": "trade-admin",
+    "what": "\"tradify vs fergus\": we're not in the top 10 (Search Console avg 56); unknown site leads"
    },
    {
     "site": "trailers",
@@ -73,31 +93,32 @@
    }
   ],
   "shipped": {
+   "discountmate": [
+    "DiscountMate: +0 stores, 0 new offers, 0 ended (Cotton On re-checked; other fetches blocked)",
+    "DiscountMate: +2 stores, 3 new offers, 0 ended"
+   ],
    "community-help-co": [
     "Community Help Co journal page: Simon's line, FAQ and PDF title"
    ],
    "vic": [
     "Vic: publish Horsham (60 places); hold 7 thin towns with notes"
-   ],
-   "discountmate": [
-    "DiscountMate: +2 stores, 3 new offers, 0 ended"
    ]
   },
   "note": "Outreach (emails sent vs warm-up, follow-ups) is added live by IMN HQ from D1."
  },
  "macro": {
   "status": "red",
-  "summary": "1 green, 0 amber, 4 red · trend up on 1, down on 1 of 5 sites",
+  "summary": "1 green, 0 amber, 4 red · trend up on 1, down on 0 of 5 sites",
   "sites": [
    {
     "id": "trailers",
     "name": "movietrailer.channel",
-    "age": 73,
+    "age": 74,
     "status": "red",
     "trend": "flat",
-    "views28": 162,
-    "prev28": 63,
-    "impr28": 89,
+    "views28": 172,
+    "prev28": 58,
+    "impr28": 84,
     "clicks28": 0,
     "money28": 1,
     "target": {
@@ -105,37 +126,37 @@
      "moneyClicks": 30
     },
     "targetConfirmed": true,
-    "pace": 0.07,
+    "pace": 0.08,
     "moneyPace": 0.1,
     "growth": {
-     "views": 1.39,
-     "impressions": 0.46
+     "views": 1.42,
+     "impressions": 0.35
     },
     "imprWeeks": [
-     12,
-     7,
-     32,
-     44,
-     33,
-     32,
-     15,
-     8
+     10,
+     8,
+     35,
+     45,
+     39,
+     28,
+     9,
+     7
     ],
-    "gscDays": 71,
+    "gscDays": 72,
     "why": [
-     "162 visits vs 2,192 expected by day 73 (7% of pace)",
-     "Google impressions down 54% (last 14 days vs the 14 before, spikes smoothed)"
+     "172 visits vs 2,237 expected by day 74 (8% of pace)",
+     "Google impressions down 65% (last 14 days vs the 14 before, spikes smoothed)"
     ]
    },
    {
     "id": "vic",
     "name": "victours.com.au",
-    "age": 70,
+    "age": 71,
     "status": "red",
     "trend": "flat",
-    "views28": 262,
-    "prev28": 39,
-    "impr28": 1743,
+    "views28": 271,
+    "prev28": 38,
+    "impr28": 1741,
     "clicks28": 0,
     "money28": 0,
     "target": {
@@ -143,37 +164,37 @@
      "moneyClicks": 20
     },
     "targetConfirmed": true,
-    "pace": 0.38,
+    "pace": 0.39,
     "moneyPace": 0.0,
     "growth": {
-     "views": 1.33,
-     "impressions": 0.49
+     "views": 1.42,
+     "impressions": 0.48
     },
     "imprWeeks": [
-     107,
-     164,
-     387,
-     512,
-     499,
-     673,
-     241,
-     324
+     114,
+     199,
+     389,
+     508,
+     532,
+     640,
+     226,
+     337
     ],
-    "gscDays": 68,
+    "gscDays": 69,
     "why": [
-     "262 visits vs 686 expected by day 70 (38% of pace)",
-     "Google impressions down 51% (last 14 days vs the 14 before, spikes smoothed)"
+     "271 visits vs 701 expected by day 71 (39% of pace)",
+     "Google impressions down 52% (last 14 days vs the 14 before, spikes smoothed)"
     ]
    },
    {
     "id": "community-help-co",
     "name": "Community Help Co",
-    "age": 68,
+    "age": 69,
     "status": "green",
     "trend": "up",
-    "views28": 123,
-    "prev28": 141,
-    "impr28": 545,
+    "views28": 122,
+    "prev28": 143,
+    "impr28": 552,
     "clicks28": 14,
     "money28": null,
     "target": null,
@@ -181,34 +202,34 @@
     "pace": null,
     "moneyPace": null,
     "growth": {
-     "views": 2.07,
-     "impressions": 1.49
+     "views": 1.46,
+     "impressions": 1.47
     },
     "imprWeeks": [
-     94,
-     115,
+     92,
      117,
-     91,
-     85,
-     108,
-     126,
-     167
+     107,
+     93,
+     92,
+     106,
+     132,
+     163
     ],
-    "gscDays": 66,
+    "gscDays": 67,
     "why": [
      "no 90-day target yet: judged on trend only",
-     "Google impressions up 49% (last 14 days vs the 14 before, spikes smoothed)"
+     "Google impressions up 47% (last 14 days vs the 14 before, spikes smoothed)"
     ]
    },
    {
     "id": "trade-admin",
     "name": "tradeadmin.com.au",
-    "age": 65,
+    "age": 66,
     "status": "red",
     "trend": "flat",
-    "views28": 86,
-    "prev28": 55,
-    "impr28": 1341,
+    "views28": 87,
+    "prev28": 48,
+    "impr28": 1319,
     "clicks28": 3,
     "money28": 0,
     "target": {
@@ -216,37 +237,37 @@
      "moneyClicks": 5
     },
     "targetConfirmed": true,
-    "pace": 0.47,
+    "pace": 0.46,
     "moneyPace": 0.0,
     "growth": {
-     "views": 1.38,
-     "impressions": 0.75
+     "views": 1.41,
+     "impressions": 0.71
     },
     "imprWeeks": [
-     217,
-     218,
-     316,
-     442,
-     409,
-     339,
-     277,
-     278
+     213,
+     230,
+     326,
+     446,
+     416,
+     333,
+     260,
+     271
     ],
-    "gscDays": 63,
+    "gscDays": 64,
     "why": [
-     "86 visits vs 184 expected by day 65 (47% of pace)",
-     "Google impressions down 25% (last 14 days vs the 14 before, spikes smoothed)"
+     "87 visits vs 188 expected by day 66 (46% of pace)",
+     "Google impressions down 29% (last 14 days vs the 14 before, spikes smoothed)"
     ]
    },
    {
     "id": "paycalc",
     "name": "mypaycalc.com.au",
-    "age": 61,
+    "age": 62,
     "status": "red",
-    "trend": "down",
-    "views28": 78,
-    "prev28": 194,
-    "impr28": 139,
+    "trend": "flat",
+    "views28": 87,
+    "prev28": 147,
+    "impr28": 135,
     "clicks28": 1,
     "money28": null,
     "target": {
@@ -254,26 +275,26 @@
      "moneyClicks": 0
     },
     "targetConfirmed": true,
-    "pace": 0.09,
+    "pace": 0.1,
     "moneyPace": null,
     "growth": {
-     "views": 0.81,
-     "impressions": 0.58
+     "views": 1.0,
+     "impressions": 0.55
     },
     "imprWeeks": [
-     555,
-     333,
-     170,
-     114,
-     31,
-     58,
-     24,
-     23
+     560,
+     286,
+     199,
+     69,
+     35,
+     53,
+     22,
+     22
     ],
-    "gscDays": 59,
+    "gscDays": 60,
     "why": [
-     "78 visits vs 837 expected by day 61 (9% of pace)",
-     "Google impressions down 42% (last 14 days vs the 14 before, spikes smoothed)"
+     "87 visits vs 858 expected by day 62 (10% of pace)",
+     "Google impressions down 45% (last 14 days vs the 14 before, spikes smoothed)"
     ]
    }
   ]
@@ -288,9 +309,9 @@
     {
      "horizon": "3 months",
      "visits": {
-      "low": 110,
-      "likely": 120,
-      "high": 130
+      "low": 120,
+      "likely": 130,
+      "high": 140
      },
      "money": {
       "low": 0,
@@ -301,9 +322,9 @@
     {
      "horizon": "6 months",
      "visits": {
-      "low": 100,
-      "likely": 110,
-      "high": 110
+      "low": 110,
+      "likely": 120,
+      "high": 120
      },
      "money": {
       "low": 0,
@@ -314,9 +335,9 @@
     {
      "horizon": "12 months",
      "visits": {
-      "low": 94,
-      "likely": 100,
-      "high": 100
+      "low": 100,
+      "likely": 110,
+      "high": 110
      },
      "money": {
       "low": 0,
@@ -336,9 +357,9 @@
     {
      "horizon": "3 months",
      "visits": {
-      "low": 180,
+      "low": 190,
       "likely": 210,
-      "high": 220
+      "high": 230
      },
      "money": {
       "low": 0,
@@ -349,7 +370,7 @@
     {
      "horizon": "6 months",
      "visits": {
-      "low": 160,
+      "low": 170,
       "likely": 190,
       "high": 200
      },
@@ -362,7 +383,7 @@
     {
      "horizon": "12 months",
      "visits": {
-      "low": 150,
+      "low": 160,
       "likely": 180,
       "high": 180
      },
@@ -378,7 +399,7 @@
   {
    "id": "community-help-co",
    "name": "Community Help Co",
-   "monthlyGrowth": 1.63,
+   "monthlyGrowth": 1.64,
    "measured": 1.8,
    "rows": [
     {
@@ -386,23 +407,23 @@
      "visits": {
       "low": 180,
       "likely": 410,
-      "high": 710
+      "high": 720
      }
     },
     {
      "horizon": "6 months",
      "visits": {
       "low": 210,
-      "likely": 870,
-      "high": 2510
+      "likely": 880,
+      "high": 2550
      }
     },
     {
      "horizon": "12 months",
      "visits": {
       "low": 230,
-      "likely": 1740,
-      "high": 10950
+      "likely": 1770,
+      "high": 11270
      }
     }
    ],
@@ -417,9 +438,9 @@
     {
      "horizon": "3 months",
      "visits": {
-      "low": 60,
+      "low": 61,
       "likely": 72,
-      "high": 79
+      "high": 78
      },
      "money": {
       "low": 0,
@@ -430,9 +451,9 @@
     {
      "horizon": "6 months",
      "visits": {
-      "low": 53,
-      "likely": 68,
-      "high": 74
+      "low": 54,
+      "likely": 67,
+      "high": 73
      },
      "money": {
       "low": 0,
@@ -445,7 +466,7 @@
      "visits": {
       "low": 50,
       "likely": 64,
-      "high": 70
+      "high": 68
      },
      "money": {
       "low": 0,
@@ -465,25 +486,25 @@
     {
      "horizon": "3 months",
      "visits": {
-      "low": 55,
-      "likely": 68,
-      "high": 76
+      "low": 61,
+      "likely": 75,
+      "high": 83
      }
     },
     {
      "horizon": "6 months",
      "visits": {
-      "low": 48,
-      "likely": 66,
-      "high": 74
+      "low": 54,
+      "likely": 72,
+      "high": 81
      }
     },
     {
      "horizon": "12 months",
      "visits": {
-      "low": 45,
-      "likely": 63,
-      "high": 73
+      "low": 50,
+      "likely": 69,
+      "high": 78
      }
     }
    ],
