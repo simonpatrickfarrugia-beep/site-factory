@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-29T19:00:08.936Z",
+ "generatedAt": "2026-12-30T19:00:08.767Z",
  "period": {
-  "start": "2026-12-01",
-  "end": "2026-12-28"
+  "start": "2026-12-02",
+  "end": "2026-12-29"
  },
  "gscPeriod": {
-  "start": "2026-11-29",
-  "end": "2026-12-26"
+  "start": "2026-11-30",
+  "end": "2026-12-27"
  },
  "sources": {
   "ga4": true,
@@ -14,21 +14,16 @@
   "notes": []
  },
  "totals": {
-  "views": 96,
-  "prevViews": 43,
-  "users": 94,
+  "views": 97,
+  "prevViews": 44,
+  "users": 95,
   "cta": {
    "start_hero": 1
   },
   "gscClicks": 2,
-  "gscImpressions": 2287
+  "gscImpressions": 2350
  },
  "daily": [
-  {
-   "date": "2026-12-01",
-   "views": 1,
-   "cta": 0
-  },
   {
    "date": "2026-12-02",
    "views": 4,
@@ -148,41 +143,46 @@
    "date": "2026-12-28",
    "views": 2,
    "cta": 0
+  },
+  {
+   "date": "2026-12-29",
+   "views": 2,
+   "cta": 0
   }
  ],
  "pages": [
   {
-   "path": "/labs/website-check",
-   "views": 24,
-   "prevViews": 22,
-   "users": 23,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 46,
-   "gscPosition": 79,
-   "topQuery": "website tester",
-   "allViews": 46,
-   "prev7": 11,
-   "d7": 3
-  },
-  {
    "path": "/",
-   "views": 24,
+   "views": 25,
    "prevViews": 16,
-   "users": 23,
+   "users": 24,
    "cta": {
     "start_hero": 1
    },
    "gscClicks": 1,
-   "gscImpressions": 376,
-   "gscPosition": 7.2,
+   "gscImpressions": 356,
+   "gscPosition": 7.3,
    "topQuery": "imn",
-   "allViews": 40,
+   "allViews": 41,
    "allCta": {
     "start_hero": 3
    },
-   "d7": 5,
-   "prev7": 5
+   "d7": 6,
+   "prev7": 3
+  },
+  {
+   "path": "/labs/website-check",
+   "views": 23,
+   "prevViews": 23,
+   "users": 22,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 53,
+   "gscPosition": 76.9,
+   "topQuery": "website tester",
+   "allViews": 46,
+   "prev7": 8,
+   "d7": 2
   },
   {
    "path": "/example-dashboard",
@@ -191,12 +191,12 @@
    "users": 7,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 15,
-   "gscPosition": 10.3,
-   "topQuery": "1004 mornington-flinders road red hill",
+   "gscImpressions": 16,
+   "gscPosition": 12,
+   "topQuery": "1004 mornington-flinders road red hill vic 3937",
    "allViews": 7,
-   "d7": 3,
-   "prev7": 1
+   "d7": 2,
+   "prev7": 2
   },
   {
    "path": "/our-sites",
@@ -205,8 +205,8 @@
    "users": 5,
    "cta": {},
    "gscClicks": 1,
-   "gscImpressions": 53,
-   "gscPosition": 13,
+   "gscImpressions": 52,
+   "gscPosition": 13.1,
    "topQuery": "mypaycalc",
    "allViews": 5,
    "prev7": 1,
@@ -226,8 +226,8 @@
    "allCta": {
     "pay_plan": 1
    },
-   "d7": 1,
-   "prev7": 0
+   "prev7": 1,
+   "d7": 0
   },
   {
    "path": "/pricing",
@@ -253,8 +253,8 @@
    "users": 3,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 577,
-   "gscPosition": 90.3,
+   "gscImpressions": 623,
+   "gscPosition": 90.7,
    "topQuery": "how much does a website cost australia",
    "allViews": 3,
    "d7": 1,
@@ -273,6 +273,20 @@
    "allViews": 3,
    "d7": 1,
    "prev7": 1
+  },
+  {
+   "path": "/blog",
+   "views": 3,
+   "prevViews": 0,
+   "users": 3,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 0,
+   "gscPosition": null,
+   "topQuery": null,
+   "allViews": 3,
+   "d7": 1,
+   "prev7": 0
   },
   {
    "path": "/contact",
@@ -295,8 +309,8 @@
    "users": 2,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 1119,
-   "gscPosition": 92.4,
+   "gscImpressions": 1152,
+   "gscPosition": 92.3,
    "topQuery": "websites for tradies",
    "allViews": 2,
    "d7": 1,
@@ -310,7 +324,7 @@
    "cta": {},
    "gscClicks": 0,
    "gscImpressions": 16,
-   "gscPosition": 12.4,
+   "gscPosition": 15.1,
    "topQuery": "independent agency network",
    "allViews": 2,
    "d7": 1,
@@ -318,20 +332,6 @@
   },
   {
    "path": "/blank-page",
-   "views": 2,
-   "prevViews": 0,
-   "users": 2,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 0,
-   "gscPosition": null,
-   "topQuery": null,
-   "allViews": 2,
-   "prev7": 1,
-   "d7": 0
-  },
-  {
-   "path": "/blog",
    "views": 2,
    "prevViews": 0,
    "users": 2,
@@ -379,8 +379,8 @@
    "users": 1,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 17,
-   "gscPosition": 77.6,
+   "gscImpressions": 15,
+   "gscPosition": 79.3,
    "topQuery": "seo checker",
    "allViews": 1,
    "d7": 1,
@@ -407,8 +407,8 @@
    "users": 1,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 11,
-   "gscPosition": 71.5,
+   "gscImpressions": 13,
+   "gscPosition": 73.8,
    "topQuery": "do tradies need a website",
    "allViews": 1,
    "d7": 1,
@@ -435,8 +435,8 @@
    "users": 1,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 5,
-   "gscPosition": 77.4,
+   "gscImpressions": 2,
+   "gscPosition": 79.5,
    "topQuery": "plumber websites",
    "allViews": 1,
    "d7": 1,
@@ -489,107 +489,114 @@
   {
    "query": "websites for tradies",
    "clicks": 0,
-   "impressions": 371,
-   "position": 95.7,
+   "impressions": 383,
+   "position": 95.5,
    "page": "/websites-for-tradies"
   },
   {
    "query": "imn",
    "clicks": 0,
-   "impressions": 334,
-   "position": 6,
+   "impressions": 315,
+   "position": 6.1,
    "page": "/"
   },
   {
    "query": "website for tradies",
    "clicks": 0,
-   "impressions": 220,
-   "position": 94.5,
+   "impressions": 231,
+   "position": 94.3,
    "page": "/websites-for-tradies"
   },
   {
    "query": "tradie websites",
    "clicks": 0,
-   "impressions": 190,
-   "position": 96.2,
+   "impressions": 186,
+   "position": 96.1,
    "page": "/websites-for-tradies"
   },
   {
    "query": "how much does a website cost australia",
    "clicks": 0,
-   "impressions": 112,
+   "impressions": 129,
    "position": 92.5,
    "page": "/how-much-does-a-website-cost"
   },
   {
    "query": "how much does a website cost",
    "clicks": 0,
-   "impressions": 94,
-   "position": 91.9,
+   "impressions": 108,
+   "position": 92.3,
    "page": "/how-much-does-a-website-cost"
   },
   {
    "query": "how much does a website cost in australia",
    "clicks": 0,
-   "impressions": 78,
-   "position": 89.6,
+   "impressions": 86,
+   "position": 90.5,
    "page": "/how-much-does-a-website-cost"
   },
   {
    "query": "mypaycalc",
    "clicks": 1,
-   "impressions": 64,
+   "impressions": 63,
    "position": 8.6,
    "page": "/our-sites"
   },
   {
    "query": "tradie website",
    "clicks": 0,
-   "impressions": 49,
+   "impressions": 52,
    "position": 98.3,
    "page": "/websites-for-tradies"
   },
   {
    "query": "website cost australia",
    "clicks": 0,
-   "impressions": 45,
-   "position": 94.2,
+   "impressions": 47,
+   "position": 94.4,
    "page": "/how-much-does-a-website-cost"
   },
   {
    "query": "tradies website",
    "clicks": 0,
-   "impressions": 41,
-   "position": 95,
+   "impressions": 43,
+   "position": 94.8,
    "page": "/websites-for-tradies"
   },
   {
    "query": "tradies network",
    "clicks": 0,
    "impressions": 38,
-   "position": 59.8,
+   "position": 59.6,
    "page": "/websites-for-tradies"
   },
   {
    "query": "how much is a website",
    "clicks": 0,
-   "impressions": 30,
-   "position": 94.1,
+   "impressions": 32,
+   "position": 94,
    "page": "/how-much-does-a-website-cost"
   },
   {
    "query": "how much does it cost for a website",
    "clicks": 0,
-   "impressions": 27,
+   "impressions": 29,
    "position": 97.1,
    "page": "/how-much-does-a-website-cost"
   },
   {
    "query": "website tester",
    "clicks": 0,
-   "impressions": 24,
-   "position": 86.4,
+   "impressions": 26,
+   "position": 86.1,
    "page": "/labs/website-check"
+  },
+  {
+   "query": "do tradies need a website",
+   "clicks": 0,
+   "impressions": 24,
+   "position": 86.5,
+   "page": "/websites-for-tradies"
   },
   {
    "query": "website for tradie",
@@ -599,11 +606,11 @@
    "page": "/websites-for-tradies"
   },
   {
-   "query": "do tradies need a website",
+   "query": "how much a website cost",
    "clicks": 0,
-   "impressions": 23,
-   "position": 86.9,
-   "page": "/websites-for-tradies"
+   "impressions": 21,
+   "position": 98.2,
+   "page": "/how-much-does-a-website-cost"
   },
   {
    "query": "i4tradies",
@@ -613,31 +620,31 @@
    "page": "/websites-for-tradies"
   },
   {
-   "query": "how much a website cost",
-   "clicks": 0,
-   "impressions": 19,
-   "position": 98.3,
-   "page": "/how-much-does-a-website-cost"
-  },
-  {
    "query": "website hosting australia costs",
    "clicks": 0,
-   "impressions": 18,
-   "position": 83.9,
+   "impressions": 20,
+   "position": 84,
    "page": "/how-much-does-a-website-cost"
   },
   {
    "query": "tradies get online",
    "clicks": 0,
-   "impressions": 16,
-   "position": 89,
+   "impressions": 17,
+   "position": 89.2,
+   "page": "/websites-for-tradies"
+  },
+  {
+   "query": "best website for tradies",
+   "clicks": 0,
+   "impressions": 15,
+   "position": 92.2,
    "page": "/websites-for-tradies"
   },
   {
    "query": "website design cost australia",
    "clicks": 0,
-   "impressions": 16,
-   "position": 92.2,
+   "impressions": 14,
+   "position": 91.1,
    "page": "/how-much-does-a-website-cost"
   },
   {
@@ -648,18 +655,25 @@
    "page": "/websites-for-tradies"
   },
   {
-   "query": "best website for tradies",
+   "query": "check my website",
    "clicks": 0,
-   "impressions": 13,
-   "position": 93.2,
+   "impressions": 12,
+   "position": 85.6,
+   "page": "/labs/website-check"
+  },
+  {
+   "query": "cheap tradie websites",
+   "clicks": 0,
+   "impressions": 12,
+   "position": 94.8,
    "page": "/websites-for-tradies"
   },
   {
-   "query": "check my website",
+   "query": "websites for tradies australia",
    "clicks": 0,
-   "impressions": 11,
-   "position": 85.7,
-   "page": "/labs/website-check"
+   "impressions": 12,
+   "position": 96.4,
+   "page": "/websites-for-tradies"
   },
   {
    "query": "best tradie websites",
@@ -669,25 +683,18 @@
    "page": "/websites-for-tradies"
   },
   {
-   "query": "websites for tradies australia",
-   "clicks": 0,
-   "impressions": 11,
-   "position": 96.6,
-   "page": "/websites-for-tradies"
-  },
-  {
-   "query": "cheap tradie websites",
-   "clicks": 0,
-   "impressions": 10,
-   "position": 95,
-   "page": "/websites-for-tradies"
-  },
-  {
    "query": "tradie site",
    "clicks": 0,
    "impressions": 10,
    "position": 83.8,
    "page": "/websites-for-tradies"
+  },
+  {
+   "query": "website pricing",
+   "clicks": 0,
+   "impressions": 9,
+   "position": 86.8,
+   "page": "/how-much-does-a-website-cost"
   },
   {
    "query": "websites for tradies melbourne",
@@ -702,6 +709,13 @@
    "impressions": 8,
    "position": 81.4,
    "page": "/get-started"
+  },
+  {
+   "query": "1004 mornington-flinders road red hill vic 3937",
+   "clicks": 0,
+   "impressions": 8,
+   "position": 13.6,
+   "page": "/example-dashboard"
   },
   {
    "query": "website hosting costs australia",
@@ -725,20 +739,6 @@
    "page": "/example-dashboard"
   },
   {
-   "query": "1004 mornington-flinders road red hill vic 3937",
-   "clicks": 0,
-   "impressions": 7,
-   "position": 10.3,
-   "page": "/example-dashboard"
-  },
-  {
-   "query": "how much does a website cost for small business",
-   "clicks": 0,
-   "impressions": 7,
-   "position": 87,
-   "page": "/how-much-does-a-website-cost"
-  },
-  {
    "query": "website plans",
    "clicks": 0,
    "impressions": 7,
@@ -746,10 +746,31 @@
    "page": "/how-much-does-a-website-cost"
   },
   {
-   "query": "how much does a business website cost",
+   "query": "cheap website for tradies",
+   "clicks": 0,
+   "impressions": 7,
+   "position": 91.1,
+   "page": "/websites-for-tradies"
+  },
+  {
+   "query": "tradies websites",
+   "clicks": 0,
+   "impressions": 7,
+   "position": 97,
+   "page": "/websites-for-tradies"
+  },
+  {
+   "query": "how much does a website cost for small business",
    "clicks": 0,
    "impressions": 6,
-   "position": 89.2,
+   "position": 85.3,
+   "page": "/how-much-does-a-website-cost"
+  },
+  {
+   "query": "how much does running a website cost",
+   "clicks": 0,
+   "impressions": 6,
+   "position": 84.7,
    "page": "/how-much-does-a-website-cost"
   },
   {
@@ -758,27 +779,6 @@
    "impressions": 6,
    "position": 87.7,
    "page": "/how-much-does-a-website-cost"
-  },
-  {
-   "query": "website pricing",
-   "clicks": 0,
-   "impressions": 6,
-   "position": 85.5,
-   "page": "/how-much-does-a-website-cost"
-  },
-  {
-   "query": "seo checker",
-   "clicks": 0,
-   "impressions": 6,
-   "position": 64,
-   "page": "/labs/website-check/seo-checker"
-  },
-  {
-   "query": "tradies websites",
-   "clicks": 0,
-   "impressions": 6,
-   "position": 97.5,
-   "page": "/websites-for-tradies"
   },
   {
    "query": "website to find tradesmen",
@@ -795,10 +795,17 @@
    "page": "/how-much-does-a-website-cost"
   },
   {
-   "query": "how much does running a website cost",
+   "query": "how much does a business website cost",
    "clicks": 0,
    "impressions": 5,
-   "position": 83.6,
+   "position": 88.8,
+   "page": "/how-much-does-a-website-cost"
+  },
+  {
+   "query": "how much does website cost per month",
+   "clicks": 0,
+   "impressions": 5,
+   "position": 90.2,
    "page": "/how-much-does-a-website-cost"
   },
   {
@@ -809,13 +816,6 @@
    "page": "/how-much-does-a-website-cost"
   },
   {
-   "query": "cheap website for tradies",
-   "clicks": 0,
-   "impressions": 5,
-   "position": 93.2,
-   "page": "/websites-for-tradies"
-  },
-  {
    "query": "how much does making a website cost",
    "clicks": 0,
    "impressions": 4,
@@ -823,18 +823,11 @@
    "page": "/how-much-does-a-website-cost"
   },
   {
-   "query": "how much does website cost per month",
+   "query": "seo checker",
    "clicks": 0,
    "impressions": 4,
-   "position": 89.5,
-   "page": "/how-much-does-a-website-cost"
-  },
-  {
-   "query": "website price",
-   "clicks": 0,
-   "impressions": 4,
-   "position": 97.3,
-   "page": "/how-much-does-a-website-cost"
+   "position": 63.5,
+   "page": "/labs/website-check/seo-checker"
   },
   {
    "query": "speed test web",
@@ -886,6 +879,13 @@
    "page": "/how-much-does-a-website-cost"
   },
   {
+   "query": "website price",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 97.3,
+   "page": "/how-much-does-a-website-cost"
+  },
+  {
    "query": "websites cost",
    "clicks": 0,
    "impressions": 3,
@@ -907,11 +907,25 @@
    "page": "/labs/website-check"
   },
   {
+   "query": "site validation",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 57.3,
+   "page": "/labs/website-check"
+  },
+  {
    "query": "homepage speed test",
    "clicks": 0,
    "impressions": 3,
    "position": 72.3,
    "page": "/labs/website-check/speed-test"
+  },
+  {
+   "query": "tradies online",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 97.7,
+   "page": "/websites-for-tradies"
   },
   {
    "query": "website for tradies australia",
@@ -984,13 +998,6 @@
    "page": "/how-much-does-a-website-cost"
   },
   {
-   "query": "how much should a website cost",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 100,
-   "page": "/how-much-does-a-website-cost"
-  },
-  {
    "query": "web design cost australia",
    "clicks": 0,
    "impressions": 2,
@@ -1047,17 +1054,17 @@
    "page": "/websites-for-tradies"
   },
   {
+   "query": "how to get a tradie website",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 96.5,
+   "page": "/websites-for-tradies"
+  },
+  {
    "query": "tradie network",
    "clicks": 0,
    "impressions": 2,
    "position": 71,
-   "page": "/websites-for-tradies"
-  },
-  {
-   "query": "tradies online",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 97.5,
    "page": "/websites-for-tradies"
   },
   {
@@ -1117,6 +1124,13 @@
    "page": "/about"
   },
   {
+   "query": "ins media",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 49,
+   "page": "/about"
+  },
+  {
    "query": "cost of a website",
    "clicks": 0,
    "impressions": 1,
@@ -1171,28 +1185,9 @@
    "impressions": 1,
    "position": 88,
    "page": "/how-much-does-a-website-cost"
-  },
-  {
-   "query": "how much does web hosting cost australia",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 89,
-   "page": "/how-much-does-a-website-cost"
-  },
-  {
-   "query": "how much is website hosting",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 81,
-   "page": "/how-much-does-a-website-cost"
   }
  ],
  "gscDaily": [
-  {
-   "date": "2026-11-29",
-   "clicks": 0,
-   "impressions": 73
-  },
   {
    "date": "2026-11-30",
    "clicks": 0,
@@ -1327,12 +1322,17 @@
    "date": "2026-12-26",
    "clicks": 0,
    "impressions": 77
+  },
+  {
+   "date": "2026-12-27",
+   "clicks": 0,
+   "impressions": 136
   }
  ],
  "allTime": {
   "start": "2026-11-17",
-  "views": 139,
-  "users": 130,
+  "views": 141,
+  "users": 132,
   "cta": {
    "start_hero": 3,
    "pay_plan": 1,
@@ -1508,6 +1508,11 @@
     "date": "2026-12-28",
     "views": 2,
     "cta": 0
+   },
+   {
+    "date": "2026-12-29",
+    "views": 2,
+    "cta": 0
    }
   ]
  },
@@ -1516,7 +1521,7 @@
    {
     "source": "(direct)",
     "medium": "(none)",
-    "sessions": 73
+    "sessions": 74
    },
    {
     "source": "google",
@@ -1531,12 +1536,6 @@
    }
   ],
   "daily": [
-   {
-    "date": "2026-12-15",
-    "source": "(direct)",
-    "medium": "(none)",
-    "sessions": 7
-   },
    {
     "date": "2026-12-16",
     "source": "(direct)",
@@ -1599,6 +1598,12 @@
    },
    {
     "date": "2026-12-28",
+    "source": "(direct)",
+    "medium": "(none)",
+    "sessions": 2
+   },
+   {
+    "date": "2026-12-29",
     "source": "(direct)",
     "medium": "(none)",
     "sessions": 2
