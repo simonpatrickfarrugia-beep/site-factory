@@ -1,0 +1,60 @@
+# MovieTrailer.Channel daily social post: one film from the site, linked to its page (trailer + rent/buy buttons).
+# Script and setup notes: scripts/trailers/social_posts.py.
+# POSTING IS OFF until Simon says yes: the repo variable TRAILER_SOCIAL_POSTING must be "on" AND a platform's secrets set.
+# While it's off, the daily run only names today's pick (annotation "trailer-social") and saves the card as an artifact.
+# Manual "preview" run: the next N days of posts (text + cards) as the artifact "trailer-social", nothing posted.
+name: trailer-social
+on:
+  schedule:
+    - cron: '17 23 * * *'  # 6:17pm US Eastern (the site's audience), 10:17am Melbourne
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [preview, run]
+        default: preview
+      days: { description: 'Preview: how many days ahead', default: '7' }
+permissions:
+  contents: write
+concurrency: { group: trailer-social, cancel-in-progress: false }
+jobs:
+  post:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      TRAILER_SOCIAL_POSTING: ${{ vars.TRAILER_SOCIAL_POSTING }}
+      TRAILER_SOCIAL_PLATFORMS: ${{ vars.TRAILER_SOCIAL_PLATFORMS }}
+      PINTEREST_TOKEN: ${{ secrets.PINTEREST_TOKEN }}
+      PINTEREST_APP_ID: ${{ secrets.PINTEREST_APP_ID }}
+      PINTEREST_APP_SECRET: ${{ secrets.PINTEREST_APP_SECRET }}
+      PINTEREST_REFRESH_TOKEN: ${{ secrets.PINTEREST_REFRESH_TOKEN }}
+      PINTEREST_BOARD_ID: ${{ secrets.PINTEREST_BOARD_ID }}
+      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+      FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+      BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
+      BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tools and brand fonts
+        run: |
+          python3 -m pip install --quiet --break-system-packages pillow==11.* 2>/dev/null || python3 -m pip install --quiet pillow
+          mkdir -p .cache/fonts
+          curl -sSfL -o .cache/fonts/display.ttf "https://raw.githubusercontent.com/google/fonts/main/ofl/bigshouldersdisplay/BigShouldersDisplay%5Bwght%5D.ttf" || true
+          curl -sSfL -o .cache/fonts/body.ttf "https://raw.githubusercontent.com/google/fonts/main/ofl/instrumentsans/InstrumentSans%5Bwdth,wght%5D.ttf" || true
+      - name: Preview
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'preview'
+        run: python3 scripts/trailers/social_posts.py preview --days "${{ inputs.days }}" --out social-out
+      - name: Today's post
+        if: github.event_name == 'schedule' || inputs.mode == 'run'
+        run: python3 scripts/trailers/social_posts.py run --out social-out
+      - uses: actions/upload-artifact@v4
+        with: { name: trailer-social, path: social-out, retention-days: 14 }
+      - name: Save the post log
+        if: github.event_name == 'schedule' || inputs.mode == 'run'
+        run: |
+          git add -N reports/trailer-social/log.json 2>/dev/null || true
+          if git diff --quiet -- reports/trailer-social; then exit 0; fi
+          git config user.name "site-factory-bot"; git config user.email "site-factory-bot@users.noreply.github.com"
+          git add reports/trailer-social/log.json
+          git commit -m "Trailer social: post log [skip ci]"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
