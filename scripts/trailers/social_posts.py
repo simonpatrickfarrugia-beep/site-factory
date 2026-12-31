@@ -226,6 +226,22 @@ def wrap(draw, text: str, ft, width: int, max_lines: int) -> list[str]:
     return lines
 
 
+def trim_bars(img):
+    """Cut black letterbox or pillarbox bars off a video frame."""
+    box = img.convert('L').point(lambda v: 255 if v > 22 else 0).getbbox()
+    if box and (box[2] - box[0]) * (box[3] - box[1]) > 0.4 * img.width * img.height:
+        return img.crop(box)
+    return img
+
+
+def cover(img, w: int, h: int):
+    """Scale to fill w x h, then crop the middle (a little above centre, where faces usually are)."""
+    k = max(w / img.width, h / img.height)
+    img = img.resize((round(img.width * k), round(img.height * k)))
+    left, top = (img.width - w) // 2, int((img.height - h) * 0.4)
+    return img.crop((left, top, left + w, top + h))
+
+
 def card(p) -> bytes:
     from PIL import Image, ImageDraw, ImageFilter
     m = p['movie']
@@ -236,8 +252,7 @@ def card(p) -> bytes:
         # Top: the still, 16:9 across the full width. Behind the text: the same still, blurred and darkened.
         bg = s.resize((int(s.width * H / s.height), H)).crop((0, 0, W, H)).filter(ImageFilter.GaussianBlur(28))
         img = Image.blend(img, bg, 0.28)
-        top = s.resize((W, int(s.height * W / s.width)))
-        top = top.crop((0, (top.height - 563) // 2, W, (top.height - 563) // 2 + 563))
+        top = cover(trim_bars(s), W, 563)
         mask = Image.new('L', top.size, 255)
         md = ImageDraw.Draw(mask)
         for yy in range(220):
