@@ -26,6 +26,15 @@ runtime, genres, tagline and "Watch the trailer + where to rent it".
 
 A platform without its secrets is skipped. One platform failing doesn't stop the others.
 
+Catches (checked 31 Dec 2026):
+- Pinterest: a new developer app starts on Trial access, where pins it creates are visible only to the account owner.
+  Public pins need Standard access: My apps → Upgrade, with a short screen video of the OAuth sign-in and a privacy policy link
+  (https://www.movietrailer.channel/privacy-policy). Source: https://developers.pinterest.com/docs/key-concepts/access-tiers/
+- Facebook: needs a Meta developer app and a Page token with pages_manage_posts (plus pages_show_list, pages_read_engagement).
+  Not yet confirmed whether posts from an app still in Development mode show publicly: check the first post logged out.
+- Bluesky: no review; posts are public at once.
+
 ## Preview
 Actions → trailer-social → Run workflow → mode `preview`, days `7`. The artifact `trailer-social` holds `preview.md`
-and the cards. Nothing is posted.
+and the cards. Nothing is posted. Tick `to_branch` to also push small JPEG copies to the branch `trailer-social-preview`
+(for chat sessions, which can't download artifacts).
