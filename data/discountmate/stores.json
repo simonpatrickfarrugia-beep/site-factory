@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-30",
+  "checked": "2027-01-01",
   "note": "Every offer comes from the store's own website, with the page and the date we saw it. Codes go to history when they end; they're never shown as live after that.",
   "stores": [
     {
@@ -9,7 +9,7 @@
       "category": "Pets",
       "facts": [
         { "k": "Auto delivery", "v": "Up to 20% off your first 3 orders on participating brands", "source": "https://www.petcircle.com.au/collection/auto-delivery-offer", "way": "subscribe" },
-        { "k": "Price Beat Promise", "v": "Find the identical item cheaper at one of the retailers Pet Circle lists and it will beat that price by 5%. Claim with the online form while the other price is live, then add it to your cart within 12 hours of approval. Doesn't cover clearance, bundles or member-only prices.", "source": "https://www.petcircle.com.au/price-beat-promise", "way": "price-match", "checked": "2026-12-18" },
+        { "k": "Price Beat Promise", "v": "Find the identical item cheaper at one of the retailers Pet Circle lists and it will beat that price by 5%. Claim with the online form while the other price is live, then add it to your cart within 12 hours of approval. Doesn't cover clearance, bundles or member-only prices.", "source": "https://www.petcircle.com.au/price-beat-promise", "way": "price-match", "checked": "2027-01-01" },
         { "k": "Referral rewards", "v": "Pet Circle's terms mention referral rewards for genuine new customers only, with no amount listed. Posting your code publicly can get it cancelled.", "source": "https://www.petcircle.com.au/terms-of-use", "way": "refer", "checked": "2026-12-18" }
       ],
       "offers": [
@@ -23,56 +23,19 @@
           "terms": "First order only, minimum spend $100 (from the store's new-customer page). Not combinable with other offers; excludes prescription medication, Pet Circle Pharmacy and insurance items.",
           "source": "https://www.petcircle.com.au/sale",
           "firstSeen": "2026-12-01",
-          "lastSeen": "2026-12-18",
+          "lastSeen": "2027-01-01",
           "ends": null,
           "status": "live"
         },
-        {
-          "id": "sale-nov-categories",
-          "kind": "sale",
-          "code": null,
-          "title": "Up to 50% off toys and 30% off litter",
-          "value": null,
-          "minSpend": null,
-          "terms": "Sale page also shows up to 15% off food and up to 10% off flea, tick and worming products. Selected products, no code needed; the page gives no end date.",
-          "source": "https://www.petcircle.com.au/sale",
-          "firstSeen": "2026-12-09",
-          "lastSeen": "2026-12-09",
-          "ends": null,
-          "status": "ended"
-        },
-        {
-          "id": "sale-dec-categories",
-          "kind": "sale",
-          "code": null,
-          "title": "Up to 50% off toys, 40% off accessories and 30% off food",
-          "value": null,
-          "minSpend": null,
-          "terms": "Sale page also shows up to 30% off litter and up to 30% off flea, tick and worming products. Selected products, no code needed; the page gives no end date.",
-          "source": "https://www.petcircle.com.au/sale",
-          "firstSeen": "2026-12-18",
-          "lastSeen": "2026-12-18",
-          "ends": null,
-          "status": "live"
-        },
-        {
-          "id": "sale-multibuys-dec",
-          "kind": "sale",
-          "code": null,
-          "title": "Multi-buy deals on Dine and Prime100 food",
-          "value": null,
-          "minSpend": null,
-          "terms": "Buy 2 for 10% off Dine, buy 2 for 20% off Prime100, and 20% off The Catsentials. Selected products, while stocks last, no code shown.",
-          "source": "https://www.petcircle.com.au/",
-          "firstSeen": "2026-12-18",
-          "lastSeen": "2026-12-18",
-          "ends": null,
-          "status": "live"
-        }
+        { "id": "sale-nov-categories", "kind": "sale", "code": null, "title": "Up to 50% off toys and 30% off litter", "value": null, "minSpend": null, "terms": "Sale page also shows up to 15% off food and up to 10% off flea, tick and worming products. Selected products, no code needed; the page gives no end date.", "source": "https://www.petcircle.com.au/sale", "firstSeen": "2026-12-09", "lastSeen": "2026-12-09", "ends": null, "status": "ended" },
+        { "id": "sale-dec-categories", "kind": "sale", "code": null, "title": "Up to 50% off toys, 40% off accessories and 30% off food", "value": null, "minSpend": null, "terms": "Sale page also shows up to 30% off litter and up to 30% off flea, tick and worming products. Selected products, no code needed; the page gives no end date.", "source": "https://www.petcircle.com.au/sale", "firstSeen": "2026-12-18", "lastSeen": "2026-12-18", "ends": null, "status": "ended" },
+        { "id": "sale-multibuys-dec", "kind": "sale", "code": null, "title": "Multi-buy deals on Dine and Prime100 food", "value": null, "minSpend": null, "terms": "Buy 2 for 10% off Dine, buy 2 for 20% off Prime100, and 20% off The Catsentials. Selected products, while stocks last, no code shown.", "source": "https://www.petcircle.com.au/", "firstSeen": "2026-12-18", "lastSeen": "2026-12-18", "ends": null, "status": "live" },
+        { "id": "sale-jan-categories", "kind": "sale", "code": null, "title": "Up to 60% off toys and 50% off beds and accessories", "value": null, "minSpend": null, "terms": "Sale page also shows up to 20% off food, treats, and flea, tick and worming products, and up to 25% off health and grooming. Selected products, no code needed; the page gives no end date.", "source": "https://www.petcircle.com.au/sale", "firstSeen": "2027-01-01", "lastSeen": "2027-01-01", "ends": null, "status": "live" }
       ],
       "history": [
         { "date": "2025-11-10", "text": "An earlier version of Pet Circle's sale banner said NEWBESTIE20 ended on 10 Nov 2025. On 1 Dec 2026 the same banner still shows the code, with no end date." },
-        { "date": "2026-12-18", "text": "On 18 Dec 2026 Pet Circle's sale page showed up to 30% off food (up from 15%) and up to 30% off flea, tick and worming products (up from 10%)." }
+        { "date": "2026-12-18", "text": "On 18 Dec 2026 Pet Circle's sale page showed up to 30% off food (up from 15%) and up to 30% off flea, tick and worming products (up from 10%)." },
+        { "date": "2027-01-01", "text": "On 1 Jan 2027 Pet Circle's sale page showed up to 20% off food and flea, tick and worming (down from up to 30% on 18 Dec 2026)." }
       ]
     },
     {
@@ -83,8 +46,8 @@
       "facts": [
         { "k": "Free shipping", "v": "On orders of $75 or more", "source": "https://www.adorebeauty.com.au/new-customer-offer.html" },
         { "k": "Free express shipping", "v": "On orders of $125 or more", "source": "https://www.adorebeauty.com.au/new-customer-offer.html" },
-        { "k": "Adore Rewards", "v": "Free and automatic once you have an account. $20 Beauty Bank credit for every $250 you spend, and a free gift you choose up to 4 times a year.", "source": "https://support.adorebeauty.com.au/hc/en-us/articles/59311164973977-What-is-Adore-Rewards", "way": "loyalty", "checked": "2026-12-18" },
-        { "k": "Birthday reward", "v": "$10 at Level 1 (under $400 a year), $20 at Level 2 ($400 to $1,499) and $30 at Level 3 ($1,500+). Needs $50 in your cart to use. No birthday on file? You get it on your join anniversary instead.", "source": "https://support.adorebeauty.com.au/hc/en-us/articles/59311164973977-What-is-Adore-Rewards", "way": "birthday", "checked": "2026-12-18" },
+        { "k": "Adore Rewards", "v": "Free and automatic once you have an account. $20 Beauty Bank credit for every $250 you spend, and a free gift you choose up to 4 times a year.", "source": "https://support.adorebeauty.com.au/hc/en-us/articles/59311164973977-What-is-Adore-Rewards", "way": "loyalty", "checked": "2027-01-01" },
+        { "k": "Birthday reward", "v": "$10 at Level 1 (under $400 a year), $20 at Level 2 ($400 to $1,499) and $30 at Level 3 ($1,500+). Needs $50 in your cart to use. No birthday on file? You get it on your join anniversary instead.", "source": "https://support.adorebeauty.com.au/hc/en-us/articles/59311164973977-What-is-Adore-Rewards", "way": "birthday", "checked": "2027-01-01" },
         { "k": "Subscribe and Save", "v": "10% off auto-replenishment products and 15% off every fifth order, on eligible products only. Subscription orders ship free.", "source": "https://www.adorebeauty.com.au/cms/subscribe-and-save.html", "way": "subscribe", "checked": "2026-12-18" }
       ],
       "offers": [
@@ -125,11 +88,12 @@
       "url": "https://www.showpo.com/au/",
       "category": "Fashion",
       "facts": [
-        { "k": "Free shipping", "v": "On Australian orders over $100", "source": "https://www.showpo.com/au/" },
+        { "k": "Free shipping", "v": "On Australian orders over $100", "source": "https://www.showpo.com/au/", "checked": "2027-01-01" },
         { "k": "Student discount", "v": "Showpo links to UNiDAYS for its student discount (its page doesn't state the amount).", "source": "https://www.showpo.com/student-discount.html", "way": "student", "checked": "2026-12-18" },
         { "k": "Showpo app", "v": "Showpo says its app has exclusive discounts (no amount listed).", "source": "https://www.showpo.com/student-discount.html", "way": "app", "checked": "2026-12-18" },
         { "k": "Sale and Outlet", "v": "Sale and Outlet sections with marked-down styles, updated weekly.", "source": "https://www.showpo.com/discount-codes", "way": "sale", "checked": "2026-12-18" },
-        { "k": "E-gift card", "v": "$10 to $300, emailed instantly, valid 3 years. Can't be refunded.", "source": "https://www.showpo.com/collections/accessories/gift-cards", "way": "gift-card", "checked": "2026-12-18" }
+        { "k": "E-gift card", "v": "$10 to $300, emailed instantly, valid 3 years. Can't be refunded.", "source": "https://www.showpo.com/collections/accessories/gift-cards", "way": "gift-card", "checked": "2026-12-18" },
+        { "k": "Showpo Society", "v": "Free express shipping on orders over $150 during selected campaign periods, and free returns for store credit.", "source": "https://www.showpo.com/nz/pages/rewards", "way": "loyalty", "checked": "2027-01-01" }
       ],
       "offers": [
         {
@@ -142,7 +106,21 @@
           "terms": "Join Showpo's mailing list and the discount comes by email. First order only.",
           "source": "https://www.showpo.com/pages/delivery",
           "firstSeen": "2026-12-01",
-          "lastSeen": "2026-12-18",
+          "lastSeen": "2027-01-01",
+          "ends": null,
+          "status": "live"
+        },
+        {
+          "id": "taf30",
+          "kind": "code",
+          "code": "TAF30",
+          "title": "Further 30% off sale items",
+          "value": { "type": "percent", "n": 30 },
+          "minSpend": null,
+          "terms": "Use code TAF30 at checkout on sale items. The sale page shows no end date or minimum spend.",
+          "source": "https://www.showpo.com/sale/",
+          "firstSeen": "2027-01-01",
+          "lastSeen": "2027-01-01",
           "ends": null,
           "status": "live"
         }
@@ -156,7 +134,7 @@
       "category": "Fashion",
       "facts": [
         { "k": "Loyalty program", "v": "THE ICONIC Front Row: new accounts join automatically. Earn ICONS on every dollar; reach 1,000 ICONS for a $10 Front Row Reward.", "source": "https://www.theiconic.com.au/new-customer20/", "way": "loyalty", "checked": "2026-12-07" },
-        { "k": "Refer a friend", "v": "Refer a friend and get $20 credit, issued 30 days after their order if they keep an item. The friend's voucher needs a $99 spend and expires after 12 months.", "source": "https://www.theiconic.com.au/promotions-competitions/", "way": "refer", "checked": "2026-12-18" },
+        { "k": "Refer a friend", "v": "Refer a friend and get $20 credit, issued 30 days after their order if they keep an item. The friend's voucher needs a $99 spend and expires after 12 months.", "source": "https://www.theiconic.com.au/promotions-competitions/", "way": "refer", "checked": "2027-01-01" },
         { "k": "Digital gift card", "v": "Digital gift cards from $25. The page we read didn't state an expiry.", "source": "https://www.theiconic.com.au/the-iconic-gift-card-2830019.html", "way": "gift-card", "checked": "2026-12-18" }
       ],
       "offers": [
@@ -172,6 +150,34 @@
           "firstSeen": "2026-12-01",
           "lastSeen": "2026-12-18",
           "ends": null,
+          "status": "live"
+        },
+        {
+          "id": "spend80-save25",
+          "kind": "sale",
+          "code": null,
+          "title": "Spend $80, save 25%",
+          "value": { "type": "percent", "n": 25 },
+          "minSpend": 80,
+          "terms": "Applied at checkout, from 7:00am AEDT 29 Dec 2026 to 6:59am AEDT 5 Jan 2027. Minimum spend excludes delivery; selected styles and exclusions apply.",
+          "source": "https://www.theiconic.com.au/promotions-competitions/",
+          "firstSeen": "2027-01-01",
+          "lastSeen": "2027-01-01",
+          "ends": "2027-01-05",
+          "status": "live"
+        },
+        {
+          "id": "spend60-save20",
+          "kind": "sale",
+          "code": null,
+          "title": "Spend $60, save 20%",
+          "value": { "type": "percent", "n": 20 },
+          "minSpend": 60,
+          "terms": "Applied at checkout, from 7:00am AEDT 29 Dec 2026 to 6:59am AEDT 5 Jan 2027. Minimum spend excludes delivery; selected styles and exclusions apply.",
+          "source": "https://www.theiconic.com.au/promotions-competitions/",
+          "firstSeen": "2027-01-01",
+          "lastSeen": "2027-01-01",
+          "ends": "2027-01-05",
           "status": "live"
         }
       ],
@@ -286,20 +292,7 @@
           "ends": null,
           "status": "ended"
         },
-        {
-          "id": "sale-xmas-trees-40-50",
-          "kind": "sale",
-          "code": null,
-          "title": "40-50% off the original price of Christmas trees",
-          "value": null,
-          "minSpend": null,
-          "terms": "40% to 50% off the original price. No code needed.",
-          "source": "https://www.myer.com.au/c/offers",
-          "firstSeen": "2026-12-09",
-          "lastSeen": "2026-12-09",
-          "ends": null,
-          "status": "ended"
-        },
+        { "id": "sale-xmas-trees-40-50", "kind": "sale", "code": null, "title": "40-50% off the original price of Christmas trees", "value": null, "minSpend": null, "terms": "40% to 50% off the original price. No code needed.", "source": "https://www.myer.com.au/c/offers", "firstSeen": "2026-12-09", "lastSeen": "2026-12-09", "ends": null, "status": "ended" },
         {
           "id": "sale-xmas-home-40",
           "kind": "sale",
@@ -581,34 +574,8 @@
         { "k": "Shake & Win", "v": "Two shakes a day in the app to win a prize", "source": "https://www.hungryjacks.com.au/vouchers", "way": "app", "checked": "2026-12-23" }
       ],
       "offers": [
-        {
-          "id": "fifth-coffee-free",
-          "kind": "sale",
-          "code": null,
-          "title": "Every 5th Jack's Café barista coffee free",
-          "value": null,
-          "minSpend": null,
-          "terms": "Scan your Jack's Café digital loyalty card (in the Hungry Jack's app) in store or drive-thru. Conditions apply.",
-          "source": "https://www.hungryjacks.com.au/download",
-          "firstSeen": "2026-12-04",
-          "lastSeen": "2026-12-23",
-          "ends": null,
-          "status": "live"
-        },
-        {
-          "id": "my-hjs-vouchers",
-          "kind": "signup",
-          "code": null,
-          "title": "My HJ's member vouchers",
-          "value": null,
-          "minSpend": null,
-          "terms": "Join My HJ's to receive vouchers to redeem in restaurant or online. The page doesn't list amounts.",
-          "source": "https://www.hungryjacks.com.au/vouchers",
-          "firstSeen": "2026-12-04",
-          "lastSeen": "2026-12-23",
-          "ends": null,
-          "status": "live"
-        }
+        { "id": "fifth-coffee-free", "kind": "sale", "code": null, "title": "Every 5th Jack's Café barista coffee free", "value": null, "minSpend": null, "terms": "Scan your Jack's Café digital loyalty card (in the Hungry Jack's app) in store or drive-thru. Conditions apply.", "source": "https://www.hungryjacks.com.au/download", "firstSeen": "2026-12-04", "lastSeen": "2026-12-23", "ends": null, "status": "live" },
+        { "id": "my-hjs-vouchers", "kind": "signup", "code": null, "title": "My HJ's member vouchers", "value": null, "minSpend": null, "terms": "Join My HJ's to receive vouchers to redeem in restaurant or online. The page doesn't list amounts.", "source": "https://www.hungryjacks.com.au/vouchers", "firstSeen": "2026-12-04", "lastSeen": "2026-12-23", "ends": null, "status": "live" }
       ],
       "history": []
     },
@@ -620,24 +587,11 @@
       "path": "red-rooster-deals",
       "term": "deals",
       "facts": [
-        { "k": "Loyalty program", "v": "Red Royalty: earn Reward Dollars on full-price items", "source": "https://www.redrooster.com.au/red-rooster-red-royalty-loyalty-program-terms-conditions/", "way": "loyalty" },
-        { "k": "Birthday offer", "v": "Red Royalty members get $3 to $10 depending on tier, valid 30 days, photo ID required", "source": "https://www.redrooster.com.au/red-rooster-red-royalty-loyalty-program-terms-conditions/", "way": "birthday" }
+        { "k": "Loyalty program", "v": "Red Royalty: earn Reward Dollars on full-price items", "source": "https://www.redrooster.com.au/red-rooster-red-royalty-loyalty-program-terms-conditions/", "way": "loyalty", "checked": "2027-01-01" },
+        { "k": "Birthday offer", "v": "Red Royalty members get $3 to $10 depending on tier, valid 30 days, photo ID required", "source": "https://www.redrooster.com.au/red-rooster-red-royalty-loyalty-program-terms-conditions/", "way": "birthday", "checked": "2027-01-01" }
       ],
       "offers": [
-        {
-          "id": "whole-chicken-10",
-          "kind": "sale",
-          "code": null,
-          "title": "$10 whole roast chicken",
-          "value": null,
-          "minSpend": null,
-          "terms": "Monday to Wednesday only, 16 Nov to 9 Dec 2026. In-store limit 2, click and collect limit 1. $1 more in some stores. Not for delivery or at stadium and airport stores.",
-          "source": "https://www.redrooster.com.au/value/",
-          "firstSeen": "2026-12-04",
-          "lastSeen": "2026-12-09",
-          "ends": "2026-12-09",
-          "status": "ended"
-        }
+        { "id": "whole-chicken-10", "kind": "sale", "code": null, "title": "$10 whole roast chicken", "value": null, "minSpend": null, "terms": "Monday to Wednesday only, 16 Nov to 9 Dec 2026. In-store limit 2, click and collect limit 1. $1 more in some stores. Not for delivery or at stadium and airport stores.", "source": "https://www.redrooster.com.au/value/", "firstSeen": "2026-12-04", "lastSeen": "2026-12-09", "ends": "2026-12-09", "status": "ended" }
       ],
       "history": [
         { "date": "2026-12-14", "text": "Red Rooster's $10 whole roast chicken offer ended on 9 December." }
@@ -699,104 +653,13 @@
         { "k": "eGift card", "v": "eGift cards from $10 to $500, usable online or in Cotton On Group stores in the country of purchase, with no expiry date. You don't earn points on them.", "source": "https://cottonon.com/AU/egift-card/000121.html", "way": "gift-card", "checked": "2026-12-18" }
       ],
       "offers": [
-        {
-          "id": "free-juicy-purse",
-          "kind": "sale",
-          "code": null,
-          "title": "Free Juicy Couture purse when you spend $80+",
-          "value": null,
-          "minSpend": 80,
-          "terms": "In store and online. While stocks last, T&Cs apply. Select the item at checkout to redeem.",
-          "source": "https://cottonon.com/AU/",
-          "firstSeen": "2026-12-07",
-          "lastSeen": "2026-12-07",
-          "ends": null,
-          "status": "live"
-        },
-        {
-          "id": "graphic-tees-bogo",
-          "kind": "sale",
-          "code": null,
-          "title": "Buy one, get one 50% off graphic tees",
-          "value": null,
-          "minSpend": null,
-          "terms": "Everyday graphic tees. See the store for full terms.",
-          "source": "https://cottonon.com/AU/co/women/womens-offers/",
-          "firstSeen": "2026-12-07",
-          "lastSeen": "2026-12-30",
-          "ends": null,
-          "status": "live"
-        },
-        {
-          "id": "tops-2for30",
-          "kind": "sale",
-          "code": null,
-          "title": "Tops 2 for $30",
-          "value": null,
-          "minSpend": null,
-          "terms": "Selected tops. See the store for full terms.",
-          "source": "https://cottonon.com/AU/co/women/womens-offers/",
-          "firstSeen": "2026-12-07",
-          "lastSeen": "2026-12-30",
-          "ends": null,
-          "status": "live"
-        },
-        {
-          "id": "perks-free-delivery",
-          "kind": "signup",
-          "code": null,
-          "title": "Free delivery on your first order when you join Perks",
-          "value": null,
-          "minSpend": 30,
-          "terms": "First order of $30 or more. The offer is sent by email after you join.",
-          "source": "https://cottonon.com/AU/perks/welcome/",
-          "firstSeen": "2026-12-09",
-          "lastSeen": "2026-12-18",
-          "ends": null,
-          "status": "live"
-        },
-        {
-          "id": "swim-2for40",
-          "kind": "sale",
-          "code": null,
-          "title": "Swim separates 2 for $40",
-          "value": null,
-          "minSpend": null,
-          "terms": "Selected swim separates. See the store for full terms.",
-          "source": "https://cottonon.com/AU/co/women/womens-offers/",
-          "firstSeen": "2026-12-18",
-          "lastSeen": "2026-12-30",
-          "ends": null,
-          "status": "live"
-        },
-        {
-          "id": "active-2for40",
-          "kind": "sale",
-          "code": null,
-          "title": "Active 2 for $40",
-          "value": null,
-          "minSpend": null,
-          "terms": "Selected activewear. See the store for full terms.",
-          "source": "https://cottonon.com/AU/co/women/womens-offers/",
-          "firstSeen": "2026-12-18",
-          "lastSeen": "2026-12-30",
-          "ends": null,
-          "status": "live"
-        },
-        {
-          "id": "undies-5for40",
-          "kind": "sale",
-          "code": null,
-          "title": "Undies 5 for $40",
-          "value": null,
-          "minSpend": null,
-          "terms": "Selected undies. See the store for full terms.",
-          "source": "https://cottonon.com/AU/create-account-benefits.html",
-          "firstSeen": "2026-12-18",
-          "lastSeen": "2026-12-18",
-          "ends": null,
-          "status": "live"
-        }
+        { "id": "free-juicy-purse", "kind": "sale", "code": null, "title": "Free Juicy Couture purse when you spend $80+", "value": null, "minSpend": 80, "terms": "In store and online. While stocks last, T&Cs apply. Select the item at checkout to redeem.", "source": "https://cottonon.com/AU/", "firstSeen": "2026-12-07", "lastSeen": "2026-12-07", "ends": null, "status": "live" },
+        { "id": "graphic-tees-bogo", "kind": "sale", "code": null, "title": "Buy one, get one 50% off graphic tees", "value": null, "minSpend": null, "terms": "Everyday graphic tees. See the store for full terms.", "source": "https://cottonon.com/AU/co/women/womens-offers/", "firstSeen": "2026-12-07", "lastSeen": "2026-12-30", "ends": null, "status": "live" },
+        { "id": "tops-2for30", "kind": "sale", "code": null, "title": "Tops 2 for $30", "value": null, "minSpend": null, "terms": "Selected tops. See the store for full terms.", "source": "https://cottonon.com/AU/co/women/womens-offers/", "firstSeen": "2026-12-07", "lastSeen": "2026-12-30", "ends": null, "status": "live" },
+        { "id": "perks-free-delivery", "kind": "signup", "code": null, "title": "Free delivery on your first order when you join Perks", "value": null, "minSpend": 30, "terms": "First order of $30 or more. The offer is sent by email after you join.", "source": "https://cottonon.com/AU/perks/welcome/", "firstSeen": "2026-12-09", "lastSeen": "2026-12-18", "ends": null, "status": "live" },
+        { "id": "swim-2for40", "kind": "sale", "code": null, "title": "Swim separates 2 for $40", "value": null, "minSpend": null, "terms": "Selected swim separates. See the store for full terms.", "source": "https://cottonon.com/AU/co/women/womens-offers/", "firstSeen": "2026-12-18", "lastSeen": "2026-12-30", "ends": null, "status": "live" },
+        { "id": "active-2for40", "kind": "sale", "code": null, "title": "Active 2 for $40", "value": null, "minSpend": null, "terms": "Selected activewear. See the store for full terms.", "source": "https://cottonon.com/AU/co/women/womens-offers/", "firstSeen": "2026-12-18", "lastSeen": "2026-12-30", "ends": null, "status": "live" },
+        { "id": "undies-5for40", "kind": "sale", "code": null, "title": "Undies 5 for $40", "value": null, "minSpend": null, "terms": "Selected undies. See the store for full terms.", "source": "https://cottonon.com/AU/create-account-benefits.html", "firstSeen": "2026-12-18", "lastSeen": "2026-12-18", "ends": null, "status": "live" }
       ],
       "history": []
     },
@@ -824,34 +687,8 @@
           "ends": null,
           "status": "live"
         },
-        {
-          "id": "bogo-half-price",
-          "kind": "sale",
-          "code": null,
-          "title": "Buy one, get one half price on selected styles",
-          "value": null,
-          "minSpend": null,
-          "terms": "From 10 Dec 2026, limited time. The second selected item must be of equal or lesser value. Applies automatically online and at the register in stores; not valid with any other offer; excludes gift cards, event tickets and shipping fees.",
-          "source": "https://www.universalstore.com/pages/terms-conditions",
-          "firstSeen": "2026-12-16",
-          "lastSeen": "2026-12-18",
-          "ends": null,
-          "status": "live"
-        },
-        {
-          "id": "bundle-deals",
-          "kind": "sale",
-          "code": null,
-          "title": "Bundle deals: 2 for $60, 2 for $80 and 2 for $100",
-          "value": null,
-          "minSpend": null,
-          "terms": "Selected styles. No code or end date listed; see the store for full terms.",
-          "source": "https://www.universalstore.com/collections/sale",
-          "firstSeen": "2026-12-18",
-          "lastSeen": "2026-12-18",
-          "ends": null,
-          "status": "live"
-        }
+        { "id": "bogo-half-price", "kind": "sale", "code": null, "title": "Buy one, get one half price on selected styles", "value": null, "minSpend": null, "terms": "From 10 Dec 2026, limited time. The second selected item must be of equal or lesser value. Applies automatically online and at the register in stores; not valid with any other offer; excludes gift cards, event tickets and shipping fees.", "source": "https://www.universalstore.com/pages/terms-conditions", "firstSeen": "2026-12-16", "lastSeen": "2026-12-18", "ends": null, "status": "live" },
+        { "id": "bundle-deals", "kind": "sale", "code": null, "title": "Bundle deals: 2 for $60, 2 for $80 and 2 for $100", "value": null, "minSpend": null, "terms": "Selected styles. No code or end date listed; see the store for full terms.", "source": "https://www.universalstore.com/collections/sale", "firstSeen": "2026-12-18", "lastSeen": "2026-12-18", "ends": null, "status": "live" }
       ],
       "history": [
         { "date": "2026-12-16", "text": "Universal Store started a buy one, get one half price offer on selected styles (from 10 December)." }
@@ -871,34 +708,8 @@
         { "k": "E-gift card", "v": "E-gift cards in $50, $100, $150 and $200. The page we read didn't state an expiry.", "source": "https://www.adidas.com.au/e_gift_card", "way": "gift-card", "checked": "2026-12-18" }
       ],
       "offers": [
-        {
-          "id": "outlet-30",
-          "kind": "sale",
-          "code": null,
-          "title": "Up to 30% off in the Outlet",
-          "value": null,
-          "minSpend": null,
-          "terms": "Selected shoes, clothing and accessories. No code needed.",
-          "source": "https://www.adidas.com.au/promotions",
-          "firstSeen": "2026-12-09",
-          "lastSeen": "2026-12-09",
-          "ends": null,
-          "status": "live"
-        },
-        {
-          "id": "adiclub-welcome",
-          "kind": "signup",
-          "code": null,
-          "title": "A welcome voucher when you join adiClub",
-          "value": null,
-          "minSpend": null,
-          "terms": "Joining is free. The page doesn't state the voucher's value.",
-          "source": "https://www.adidas.com.au/adiclub",
-          "firstSeen": "2026-12-09",
-          "lastSeen": "2026-12-09",
-          "ends": null,
-          "status": "live"
-        }
+        { "id": "outlet-30", "kind": "sale", "code": null, "title": "Up to 30% off in the Outlet", "value": null, "minSpend": null, "terms": "Selected shoes, clothing and accessories. No code needed.", "source": "https://www.adidas.com.au/promotions", "firstSeen": "2026-12-09", "lastSeen": "2026-12-09", "ends": null, "status": "live" },
+        { "id": "adiclub-welcome", "kind": "signup", "code": null, "title": "A welcome voucher when you join adiClub", "value": null, "minSpend": null, "terms": "Joining is free. The page doesn't state the voucher's value.", "source": "https://www.adidas.com.au/adiclub", "firstSeen": "2026-12-09", "lastSeen": "2026-12-09", "ends": null, "status": "live" }
       ],
       "history": []
     },
@@ -909,12 +720,16 @@
       "category": "Tech & home",
       "path": "the-good-guys-discount-code",
       "facts": [
-        { "k": "Price match", "v": "The Good Guys offers price matching before you buy, in store or by phone on 1300 942 765.", "source": "https://www.thegoodguys.com.au/whats-new/10-ways-to-pay-less-at-the-good-guys", "way": "price-match", "checked": "2026-12-09" },
+        { "k": "Price Beat", "v": "The Good Guys says it will beat a lower advertised price elsewhere, online or over the phone on 1300 942 765.", "source": "https://www.thegoodguys.com.au/boxing-day-sale", "way": "price-match", "checked": "2027-01-01" },
         { "k": "StoreCash", "v": "Free sign-up. StoreCash rewards expire 90 days after issue, must be used in one transaction and give no change.", "source": "https://www.thegoodguys.com.au/whats-new/10-ways-to-pay-less-at-the-good-guys", "way": "loyalty", "checked": "2026-12-09" },
         { "k": "Trade-in", "v": "Trade in eligible phones, tablets, watches and MacBooks for an e-gift card.", "source": "https://www.thegoodguys.com.au/whats-new/10-ways-to-pay-less-at-the-good-guys", "way": "trade-in", "checked": "2026-12-09" }
       ],
-      "offers": [],
-      "history": []
+      "offers": [
+        { "id": "boxing-day-2026", "kind": "sale", "code": null, "title": "Boxing Day sale 2026", "value": null, "minSpend": null, "terms": "The store's Boxing Day page says the sale returned on 26 December 2026 and gives no end date. StoreCash, gift cards and valid coupon codes can be used, with some exclusions and brand restrictions.", "source": "https://www.thegoodguys.com.au/boxing-day-sale", "firstSeen": "2027-01-01", "lastSeen": "2027-01-01", "ends": null, "status": "live" }
+      ],
+      "history": [
+        { "date": "2027-01-01", "text": "The Good Guys' Boxing Day sale 2026 started on 26 December." }
+      ]
     },
     {
       "slug": "sephora",
@@ -923,7 +738,7 @@
       "category": "Beauty",
       "path": "sephora-discount-code",
       "facts": [
-        { "k": "Free shipping", "v": "On orders of $25 or more", "source": "https://www.sephora.com.au/pages/beauty-pass-sale", "checked": "2026-12-16" },
+        { "k": "Free shipping", "v": "On orders of $25 or more", "source": "https://www.sephora.com.au/pages/beauty-pass-sale", "checked": "2027-01-01" },
         { "k": "Beauty Pass", "v": "Sephora's rewards program. Signing up in the Sephora app gets 90 bonus points.", "source": "https://www.sephora.com.au/pages/beauty-pass-gifts", "way": "loyalty", "checked": "2026-12-09" },
         { "k": "Birthday gift", "v": "Black and Gold tier members get a birthday-month gift. Your date of birth has to be on your account before that month starts.", "source": "https://www.sephora.com.au/pages/beauty-pass-gifts", "way": "birthday", "checked": "2026-12-09" }
       ],
@@ -938,7 +753,7 @@
           "terms": "The page doesn't give an end date or say who qualifies; it invites non-members to sign up. See the store for full terms.",
           "source": "https://www.sephora.com.au/pages/beauty-pass-sale",
           "firstSeen": "2026-12-16",
-          "lastSeen": "2026-12-16",
+          "lastSeen": "2027-01-01",
           "ends": null,
           "status": "live"
         },
@@ -952,7 +767,7 @@
           "terms": "Sephora's own brand. No end date shown; the banner's asterisk terms apply.",
           "source": "https://www.sephora.com.au/pages/beauty-pass-sale",
           "firstSeen": "2026-12-16",
-          "lastSeen": "2026-12-16",
+          "lastSeen": "2027-01-01",
           "ends": null,
           "status": "live"
         },
@@ -966,7 +781,7 @@
           "terms": "Selected products. No end date shown; the banner's asterisk terms apply.",
           "source": "https://www.sephora.com.au/pages/beauty-pass-sale",
           "firstSeen": "2026-12-16",
-          "lastSeen": "2026-12-16",
+          "lastSeen": "2027-01-01",
           "ends": null,
           "status": "live"
         }
@@ -982,10 +797,10 @@
       "category": "Sport",
       "path": "gymshark-discount-code",
       "facts": [
-        { "k": "Free shipping", "v": "On standard delivery for orders over $100", "source": "https://au.gymshark.com/", "checked": "2026-12-09" },
+        { "k": "Free shipping", "v": "On standard delivery for orders over $100", "source": "https://au.gymshark.com/", "checked": "2027-01-01" },
         { "k": "Holiday returns", "v": "Free returns extended until 31 January 2027", "source": "https://au.gymshark.com/", "checked": "2026-12-09" },
-        { "k": "Student discount", "v": "Students get an extra 15% off.", "source": "https://au.gymshark.com/collections/outlet", "way": "student", "checked": "2026-12-16" },
-        { "k": "Refer a friend", "v": "$10 off for referring a friend (the page doesn't list the terms).", "source": "https://au.gymshark.com/", "way": "refer", "checked": "2026-12-09" },
+        { "k": "Student discount", "v": "Students get an extra 15% off.", "source": "https://au.gymshark.com/collections/outlet", "way": "student", "checked": "2027-01-01" },
+        { "k": "Refer a friend", "v": "$10 off for referring a friend (the page doesn't list the terms).", "source": "https://au.gymshark.com/", "way": "refer", "checked": "2027-01-01" },
         { "k": "Outlet", "v": "An Outlet section with marked-down gym clothing.", "source": "https://au.gymshark.com/collections/outlet?page=2", "way": "sale", "checked": "2026-12-09" }
       ],
       "offers": [],
@@ -1073,7 +888,7 @@
       "path": "petbarn-discount-code",
       "facts": [
         { "k": "Free 2-hour delivery", "v": "On orders over $135 (conditions apply).", "source": "https://www.petbarn.com.au/c/special-offers", "checked": "2026-12-16" },
-        { "k": "Price match", "v": "Petbarn says: \"Found it cheaper? We'll match it.\" Check its price guarantee for conditions.", "source": "https://www.petbarn.com.au/c/special-offers", "way": "price-match", "checked": "2026-12-16" },
+        { "k": "Price match", "v": "Petbarn matches an identical in-stock product at an Australian competitor if you show it before you buy. Doesn't cover repeat delivery pricing, coupon codes, gift vouchers, marketplace listings, freight or clearance stock.", "source": "https://www.petbarn.com.au/price-guarantee", "way": "price-match", "checked": "2027-01-01" },
         { "k": "Friends for Life", "v": "Members get lower member prices on many products.", "source": "https://www.petbarn.com.au/c/special-offers", "way": "loyalty", "checked": "2026-12-16" },
         { "k": "Repeat Delivery", "v": "Set up automatic orders for a lower price on many products; you can skip, pause or cancel any time. The saving varies by product.", "source": "https://www.petbarn.com.au/c/shop-repeat-delivery", "way": "subscribe", "checked": "2026-12-16" }
       ],
@@ -1091,34 +906,8 @@
         { "k": "Gift certificates", "v": "Amounts from $20 to $500, valid for 36 months from purchase. Card payment only, no refunds or expiry extensions.", "source": "https://www.booktopia.com.au/helpCentre?p=giftCertificatesAndVouchers&o=gift-certificates", "way": "gift-card", "checked": "2026-12-18" }
       ],
       "offers": [
-        {
-          "id": "top100-free-shipping",
-          "kind": "code",
-          "code": "TOP100",
-          "title": "Free standard shipping with code TOP100",
-          "value": null,
-          "minSpend": null,
-          "terms": "From the Top 100 New Releases of 2026 promotion. No minimum spend, standard shipping only, while stocks last, not New Zealand. The store's page shows both 27 and 29 December as the end date; we list the earlier one.",
-          "source": "https://www.booktopia.com.au/australia-post-christmas-catalogue-offer/promo2482.html",
-          "firstSeen": "2026-12-16",
-          "lastSeen": "2026-12-16",
-          "ends": "2026-12-27",
-          "status": "live"
-        },
-        {
-          "id": "free-shipping-49",
-          "kind": "sale",
-          "code": null,
-          "title": "Free standard shipping on orders over $49",
-          "value": null,
-          "minSpend": 49,
-          "terms": "Shown as limited time only; terms and conditions apply.",
-          "source": "https://www.booktopia.com.au/helpCentre?p=ordering&o=applying-promotional-codes",
-          "firstSeen": "2026-12-16",
-          "lastSeen": "2026-12-16",
-          "ends": null,
-          "status": "live"
-        }
+        { "id": "top100-free-shipping", "kind": "code", "code": "TOP100", "title": "Free standard shipping with code TOP100", "value": null, "minSpend": null, "terms": "From the Top 100 New Releases of 2026 promotion. No minimum spend, standard shipping only, while stocks last, not New Zealand. The store's page shows both 27 and 29 December as the end date; we list the earlier one.", "source": "https://www.booktopia.com.au/australia-post-christmas-catalogue-offer/promo2482.html", "firstSeen": "2026-12-16", "lastSeen": "2026-12-16", "ends": "2026-12-27", "status": "live" },
+        { "id": "free-shipping-49", "kind": "sale", "code": null, "title": "Free standard shipping on orders over $49", "value": null, "minSpend": 49, "terms": "Shown as limited time only; terms and conditions apply.", "source": "https://www.booktopia.com.au/helpCentre?p=ordering&o=applying-promotional-codes", "firstSeen": "2026-12-16", "lastSeen": "2026-12-16", "ends": null, "status": "live" }
       ],
       "history": []
     },
@@ -1130,7 +919,7 @@
       "path": "bonds-discount-code",
       "facts": [
         { "k": "Shipping", "v": "Free for Bonds Rewards members. Non-members: free standard shipping over $59, otherwise $6.95. Click & Collect is free.", "source": "https://www.bonds.com.au/shipping-options", "checked": "2026-12-16" },
-        { "k": "Bonds Rewards", "v": "Free to join: 1 point per $1, a $5 voucher at 100 points with no minimum spend, free delivery and 60 day returns (Australian addresses).", "source": "https://www.bonds.com.au/rewards", "way": "loyalty", "checked": "2026-12-16" },
+        { "k": "Bonds Rewards", "v": "Free to join: 1 point per $1, a $5 voucher at 100 points with no minimum spend, free delivery and 60 day returns (Australian addresses).", "source": "https://www.bonds.com.au/rewards", "way": "loyalty", "checked": "2027-01-01" },
         { "k": "Sale", "v": "A sale section with up to 50% off.", "source": "https://www.bonds.com.au/rewards", "way": "sale", "checked": "2026-12-16" }
       ],
       "offers": [
@@ -1144,7 +933,7 @@
           "terms": "Free to join. A first member purchase online using a voucher needs a $29 minimum cart. Terms and conditions apply.",
           "source": "https://www.bonds.com.au/rewards",
           "firstSeen": "2026-12-16",
-          "lastSeen": "2026-12-16",
+          "lastSeen": "2027-01-01",
           "ends": null,
           "status": "live"
         },
@@ -1192,34 +981,8 @@
         { "k": "CommBank Ultimate credit", "v": "CommBank Ultimate credit card holders get DashPass plus one $10 credit a month on orders of $50 or more, using that card.", "source": "https://help.doordash.com/en-au/consumers/article/commonwealth-bank-dashpass-partnership-terms-and-conditions", "checked": "2026-12-18" }
       ],
       "offers": [
-        {
-          "id": "commbank-yello-dashpass-3m",
-          "kind": "signup",
-          "code": null,
-          "title": "3 months of DashPass free for CommBank Yello customers",
-          "value": null,
-          "minSpend": null,
-          "terms": "For CommBank Yello and Yello Plus customers. Then $9.99 a month unless you cancel.",
-          "source": "https://help.doordash.com/en-au/consumers/article/commonwealth-bank-dashpass-partnership-terms-and-conditions",
-          "firstSeen": "2026-12-18",
-          "lastSeen": "2026-12-18",
-          "ends": "2027-06-30",
-          "status": "live"
-        },
-        {
-          "id": "commbank-gold-dashpass-6m",
-          "kind": "signup",
-          "code": null,
-          "title": "6 months of DashPass free for CommBank Yello Gold and Diamond",
-          "value": null,
-          "minSpend": null,
-          "terms": "For CommBank Yello Gold and Diamond customers. Then $9.99 a month unless you cancel.",
-          "source": "https://help.doordash.com/en-au/consumers/article/commonwealth-bank-dashpass-partnership-terms-and-conditions",
-          "firstSeen": "2026-12-18",
-          "lastSeen": "2026-12-18",
-          "ends": "2027-06-30",
-          "status": "live"
-        }
+        { "id": "commbank-yello-dashpass-3m", "kind": "signup", "code": null, "title": "3 months of DashPass free for CommBank Yello customers", "value": null, "minSpend": null, "terms": "For CommBank Yello and Yello Plus customers. Then $9.99 a month unless you cancel.", "source": "https://help.doordash.com/en-au/consumers/article/commonwealth-bank-dashpass-partnership-terms-and-conditions", "firstSeen": "2026-12-18", "lastSeen": "2026-12-18", "ends": "2027-06-30", "status": "live" },
+        { "id": "commbank-gold-dashpass-6m", "kind": "signup", "code": null, "title": "6 months of DashPass free for CommBank Yello Gold and Diamond", "value": null, "minSpend": null, "terms": "For CommBank Yello Gold and Diamond customers. Then $9.99 a month unless you cancel.", "source": "https://help.doordash.com/en-au/consumers/article/commonwealth-bank-dashpass-partnership-terms-and-conditions", "firstSeen": "2026-12-18", "lastSeen": "2026-12-18", "ends": "2027-06-30", "status": "live" }
       ],
       "history": []
     },
@@ -1263,20 +1026,7 @@
         { "k": "Plus monthly voucher", "v": "Annual Plus members get a $5 voucher each month for a year. Minimum spend $50, Plus items only.", "source": "https://www.ebay.com.au/ebayplus/home", "way": "subscribe", "checked": "2026-12-18" }
       ],
       "offers": [
-        {
-          "id": "plus-30-day-trial",
-          "kind": "signup",
-          "code": null,
-          "title": "30 days of eBay Plus free",
-          "value": null,
-          "minSpend": null,
-          "terms": "New customers only. $49 a year applies when the trial ends unless you cancel.",
-          "source": "https://www.ebay.com.au/ebayplus/home",
-          "firstSeen": "2026-12-18",
-          "lastSeen": "2026-12-18",
-          "ends": null,
-          "status": "live"
-        }
+        { "id": "plus-30-day-trial", "kind": "signup", "code": null, "title": "30 days of eBay Plus free", "value": null, "minSpend": null, "terms": "New customers only. $49 a year applies when the trial ends unless you cancel.", "source": "https://www.ebay.com.au/ebayplus/home", "firstSeen": "2026-12-18", "lastSeen": "2026-12-18", "ends": null, "status": "live" }
       ],
       "history": []
     },
@@ -1307,34 +1057,8 @@
         { "k": "Interest-free instalments", "v": "Zip and Afterpay interest-free instalments are offered at checkout.", "source": "https://www.dyson.com.au/deals", "checked": "2026-12-23" }
       ],
       "offers": [
-        {
-          "id": "savepiston",
-          "kind": "code",
-          "code": "SAVEPISTON",
-          "title": "V16 Piston Animal (Dry) for $860 with code",
-          "value": null,
-          "minSpend": null,
-          "terms": "Final price $860 with code SAVEPISTON at checkout (listed at $885, was $1,349), with a complimentary deep cleaning kit worth $64. The page gives no end date.",
-          "source": "https://www.dyson.com.au/deals",
-          "firstSeen": "2026-12-23",
-          "lastSeen": "2026-12-23",
-          "ends": null,
-          "status": "live"
-        },
-        {
-          "id": "boxing-day-range",
-          "kind": "sale",
-          "code": null,
-          "title": "Boxing Day prices on vacuums, Airwrap and purifiers",
-          "value": null,
-          "minSpend": null,
-          "terms": "Prices marked down on selected machines, e.g. V8 Cyclone $289 (was $649) and V15 Detect Absolute + Dok $795 (was $1,299). No code needed; the page gives no end date.",
-          "source": "https://www.dyson.com.au/deals",
-          "firstSeen": "2026-12-23",
-          "lastSeen": "2026-12-23",
-          "ends": null,
-          "status": "live"
-        }
+        { "id": "savepiston", "kind": "code", "code": "SAVEPISTON", "title": "V16 Piston Animal (Dry) for $860 with code", "value": null, "minSpend": null, "terms": "Final price $860 with code SAVEPISTON at checkout (listed at $885, was $1,349), with a complimentary deep cleaning kit worth $64. The page gives no end date.", "source": "https://www.dyson.com.au/deals", "firstSeen": "2026-12-23", "lastSeen": "2026-12-23", "ends": null, "status": "live" },
+        { "id": "boxing-day-range", "kind": "sale", "code": null, "title": "Boxing Day prices on vacuums, Airwrap and purifiers", "value": null, "minSpend": null, "terms": "Prices marked down on selected machines, e.g. V8 Cyclone $289 (was $649) and V15 Detect Absolute + Dok $795 (was $1,299). No code needed; the page gives no end date.", "source": "https://www.dyson.com.au/deals", "firstSeen": "2026-12-23", "lastSeen": "2026-12-23", "ends": null, "status": "live" }
       ],
       "history": []
     },
@@ -1350,20 +1074,7 @@
         { "k": "Returns", "v": "Change-of-mind returns on its own online orders within 7 days of delivery. Some items, such as vitamin supplements and gift cards, are excluded.", "source": "https://www.chemistwarehouse.com.au/help-centre/terms-and-policies/returns-policy", "checked": "2026-12-23" }
       ],
       "offers": [
-        {
-          "id": "free-fast-delivery-30",
-          "kind": "sale",
-          "code": null,
-          "title": "Free Fast Delivery when you spend $30",
-          "value": null,
-          "minSpend": 30,
-          "terms": "Banner reads \"Get Free Fast Delivery* when you spend $30. Limited time only.\" Terms and exclusions apply and the banner gives no end date.",
-          "source": "https://www.chemistwarehouse.com.au/help-centre/products-pricing-and-promotions",
-          "firstSeen": "2026-12-23",
-          "lastSeen": "2026-12-23",
-          "ends": null,
-          "status": "live"
-        }
+        { "id": "free-fast-delivery-30", "kind": "sale", "code": null, "title": "Free Fast Delivery when you spend $30", "value": null, "minSpend": 30, "terms": "Banner reads \"Get Free Fast Delivery* when you spend $30. Limited time only.\" Terms and exclusions apply and the banner gives no end date.", "source": "https://www.chemistwarehouse.com.au/help-centre/products-pricing-and-promotions", "firstSeen": "2026-12-23", "lastSeen": "2026-12-23", "ends": null, "status": "live" }
       ],
       "history": []
     },
@@ -1380,20 +1091,7 @@
         { "k": "Afterpay", "v": "Afterpay lets you pay in 4 fortnightly payments with no interest.", "source": "https://au.koala.com/collections/boxing-day-sale", "checked": "2026-12-23" }
       ],
       "offers": [
-        {
-          "id": "boxing-day-2026",
-          "kind": "sale",
-          "code": null,
-          "title": "Boxing Day Sale: up to 30% off",
-          "value": null,
-          "minSpend": null,
-          "terms": "Up to 30% off sofa beds and mattresses, up to 25% off sofas, couches, bed bases and frames, and up to 15% off outdoor furniture. Runs from Friday 18 December to 4 January 2027. Discount codes can't be combined with Boxing Day sale prices.",
-          "source": "https://au.koala.com/collections/boxing-day-sale",
-          "firstSeen": "2026-12-23",
-          "lastSeen": "2026-12-23",
-          "ends": "2027-01-04",
-          "status": "live"
-        }
+        { "id": "boxing-day-2026", "kind": "sale", "code": null, "title": "Boxing Day Sale: up to 30% off", "value": null, "minSpend": null, "terms": "Up to 30% off sofa beds and mattresses, up to 25% off sofas, couches, bed bases and frames, and up to 15% off outdoor furniture. Runs from Friday 18 December to 4 January 2027. Discount codes can't be combined with Boxing Day sale prices.", "source": "https://au.koala.com/collections/boxing-day-sale", "firstSeen": "2026-12-23", "lastSeen": "2026-12-23", "ends": "2027-01-04", "status": "live" }
       ],
       "history": []
     },
@@ -1409,34 +1107,8 @@
         { "k": "Returns", "v": "Free 60-day returns.", "source": "https://www.target.com.au/deals", "checked": "2026-12-23" }
       ],
       "offers": [
-        {
-          "id": "enews-10-off-50",
-          "kind": "signup",
-          "code": null,
-          "title": "$10 off your first online order of $50",
-          "value": null,
-          "minSpend": 50,
-          "terms": "New marketing subscribers get a single-use eVoucher by welcome email. Can't be combined with other eVouchers or promo codes; excludes delivery charges and clearance. Expires 30 days after it is issued.",
-          "source": "https://www.target.com.au/enews-signup-promo-app",
-          "firstSeen": "2026-12-23",
-          "lastSeen": "2026-12-23",
-          "ends": null,
-          "status": "live"
-        },
-        {
-          "id": "bonds-40",
-          "kind": "sale",
-          "code": null,
-          "title": "40% off Bonds for the Family",
-          "value": null,
-          "minSpend": null,
-          "terms": "Ends 11:59pm AEDT Monday 28 December 2026. No rainchecks; excludes clearance.",
-          "source": "https://www.target.com.au/deals",
-          "firstSeen": "2026-12-23",
-          "lastSeen": "2026-12-23",
-          "ends": "2026-12-28",
-          "status": "live"
-        }
+        { "id": "enews-10-off-50", "kind": "signup", "code": null, "title": "$10 off your first online order of $50", "value": null, "minSpend": 50, "terms": "New marketing subscribers get a single-use eVoucher by welcome email. Can't be combined with other eVouchers or promo codes; excludes delivery charges and clearance. Expires 30 days after it is issued.", "source": "https://www.target.com.au/enews-signup-promo-app", "firstSeen": "2026-12-23", "lastSeen": "2026-12-23", "ends": null, "status": "live" },
+        { "id": "bonds-40", "kind": "sale", "code": null, "title": "40% off Bonds for the Family", "value": null, "minSpend": null, "terms": "Ends 11:59pm AEDT Monday 28 December 2026. No rainchecks; excludes clearance.", "source": "https://www.target.com.au/deals", "firstSeen": "2026-12-23", "lastSeen": "2026-12-23", "ends": "2026-12-28", "status": "live" }
       ],
       "history": []
     },
@@ -1496,6 +1168,53 @@
         { "k": "Price Beat Guarantee", "v": "Find the same in-stock item cheaper at an Australian retailer and Officeworks matches it, then takes 5% off. Claim in store or by phone on 1300 633 423, not online. Max 2 products per competitor offer; excludes bundles, multi-buys, cashback and coupon deals, ex-display and unverified marketplace sellers.", "source": "https://www.officeworks.com.au/information/policies/price-beat-guarantee", "way": "price-match", "checked": "2026-12-28" }
       ],
       "offers": [],
+      "history": []
+    },
+    {
+      "slug": "hoyts",
+      "name": "HOYTS",
+      "url": "https://www.hoyts.com.au/",
+      "category": "Entertainment",
+      "path": "hoyts-discount-code",
+      "facts": [
+        { "k": "Cheap Tuesday", "v": "$13.50 tickets and $26 LUX tickets on Tuesdays, applied automatically. Excludes special events; booking fees apply and no other discounts stack.", "source": "https://www.hoyts.com.au/cheap-tuesday", "way": "sale", "checked": "2027-01-01" },
+        { "k": "Sunday Sessions", "v": "Any movie before noon on Sundays from $12.", "source": "https://www.hoyts.com.au/offers", "way": "sale", "checked": "2027-01-01" },
+        { "k": "HOYTS Rewards and seniors", "v": "Rewards members get $12.50 tickets on select movies. Members aged 60+ get discounted seniors tickets, including one seniors and two child tickets from $36.50.", "source": "https://www.hoyts.com.au/offers", "way": "loyalty", "checked": "2027-01-01" },
+        { "k": "Student discount", "v": "Student Edge members pay $12.50 for general admission and $32 for LUX, Monday to Thursday.", "source": "https://www.hoyts.com.au/offers", "way": "student", "checked": "2027-01-01" }
+      ],
+      "offers": [
+        { "id": "cheap-tuesday", "kind": "sale", "code": null, "title": "$13.50 tickets every Tuesday", "value": null, "minSpend": null, "terms": "$26 for HOYTS LUX. Valid for Tuesday sessions until withdrawn; excludes special event tickets. Online booking fee and surcharges apply; no further discounts or loyalty tier discounts.", "source": "https://www.hoyts.com.au/cheap-tuesday", "firstSeen": "2027-01-01", "lastSeen": "2027-01-01", "ends": null, "status": "live" },
+        { "id": "sunday-sessions", "kind": "sale", "code": null, "title": "Any movie before noon on Sundays from $12", "value": null, "minSpend": null, "terms": "Price is 'from'; the offers page links to the full terms.", "source": "https://www.hoyts.com.au/offers", "firstSeen": "2027-01-01", "lastSeen": "2027-01-01", "ends": null, "status": "live" }
+      ],
+      "history": []
+    },
+    {
+      "slug": "hellofresh",
+      "name": "HelloFresh",
+      "url": "https://www.hellofresh.com.au/",
+      "category": "Groceries",
+      "path": "hellofresh-discount-code",
+      "facts": [
+        { "k": "HelloShare", "v": "Refer a friend: they get $50 off their first delivery and you get a $50 credit once they've bought their box. No limit on referrals, but the friend must be ordering for the first time. The help article is undated, so check the amounts in your account.", "source": "https://support.hellofresh.com.au/hc/en-us/articles/115008071588-How-does-the-HelloShare-program-work-", "way": "refer", "checked": "2027-01-01" },
+        { "k": "Seniors discount", "v": "Seniors verify their age through GoCertify to unlock a discount. The store's page doesn't state the amount.", "source": "https://www.hellofresh.com.au/meal-kits/senior-discounts", "way": "student", "checked": "2027-01-01" },
+        { "k": "Skip or cancel", "v": "You can skip a week or cancel at any time.", "source": "https://www.hellofresh.com.au/about/faq", "checked": "2027-01-01" }
+      ],
+      "offers": [
+        {
+          "id": "30-off-air-fryer",
+          "kind": "sale",
+          "code": null,
+          "title": "30% off plus a free GreenPan Air Fryer with your 5th box",
+          "value": { "type": "percent", "n": 30 },
+          "minSpend": null,
+          "terms": "Shown in the store's site banner. The page doesn't show the end date or full terms; see the store for conditions.",
+          "source": "https://www.hellofresh.com.au/about/faq",
+          "firstSeen": "2027-01-01",
+          "lastSeen": "2027-01-01",
+          "ends": null,
+          "status": "live"
+        }
+      ],
       "history": []
     }
   ]
