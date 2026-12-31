@@ -183,17 +183,28 @@ def font(name: str, size: int, weight: str):
 
 
 def still(youtube_id: str):
-    """The trailer's own YouTube thumbnail (the image the film page already shows), or None."""
-    from PIL import Image
-    for size in ('maxresdefault', 'hqdefault'):
+    """A frame from the trailer itself. YouTube keeps three frames (at about 25, 50 and 75% of the video): the one with
+    the most detail wins, so a black frame or title card loses. Fallback: the uploader's thumbnail (what the film page
+    shows), which sometimes carries the channel's own badge."""
+    from PIL import Image, ImageStat
+
+    def get(name):
         try:
-            raw = urllib.request.urlopen(f'https://i.ytimg.com/vi/{youtube_id}/{size}.jpg', timeout=20).read()
+            raw = urllib.request.urlopen(f'https://i.ytimg.com/vi/{youtube_id}/{name}.jpg', timeout=20).read()
             img = Image.open(io.BytesIO(raw)).convert('RGB')
-            if img.width >= 480:
-                return img
+            return img if img.width >= 480 else None
         except Exception:
-            continue
-    return None
+            return None
+
+    frames = [f for f in (get(n) for n in ('maxres2', 'maxres1', 'maxres3')) if f]
+    if frames:
+        def detail(img):
+            st = ImageStat.Stat(img.convert('L').resize((160, 90)))
+            return st.stddev[0] if 30 < st.mean[0] < 225 else 0
+        best = max(frames, key=detail)
+        if detail(best) > 25:
+            return best
+    return get('maxresdefault') or get('hqdefault')
 
 
 def wrap(draw, text: str, ft, width: int, max_lines: int) -> list[str]:
@@ -227,11 +238,11 @@ def card(p) -> bytes:
         img = Image.blend(img, bg, 0.28)
         top = s.resize((W, int(s.height * W / s.width)))
         top = top.crop((0, (top.height - 563) // 2, W, (top.height - 563) // 2 + 563))
-        img.paste(top, (0, 0))
-        fade = Image.new('L', (W, 220))
-        for y in range(220):
-            ImageDraw.Draw(fade).line([(0, y), (W, y)], fill=int(255 * y / 219))
-        img.paste(Image.new('RGB', (W, 220), INDIGO), (0, 563 - 220), fade)
+        mask = Image.new('L', top.size, 255)
+        md = ImageDraw.Draw(mask)
+        for yy in range(220):
+            md.line([(0, 563 - 220 + yy), (W, 563 - 220 + yy)], fill=int(255 * (1 - yy / 219)))
+        img.paste(top, (0, 0), mask)
     d = ImageDraw.Draw(img)
     x, y, tw = 70, (600 if s else 300), W - 140
     if not s:  # no still: a marquee strip of amber dots instead
@@ -240,15 +251,24 @@ def card(p) -> bytes:
     d.text((x, y), p['label'], font=font('display.ttf', 44, 'Bold'), fill=AMBER)
     y += 66
     tf = font('display.ttf', 112, 'ExtraBold')
-    for line in wrap(d, m['name'].upper(), tf, tw, 3):
+    title, sub = m['name'].upper(), ''
+    if len(wrap(d, title, tf, tw, 9)) > 2 and ':' in title:
+        title, sub = [t.strip() for t in title.split(':', 1)]
+    for line in wrap(d, title, tf, tw, 3):
         d.text((x, y), line, font=tf, fill=CREAM)
         y += 112
+    if sub:
+        sf2 = font('display.ttf', 56, 'Bold')
+        for line in wrap(d, sub, sf2, tw, 2):
+            d.text((x, y + 4), line, font=sf2, fill=CREAM)
+            y += 62
     y += 22
     meta = ' · '.join(v for v in [str(m.get('year') or ''), f"{m['runtimeMinutes']} min" if m.get('runtimeMinutes') else '', ', '.join((m.get('genres') or [])[:2])] if v)
     d.text((x, y + 6), meta, font=font('body.ttf', 34, 'Medium'), fill=MUTED)
     y += 76
     bf = font('body.ttf', 42, 'Regular')
-    for line in wrap(d, m.get('tagline') or clip(m.get('synopsis') or '', 140), bf, tw, 3):
+    room = max(0, min(3, (H - 250 - 24 - y) // 56))  # never run into the button
+    for line in (wrap(d, m.get('tagline') or clip(m.get('synopsis') or '', 140), bf, tw, room) if room else []):
         d.text((x, y), line, font=bf, fill=CREAM)
         y += 56
     # Call to action, pinned near the bottom.
