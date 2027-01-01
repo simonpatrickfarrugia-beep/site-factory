@@ -33,7 +33,7 @@ BRANDS_DIR = Path(__file__).resolve().parent / 'brands'
 sys.path.insert(0, str(BRANDS_DIR.parent))
 
 
-# ---------- settings (repo variables and secrets, passed in as JSON by the workflow) ----------
+# ---------- settings (repo variables as JSON, secrets as env, from the workflow) ----------
 
 def settings() -> dict:
     env = dict(os.environ)

@@ -23,9 +23,17 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     env:
-      # Brands plug in without editing this file: each reads its own <BRAND>_* secrets and SOCIAL_*_<BRAND> variables.
-      SECRETS_JSON: ${{ toJSON(secrets) }}
-      VARS_JSON: ${{ toJSON(vars) }}
+      VARS_JSON: ${{ toJSON(vars) }}  # SOCIAL_POSTING_<BRAND>, SOCIAL_PLATFORMS_<BRAND>
+      # Account keys, one block per brand (a new brand adds its own lines here). Unset secrets are just skipped.
+      TRAILERS_BSKY_HANDLE: ${{ secrets.TRAILERS_BSKY_HANDLE }}
+      TRAILERS_BSKY_APP_PASSWORD: ${{ secrets.TRAILERS_BSKY_APP_PASSWORD }}
+      TRAILERS_PINTEREST_BOARD_ID: ${{ secrets.TRAILERS_PINTEREST_BOARD_ID }}
+      TRAILERS_PINTEREST_TOKEN: ${{ secrets.TRAILERS_PINTEREST_TOKEN }}
+      TRAILERS_PINTEREST_APP_ID: ${{ secrets.TRAILERS_PINTEREST_APP_ID }}
+      TRAILERS_PINTEREST_APP_SECRET: ${{ secrets.TRAILERS_PINTEREST_APP_SECRET }}
+      TRAILERS_PINTEREST_REFRESH_TOKEN: ${{ secrets.TRAILERS_PINTEREST_REFRESH_TOKEN }}
+      TRAILERS_FB_PAGE_ID: ${{ secrets.TRAILERS_FB_PAGE_ID }}
+      TRAILERS_FB_PAGE_TOKEN: ${{ secrets.TRAILERS_FB_PAGE_TOKEN }}
       MODE: ${{ inputs.mode || 'run' }}
       BRAND: ${{ inputs.brand || 'all' }}
     steps:

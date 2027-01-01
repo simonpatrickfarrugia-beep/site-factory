@@ -3,7 +3,7 @@
 One posting machine for every brand. Code: `scripts/social/hub.py`. Workflow: `.github/workflows/social-hub.yml`, daily 23:17 UTC.
 
 - **A brand plugs in** with one file, `scripts/social/brands/<slug>.py`: `NAME`, `UTC_OFFSET_HOURS`, `pick()`, `captions()`, `card()`.
-  Nothing else changes: the workflow passes every secret and variable through, and each brand reads only its own.
+  plus its secret lines in the workflow's `env` (one block per brand). Each brand reads only its own keys.
 - **Accounts connect** with repo secrets named `<BRAND>_<KEY>` (below). Simon makes each account and adds the secrets himself
   at https://github.com/simonpatrickfarrugia-beep/site-factory/settings/secrets/actions/new. No passwords: app passwords or tokens only.
 - **Posting is OFF per brand** until Simon says yes: repo variable `SOCIAL_POSTING_<BRAND>` = `on`
