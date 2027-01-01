@@ -334,9 +334,16 @@ export function notYetAvailable(m: OmdbMovie, svc: Pick<Services, 'now' | 'avail
   return Number(yearOf(m)) >= svc.now.getUTCFullYear();
 }
 
+/** OMDb genres that mark a TV or web episode, not a film (the social hub skips these too). */
+const NOT_FILMS = new Set(['Talk-Show', 'Reality-TV', 'News', 'Game-Show']);
+
 /** Returns why an OMDb result is the wrong film, or null if it's right. */
 export function mismatch(item: QueueItem, m: OmdbMovie): string | null {
   if (!sameFilmTitle(item.title, m.Title)) return `OMDb returned "${m.Title}"`;
+  // OMDb lists some talk-show and podcast episodes as movies under a film's title (30 Dec 2026: "Moonstruck" 1987 and
+  // "The Descent" 2005 came back as a talk show and went live with its cast and blurb).
+  const notFilm = (m.Genre ?? '').split(',').map((g) => g.trim()).filter((g) => NOT_FILMS.has(g));
+  if (notFilm.length) return `OMDb match is a ${notFilm.join('/')}, not the film`;
   const y = Number(yearOf(m));
   if (!y) return 'OMDb has no year';
   // Classic labels post new trailers for old films, so the upload date says nothing about the film's year.
