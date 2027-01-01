@@ -8,6 +8,7 @@ learning which kinds of post work (reports/social/<slug>/).
   python3 scripts/social/hub.py preview --brand trailers --days 7 --out social-out   # posts nothing
   python3 scripts/social/hub.py run --brand all --out social-out                     # posts only where switched on
   python3 scripts/social/hub.py stats --brand all                                    # numbers for posts + what's learned
+  python3 scripts/social/hub.py check --brand trailers                               # are accounts connected? posts nothing
 
 POSTING IS OFF for a brand unless the repo variable SOCIAL_POSTING_<BRAND> is "on" (Simon's yes, brand by brand).
 Accounts are connected with repo secrets named <BRAND>_<KEY>, e.g. TRAILERS_BSKY_HANDLE (see PLATFORMS below).
@@ -177,6 +178,25 @@ def stats_bluesky(entry, k) -> dict:
     return {'likes': p.get('likeCount', 0), 'saves': p.get('repostCount', 0) + p.get('quoteCount', 0), 'comments': p.get('replyCount', 0)}
 
 
+def check_bluesky(k) -> str:
+    s = http(f'{BSKY}/com.atproto.server.createSession', {'identifier': k('BSKY_HANDLE'), 'password': k('BSKY_APP_PASSWORD')})
+    prof = http('https://public.api.bsky.app/xrpc/app.bsky.actor.getProfile?' + urllib.parse.urlencode({'actor': s['did']}))
+    return f"signed in; profile has {prof.get('postsCount', 0)} posts and {prof.get('followersCount', 0)} followers"
+
+
+def check_pinterest(k) -> str:
+    token = pinterest_token(k)
+    acct = http('https://api.pinterest.com/v5/user_account', headers={'authorization': f'Bearer {token}'})
+    return f"signed in ({acct.get('account_type', 'account')}); posts go to board {'set by ID' if k('PINTEREST_BOARD_ID') else 'first on the account'}"
+
+
+def check_facebook(k) -> str:
+    r = http(f"https://graph.facebook.com/v21.0/{k('FB_PAGE_ID')}?fields=name&access_token={urllib.parse.quote(k('FB_PAGE_TOKEN'))}")
+    return f"Page token works (Page: {r.get('name', '?')})"
+
+
+CHECKS = {'bluesky': check_bluesky, 'pinterest': check_pinterest, 'facebook': check_facebook}
+
 PLATFORMS = {
     # name: (post, stats, keys that must all be set, keys of which one must be set)
     'pinterest': (post_pinterest, stats_pinterest, (), ('PINTEREST_TOKEN', 'PINTEREST_REFRESH_TOKEN')),
@@ -289,6 +309,23 @@ def cmd_run(slug, mod, args, env):
         save(P['log'], log + done)
 
 
+def cmd_check(slug, mod, args, env):
+    """Read-only: is each account connected, and does its sign-in work? Posts nothing, never prints a key."""
+    k = lambda key: brand_key(env, slug, key)
+    on = (env.get(f'SOCIAL_POSTING_{slug.upper().replace("-", "_")}') or '').strip().lower() == 'on'
+    for platform, (_, _, need, one_of) in PLATFORMS.items():
+        keys = list(need) + list(one_of)
+        have = [x for x in keys if k(x)]
+        if not connected(platform, k):
+            note(f'social {slug} {platform}', f"not connected (keys found: {len(have)} of {len(need) + (1 if one_of else 0)} needed)")
+            continue
+        try:
+            note(f'social {slug} {platform}', 'connected: ' + CHECKS[platform](k))
+        except Exception as e:
+            note(f'social {slug} {platform}', f'keys found but sign-in failed: {str(e)[:160]}')
+    note(f'social {slug}', f"posting is {'ON' if on else 'OFF'}")
+
+
 def cmd_stats(slug, mod, args, env):
     P = paths(slug)
     k = lambda key: brand_key(env, slug, key)
@@ -312,7 +349,7 @@ def cmd_stats(slug, mod, args, env):
 
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument('mode', choices=['preview', 'run', 'stats'])
+    ap.add_argument('mode', choices=['preview', 'run', 'stats', 'check'])
     ap.add_argument('--brand', default='all')
     ap.add_argument('--days', type=int, default=7)
     ap.add_argument('--date', help='YYYY-MM-DD, default today in the brand\'s audience time zone')
@@ -320,7 +357,7 @@ def main(argv=None):
     a = ap.parse_args(argv)
     env = settings()
     for slug, mod in brand_modules(a.brand):
-        {'preview': cmd_preview, 'run': cmd_run, 'stats': cmd_stats}[a.mode](slug, mod, a, env)
+        {'preview': cmd_preview, 'run': cmd_run, 'stats': cmd_stats, 'check': cmd_check}[a.mode](slug, mod, a, env)
     return 0
 
 
