@@ -18,7 +18,7 @@ One posting machine for every brand. Code: `scripts/social/hub.py`. Workflow: `.
 | Platform | Secrets |
 |---|---|
 | Bluesky | `<BRAND>_BSKY_HANDLE`, `<BRAND>_BSKY_APP_PASSWORD` (Settings → Privacy and security → App passwords) |
-| Pinterest | `<BRAND>_PINTEREST_BOARD_ID` + `<BRAND>_PINTEREST_TOKEN` (or `_APP_ID`, `_APP_SECRET`, `_REFRESH_TOKEN`) |
+| Pinterest | `<BRAND>_PINTEREST_TOKEN` (or `_APP_ID`, `_APP_SECRET`, `_REFRESH_TOKEN`); optional `_BOARD_ID`, else the account's first board |
 | Facebook Page | `<BRAND>_FB_PAGE_ID`, `<BRAND>_FB_PAGE_TOKEN` (long-lived Page token with pages_manage_posts, pages_read_engagement) |
 
 Catches (checked 31 Dec 2026):

@@ -97,10 +97,21 @@ def pinterest_token(k) -> str:
     return k('PINTEREST_TOKEN')
 
 
+def pinterest_board(k, token) -> str:
+    """The board to pin to: PINTEREST_BOARD_ID if set, else the account's first board."""
+    if k('PINTEREST_BOARD_ID'):
+        return k('PINTEREST_BOARD_ID')
+    boards = http('https://api.pinterest.com/v5/boards?page_size=1', headers={'authorization': f'Bearer {token}'}).get('items') or []
+    if not boards:
+        raise RuntimeError('the Pinterest account has no board yet')
+    return boards[0]['id']
+
+
 def post_pinterest(c, png, k) -> dict:
-    body = {**c, 'board_id': k('PINTEREST_BOARD_ID'),
+    token = pinterest_token(k)
+    body = {**c, 'board_id': pinterest_board(k, token),
             'media_source': {'source_type': 'image_base64', 'content_type': 'image/png', 'data': base64.b64encode(png).decode()}}
-    r = http('https://api.pinterest.com/v5/pins', body, {'authorization': f'Bearer {pinterest_token(k)}'})
+    r = http('https://api.pinterest.com/v5/pins', body, {'authorization': f'Bearer {token}'})
     return {'id': r.get('id'), 'url': f"https://www.pinterest.com/pin/{r.get('id')}/"}
 
 
@@ -168,7 +179,7 @@ def stats_bluesky(entry, k) -> dict:
 
 PLATFORMS = {
     # name: (post, stats, keys that must all be set, keys of which one must be set)
-    'pinterest': (post_pinterest, stats_pinterest, ('PINTEREST_BOARD_ID',), ('PINTEREST_TOKEN', 'PINTEREST_REFRESH_TOKEN')),
+    'pinterest': (post_pinterest, stats_pinterest, (), ('PINTEREST_TOKEN', 'PINTEREST_REFRESH_TOKEN')),
     'facebook': (post_facebook, stats_facebook, ('FB_PAGE_ID', 'FB_PAGE_TOKEN'), ()),
     'bluesky': (post_bluesky, stats_bluesky, ('BSKY_HANDLE', 'BSKY_APP_PASSWORD'), ()),
 }
