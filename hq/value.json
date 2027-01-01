@@ -1,7 +1,7 @@
 {
  "_about": "Written by scripts/hq/value.py (daily, brief workflow). Estimates, not offers. Settings and benchmarks: hq/value-config.json.",
- "generatedAt": "2026-12-31T01:53:26Z",
- "month": "2026-12",
+ "generatedAt": "2027-01-01T02:03:19Z",
+ "month": "2027-01",
  "worthSelling": 50000,
  "multiple": {
   "low": 25,
@@ -11,7 +11,7 @@
  "total": {
   "low": 0,
   "high": 0,
-  "profitMonthly": -23.9
+  "profitMonthly": -19.45
  },
  "sites": [
   {
@@ -21,10 +21,10 @@
    "kind": "lab",
    "window": [
     "2026-11",
-    "2026-12"
+    "2027-01"
    ],
-   "months": 2,
-   "ageMonths": 2,
+   "months": 3,
+   "ageMonths": 3,
    "revenue12": 0.0,
    "costs12": 0.0,
    "profitMonthly": 0.0,
@@ -33,7 +33,7 @@
     "low": 22.0,
     "high": 27.0,
     "why": [
-     "2 months old: low end until it has a 12-month record",
+     "3 months old: low end until it has a 12-month record",
      "no income yet"
     ]
    },
@@ -50,6 +50,12 @@
     },
     {
      "month": "2026-12",
+     "revenue": 0.0,
+     "costs": 0.0,
+     "profit": 0.0
+    },
+    {
+     "month": "2027-01",
      "revenue": 0.0,
      "costs": 0.0,
      "profit": 0.0
@@ -68,45 +74,7 @@
    "kind": "site",
    "window": [
     "2026-12",
-    "2026-12"
-   ],
-   "months": 1,
-   "ageMonths": 1,
-   "revenue12": 0.0,
-   "costs12": 0.75,
-   "profitMonthly": -0.75,
-   "sources": [],
-   "multiple": {
-    "low": 22.0,
-    "high": 27.0,
-    "why": [
-     "1 month old: low end until it has a 12-month record",
-     "no income yet"
-    ]
-   },
-   "value": {
-    "low": 0,
-    "high": 0
-   },
-   "series": [
-    {
-     "month": "2026-12",
-     "revenue": 0.0,
-     "costs": 0.75,
-     "profit": -0.75
-    }
-   ],
-   "trend": null,
-   "flags": []
-  },
-  {
-   "id": "imnetwork",
-   "name": "imnetwork.com.au",
-   "url": "https://imnetwork.com.au",
-   "kind": "site",
-   "window": [
-    "2026-11",
-    "2026-12"
+    "2027-01"
    ],
    "months": 2,
    "ageMonths": 2,
@@ -128,6 +96,53 @@
    },
    "series": [
     {
+     "month": "2026-12",
+     "revenue": 0.0,
+     "costs": 0.75,
+     "profit": -0.75
+    },
+    {
+     "month": "2027-01",
+     "revenue": 0.0,
+     "costs": 0.75,
+     "profit": -0.75
+    }
+   ],
+   "trend": {
+    "change": 0,
+    "dir": "flat"
+   },
+   "flags": []
+  },
+  {
+   "id": "imnetwork",
+   "name": "imnetwork.com.au",
+   "url": "https://imnetwork.com.au",
+   "kind": "site",
+   "window": [
+    "2026-11",
+    "2027-01"
+   ],
+   "months": 3,
+   "ageMonths": 3,
+   "revenue12": 0.0,
+   "costs12": 2.25,
+   "profitMonthly": -0.75,
+   "sources": [],
+   "multiple": {
+    "low": 22.0,
+    "high": 27.0,
+    "why": [
+     "3 months old: low end until it has a 12-month record",
+     "no income yet"
+    ]
+   },
+   "value": {
+    "low": 0,
+    "high": 0
+   },
+   "series": [
+    {
      "month": "2026-11",
      "revenue": 0.0,
      "costs": 0.75,
@@ -135,6 +150,12 @@
     },
     {
      "month": "2026-12",
+     "revenue": 0.0,
+     "costs": 0.75,
+     "profit": -0.75
+    },
+    {
+     "month": "2027-01",
      "revenue": 0.0,
      "costs": 0.75,
      "profit": -0.75
@@ -153,19 +174,19 @@
    "kind": "site",
    "window": [
     "2026-11",
-    "2026-12"
+    "2027-01"
    ],
-   "months": 2,
-   "ageMonths": 2,
+   "months": 3,
+   "ageMonths": 3,
    "revenue12": 0.0,
-   "costs12": 1.5,
+   "costs12": 2.25,
    "profitMonthly": -0.75,
    "sources": [],
    "multiple": {
     "low": 22.0,
     "high": 27.0,
     "why": [
-     "2 months old: low end until it has a 12-month record",
+     "3 months old: low end until it has a 12-month record",
      "no income yet"
     ]
    },
@@ -182,6 +203,12 @@
     },
     {
      "month": "2026-12",
+     "revenue": 0.0,
+     "costs": 0.75,
+     "profit": -0.75
+    },
+    {
+     "month": "2027-01",
      "revenue": 0.0,
      "costs": 0.75,
      "profit": -0.75
@@ -200,19 +227,19 @@
    "kind": "site",
    "window": [
     "2026-10",
-    "2026-12"
+    "2027-01"
    ],
-   "months": 3,
-   "ageMonths": 3,
+   "months": 4,
+   "ageMonths": 4,
    "revenue12": 0.0,
-   "costs12": 13.0,
-   "profitMonthly": -4.33,
+   "costs12": 13.75,
+   "profitMonthly": -3.44,
    "sources": [],
    "multiple": {
     "low": 22.0,
     "high": 27.0,
     "why": [
-     "3 months old: low end until it has a 12-month record",
+     "4 months old: low end until it has a 12-month record",
      "no income yet"
     ]
    },
@@ -235,6 +262,12 @@
     },
     {
      "month": "2026-12",
+     "revenue": 0.0,
+     "costs": 0.75,
+     "profit": -0.75
+    },
+    {
+     "month": "2027-01",
      "revenue": 0.0,
      "costs": 0.75,
      "profit": -0.75
@@ -253,19 +286,19 @@
    "kind": "site",
    "window": [
     "2026-10",
-    "2026-12"
+    "2027-01"
    ],
-   "months": 3,
-   "ageMonths": 3,
+   "months": 4,
+   "ageMonths": 4,
    "revenue12": 0.0,
-   "costs12": 13.0,
-   "profitMonthly": -4.33,
+   "costs12": 13.75,
+   "profitMonthly": -3.44,
    "sources": [],
    "multiple": {
     "low": 24.0,
     "high": 29.0,
     "why": [
-     "3 months old: low end until it has a 12-month record",
+     "4 months old: low end until it has a 12-month record",
      "no income yet",
      "runs hands-off"
     ]
@@ -289,6 +322,12 @@
     },
     {
      "month": "2026-12",
+     "revenue": 0.0,
+     "costs": 0.75,
+     "profit": -0.75
+    },
+    {
+     "month": "2027-01",
      "revenue": 0.0,
      "costs": 0.75,
      "profit": -0.75
@@ -307,19 +346,19 @@
    "kind": "site",
    "window": [
     "2026-10",
-    "2026-12"
+    "2027-01"
    ],
-   "months": 3,
-   "ageMonths": 3,
+   "months": 4,
+   "ageMonths": 4,
    "revenue12": 0.0,
-   "costs12": 13.0,
-   "profitMonthly": -4.33,
+   "costs12": 13.75,
+   "profitMonthly": -3.44,
    "sources": [],
    "multiple": {
     "low": 24.0,
     "high": 29.0,
     "why": [
-     "3 months old: low end until it has a 12-month record",
+     "4 months old: low end until it has a 12-month record",
      "no income yet",
      "runs hands-off"
     ]
@@ -346,6 +385,12 @@
      "revenue": 0.0,
      "costs": 0.75,
      "profit": -0.75
+    },
+    {
+     "month": "2027-01",
+     "revenue": 0.0,
+     "costs": 0.75,
+     "profit": -0.75
     }
    ],
    "trend": {
@@ -361,19 +406,19 @@
    "kind": "site",
    "window": [
     "2026-10",
-    "2026-12"
+    "2027-01"
    ],
-   "months": 3,
-   "ageMonths": 3,
+   "months": 4,
+   "ageMonths": 4,
    "revenue12": 0.0,
-   "costs12": 13.0,
-   "profitMonthly": -4.33,
+   "costs12": 13.75,
+   "profitMonthly": -3.44,
    "sources": [],
    "multiple": {
     "low": 22.0,
     "high": 27.0,
     "why": [
-     "3 months old: low end until it has a 12-month record",
+     "4 months old: low end until it has a 12-month record",
      "no income yet"
     ]
    },
@@ -396,6 +441,12 @@
     },
     {
      "month": "2026-12",
+     "revenue": 0.0,
+     "costs": 0.75,
+     "profit": -0.75
+    },
+    {
+     "month": "2027-01",
      "revenue": 0.0,
      "costs": 0.75,
      "profit": -0.75
@@ -414,19 +465,19 @@
    "kind": "site",
    "window": [
     "2026-10",
-    "2026-12"
+    "2027-01"
    ],
-   "months": 3,
-   "ageMonths": 3,
+   "months": 4,
+   "ageMonths": 4,
    "revenue12": 0.0,
-   "costs12": 13.0,
-   "profitMonthly": -4.33,
+   "costs12": 13.75,
+   "profitMonthly": -3.44,
    "sources": [],
    "multiple": {
     "low": 22.0,
     "high": 27.0,
     "why": [
-     "3 months old: low end until it has a 12-month record",
+     "4 months old: low end until it has a 12-month record",
      "no income yet"
     ]
    },
@@ -449,6 +500,12 @@
     },
     {
      "month": "2026-12",
+     "revenue": 0.0,
+     "costs": 0.75,
+     "profit": -0.75
+    },
+    {
+     "month": "2027-01",
      "revenue": 0.0,
      "costs": 0.75,
      "profit": -0.75
