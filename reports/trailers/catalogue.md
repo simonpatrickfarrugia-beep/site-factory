@@ -1,8 +1,8 @@
 # Trailer channel catalogue candidates
 
-Updated 2026-12-29. Monthly Google searches in United States for "<film> movie" + "<film> trailer". Any year; films still in cinemas wait until they can be rented or streamed.
+Updated 2027-01-01. Monthly Google searches in United States for "<film> movie" + "<film> trailer". Any year; films still in cinemas wait until they can be rented or streamed.
 
-56 waiting · 410 sent to the pipeline · 1 already on the site · 0 skipped.
+26 waiting · 440 sent to the pipeline · 1 already on the site · 0 skipped.
 
 Add films by chat: "add candidates: <theme or list>". The weekly run queues the most-searched ones.
 
@@ -35,36 +35,6 @@ Add films by chat: "add candidates: <theme or list>". The weekly run queues the 
 
 | Film | Searches/mo | Theme |
 |---|---:|---|
-| Cabaret (1972) | 33,210 | Musicals |
-| Zootopia (2016) | 25,100 | Family classics |
-| Dave (1993) | 23,500 | 90s comedy |
-| Moulin Rouge! (2001) | 22,920 | Musicals |
-| Serendipity (2001) | 22,790 | Romantic comedies |
-| Ladyhawke (1985) | 22,680 | 80s sci-fi & fantasy |
-| West Side Story (1961) | 22,590 | Musicals |
-| The Sting (1973) | 22,410 | Classic Hollywood |
-| Die Hard with a Vengeance (1995) | 22,310 | 80s action |
-| Lethal Weapon 2 (1989) | 22,250 | 80s action |
-| Escape from L.A. (1996) | 18,190 | 80s action |
-| Star Trek II: The Wrath of Khan (1982) | 18,120 | 80s sci-fi & fantasy |
-| Sideways (2004) | 15,520 | 2000s crowd-pleasers |
-| Anatomy of a Murder (1959) | 14,910 | Classic Hollywood |
-| Bowfinger (1999) | 14,910 | 90s comedy |
-| 50 First Dates (2004) | 12,820 | Romantic comedies |
-| Roxanne (1987) | 12,190 | 80s comedy |
-| Crimson Tide (1995) | 8,490 | 90s thrillers |
-| Tootsie (1982) | 8,360 | 80s comedy |
-| Cliffhanger (1993) | 6,860 | 90s thrillers |
-| Zombieland (2009) | 5,120 | 2000s crowd-pleasers |
-| Big Business (1988) | 4,570 | 80s comedy |
-| Cat on a Hot Tin Roof (1958) | 4,450 | Classic Hollywood |
-| Return of the Jedi (1983) | 3,810 | 80s sci-fi & fantasy |
-| The Nutty Professor (1996) | 3,770 | 90s comedy |
-| Midnight Run (1988) | 2,660 | 80s action |
-| Shoot to Kill (1988) | 2,470 | 80s action |
-| Indiana Jones and the Last Crusade (1989) | 2,070 | 80s action |
-| Dreamscape (1984) | 1,740 | 80s sci-fi & fantasy |
-| Raw Deal (1986) | 1,690 | 80s action |
 | The Dish (2000) | 1,670 | Australian classics |
 | Japanese Story (2003) | 1,010 | Australian classics |
 | Lantana (2001) | 740 | Australian classics |
