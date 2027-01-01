@@ -1,0 +1,74 @@
+# Social hub: one posting machine for every brand (scripts/social/hub.py, how-to: docs/SOCIAL-HUB.md).
+# POSTING IS OFF per brand until Simon says yes: repo variable SOCIAL_POSTING_<BRAND> = on, plus that brand's account secrets.
+# Daily: pull numbers for recent posts and update what's learned, then make today's post for each brand.
+# While a brand is off, the run only names today's pick (annotation "social <brand>") and saves the card as an artifact.
+name: social-hub
+on:
+  schedule:
+    - cron: '17 23 * * *'  # 6:17pm US Eastern, 10:17am Melbourne (trailers' audience is in the US)
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [preview, run, stats]
+        default: preview
+      brand: { description: 'Brand slug (file in scripts/social/brands), or all', default: 'all' }
+      days: { description: 'Preview: how many days ahead', default: '7' }
+      to_branch: { description: 'Preview: also push small copies to the branch social-preview (for chat)', type: boolean, default: false }
+permissions:
+  contents: write
+concurrency: { group: social-hub, cancel-in-progress: false }
+jobs:
+  hub:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      # Brands plug in without editing this file: each reads its own <BRAND>_* secrets and SOCIAL_*_<BRAND> variables.
+      SECRETS_JSON: ${{ toJSON(secrets) }}
+      VARS_JSON: ${{ toJSON(vars) }}
+      MODE: ${{ inputs.mode || 'run' }}
+      BRAND: ${{ inputs.brand || 'all' }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tools and brand fonts
+        run: |
+          python3 -m pip install --quiet --break-system-packages pillow 2>/dev/null || python3 -m pip install --quiet pillow
+          mkdir -p .cache/fonts
+          curl -sSfL -o .cache/fonts/display.ttf "https://raw.githubusercontent.com/google/fonts/main/ofl/bigshouldersdisplay/BigShouldersDisplay%5Bwght%5D.ttf" || true
+          curl -sSfL -o .cache/fonts/body.ttf "https://raw.githubusercontent.com/google/fonts/main/ofl/instrumentsans/InstrumentSans%5Bwdth,wght%5D.ttf" || true
+      - name: Numbers and learning
+        if: env.MODE != 'preview'
+        run: python3 scripts/social/hub.py stats --brand "$BRAND"
+      - name: Preview
+        if: env.MODE == 'preview'
+        run: python3 scripts/social/hub.py preview --brand "$BRAND" --days "${{ inputs.days }}" --out social-out
+      - name: Today's posts
+        if: env.MODE == 'run'
+        run: python3 scripts/social/hub.py run --brand "$BRAND" --out social-out
+      - name: Preview copies to a branch (for chat, where artifacts can't be downloaded)
+        if: env.MODE == 'preview' && inputs.to_branch
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from PIL import Image
+          out = Path('preview-branch'); out.mkdir()
+          for f in Path('social-out').rglob('*.png'):
+              d = out / f.parent.name; d.mkdir(exist_ok=True)
+              im = Image.open(f).convert('RGB'); im.thumbnail((600, 900)); im.save(d / (f.stem + '.jpg'), 'JPEG', quality=82)
+          for f in Path('social-out').rglob('preview.md'):
+              (out / f.parent.name).mkdir(exist_ok=True); (out / f.parent.name / 'preview.md').write_text(f.read_text())
+          PY
+          cd preview-branch && git init -q -b social-preview && git add . \
+            && git -c user.name=site-factory-bot -c user.email=site-factory-bot@users.noreply.github.com commit -qm "Social preview [skip ci]" \
+            && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" social-preview
+      - uses: actions/upload-artifact@v4
+        if: env.MODE != 'stats'
+        with: { name: social-hub, path: social-out, retention-days: 14, if-no-files-found: ignore }
+      - name: Save the post log and numbers
+        if: env.MODE != 'preview'
+        run: |
+          git add -A reports/social 2>/dev/null || true
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "site-factory-bot"; git config user.email "site-factory-bot@users.noreply.github.com"
+          git commit -qm "Social hub: post log and numbers [skip ci]"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

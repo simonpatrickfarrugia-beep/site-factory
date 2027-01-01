@@ -1,41 +1,25 @@
-#!/usr/bin/env python3
-"""Daily social post for MovieTrailer.Channel: one film from the site, linked to its page (trailer + rent/buy links).
+"""MovieTrailer.Channel in the social hub (scripts/social/hub.py): one film a day from the site.
 
-Posting is OFF unless the repo variable TRAILER_SOCIAL_POSTING is "on" (Simon's yes) AND a platform's secrets are set.
-With posting off it only previews: it writes the post text and the image card, and posts nothing.
-
-  python3 scripts/trailers/social_posts.py preview --days 7 --out social-preview   # next 7 days of posts, cards + preview.md
-  python3 scripts/trailers/social_posts.py run --out social-today                  # today's post; publishes only when switched on
-
-Platforms (TRAILER_SOCIAL_PLATFORMS, comma separated, default "pinterest,facebook,bluesky"; each needs its own secrets):
-  pinterest  PINTEREST_TOKEN (or PINTEREST_APP_ID + PINTEREST_APP_SECRET + PINTEREST_REFRESH_TOKEN), PINTEREST_BOARD_ID
-  facebook   FB_PAGE_ID, FB_PAGE_TOKEN (a Page token with pages_manage_posts)
-  bluesky    BSKY_HANDLE, BSKY_APP_PASSWORD (an app password, never the account password)
-
-Every post links to https://www.movietrailer.channel/movies/<slug> with UTM tags, so GA4 shows which platform sent the
-visit and the page's Rent on Prime Video / DVD buttons (Amazon tag movietrailerc-20) do the selling. Posts never link to
-Amazon directly. Each film is posted at most once every REPOST_DAYS. Posted films are logged in reports/trailer-social/log.json.
+Every post links to the film's page (https://www.movietrailer.channel/movies/<slug>) with UTM tags, so GA4 shows which
+platform sent the visit. The page does the selling: Rent on Prime Video, then DVD/Blu-ray (Amazon tag movietrailerc-20),
+then JustWatch. Posts never link to Amazon directly. A film is posted at most once every REPOST_DAYS.
 """
 from __future__ import annotations
 
-import argparse
-import base64
 import datetime as dt
 import hashlib
 import io
 import json
 import os
-import sys
-import textwrap
-import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[3]
+NAME = 'MovieTrailer.Channel'
+UTC_OFFSET_HOURS = -5  # the site serves US viewers: its day is a US Eastern day
 MOVIES = ROOT / 'data/trailers/movies.json'
 COLLECTIONS = ROOT / 'data/trailers/collections.json'
-LOG = ROOT / 'reports/trailer-social/log.json'
 SITE = 'https://www.movietrailer.channel'
 REPOST_DAYS = 180
 FONTS = Path(os.environ.get('TRAILER_SOCIAL_FONTS', ROOT / '.cache/fonts'))
@@ -98,9 +82,13 @@ def looks_right(m) -> bool:
                 and m.get('genres') and not set(m['genres']) & NOT_FILMS and (m.get('runtimeMinutes') or 0) >= 60)
 
 
-def pick(movies, log, day: dt.date, taken: set[str] = frozenset()):
+def pick(log, day: dt.date, taken=frozenset(), learned=None, swap_theme=None):
+    movies = load(MOVIES, [])
     theme, label = THEMES[day.weekday()]
-    recent = {e['slug'] for e in log if dt.date.fromisoformat(e['date']) > day - dt.timedelta(days=REPOST_DAYS)} | set(taken)
+    better = swap_theme(theme, learned or {}) if swap_theme else None
+    if better and better in dict(THEMES):
+        theme, label = better, dict(THEMES)[better]
+    recent = {e.get('key') or e.get('slug') for e in log if dt.date.fromisoformat(e['date']) > day - dt.timedelta(days=REPOST_DAYS)} | set(taken)
     ok = [m for m in movies if looks_right(m) and m['slug'] not in recent]
     newest = [m['slug'] for m in sorted(movies, key=lambda m: m.get('created', ''), reverse=True)[:30]]
     scored = [(s, m) for m in ok if (s := theme_score(theme, m, newest)) is not None]
@@ -116,7 +104,7 @@ def pick(movies, log, day: dt.date, taken: set[str] = frozenset()):
     m = pool[0]
     if theme == 'director':
         label = f"Director spotlight: {m['director'].split(',')[0].strip()}"
-    return {'theme': theme, 'label': label, 'movie': m}
+    return {'theme': theme, 'label': label, 'movie': m, 'key': m['slug'], 'title': f"{m['name']} ({m.get('year')})"}
 
 
 def film_url(slug: str, platform: str) -> str:
@@ -299,156 +287,3 @@ def card(p) -> bytes:
     return out.getvalue()
 
 
-# ---------- publishers ----------
-
-def http(url: str, data=None, headers=None, method=None):
-    body = data if isinstance(data, (bytes, type(None))) else json.dumps(data).encode()
-    h = {'content-type': 'application/json', 'user-agent': 'MovieTrailerChannel-Social/1.0', **(headers or {})}
-    req = urllib.request.Request(url, data=body, headers=h, method=method or ('POST' if body is not None else 'GET'))
-    try:
-        with urllib.request.urlopen(req, timeout=60) as r:
-            return json.loads(r.read() or b'{}')
-    except urllib.error.HTTPError as e:
-        raise RuntimeError(f'{url.split("?")[0]} HTTP {e.code}: {e.read()[:300].decode(errors="replace")}') from None
-
-
-def pinterest_token(env) -> str:
-    if env.get('PINTEREST_REFRESH_TOKEN') and env.get('PINTEREST_APP_ID') and env.get('PINTEREST_APP_SECRET'):
-        basic = base64.b64encode(f"{env['PINTEREST_APP_ID']}:{env['PINTEREST_APP_SECRET']}".encode()).decode()
-        form = urllib.parse.urlencode({'grant_type': 'refresh_token', 'refresh_token': env['PINTEREST_REFRESH_TOKEN']}).encode()
-        r = http('https://api.pinterest.com/v5/oauth/token', form, {'authorization': f'Basic {basic}', 'content-type': 'application/x-www-form-urlencoded'})
-        return r['access_token']
-    return env['PINTEREST_TOKEN']
-
-
-def post_pinterest(c, png: bytes, env) -> dict:
-    body = {**c, 'board_id': env['PINTEREST_BOARD_ID'],
-            'media_source': {'source_type': 'image_base64', 'content_type': 'image/png', 'data': base64.b64encode(png).decode()}}
-    r = http('https://api.pinterest.com/v5/pins', body, {'authorization': f'Bearer {pinterest_token(env)}'})
-    return {'id': r.get('id'), 'url': f"https://www.pinterest.com/pin/{r.get('id')}/"}
-
-
-def post_facebook(c, png: bytes, env) -> dict:
-    # A link post: Facebook draws the film page's own preview (trailer still, title) and the whole card clicks through.
-    form = urllib.parse.urlencode({'message': c['message'], 'link': c['link'], 'access_token': env['FB_PAGE_TOKEN']}).encode()
-    r = http(f"https://graph.facebook.com/v21.0/{env['FB_PAGE_ID']}/feed", form, {'content-type': 'application/x-www-form-urlencoded'})
-    return {'id': r.get('id'), 'url': f"https://www.facebook.com/{r.get('id')}"}
-
-
-def post_bluesky(c, png: bytes, env) -> dict:
-    pds = 'https://bsky.social/xrpc'
-    s = http(f'{pds}/com.atproto.server.createSession', {'identifier': env['BSKY_HANDLE'], 'password': env['BSKY_APP_PASSWORD']})
-    auth = {'authorization': f"Bearer {s['accessJwt']}"}
-    thumb = png
-    try:  # link-card thumbnails must be under ~1 MB: send a JPEG copy
-        from PIL import Image
-        im = Image.open(io.BytesIO(png)).convert('RGB')
-        im.thumbnail((800, 1200))
-        b = io.BytesIO()
-        im.save(b, 'JPEG', quality=82)
-        thumb = b.getvalue()
-    except Exception:
-        pass
-    blob = http(f'{pds}/com.atproto.repo.uploadBlob', thumb, {**auth, 'content-type': 'image/jpeg'})['blob']
-    tags = [t for t in c['text'].split() if t.startswith('#')]
-    record = {
-        '$type': 'app.bsky.feed.post', 'text': c['text'], 'createdAt': dt.datetime.now(dt.timezone.utc).isoformat().replace('+00:00', 'Z'),
-        'langs': ['en'],
-        'embed': {'$type': 'app.bsky.embed.external', 'external': {'uri': c['link'], 'title': c['title'], 'description': c['description'], 'thumb': blob}},
-    }
-    r = http(f'{pds}/com.atproto.repo.createRecord', {'repo': s['did'], 'collection': 'app.bsky.feed.post', 'record': record}, auth)
-    rkey = r['uri'].rsplit('/', 1)[-1]
-    return {'id': r['uri'], 'url': f"https://bsky.app/profile/{env['BSKY_HANDLE']}/post/{rkey}"}
-
-
-PUBLISHERS = {
-    'pinterest': (post_pinterest, ('PINTEREST_BOARD_ID',), ('PINTEREST_TOKEN', 'PINTEREST_REFRESH_TOKEN')),
-    'facebook': (post_facebook, ('FB_PAGE_ID', 'FB_PAGE_TOKEN'), ()),
-    'bluesky': (post_bluesky, ('BSKY_HANDLE', 'BSKY_APP_PASSWORD'), ()),
-}
-
-
-def ready(platform: str, env) -> bool:
-    _, need, one_of = PUBLISHERS[platform]
-    return all(env.get(k) for k in need) and (not one_of or any(env.get(k) for k in one_of))
-
-
-# ---------- commands ----------
-
-def note(title: str, msg: str):
-    print(f'::notice title={title}::{msg}' if os.environ.get('GITHUB_ACTIONS') else f'[{title}] {msg}')
-
-
-def write_preview(posts, out: Path):
-    lines = ['# MovieTrailer.Channel social posts (preview, nothing posted)', '']
-    for day, p in posts:
-        m, c = p['movie'], captions(p)
-        name = f"{day}-{m['slug']}.png"
-        (out / name).write_bytes(card(p))
-        lines += [f"## {day:%a %d %b}: {m['name']} ({m.get('year')}), theme: {p['label']}", '', f'Card: `{name}`', '',
-                  '**Pinterest**', f"- Title: {c['pinterest']['title']}", f"- Description: {c['pinterest']['description']}", f"- Link: {c['pinterest']['link']}", '',
-                  '**Facebook Page**', '```', c['facebook']['message'], c['facebook']['link'], '```', '',
-                  '**Bluesky**', '```', c['bluesky']['text'], f"[link card] {c['bluesky']['title']} → {c['bluesky']['link']}", '```', '']
-    (out / 'preview.md').write_text('\n'.join(lines))
-
-
-def main(argv=None):
-    ap = argparse.ArgumentParser()
-    ap.add_argument('mode', choices=['preview', 'run'])
-    ap.add_argument('--days', type=int, default=7)
-    ap.add_argument('--date', help='YYYY-MM-DD (default: today, US Eastern, since the site serves US viewers)')
-    ap.add_argument('--out', default='social-out')
-    a = ap.parse_args(argv)
-    env = os.environ
-    movies, log = load(MOVIES, []), load(LOG, [])
-    today = dt.date.fromisoformat(a.date) if a.date else (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=5)).date()
-    out = Path(a.out)
-    out.mkdir(parents=True, exist_ok=True)
-
-    if a.mode == 'preview':
-        posts, taken = [], set()
-        for i in range(a.days):
-            day = today + dt.timedelta(days=i)
-            p = pick(movies, log, day, taken)
-            if p:
-                taken.add(p['movie']['slug'])
-                posts.append((day, p))
-        write_preview(posts, out)
-        note('trailer-social', f'Preview of {len(posts)} posts written to {out}/preview.md. Nothing posted.')
-        return 0
-
-    if any(e['date'] == str(today) for e in log):
-        note('trailer-social', f'Already posted for {today}.')
-        return 0
-    p = pick(movies, log, today)
-    if not p:
-        note('trailer-social', 'No film left to post.')
-        return 0
-    write_preview([(today, p)], out)
-    on = env.get('TRAILER_SOCIAL_POSTING', '').strip().lower() == 'on'
-    wanted = [x.strip() for x in env.get('TRAILER_SOCIAL_PLATFORMS', 'pinterest,facebook,bluesky').split(',') if x.strip() in PUBLISHERS]
-    live = [x for x in wanted if ready(x, env)]
-    m = p['movie']
-    if not on:
-        note('trailer-social', f"Posting is OFF. Today's pick: {m['name']} ({m.get('year')}), {p['label']}. Ready platforms: {', '.join(live) or 'none'}.")
-        return 0
-    if not live:
-        note('trailer-social', 'Posting is on, but no platform has its secrets set. Nothing posted.')
-        return 0
-    png, c, done, failed = card(p), captions(p), [], []
-    for platform in live:
-        try:
-            r = PUBLISHERS[platform][0](c[platform], png, env)
-            done.append({'date': str(today), 'slug': m['slug'], 'platform': platform, **r})
-            note('trailer-social', f"{platform}: posted {m['name']} → {r.get('url')}")
-        except Exception as e:  # one platform failing never stops the others
-            failed.append(platform)
-            print(f'::warning title=trailer-social {platform}::{e}')
-    if done:
-        LOG.parent.mkdir(parents=True, exist_ok=True)
-        LOG.write_text(json.dumps(log + done, indent=1) + '\n')
-    return 1 if failed and not done else 0
-
-
-if __name__ == '__main__':
-    sys.exit(main())
