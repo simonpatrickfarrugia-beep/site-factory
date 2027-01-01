@@ -9,6 +9,7 @@ learning which kinds of post work (reports/social/<slug>/).
   python3 scripts/social/hub.py run --brand all --out social-out                     # posts only where switched on
   python3 scripts/social/hub.py stats --brand all                                    # numbers for posts + what's learned
   python3 scripts/social/hub.py check --brand trailers                               # are accounts connected? posts nothing
+  python3 scripts/social/hub.py test --brand trailers --platform bluesky             # ONE real post, only on Simon's yes
 
 POSTING IS OFF for a brand unless the repo variable SOCIAL_POSTING_<BRAND> is "on" (Simon's yes, brand by brand).
 Accounts are connected with repo secrets named <BRAND>_<KEY>, e.g. TRAILERS_BSKY_HANDLE (see PLATFORMS below).
@@ -326,6 +327,23 @@ def cmd_check(slug, mod, args, env):
     note(f'social {slug}', f"posting is {'ON' if on else 'OFF'}")
 
 
+def cmd_test(slug, mod, args, env):
+    """One real post of today's pick to one platform (--platform), on Simon's yes, whatever SOCIAL_POSTING_<BRAND> says."""
+    P = paths(slug)
+    k = lambda key: brand_key(env, slug, key)
+    if args.platform not in PLATFORMS or not connected(args.platform, k):
+        return note(f'social {slug}', f'{args.platform} is not connected. Nothing posted.')
+    log, learned = load(P['log'], []), load(P['learned'], {})
+    day = dt.date.fromisoformat(args.date) if args.date else today_for(mod)
+    p = mod.pick(log, day, set(), learned, swap_theme)
+    out = Path(args.out) / slug
+    out.mkdir(parents=True, exist_ok=True)
+    write_preview(mod, [(day, p)], out)
+    r = PLATFORMS[args.platform][0](mod.captions(p)[args.platform], mod.card(p), k)
+    save(P['log'], log + [{'date': str(day), 'key': p['key'], 'theme': p['theme'], 'platform': args.platform, 'test': True, **r}])
+    note(f'social {slug}', f"test post on {args.platform}: {p['title']} → {r.get('url')}")
+
+
 def cmd_stats(slug, mod, args, env):
     P = paths(slug)
     k = lambda key: brand_key(env, slug, key)
@@ -349,7 +367,8 @@ def cmd_stats(slug, mod, args, env):
 
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument('mode', choices=['preview', 'run', 'stats', 'check'])
+    ap.add_argument('mode', choices=['preview', 'run', 'stats', 'check', 'test'])
+    ap.add_argument('--platform', default='bluesky', help='test: which platform gets the one post')
     ap.add_argument('--brand', default='all')
     ap.add_argument('--days', type=int, default=7)
     ap.add_argument('--date', help='YYYY-MM-DD, default today in the brand\'s audience time zone')
@@ -357,7 +376,7 @@ def main(argv=None):
     a = ap.parse_args(argv)
     env = settings()
     for slug, mod in brand_modules(a.brand):
-        {'preview': cmd_preview, 'run': cmd_run, 'stats': cmd_stats, 'check': cmd_check}[a.mode](slug, mod, a, env)
+        {'preview': cmd_preview, 'run': cmd_run, 'stats': cmd_stats, 'check': cmd_check, 'test': cmd_test}[a.mode](slug, mod, a, env)
     return 0
 
 

@@ -10,10 +10,11 @@ on:
     inputs:
       mode:
         type: choice
-        options: [preview, check, run, stats]
+        options: [preview, check, run, stats, test]
         default: preview
       brand: { description: 'Brand slug (file in scripts/social/brands), or all', default: 'all' }
       days: { description: 'Preview: how many days ahead', default: '7' }
+      platform: { description: 'Test: the one platform that gets one real post (only on Simon''s yes)', default: 'bluesky' }
       to_branch: { description: 'Preview: also push small copies to the branch social-preview (for chat)', type: boolean, default: false }
 permissions:
   contents: write
@@ -47,6 +48,9 @@ jobs:
       - name: Account check (read-only, posts nothing)
         if: env.MODE == 'check'
         run: python3 scripts/social/hub.py check --brand "$BRAND"
+      - name: One test post (real, only on Simon's yes)
+        if: env.MODE == 'test' && inputs.brand != 'all'
+        run: python3 scripts/social/hub.py test --brand "$BRAND" --platform "${{ inputs.platform }}" --out social-out
       - name: Numbers and learning
         if: env.MODE == 'run' || env.MODE == 'stats'
         run: python3 scripts/social/hub.py stats --brand "$BRAND"
@@ -76,7 +80,7 @@ jobs:
         if: env.MODE == 'preview' || env.MODE == 'run'
         with: { name: social-hub, path: social-out, retention-days: 14, if-no-files-found: ignore }
       - name: Save the post log and numbers
-        if: env.MODE == 'run' || env.MODE == 'stats'
+        if: env.MODE == 'run' || env.MODE == 'stats' || env.MODE == 'test'
         run: |
           git add -A reports/social 2>/dev/null || true
           if git diff --cached --quiet; then exit 0; fi
