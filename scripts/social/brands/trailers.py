@@ -116,7 +116,7 @@ def hashtags(m) -> list[str]:
     tags = ['#movies', '#movietrailer', '#whattowatch']
     y = year(m)
     if y:
-        tags.append(f'#{str(y)[2]}0smovies' if y >= 1960 else '#classicfilm')
+        tags.append(f'#{str(y)[2]}0smovies' if 1960 <= y < 2000 else f'#{y // 10 * 10}smovies' if y >= 2000 else '#classicfilm')
     for g in (m.get('genres') or [])[:2]:
         tags.append('#' + g.lower().replace('-', '').replace(' ', '') + 'movies')
     return tags
