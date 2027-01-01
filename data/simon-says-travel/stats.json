@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-31T19:00:08.754Z",
+ "generatedAt": "2027-01-01T19:00:08.653Z",
  "period": {
-  "start": "2026-12-03",
-  "end": "2026-12-30"
+  "start": "2026-12-04",
+  "end": "2026-12-31"
  },
  "gscPeriod": {
-  "start": "2026-12-01",
-  "end": "2026-12-28"
+  "start": "2026-12-02",
+  "end": "2026-12-29"
  },
  "sources": {
   "ga4": true,
@@ -14,19 +14,14 @@
   "notes": []
  },
  "totals": {
-  "views": 20,
-  "prevViews": 21,
-  "users": 19,
+  "views": 19,
+  "prevViews": 19,
+  "users": 18,
   "cta": {},
   "gscClicks": 0,
-  "gscImpressions": 67
+  "gscImpressions": 74
  },
  "daily": [
-  {
-   "date": "2026-12-03",
-   "views": 1,
-   "cta": 0
-  },
   {
    "date": "2026-12-04",
    "views": 1,
@@ -96,9 +91,9 @@
  "pages": [
   {
    "path": "/",
-   "views": 20,
-   "prevViews": 21,
-   "users": 19,
+   "views": 19,
+   "prevViews": 19,
+   "users": 18,
    "cta": {},
    "gscClicks": 0,
    "gscImpressions": 3,
@@ -106,7 +101,7 @@
    "topQuery": null,
    "allViews": 41,
    "d7": 2,
-   "prev7": 2
+   "prev7": 1
   },
   {
    "path": "/destinations/europe",
@@ -115,8 +110,8 @@
    "users": 0,
    "cta": {},
    "gscClicks": 0,
-   "gscImpressions": 46,
-   "gscPosition": 33.6,
+   "gscImpressions": 50,
+   "gscPosition": 34.8,
    "topQuery": "flights to europe from australia"
   },
   {
@@ -131,6 +126,17 @@
    "topQuery": "where to travel in december from australia"
   },
   {
+   "path": "/destinations/melbourne",
+   "views": 0,
+   "prevViews": 0,
+   "users": 0,
+   "cta": {},
+   "gscClicks": 0,
+   "gscImpressions": 7,
+   "gscPosition": 49.4,
+   "topQuery": "best airfare to melbourne australia"
+  },
+  {
    "path": "/destinations/japan",
    "views": 0,
    "prevViews": 0,
@@ -140,17 +146,6 @@
    "gscImpressions": 6,
    "gscPosition": 54.7,
    "topQuery": "best time to fly to japan"
-  },
-  {
-   "path": "/destinations/melbourne",
-   "views": 0,
-   "prevViews": 0,
-   "users": 0,
-   "cta": {},
-   "gscClicks": 0,
-   "gscImpressions": 4,
-   "gscPosition": 26,
-   "topQuery": "cheapest time to go to melbourne"
   }
  ],
  "queries": [
@@ -176,6 +171,13 @@
    "page": "/destinations/europe"
   },
   {
+   "query": "flight deals europe",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 4.3,
+   "page": "/destinations/europe"
+  },
+  {
    "query": "airline deals to europe",
    "clicks": 0,
    "impressions": 2,
@@ -187,13 +189,6 @@
    "clicks": 0,
    "impressions": 2,
    "position": 70,
-   "page": "/destinations/europe"
-  },
-  {
-   "query": "flight deals europe",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 4,
    "page": "/destinations/europe"
   },
   {
@@ -222,6 +217,13 @@
    "clicks": 0,
    "impressions": 1,
    "position": 76,
+   "page": "/destinations/europe"
+  },
+  {
+   "query": "best flights to europe from australia",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 62,
    "page": "/destinations/europe"
   },
   {
@@ -302,6 +304,20 @@
    "page": "/destinations/japan"
   },
   {
+   "query": "best airfare to melbourne australia",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 81,
+   "page": "/destinations/melbourne"
+  },
+  {
+   "query": "best flights to melbourne australia",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 82,
+   "page": "/destinations/melbourne"
+  },
+  {
    "query": "cheapest time to go to melbourne",
    "clicks": 0,
    "impressions": 1,
@@ -317,11 +333,6 @@
   }
  ],
  "gscDaily": [
-  {
-   "date": "2026-12-01",
-   "clicks": 0,
-   "impressions": 0
-  },
   {
    "date": "2026-12-02",
    "clicks": 0,
@@ -454,6 +465,11 @@
   },
   {
    "date": "2026-12-28",
+   "clicks": 0,
+   "impressions": 7
+  },
+  {
+   "date": "2026-12-29",
    "clicks": 0,
    "impressions": 7
   }
@@ -606,17 +622,11 @@
    {
     "source": "(direct)",
     "medium": "(none)",
-    "sessions": 19
+    "sessions": 18
    }
   ],
   "referrers": [],
   "daily": [
-   {
-    "date": "2026-12-17",
-    "source": "(direct)",
-    "medium": "(none)",
-    "sessions": 1
-   },
    {
     "date": "2026-12-18",
     "source": "(direct)",
