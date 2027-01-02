@@ -335,6 +335,8 @@ def cmd_test(slug, mod, args, env):
         return note(f'social {slug}', f'{args.platform} is not connected. Nothing posted.')
     log, learned = load(P['log'], []), load(P['learned'], {})
     day = dt.date.fromisoformat(args.date) if args.date else today_for(mod)
+    if args.date and day > today_for(mod):
+        return note(f'social {slug}', 'A test post can only be for today or a missed day. Nothing posted.')
     p = mod.pick(log, day, set(), learned, swap_theme)
     out = Path(args.out) / slug
     out.mkdir(parents=True, exist_ok=True)

@@ -14,6 +14,7 @@ on:
         default: preview
       brand: { description: 'Brand slug (file in scripts/social/brands), or all', default: 'all' }
       days: { description: 'Preview: how many days ahead', default: '7' }
+      date: { description: 'Preview/test: the post day (YYYY-MM-DD, US Eastern), e.g. to catch up a missed day. Empty = today', default: '' }
       platform: { description: 'Test: the one platform that gets one real post (only on Simon''s yes)', default: 'bluesky' }
       to_branch: { description: 'Preview: also push small copies to the branch social-preview (for chat)', type: boolean, default: false }
 permissions:
@@ -37,6 +38,7 @@ jobs:
       TRAILERS_FB_PAGE_TOKEN: ${{ secrets.TRAILERS_FB_PAGE_TOKEN }}
       MODE: ${{ inputs.mode || 'run' }}
       BRAND: ${{ inputs.brand || 'all' }}
+      DAY: ${{ inputs.date }}
     steps:
       - uses: actions/checkout@v4
       - name: Tools and brand fonts
@@ -50,13 +52,13 @@ jobs:
         run: python3 scripts/social/hub.py check --brand "$BRAND"
       - name: One test post (real, only on Simon's yes)
         if: env.MODE == 'test' && inputs.brand != 'all'
-        run: python3 scripts/social/hub.py test --brand "$BRAND" --platform "${{ inputs.platform }}" --out social-out
+        run: python3 scripts/social/hub.py test --brand "$BRAND" --platform "${{ inputs.platform }}" --out social-out ${DAY:+--date "$DAY"}
       - name: Numbers and learning
         if: env.MODE == 'run' || env.MODE == 'stats'
         run: python3 scripts/social/hub.py stats --brand "$BRAND"
       - name: Preview
         if: env.MODE == 'preview'
-        run: python3 scripts/social/hub.py preview --brand "$BRAND" --days "${{ inputs.days }}" --out social-out
+        run: python3 scripts/social/hub.py preview --brand "$BRAND" --days "${{ inputs.days }}" --out social-out ${DAY:+--date "$DAY"}
       - name: Today's posts
         if: env.MODE == 'run'
         run: python3 scripts/social/hub.py run --brand "$BRAND" --out social-out
